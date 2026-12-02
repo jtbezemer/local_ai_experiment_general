@@ -1,14 +1,15 @@
 """Build an HTML report that compares LLM providers per workload.
 
-Reads the benchmark exports written by provider_benchmark_sglang.ipynb
-(output_performance/benchmark_results_<timestamp>.json) and writes
-output_performance/performance_report_<timestamp>.html.
+Reads the per-provider benchmark exports written by provider_benchmark_sglang.ipynb
+(output_performance/benchmark_results_<provider>.json) and writes performance_report.html
+in the project root. If several files cover the same workload/provider (e.g. an older
+combined export), the most recently generated one is used.
 
 Usage:
-    python notebooks/performance_report.py                 # newest export
-    python notebooks/performance_report.py --all           # newest result per workload/provider across all exports
-    python notebooks/performance_report.py --input path/to/file.json
-    python notebooks/performance_report.py --offline       # embed plotly.js (works without internet)
+    python notebooks/performance_report.py                         # all providers in output_performance
+    python notebooks/performance_report.py --providers dgx18 vllm  # only these providers
+    python notebooks/performance_report.py --input a.json b.json   # specific export files
+    python notebooks/performance_report.py --offline               # embed plotly.js (works without internet)
 """
 from __future__ import annotations
 
@@ -46,47 +47,61 @@ CHART_METRICS = [
 
 # ---------------------------------------------------------------- data loading
 
-def load_data(args) -> tuple[pd.DataFrame, dict, dict, list[str]]:
-    if args.input:
-        files = [Path(args.input)]
-    else:
-        files = sorted(OUTPUT_DIR.glob('benchmark_results_*.json'))
-        if not files:
-            raise SystemExit(f'No benchmark exports found in {OUTPUT_DIR}. Run the benchmark notebook first.')
-        if not args.all:
-            files = files[-1:]
+def load_data(args) -> tuple[pd.DataFrame, list[dict], dict, list[str]]:
+    files = [Path(p) for p in args.input] if args.input else sorted(OUTPUT_DIR.glob('benchmark_results_*.json'))
+    if not files:
+        raise SystemExit(f'No benchmark exports found in {OUTPUT_DIR}. Run the benchmark notebook first.')
 
-    frames, settings, workloads, sources = [], {}, {}, []
-    for path in files:  # sorted oldest -> newest, so newer settings/workload definitions win
+    exports = []  # (generated_at, file name, results, payload)
+    for path in files:
         payload = json.loads(path.read_text(encoding='utf-8'))
         df = pd.DataFrame(payload.get('results', []))
         if df.empty or 'provider' not in df.columns:
             continue
         if 'workload' not in df.columns:  # exports from before the workload profiles
             df['workload'] = 'normal'
+        generated = payload.get('generated_at') or datetime.fromtimestamp(path.stat().st_mtime).isoformat(timespec='seconds')
         df['source_file'] = path.name
-        frames.append(df)
-        settings = payload.get('settings', {})
-        workloads.update(payload.get('workloads', {}))
-        sources.append(path.name)
+        df['generated_at'] = generated
+        exports.append((generated, path.name, df, payload))
 
-    if not frames:
+    if not exports:
         raise SystemExit('The selected export(s) contain no results.')
+    exports.sort(key=lambda e: e[0])  # oldest -> newest, so newer workload definitions win
 
-    data = pd.concat(frames, ignore_index=True)
-    if args.all:
-        # Keep only the newest export per workload/provider combination.
-        newest = data.groupby(['workload', 'provider'])['source_file'].transform('max')
-        data = data[data['source_file'] == newest]
+    data = pd.concat([e[2] for e in exports], ignore_index=True)
+    if args.providers:
+        data = data[data['provider'].isin(args.providers)]
+    # When several files cover the same workload/provider, keep only the most recent one.
+    newest = data.groupby(['workload', 'provider'])['generated_at'].transform('max')
+    data = data[data['generated_at'] == newest]
+    one_file = data.groupby(['workload', 'provider'])['source_file'].transform('max')  # tie-break on equal timestamps
+    data = data[data['source_file'] == one_file]
     if 'status' in data.columns:
         data = data[data['status'] == 'success']
+    if data.empty:
+        raise SystemExit('No successful results for the selected provider(s).')
     data = data.sort_values(['workload', 'provider', 'concurrency']).reset_index(drop=True)
+
+    used = set(data['source_file'])
+    settings, workloads, sources = [], {}, []
+    for generated, name, _, payload in exports:
+        if name not in used:
+            continue
+        settings.append(payload.get('settings', {}))
+        workloads.update(payload.get('workloads', {}))
+        sources.append(f'{name} ({datetime.fromisoformat(generated):%d-%m-%Y %H:%M})')
     return data, settings, workloads, sources
 
 
-def workload_order(data: pd.DataFrame, settings: dict) -> list[str]:
+def setting_values(settings: list[dict], key: str) -> str:
+    values = dict.fromkeys('provider default' if s.get(key, '–') is None else str(s.get(key, '–')) for s in settings)
+    return ', '.join(values) or '–'
+
+
+def workload_order(data: pd.DataFrame, settings: list[dict]) -> list[str]:
     present = list(dict.fromkeys(data['workload']))
-    preferred = [w for w in settings.get('workloads_run', []) if w in present]
+    preferred = list(dict.fromkeys(w for s in settings for w in s.get('workloads_run', []) if w in present))
     return preferred + [w for w in present if w not in preferred]
 
 
@@ -108,13 +123,13 @@ def provider_color(provider: str, providers: list[str]) -> str:
 
 # ---------------------------------------------------------------- sections
 
-def header_html(data: pd.DataFrame, settings: dict, sources: list[str], providers: list[str]) -> str:
+def header_html(data: pd.DataFrame, settings: list[dict], sources: list[str], providers: list[str]) -> str:
     facts = [
         ('Providers', ', '.join(providers)),
         ('Concurrency levels', ', '.join(str(int(c)) for c in sorted(data['concurrency'].unique()))),
-        ('Runs per level', settings.get('benchmark_runs', '–')),
-        ('Temperature', settings.get('temperature', '–')),
-        ('Source', ', '.join(sources)),
+        ('Runs per level', setting_values(settings, 'benchmark_runs')),
+        ('Temperature', setting_values(settings, 'temperature')),
+        ('Sources', ', '.join(sources)),
     ]
     items = ''.join(f'<div><span>{esc(k)}</span>{esc(v)}</div>' for k, v in facts)
     generated = datetime.now().strftime('%d-%m-%Y %H:%M')
@@ -287,7 +302,7 @@ footer { margin-top:36px; color:var(--muted); font-size:13px; text-align:center;
 '''
 
 
-def build_report(data: pd.DataFrame, settings: dict, workloads: dict, sources: list[str], offline: bool) -> str:
+def build_report(data: pd.DataFrame, settings: list[dict], workloads: dict, sources: list[str], offline: bool) -> str:
     providers = list(dict.fromkeys(data.sort_values('provider')['provider']))
     order = workload_order(data, settings)
     return f'''<!doctype html>
@@ -313,16 +328,16 @@ def build_report(data: pd.DataFrame, settings: dict, workloads: dict, sources: l
 
 def main():
     parser = argparse.ArgumentParser(description='Create an HTML report comparing LLM provider benchmark results per workload.')
-    parser.add_argument('--input', help='Specific benchmark_results_<timestamp>.json file (default: newest in output_performance).')
-    parser.add_argument('--all', action='store_true', help='Combine all exports, using the newest result per workload/provider.')
-    parser.add_argument('--output', help='Output HTML path (default: output_performance/performance_report_<timestamp>.html).')
+    parser.add_argument('--input', nargs='+', help='Specific benchmark_results_*.json file(s) (default: all in output_performance).')
+    parser.add_argument('--providers', nargs='+', help='Only include these providers (default: all providers found).')
+    parser.add_argument('--output', help='Output HTML path (default: performance_report.html in the project root).')
     parser.add_argument('--offline', action='store_true', help='Embed plotly.js so the report works without internet.')
     args = parser.parse_args()
 
     data, settings, workloads, sources = load_data(args)
     report = build_report(data, settings, workloads, sources, args.offline)
 
-    out = Path(args.output) if args.output else OUTPUT_DIR / f'performance_report_{datetime.now():%Y%m%d_%H%M%S}.html'
+    out = Path(args.output) if args.output else ROOT / 'performance_report.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(report, encoding='utf-8')
     print(f'Report written to {out}')
