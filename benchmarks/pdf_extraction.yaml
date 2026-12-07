@@ -1,0 +1,43 @@
+runner: pdf_extraction
+name: PDF-vonnisextractie
+description: Test VLAM en GPT-5 op PDF's met beschikbare geëxtraheerde tekst en ground truth.
+system_prompt_file: prompt.txt
+output_root: data/outputs/runs
+smoke_test_case_ids:
+  - ECLI_NL_GHAMS_2024_1669_fictief
+  - ECLI_NL_GHAMS_2025_242_fictief
+  - ECLI_NL_GHARL_2020_10688_fictief
+  - ECLI_NL_RBAMS_2024_5539_fictief
+  - ECLI_NL_RBDHA_2020_245_fictief
+
+models:
+  - id: vlam
+    directory: vlam
+  - id: foundry-gpt-5
+    directory: foundry-gpt-5
+
+evaluations:
+  deterministic:
+    - id: strict-json
+      rule: strict_json_object
+    - id: parketnummer-exact
+      rule: exact_json_path
+      candidate_path: $.parketnummer
+      expected_path: $.parketnummer
+  judge:
+    dimensions:
+      - name: Case and personal details
+        criteria: Check identity, court, case metadata, dates, and address against the ground truth.
+      - name: Sanctions
+        criteria: Check every sanction, sanction part, duration, amount, condition, and replacement sanction.
+      - name: Offenses and legal provisions
+        criteria: Check offense separation, decisions, qualifications, and cited legal provisions.
+      - name: Relationships and references
+        criteria: Check related cases and all sanction-to-offense or enforcement references.
+      - name: Human follow-up and structural completeness
+        criteria: Check required fields, JSON structure, and whether uncertain or ambiguous source data is flagged for human review.
+
+case_discovery:
+  pdf_directory: data/pdfs
+  text_directory: data/extracted_text
+  ground_truth_directory: data/ground_truth

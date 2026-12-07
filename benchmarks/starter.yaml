@@ -1,0 +1,19 @@
+name: Startevaluatie
+description: Een kleine verzameling testgevallen voor feitenkennis, instructieopvolging en redeneren.
+cases:
+  - id: concise-summary
+    tags: [instruction-following, writing]
+    prompt: "Summarize this sentence in no more than 12 words: {source}"
+    variables:
+      source: "A benchmark runner sends the same prompt to multiple language models and records their answers, timing, and token usage."
+    outline: "A concise summary that mentions comparing multiple language models and recording their results or performance."
+
+  - id: arithmetic
+    tags: [reasoning, math]
+    prompt: "A service completes 18 requests in 6 seconds at a steady rate. How many requests does it complete in 25 seconds? Show the calculation."
+    outline: "The rate is 18 / 6 = 3 requests per second, so 25 seconds yields 3 * 25 = 75 requests."
+
+  - id: structured-facts
+    tags: [factual, instruction-following]
+    prompt: "In one sentence, explain the difference between latency and throughput in a model benchmark."
+    outline: "Latency is the time to complete an individual request; throughput is the amount of work completed per unit of time."

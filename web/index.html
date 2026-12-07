@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f5f1">
+    <title>Model Bench | Evaluaties</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Hoofdnavigatie">
+        <a class="brand" href="#" aria-label="Model Bench startpagina">
+          <span class="brand-mark" aria-hidden="true">mb</span>
+          <span class="brand-name">model<span>bench</span></span>
+        </a>
+
+        <p class="nav-caption">WERKRUIMTE</p>
+        <nav class="primary-nav">
+          <button class="nav-link is-active" id="dashboardNav" type="button">
+            <span class="nav-glyph" aria-hidden="true">01</span>
+            <span>Evaluaties</span>
+          </button>
+          <button class="nav-link" id="historyNav" type="button">
+            <span class="nav-glyph" aria-hidden="true">02</span>
+            <span>Geschiedenis</span>
+          </button>
+          <button class="nav-link" id="comparisonsNav" type="button">
+            <span class="nav-glyph" aria-hidden="true">03</span>
+            <span>Vergelijkingen</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-section-heading">
+          <p class="nav-caption">RECENTE EVALUATIES</p>
+          <span class="run-count" id="historyCount">0</span>
+        </div>
+        <div class="history-list" id="historyList" aria-label="Recente evaluaties"></div>
+
+        <div class="sidebar-bottom">
+          <span class="local-indicator" aria-hidden="true"></span>
+          <div>
+            <strong>Lokale werkruimte</strong>
+            <span>Resultaten lokaal opgeslagen</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>WERKRUIMTE</span><span class="crumb-separator">/</span><strong id="currentCrumb">EVALUATIES</strong></div>
+          <div class="service-status" id="serviceStatus" role="status">
+            <span class="status-pip" aria-hidden="true"></span>
+            <span id="serviceStatusText">Verbinding maken met de server</span>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <section class="page-heading">
+            <div>
+              <p class="eyebrow">WERKRUIMTE VOOR MODELKWALITEIT</p>
+              <h1 id="pageTitle">Evaluaties</h1>
+              <p class="page-subtitle" id="pageSubtitle">Voer dezelfde benchmark uit op meerdere modellen en vergelijk de resultaten.</p>
+            </div>
+            <button class="quiet-button" id="refreshButton" type="button" title="Gegevens vernieuwen">
+              <span aria-hidden="true">↻</span> Vernieuwen
+            </button>
+          </section>
+
+          <div class="alert-banner" id="alertBanner" role="alert" hidden></div>
+
+          <section class="dashboard-view" id="dashboardView">
+            <section class="panel pdf-run-overview" aria-labelledby="pdfRunOverviewTitle">
+              <div class="panel-heading">
+                <div><p class="eyebrow">PDF-BENCHMARK</p><h2 id="pdfRunOverviewTitle">Benchmarkuitvoeringen</h2></div>
+                <span class="table-count" id="pdfRunOverviewCount">0 runs</span>
+              </div>
+              <div class="table-wrap">
+                <table class="history-table pdf-run-table">
+                  <thead><tr><th scope="col">RUN</th><th scope="col">STATUS</th><th scope="col">VOORTGANG</th><th scope="col">MODELLEN EN BEOORDELINGEN</th></tr></thead>
+                  <tbody id="pdfRunOverviewTableBody"><tr><td class="empty-cell" colspan="4">PDF-benchmarkruns worden geladen.</td></tr></tbody>
+                </table>
+              </div>
+            </section>
+            <div class="overview-grid" id="overviewGrid">
+              <section class="setup-panel panel" aria-labelledby="setupTitle">
+                <div class="panel-heading">
+                  <div>
+                    <p class="eyebrow">NIEUWE EVALUATIE</p>
+                    <h2 id="setupTitle">Evaluatie instellen</h2>
+                  </div>
+                  <span class="step-mark">01 <i>/ 03</i></span>
+                </div>
+
+                <label class="field-label" for="suiteSelect">Testverzameling</label>
+                <select id="suiteSelect" class="select-control" disabled>
+                  <option>Testverzamelingen laden...</option>
+                </select>
+                <p class="field-note" id="suiteDescription">Testverzamelingen worden geladen uit de map benchmarks.</p>
+                <p class="pdf-suite-notice" id="pdfSuiteNotice" hidden>Dit is een resultatenweergave. Start PDF-tests met de PDF-benchmarkrunner.</p>
+
+                <div id="standardModelControls">
+                  <div class="section-rule"></div>
+                  <div class="model-heading">
+                    <div>
+                      <label class="field-label">Modellen <span class="subtle-count" id="selectedModelCount">0 geselecteerd</span></label>
+                      <p class="field-note">Kies maximaal drie ingestelde modellen.</p>
+                    </div>
+                    <span class="mono-label">01—03</span>
+                  </div>
+                  <div class="model-list" id="modelList" aria-live="polite">
+                    <div class="loading-line">Modelinstellingen laden...</div>
+                  </div>
+
+                  <div class="judge-strip" id="judgeInfo">
+                    <span class="judge-mark" aria-hidden="true">B</span>
+                    <div><strong>Beoordelingsmodel</strong><span>Beoordelingsinstellingen laden...</span></div>
+                  </div>
+                  <button class="primary-button" id="startRunButton" type="button" disabled>
+                    <span>Evaluatie starten</span><span class="button-arrow" aria-hidden="true">→</span>
+                  </button>
+                  <p class="button-footnote">Modelaanvragen kunnen kosten bij de aanbieder veroorzaken.</p>
+                </div>
+              </section>
+
+              <div class="results-column" id="standardResultsColumn">
+                <section class="metrics-row" aria-label="Evaluatiecijfers">
+                  <div class="metric-cell">
+                    <span class="metric-label">EVALUATIES AFGEROND</span>
+                    <strong id="metricCompleted">—</strong>
+                    <span class="metric-caption" id="metricCompletedCaption">Geen evaluatie geselecteerd</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-label">GEM. RESPONSTIJD</span>
+                    <strong id="metricLatency">—</strong>
+                    <span class="metric-caption" id="metricTokens">Tokengebruik niet beschikbaar</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-label">GEM. BEOORDELING</span>
+                    <strong id="metricScore">—</strong>
+                    <span class="metric-caption" id="metricScoreCaption">Van maximaal —</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-label">GESCHATTE KOSTEN</span>
+                    <strong id="metricCost">—</strong>
+                    <span class="metric-caption">Op basis van ingestelde tarieven</span>
+                  </div>
+                </section>
+
+                <section class="comparison-panel panel" aria-labelledby="comparisonTitle">
+                  <div class="comparison-heading">
+                    <div>
+                      <p class="eyebrow">RESULTATEN</p>
+                      <div class="title-inline">
+                        <h2 id="comparisonTitle">Testgevallen vergelijken</h2>
+                        <span class="run-status-badge" id="runStatusBadge">Geen evaluatie</span>
+                      </div>
+                    </div>
+                    <div class="export-actions" id="exportActions" hidden>
+                      <button class="quiet-button compact" data-export="json" type="button">JSON</button>
+                      <button class="quiet-button compact" data-export="csv" type="button">CSV</button>
+                    </div>
+                  </div>
+
+                  <div class="run-progress" id="runProgress" hidden>
+                    <div class="progress-copy"><span id="progressText">Evaluatie voorbereiden</span><button id="cancelRunButton" class="text-button" type="button">Annuleren</button></div>
+                    <div class="progress-track"><span id="progressBar"></span></div>
+                  </div>
+
+                  <div class="table-toolbar">
+                    <label class="search-field">
+                      <span class="search-icon" aria-hidden="true">⌕</span>
+                      <input id="caseSearch" type="search" placeholder="Filter testgevallen of labels" aria-label="Filter testgevallen of labels">
+                    </label>
+                    <span class="table-count" id="caseCount">0 testgevallen</span>
+                  </div>
+
+                  <div class="table-wrap">
+                    <table class="case-table">
+                      <thead><tr><th scope="col">TESTGEVAL</th><th scope="col">LABELS</th><th scope="col">ANTWOORDEN</th><th scope="col">GEM. SCORE</th><th scope="col"></th></tr></thead>
+                      <tbody id="caseTableBody"><tr><td class="empty-cell" colspan="5">Selecteer een eerdere evaluatie of start een nieuwe.</td></tr></tbody>
+                    </table>
+                  </div>
+                </section>
+
+                <section class="detail-panel panel" aria-labelledby="detailTitle">
+                  <div class="detail-heading">
+                    <div>
+                      <p class="eyebrow">TESTGEVAL BEKIJKEN</p>
+                      <h2 id="detailTitle">Antwoorddetails</h2>
+                    </div>
+                    <span class="detail-case-id" id="detailCaseId"></span>
+                  </div>
+                  <div id="caseDetail" class="case-detail empty-detail">Selecteer hierboven een testgeval om modelantwoorden en beoordelingen te vergelijken.</div>
+                </section>
+              </div>
+            </div>
+            <section class="panel pdf-suite-results" id="pdfSuiteResults" hidden>
+              <div class="panel-heading pdf-suite-results-heading">
+                <div><p class="eyebrow">PDF-BENCHMARKRESULTATEN</p><h2 id="pdfSuiteRunTitle">Selecteer een run</h2></div>
+                <label class="pdf-result-run-select" for="pdfSuiteRunSelect">
+                  <span class="field-label">Run</span>
+                  <select id="pdfSuiteRunSelect" class="select-control"></select>
+                </label>
+              </div>
+              <div class="pdf-detail-summary" id="pdfSuiteRunSummary"></div>
+              <div class="table-wrap">
+                <table class="history-table pdf-case-results-table">
+                  <thead id="pdfCaseResultsHead"></thead>
+                  <tbody id="pdfCaseResultsBody"><tr><td class="empty-cell">Selecteer een PDF-run.</td></tr></tbody>
+                </table>
+              </div>
+            </section>
+          </section>
+
+          <section class="history-view" id="historyView" hidden>
+            <section class="panel history-panel">
+              <div class="panel-heading">
+                <div><p class="eyebrow">LOKAAL ARCHIEF</p><h2>Geschiedenis</h2></div>
+                <span class="history-total" id="historyTotal">0 opgeslagen evaluaties</span>
+              </div>
+              <div class="history-table-wrap">
+                <table class="history-table">
+                  <thead><tr><th scope="col">EVALUATIE</th><th scope="col">TESTVERZAMELING</th><th scope="col">MODELLEN</th><th scope="col">STATUS</th><th scope="col">TESTGEVALLEN</th><th scope="col">GESTART</th><th scope="col"></th></tr></thead>
+                  <tbody id="historyTableBody"><tr><td class="empty-cell" colspan="7">Nog geen opgeslagen evaluaties.</td></tr></tbody>
+                </table>
+              </div>
+            </section>
+          </section>
+          <section class="comparisons-view" id="comparisonsView" hidden>
+            <section class="panel comparison-setup-panel">
+              <div class="panel-heading">
+                <div><p class="eyebrow">PDF-BENCHMARK</p><h2>Runs vergelijken</h2></div>
+                <span class="mono-label">RUN → RUN</span>
+              </div>
+              <div class="comparison-run-controls">
+                <label class="comparison-run-field" for="baselineRunSelect">
+                  <span class="field-label">Baseline</span>
+                  <select id="baselineRunSelect" class="select-control"></select>
+                </label>
+                <label class="comparison-run-field" for="candidateRunSelect">
+                  <span class="field-label">Nieuwe run</span>
+                  <select id="candidateRunSelect" class="select-control"></select>
+                </label>
+                <button class="primary-button compare-submit" id="createComparisonButton" type="button" disabled>
+                  <span>Vergelijk runs</span><span class="button-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+              <div class="saved-comparison-control">
+                <label class="comparison-run-field" for="savedComparisonSelect">
+                  <span class="field-label">Opgeslagen vergelijking</span>
+                  <select id="savedComparisonSelect" class="select-control"></select>
+                </label>
+              </div>
+            </section>
+
+            <div class="comparison-warnings" id="comparisonWarnings" role="status" hidden></div>
+            <section class="comparison-model-summaries" id="comparisonModelSummaries" aria-label="Samenvatting per model"></section>
+            <section class="panel run-diff-panel" id="runDiffPanel" hidden>
+              <div class="panel-heading diff-panel-heading">
+                <div><p class="eyebrow">GEDETAILLEERD</p><h2>Verschil per testgeval</h2></div>
+                <span class="table-count" id="diffCaseCount"></span>
+              </div>
+              <div class="table-wrap">
+                <table class="case-table diff-table">
+                  <thead><tr><th scope="col">MODEL</th><th scope="col">TESTGEVAL</th><th scope="col">STATUS</th><th scope="col">JUDGE</th><th scope="col">DETERMINISTISCHE CHECKS</th></tr></thead>
+                  <tbody id="runDiffTableBody"></tbody>
+                </table>
+              </div>
+            </section>
+            <div class="empty-detail comparison-empty" id="comparisonEmpty">Selecteer twee runs om de verschillen te bekijken.</div>
+          </section>
+          <footer class="page-footer"><span>MODEL BENCH <span class="footer-dot">·</span> LOKALE EVALUATIE</span><span id="footerApi">SERVER OFFLINE</span></footer>
+        </div>
+      </main>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
