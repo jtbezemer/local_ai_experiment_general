@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-02T17:50:49",
+  "provider": "vlam",
+  "settings": {
+    "concurrency_levels": [
+      1
+    ],
+    "benchmark_runs": 10,
+    "temperature": 0.0,
+    "output_limit_param": "max_tokens",
+    "workloads_run": [
+      "normal",
+      "rag",
+      "code"
+    ]
+  },
+  "workloads": {
+    "normal": {
+      "description": "Korte extractie naar JSON",
+      "max_tokens": 256,
+      "input_tokens_est": 79.3,
+      "prompt": "\nLees deze bankafschriftregel zorgvuldig en geef alleen een compacte JSON-output terug.\nGebruik precies dit formaat: {\"datum\": \"DD-MM-YYYY\", \"tegenrekening\": \"...\", \"omschrijving\": \"...\", \"bij_af\": \"bij|af\", \"bedrag\": \"...\"}\nGeef geen extra tekst.\n\nTransacties:\n- 15-01-2024 | NL91ABNA0417164300 | Betaalautomaat | af | 24.95\n- 18-01-2024 | NL52RABO1234567890 | Salaris | bij | 2100.00\n- 21-01-2024 | NL42INGB0001234567 | Shell station | af | 52.40\n"
+    },
+    "rag": {
+      "description": "RAG: ~1000 tokens in, ~100 tokens uit",
+      "max_tokens": 100,
+      "input_tokens_est": 817.7,
+      "prompt": "\nJe bent een assistent van de gemeente die vragen van inwoners beantwoordt. Gebruik uitsluitend de informatie uit de onderstaande documenten. Als het antwoord niet in de documenten staat, zeg dat dan.\n\n### Document 1 - Parkeerverordening 2024, hoofdstuk 3: Bewonersvergunningen\nArtikel 3.1. Een bewonersvergunning kan worden aangevraagd door iedere natuurlijke persoon die volgens de Basisregistratie Personen (BRP) staat ingeschreven op een adres binnen een vergunninggebied. De aanvrager moet kentekenhouder zijn van het voertuig, of kunnen aantonen dat het voertuig via een lease- of bedrijfsconstructie hoofdzakelijk door hem of haar wordt gebruikt.\nArtikel 3.2. Per adres worden maximaal twee bewonersvergunningen verleend. Voor een tweede vergunning geldt een wachtlijst wanneer in het betreffende vergunninggebied de parkeerdruk hoger is dan negentig procent, gemeten tijdens de jaarlijkse parkeerdrukmeting in oktober.\nArtikel 3.3. De vergunning is geldig voor ten hoogste twaalf maanden en wordt automatisch verlengd, tenzij de vergunninghouder vóór de verloopdatum schriftelijk of digitaal opzegt. Bij verhuizing binnen de gemeente vervalt de vergunning op de dag van inschrijving op het nieuwe adres; de vergunninghouder kan dan een nieuwe vergunning aanvragen voor het nieuwe vergunninggebied.\nArtikel 3.4. De vergunning wordt geweigerd als op het adres een eigen parkeerplaats, garage of oprit beschikbaar is die bij de woning hoort, tenzij deze aantoonbaar niet bruikbaar is voor het voertuig.\n\n### Document 2 - Tarieventabel parkeren 2024\nDe kosten voor een eerste bewonersvergunning bedragen € 96,00 per jaar. Een tweede bewonersvergunning op hetzelfde adres kost € 192,00 per jaar. Voor een bezoekersvergunning geldt een vast bedrag van € 25,00 per jaar, waarbij het parkeertarief voor bezoekers € 0,80 per uur is met een maximum van veertig uur per maand. Mantelzorgers kunnen een mantelzorgvergunning aanvragen voor € 48,00 per jaar, mits zij een verklaring van de zorgvrager en een verklaring van een huisarts of wijkverpleegkundige overleggen. Bedrijven in een vergunninggebied betalen € 420,00 per jaar voor een bedrijfsvergunning. Restitutie van vergunningskosten vindt plaats per volle resterende maand, minus € 10,00 administratiekosten.\n\n### Document 3 - Veelgestelde vragen over elektrisch rijden en laadpalen\nInwoners zonder eigen oprit kunnen een openbare laadpaal aanvragen via het digitale loket. De gemeente plaatst een laadpaal binnen een straal van 250 meter van het woonadres wanneer er geen openbare laadpaal beschikbaar is die gemiddeld minder dan zestig procent van de tijd bezet is. De aanvrager moet beschikken over een volledig elektrische auto of een plug-in hybride en een bewonersvergunning hebben als de woning in een vergunninggebied ligt. De doorlooptijd van aanvraag tot plaatsing bedraagt gemiddeld zes tot negen maanden, afhankelijk van de netbeheerder. Een laadpaal is niet persoonlijk: iedere elektrische rijder mag ervan gebruikmaken. Het is niet toegestaan om een laadkabel over de stoep naar de eigen woning te leggen, omdat dit gevaar oplevert voor voetgangers.\n\n### Document 4 - Werkinstructie behandeling bezwaarschriften parkeren\nTegen een besluit over een parkeervergunning kan binnen zes weken na de verzenddatum van het besluit bezwaar worden gemaakt. Het bezwaarschrift moet zijn ondertekend en bevat ten minste de naam en het adres van de indiener, de datum, een omschrijving van het besluit waartegen bezwaar wordt gemaakt en de gronden van het bezwaar. Een bezwaar tegen een naheffingsaanslag parkeerbelasting wordt behandeld door de afdeling Belastingen en niet door de afdeling Vergunningen. De behandelend medewerker beslist binnen twaalf weken na ontvangst van het bezwaarschrift; deze termijn kan eenmalig met zes weken worden verlengd. De indiener ontvangt binnen vijf werkdagen een ontvangstbevestiging. Wanneer het bezwaar gegrond wordt verklaard, worden eventueel te veel betaalde kosten binnen dertig dagen teruggestort.\n\nVraag: Ik woon in een vergunninggebied, heb geen eigen oprit en wil een tweede auto parkeren. Ook overweeg ik een elektrische auto. Wat kost een tweede vergunning, kan ik er zeker van zijn dat ik die krijg, en hoe kom ik aan een laadpaal bij mijn huis?\n\nBeantwoord de vraag in ongeveer 75 woorden.\n"
+    },
+    "code": {
+      "description": "Code: ~100 tokens in, ~1000 tokens uit",
+      "max_tokens": 1000,
+      "input_tokens_est": 75.4,
+      "prompt": "\nSchrijf een complete Python-module voor het verwerken van bankafschriften. De module bevat:\neen dataclass Transactie, een parser voor CSV-regels met validatie van datum, IBAN en bedrag,\neen functie die per tegenrekening het totaal bij en af samenvat, uitgebreide docstrings en type hints,\nen een uitgebreide set pytest-unittests. Schrijf in totaal ongeveer 120 regels code. Geef alleen de code.\n"
+    }
+  },
+  "results": [
+    {
+      "concurrency": 1,
+      "runs": 10.0,
+      "requests": 10.0,
+      "requests_per_run": 1,
+      "queue_wait_mean_s": 0.3515070997,
+      "queue_wait_p95_s": 0.866958133,
+      "latency_mean_s": 3.4783126431,
+      "latency_run_std_s": 1.6484586058,
+      "latency_p95_s": 5.3631328923,
+      "ttfr_mean_s": 0.3515070997,
+      "est_ppt_mean_s": 0.0554188544,
+      "e2e_ttft_mean_s": 0.3521222598,
+      "tps_total": 8.3762741716,
+      "tps_total_run_std": 0.8895854148,
+      "tps_req": 8.3762741716,
+      "total_tokens": 293.8,
+      "status": "success",
+      "error": null,
+      "workload": "normal",
+      "provider": "vlam",
+      "input_tokens_est": 79.3,
+      "output_limit": "max_tokens=256",
+      "output_tokens_per_request": 29.38
+    },
+    {
+      "concurrency": 1,
+      "runs": 10.0,
+      "requests": 10.0,
+      "requests_per_run": 1,
+      "queue_wait_mean_s": 0.4391903463,
+      "queue_wait_p95_s": 1.4206898552,
+      "latency_mean_s": 1.4862755895,
+      "latency_run_std_s": 0.671237437,
+      "latency_p95_s": 2.4679754064,
+      "ttfr_mean_s": 0.4391903463,
+      "est_ppt_mean_s": 0.2082152133,
+      "e2e_ttft_mean_s": 0.4397349143,
+      "tps_total": 46.4175734134,
+      "tps_total_run_std": 10.1194476549,
+      "tps_req": 46.4175734134,
+      "total_tokens": 630.5,
+      "status": "success",
+      "error": null,
+      "workload": "rag",
+      "provider": "vlam",
+      "input_tokens_est": 817.7,
+      "output_limit": "max_tokens=100",
+      "output_tokens_per_request": 63.05
+    },
+    {
+      "concurrency": 1,
+      "runs": 10.0,
+      "requests": 10.0,
+      "requests_per_run": 1,
+      "queue_wait_mean_s": 0.2434342682,
+      "queue_wait_p95_s": 0.2990227521,
+      "latency_mean_s": 9.8127131557,
+      "latency_run_std_s": 0.9934549626,
+      "latency_p95_s": 11.5860911633,
+      "ttfr_mean_s": 0.2434342682,
+      "est_ppt_mean_s": 0.0342812565,
+      "e2e_ttft_mean_s": 0.2439131734,
+      "tps_total": 35.6130608062,
+      "tps_total_run_std": 2.974691325,
+      "tps_req": 35.6130608062,
+      "total_tokens": 3471.0,
+      "status": "success",
+      "error": null,
+      "workload": "code",
+      "provider": "vlam",
+      "input_tokens_est": 75.4,
+      "output_limit": "max_tokens=1000",
+      "output_tokens_per_request": 347.1
+    }
+  ]
+}
