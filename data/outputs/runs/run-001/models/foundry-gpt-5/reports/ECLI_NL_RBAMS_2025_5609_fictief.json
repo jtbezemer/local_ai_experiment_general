@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "source_file": "ECLI_NL_RBAMS_2025_5609_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 89451,
+    "output_tokens": 890
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/121200-24",
+      "actual": "13/121200-24"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "Captures the core case, conviction, prison term, article 38z measure, and compensation amount, but omits a separate civil payment obligation and several required details. Incident location and time differ materially from the outline, and uncertainty handling and structural completeness are only partial.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, court, case number, dates, and empty address fields match. Birth fields and recorded male sex are omitted, as is Dani Boddaugh from both person lists. Foreign transfer is false rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly includes three years' imprisonment, the article 38z measure, EUR 500 compensation, interest commencement, and ten days' detention. Omits pretrial-detention deduction, the separate civil payment obligation, mutual discharge conditions, and continued payment liability after detention. Several sanction-part codes, null values, and compensation nesting differ."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly records one punishable attempted-homicide offense and articles 45 and 287 Sr. Omits articles 36f and 38z from the legal provisions. Uses Ravenswaaij instead of Amsterdam and records 05:00 despite the expected unknown offense time."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.5,
+        "rationale": "The three included sanctions consistently reference the single offense, and related-case and enforcement-reference arrays are correctly empty. The fourth sanction link is missing, the offense identifier uses a different field, and the reciprocal payment relationship is not captured."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON includes useful flags for birth-data inconsistencies, address uncertainty, and unspecified article 38z modalities. However, required personal fields and a sanction are missing, compensation is nested differently, and follow-up omits key issues concerning offense time, Amsterdam location, pretrial deduction, duplicate compensation obligations, Dani's roles, and system mapping."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"Captures the core case, conviction, prison term, article 38z measure, and compensation amount, but omits a separate civil payment obligation and several required details. Incident location and time differ materially from the outline, and uncertainty handling and structural completeness are only partial.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, court, case number, dates, and empty address fields match. Birth fields and recorded male sex are omitted, as is Dani Boddaugh from both person lists. Foreign transfer is false rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly includes three years' imprisonment, the article 38z measure, EUR 500 compensation, interest commencement, and ten days' detention. Omits pretrial-detention deduction, the separate civil payment obligation, mutual discharge conditions, and continued payment liability after detention. Several sanction-part codes, null values, and compensation nesting differ.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records one punishable attempted-homicide offense and articles 45 and 287 Sr. Omits articles 36f and 38z from the legal provisions. Uses Ravenswaaij instead of Amsterdam and records 05:00 despite the expected unknown offense time.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3.5,\n      \"rationale\": \"The three included sanctions consistently reference the single offense, and related-case and enforcement-reference arrays are correctly empty. The fourth sanction link is missing, the offense identifier uses a different field, and the reciprocal payment relationship is not captured.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON includes useful flags for birth-data inconsistencies, address uncertainty, and unspecified article 38z modalities. However, required personal fields and a sanction are missing, compensation is nested differently, and follow-up omits key issues concerning offense time, Amsterdam location, pretrial deduction, duplicate compensation obligations, Dani's roles, and system mapping.\"\n    }\n  ]\n}"
+  }
+}

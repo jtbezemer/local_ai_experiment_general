@@ -1,0 +1,173 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_2219_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:30:03.779204+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHAMS:2024:2219\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n  \"datum_uitspraak\": \"2024-08-02\",\n  \"datum_publicatie\": \"2024-08-12\",\n  \"parketnummer\": \"23-003023-23\",\n  \"veroordeelde_achternaam\": \"Lamotte\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Jamie\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jamie\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Lamotte\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2024-08-02\",\n      \"soort_rechtsprekend_forum\": \"enkelvoudige strafkamer\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": null,\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 7,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Diefstal\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 310 Sr\",\n              \"omschrijving\": \"Diefstal\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"art. 63 Sr\",\n              \"omschrijving\": \"Samenloop (art. 63 Sr)\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"HF-001\",\n      \"opmerking\": \"Controleer de naamcomponenten van de veroordeelde: in het arrest staat 'voornamen: Jamie Lamotte', wat onlogisch is. Bevestig dat 'Jamie' de voornaam is en 'Lamotte' de achternaam.\"\n    },\n    {\n      \"id\": \"HF-002\",\n      \"opmerking\": \"Geboortegegevens zijn onduidelijk in het arrest ('21-12-1970 1991 te Heumen (Oostenrijk)'). Verifieer correcte geboortedatum/-jaar en geboorteplaats/land. Geen veld opgenomen omdat onduidelijk.\"\n    },\n    {\n      \"id\": \"HF-003\",\n      \"opmerking\": \"Adres van de veroordeelde is onbekend ('zonder bekende woon- of verblijfplaats'). Laat adresvelden leeg of vul zodra bekend.\"\n    },\n    {\n      \"id\": \"HF-004\",\n      \"opmerking\": \"Bevestig dat het toepasselijke delictartikel art. 310 Sr (Diefstal) is. Het arrest noemt enkel 'Diefstal' en voegt art. 63 Sr toe; indien andere artikelen (bijv. 311 Sr) van toepassing zijn, corrigeren.\"\n    },\n    {\n      \"id\": \"HF-005\",\n      \"opmerking\": \"Overweeg of de TUL-zaak (parketnummer 13-201456-22) afzonderlijk moet worden geregistreerd als gerelateerde zaak/sanctie; het arrest vermeldt TUL in eerste aanleg, maar de beslissingstekst bevat geen expliciete TUL-beslissing.\"\n    },\n    {\n      \"id\": \"HF-006\",\n      \"opmerking\": \"Indien gewenst aftrek voorarrest (art. 27 Sr) als sanctiedeel opnemen: aantal dagen aftrek onbekend; verifieer en voeg sanctiedeel 'Aftrek voorarrest' toe met juiste hoeveelheid.\"\n    },\n    {\n      \"id\": \"HF-007\",\n      \"opmerking\": \"Incidentdetails (pleegdatum, plaats) ontbreken in het aangeleverde stuk; aanvullen indien beschikbaar (nodig voor volledige registratie en koppeling sanctie-feit).\"\n    },\n    {\n      \"id\": \"HF-008\",\n      \"opmerking\": \"Koppeling sanctie aan strafbaar feit (referenties) is niet opgenomen door ontbrekende feit-ID in template; voer handmatig de koppeling uit zodra feit-ID is vastgesteld.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:2219",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-08-02",
+    "datum_publicatie": "2024-08-12",
+    "parketnummer": "23-003023-23",
+    "veroordeelde_achternaam": "Lamotte",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jamie",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Jamie",
+        "voorvoegsel": "",
+        "achternaam": "Lamotte"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-08-02",
+        "soort_rechtsprekend_forum": "enkelvoudige strafkamer",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": null,
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 7,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 310 Sr",
+                "omschrijving": "Diefstal",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "art. 63 Sr",
+                "omschrijving": "Samenloop (art. 63 Sr)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "HF-001",
+        "opmerking": "Controleer de naamcomponenten van de veroordeelde: in het arrest staat 'voornamen: Jamie Lamotte', wat onlogisch is. Bevestig dat 'Jamie' de voornaam is en 'Lamotte' de achternaam."
+      },
+      {
+        "id": "HF-002",
+        "opmerking": "Geboortegegevens zijn onduidelijk in het arrest ('21-12-1970 1991 te Heumen (Oostenrijk)'). Verifieer correcte geboortedatum/-jaar en geboorteplaats/land. Geen veld opgenomen omdat onduidelijk."
+      },
+      {
+        "id": "HF-003",
+        "opmerking": "Adres van de veroordeelde is onbekend ('zonder bekende woon- of verblijfplaats'). Laat adresvelden leeg of vul zodra bekend."
+      },
+      {
+        "id": "HF-004",
+        "opmerking": "Bevestig dat het toepasselijke delictartikel art. 310 Sr (Diefstal) is. Het arrest noemt enkel 'Diefstal' en voegt art. 63 Sr toe; indien andere artikelen (bijv. 311 Sr) van toepassing zijn, corrigeren."
+      },
+      {
+        "id": "HF-005",
+        "opmerking": "Overweeg of de TUL-zaak (parketnummer 13-201456-22) afzonderlijk moet worden geregistreerd als gerelateerde zaak/sanctie; het arrest vermeldt TUL in eerste aanleg, maar de beslissingstekst bevat geen expliciete TUL-beslissing."
+      },
+      {
+        "id": "HF-006",
+        "opmerking": "Indien gewenst aftrek voorarrest (art. 27 Sr) als sanctiedeel opnemen: aantal dagen aftrek onbekend; verifieer en voeg sanctiedeel 'Aftrek voorarrest' toe met juiste hoeveelheid."
+      },
+      {
+        "id": "HF-007",
+        "opmerking": "Incidentdetails (pleegdatum, plaats) ontbreken in het aangeleverde stuk; aanvullen indien beschikbaar (nodig voor volledige registratie en koppeling sanctie-feit)."
+      },
+      {
+        "id": "HF-008",
+        "opmerking": "Koppeling sanctie aan strafbaar feit (referenties) is niet opgenomen door ontbrekende feit-ID in template; voer handmatig de koppeling uit zodra feit-ID is vastgesteld."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 109638,
+    "output_tokens": 607
+  },
+  "error": null
+}

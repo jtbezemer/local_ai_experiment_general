@@ -1,0 +1,235 @@
+{
+  "case_id": "ECLI_NL_RBOVE_2025_7272_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:13:35.444140+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBOVE:2025:7272\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Overijssel\",\n  \"datum_uitspraak\": \"2025-12-11\",\n  \"datum_publicatie\": \"2025-12-11\",\n  \"parketnummer\": \"84.267243.24 (P)\",\n  \"veroordeelde_achternaam\": \"Stoffelsz B.V.\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Floor\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Korenlind\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Floor\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Stoffelsz B.V.\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2025-12-11\",\n      \"soort_rechtsprekend_forum\": \"Team Strafrecht, Meervoudige kamer, zittingsplaats Zwolle\",\n      \"rechtsprekende_instantie\": \"Rechtbank Overijssel\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2025-11-27\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Geldboete\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 4600000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 4600000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-01-2021 t/m 22-04-2022\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Rieterveld en/of Korenlind\",\n              \"plaats\": { \"naam\": \"\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Opzettelijk een bij de belastingwet voorziene aangifte onjuist of onvolledig doen, terwijl het feit ertoe strekt dat te weinig belasting wordt geheven, gepleegd door een rechtspersoon, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"AWR 69 lid 2\",\n              \"omschrijving\": \"Algemene wet inzake rijksbelastingen, artikel 69 lid 2\",\n              \"uitvaardigende_instantie\": \"Algemene wet inzake rijksbelastingen\"\n            },\n            {\n              \"code\": \"Sr 51\",\n              \"omschrijving\": \"Strafrecht, artikel 51 (rechtspersoon)\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Sr 57\",\n              \"omschrijving\": \"Strafrecht, artikel 57 (meermalen gepleegd)\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Sr 23\",\n              \"omschrijving\": \"Strafrecht, artikel 23 (geldboete)\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ],\n          \"identificatie_code\": \"FEIT1\"\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"SAN1\",\n      \"referentie_strafbaar_feit\": \"FEIT1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"ACT-001\",\n      \"opmerking\": \"Veroordeelde is een rechtspersoon (Floor Stoffelsz B.V.). Controleer of het OM-systeem verwacht dat de bedrijfsnaam in de persoonsvelden (voornamen/achternaam) wordt gesplitst of dat er een apart veld voor rechtspersoon gebruikt moet worden.\"\n    },\n    {\n      \"id\": \"ACT-002\",\n      \"opmerking\": \"Adresgegevens zijn onvolledig: enkel straatnamen 'Korenlind' (vestigingsadres) en 'Rieterveld' (postadres) zonder huisnummer, postcode of woonplaats. Verifieer volledige adresgegevens in de bronsystemen/KvK.\"\n    },\n    {\n      \"id\": \"ACT-003\",\n      \"opmerking\": \"Parketnummer bevat toevoeging '(P)'. Verifieer of de canonicale vorm zonder toevoeging moet worden geregistreerd.\"\n    },\n    {\n      \"id\": \"ACT-004\",\n      \"opmerking\": \"Wetsartikelen: kernfeit op AWR 69 lid 2. Mogelijk dienen Sr 23/51/57 alleen bij 'toegepaste wettelijke voorschriften' te worden geregistreerd en niet bij het strafbare feit. Bevestigen volgens registratiestandaard.\"\n    },\n    {\n      \"id\": \"ACT-005\",\n      \"opmerking\": \"Datum zitting: er waren zittingen op 2025-03-17 en 2025-11-27. Gekozen voor 2025-11-27 als laatste zitting. Bevestig of meerdere data geregistreerd moeten worden.\"\n    },\n    {\n      \"id\": \"ACT-006\",\n      \"opmerking\": \"Geldboete is vastgelegd in eurocent (4,600,000). Bevestig of het systeem de omzetting naar eurocent verwacht of euro’s.\"\n    },\n    {\n      \"id\": \"ACT-007\",\n      \"opmerking\": \"Geen vervangende hechtenis/gijzeling vermeld in het vonnis. Bevestig of er geen standaardvervangingsmaatregel moet worden opgenomen.\"\n    },\n    {\n      \"id\": \"ACT-008\",\n      \"opmerking\": \"Koppeling sanctie-feit: er is een identificatiecode 'FEIT1' toegevoegd aan het strafbare feit om de koppeling te faciliteren. Controleer of dit conform de API-specificatie is.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBOVE:2025:7272",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Overijssel",
+    "datum_uitspraak": "2025-12-11",
+    "datum_publicatie": "2025-12-11",
+    "parketnummer": "84.267243.24 (P)",
+    "veroordeelde_achternaam": "Stoffelsz B.V.",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Floor",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Korenlind",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Floor",
+        "voorvoegsel": "",
+        "achternaam": "Stoffelsz B.V."
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-12-11",
+        "soort_rechtsprekend_forum": "Team Strafrecht, Meervoudige kamer, zittingsplaats Zwolle",
+        "rechtsprekende_instantie": "Rechtbank Overijssel",
+        "kanton": "",
+        "datum_zitting": "2025-11-27",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN1",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 4600000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 4600000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-01-2021 t/m 22-04-2022",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Rieterveld en/of Korenlind",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk een bij de belastingwet voorziene aangifte onjuist of onvolledig doen, terwijl het feit ertoe strekt dat te weinig belasting wordt geheven, gepleegd door een rechtspersoon, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "AWR 69 lid 2",
+                "omschrijving": "Algemene wet inzake rijksbelastingen, artikel 69 lid 2",
+                "uitvaardigende_instantie": "Algemene wet inzake rijksbelastingen"
+              },
+              {
+                "code": "Sr 51",
+                "omschrijving": "Strafrecht, artikel 51 (rechtspersoon)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 57",
+                "omschrijving": "Strafrecht, artikel 57 (meermalen gepleegd)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 23",
+                "omschrijving": "Strafrecht, artikel 23 (geldboete)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ],
+            "identificatie_code": "FEIT1"
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN1",
+        "referentie_strafbaar_feit": "FEIT1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "ACT-001",
+        "opmerking": "Veroordeelde is een rechtspersoon (Floor Stoffelsz B.V.). Controleer of het OM-systeem verwacht dat de bedrijfsnaam in de persoonsvelden (voornamen/achternaam) wordt gesplitst of dat er een apart veld voor rechtspersoon gebruikt moet worden."
+      },
+      {
+        "id": "ACT-002",
+        "opmerking": "Adresgegevens zijn onvolledig: enkel straatnamen 'Korenlind' (vestigingsadres) en 'Rieterveld' (postadres) zonder huisnummer, postcode of woonplaats. Verifieer volledige adresgegevens in de bronsystemen/KvK."
+      },
+      {
+        "id": "ACT-003",
+        "opmerking": "Parketnummer bevat toevoeging '(P)'. Verifieer of de canonicale vorm zonder toevoeging moet worden geregistreerd."
+      },
+      {
+        "id": "ACT-004",
+        "opmerking": "Wetsartikelen: kernfeit op AWR 69 lid 2. Mogelijk dienen Sr 23/51/57 alleen bij 'toegepaste wettelijke voorschriften' te worden geregistreerd en niet bij het strafbare feit. Bevestigen volgens registratiestandaard."
+      },
+      {
+        "id": "ACT-005",
+        "opmerking": "Datum zitting: er waren zittingen op 2025-03-17 en 2025-11-27. Gekozen voor 2025-11-27 als laatste zitting. Bevestig of meerdere data geregistreerd moeten worden."
+      },
+      {
+        "id": "ACT-006",
+        "opmerking": "Geldboete is vastgelegd in eurocent (4,600,000). Bevestig of het systeem de omzetting naar eurocent verwacht of euro’s."
+      },
+      {
+        "id": "ACT-007",
+        "opmerking": "Geen vervangende hechtenis/gijzeling vermeld in het vonnis. Bevestig of er geen standaardvervangingsmaatregel moet worden opgenomen."
+      },
+      {
+        "id": "ACT-008",
+        "opmerking": "Koppeling sanctie-feit: er is een identificatiecode 'FEIT1' toegevoegd aan het strafbare feit om de koppeling te faciliteren. Controleer of dit conform de API-specificatie is."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 73390,
+    "output_tokens": 796
+  },
+  "error": null
+}

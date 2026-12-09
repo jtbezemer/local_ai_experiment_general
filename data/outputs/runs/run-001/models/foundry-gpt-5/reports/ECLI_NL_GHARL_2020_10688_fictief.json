@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "source_file": "ECLI_NL_GHARL_2020_10688_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 87787,
+    "output_tokens": 875
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001589-20",
+      "actual": "21-001589-20"
+    }
+  },
+  "judge": {
+    "score": 2.3,
+    "rationale": "Core case metadata and the principal monetary amount and detention duration match, but seven incidents, all sanction-to-offense links, and the operative joint-liability condition are missing. Several legal and structural values also diverge from the outline.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Correct identity, case identifiers, dates, court, and residence. Initials are blank; birth fields and sex are omitted; two victim surname prefixes are misallocated, victim roles lose specificity, and the court's Arnhem location is missing."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correct confiscation amount, total and executable parts, and 1080-day duration. The EUR 2842.65 conditional reduction is absent from the sanction, and detention is incorrectly marked executable rather than a maximum total without extinguishing payment liability."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Only the incident for fact 4 is represented; seven offenses are omitted. Its date and location match, but an unsupported offense decision and article 311 Sr replace the expected null decision and empty legal-provision list."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "All eight required sanction-to-offense references and offense identifiers are missing. First instance is incorrectly entered as a related case instead of leaving that array empty and documenting the relationship for review."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON and useful flags cover birth ambiguity, address, names, inferred legislation, missing links, detention, and joint liability. However, required fields and incidents are missing, several nulls become false or empty strings, and review notes omit important decision-mapping, enforcement, payment-plan, and legal-basis caveats."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.3,\n  \"rationale\": \"Core case metadata and the principal monetary amount and detention duration match, but seven incidents, all sanction-to-offense links, and the operative joint-liability condition are missing. Several legal and structural values also diverge from the outline.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Correct identity, case identifiers, dates, court, and residence. Initials are blank; birth fields and sex are omitted; two victim surname prefixes are misallocated, victim roles lose specificity, and the court's Arnhem location is missing.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correct confiscation amount, total and executable parts, and 1080-day duration. The EUR 2842.65 conditional reduction is absent from the sanction, and detention is incorrectly marked executable rather than a maximum total without extinguishing payment liability.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Only the incident for fact 4 is represented; seven offenses are omitted. Its date and location match, but an unsupported offense decision and article 311 Sr replace the expected null decision and empty legal-provision list.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"All eight required sanction-to-offense references and offense identifiers are missing. First instance is incorrectly entered as a related case instead of leaving that array empty and documenting the relationship for review.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON and useful flags cover birth ambiguity, address, names, inferred legislation, missing links, detention, and joint liability. However, required fields and incidents are missing, several nulls become false or empty strings, and review notes omit important decision-mapping, enforcement, payment-plan, and legal-basis caveats.\"\n    }\n  ]\n}"
+  }
+}

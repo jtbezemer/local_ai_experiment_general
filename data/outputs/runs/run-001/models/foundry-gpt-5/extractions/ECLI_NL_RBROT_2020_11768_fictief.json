@@ -1,0 +1,465 @@
+{
+  "case_id": "ECLI_NL_RBROT_2020_11768_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:14:48.997055+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBROT:2020:11768\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Rotterdam\",\n  \"datum_uitspraak\": \"2020-12-15\",\n  \"datum_publicatie\": \"2020-12-17\",\n  \"parketnummer\": \"10/680382-18\",\n  \"veroordeelde_achternaam\": \"Pons\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Maxim\",\n  \"veroordeelde_voorletters\": \"M.\",\n  \"straatnaam\": \"Timlaan\",\n  \"huisnummer\": \"6\",\n  \"postcode\": \"7200 WQ\",\n  \"woonplaats\": \"Zevenaar\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Maxim\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Pons\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Stan\",\n      \"voorvoegsel\": \"van den\",\n      \"achternaam\": \"Broek\",\n      \"rol\": \"medewerker Jeugdbescherming west\"\n    },\n    {\n      \"voornamen\": \"Maarten\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Soos\",\n      \"rol\": \"medewerker Jeugdbescherming west\"\n    },\n    {\n      \"voornamen\": \"Jan\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Mol\",\n      \"rol\": \"medewerker Jeugdbescherming west\"\n    },\n    {\n      \"voornamen\": \"Noortje\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Elberts-Nijman\",\n      \"rol\": \"leraar basisschool (betrokkene bij dochter van verdachte)\"\n    },\n    {\n      \"voornamen\": \"Josephine\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Jonkman\",\n      \"rol\": \"medewerker Landelijk Expertise Team Jeugdzorg\"\n    },\n    {\n      \"voornamen\": \"Mike\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Daal-Smit\",\n      \"rol\": \"medewerker Landelijk Expertise Team Jeugdzorg\"\n    },\n    {\n      \"voornamen\": \"Tijmen\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Mil\",\n      \"rol\": \"medewerker Landelijk Expertise Team Jeugdzorg\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2020-12-15\",\n      \"soort_rechtsprekend_forum\": \"Team straf 3\",\n      \"rechtsprekende_instantie\": \"Rechtbank Rotterdam\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2020-12-01\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S-1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 270,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": {\n            \"aantal\": 263,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 7,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S-2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Vrijheidsbeperkende maatregel (art. 38v Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Gebiedsgebod (100m rondom Johan de Wittstraat 40B te Dordrecht) en contactverbod met Stan van den Broek, Jan de Mol, Maarten Soos en Noortje Elberts-Nijman voor de duur van 5 jaren\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 5,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"10-03-2016 t/m 29-07-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Dordrecht\",\n              \"plaats\": { \"naam\": \"Dordrecht\" },\n              \"gemeente\": { \"naam\": \"Dordrecht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F-1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"belaging, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Sr 285b\",\n              \"omschrijving\": \"Belaging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Sr 57\",\n              \"omschrijving\": \"Meermalen plegen\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"13-12-2017 t/m 04-07-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Dordrecht\",\n              \"plaats\": { \"naam\": \"Dordrecht\" },\n              \"gemeente\": { \"naam\": \"Dordrecht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"Gorinchem\",\n              \"plaats\": { \"naam\": \"Gorinchem\" },\n              \"gemeente\": { \"naam\": \"Gorinchem\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F-2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"belaging\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Sr 285b\",\n              \"omschrijving\": \"Belaging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Sr 57\",\n              \"omschrijving\": \"Meermalen plegen\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-08-2018 t/m 09-08-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Dordrecht\",\n              \"plaats\": { \"naam\": \"Dordrecht\" },\n              \"gemeente\": { \"naam\": \"Dordrecht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F-3\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"bedreiging met zware mishandeling\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Sr 285\",\n              \"omschrijving\": \"Bedreiging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Sr 57\",\n              \"omschrijving\": \"Meermalen plegen\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S-1\",\n      \"referentie_strafbaar_feit\": \"F-1\"\n    },\n    {\n      \"referentie_sanctie\": \"S-1\",\n      \"referentie_strafbaar_feit\": \"F-2\"\n    },\n    {\n      \"referentie_sanctie\": \"S-1\",\n      \"referentie_strafbaar_feit\": \"F-3\"\n    },\n    {\n      \"referentie_sanctie\": \"S-2\",\n      \"referentie_strafbaar_feit\": \"F-1\"\n    },\n    {\n      \"referentie_sanctie\": \"S-2\",\n      \"referentie_strafbaar_feit\": \"F-2\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"M1\",\n      \"opmerking\": \"Geboortedatum verdachte in vonnis (2015-09-14) lijkt onrealistisch gegeven de feiten; verifiëren in BRP/dossier en corrigeren indien OCR- of anonimiseerfout.\"\n    },\n    {\n      \"id\": \"M2\",\n      \"opmerking\": \"Adresregel verdachte bevat mogelijk twee verschillende adressen/postcodes (Timlaan 6, 7200 WQ Zevenaar en 5951 SW Harskamp). Controleren welk adres actueel/juist is en normaliseren postcode met spatie.\"\n    },\n    {\n      \"id\": \"M3\",\n      \"opmerking\": \"Geboortejaren/gegevens slachtoffers in maatregel (bij Beslissing) lijken onjuist (1927, 1922, 2019). Nagaan of dit OCR/anonimiseerfouten zijn; controleer in brondossier.\"\n    },\n    {\n      \"id\": \"M4\",\n      \"opmerking\": \"Onvoorwaardelijk deel gevangenisstraf is afgeleid als 7 dagen (270 totaal - 263 voorwaardelijk). Bevestigen met executiedocumentatie.\"\n    },\n    {\n      \"id\": \"M5\",\n      \"opmerking\": \"Vrijheidsbeperkende maatregel (art. 38v Sr) kent vervangende hechtenis: 2 weken per overtreding, max 6 maanden. Specificatie hiervan past niet eenduidig in 'vervangende_sanctie'-structuur; verifiëren of aanvullende registratie vereist is.\"\n    },\n    {\n      \"id\": \"M6\",\n      \"opmerking\": \"Koppeling maatregel 38v aan feiten is gezet op F-1 en F-2 (belaging). Bevestigen of ook F-3 (bedreiging) mede grondslag geeft.\"\n    },\n    {\n      \"id\": \"M7\",\n      \"opmerking\": \"Controleer of wetsartikelen per feit conform tenlastelegging/bewijsopgave moeten worden uitgebreid (bijv. art. 38v/38w Sr voor maatregel, art. 14a-c voor proeftijd) of uitsluitend delictsartikelen registreren.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBROT:2020:11768",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+    "datum_uitspraak": "2020-12-15",
+    "datum_publicatie": "2020-12-17",
+    "parketnummer": "10/680382-18",
+    "veroordeelde_achternaam": "Pons",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Maxim",
+    "veroordeelde_voorletters": "M.",
+    "straatnaam": "Timlaan",
+    "huisnummer": "6",
+    "postcode": "7200 WQ",
+    "woonplaats": "Zevenaar",
+    "verdachten": [
+      {
+        "voornamen": "Maxim",
+        "voorvoegsel": "",
+        "achternaam": "Pons"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Stan",
+        "voorvoegsel": "van den",
+        "achternaam": "Broek",
+        "rol": "medewerker Jeugdbescherming west"
+      },
+      {
+        "voornamen": "Maarten",
+        "voorvoegsel": "",
+        "achternaam": "Soos",
+        "rol": "medewerker Jeugdbescherming west"
+      },
+      {
+        "voornamen": "Jan",
+        "voorvoegsel": "de",
+        "achternaam": "Mol",
+        "rol": "medewerker Jeugdbescherming west"
+      },
+      {
+        "voornamen": "Noortje",
+        "voorvoegsel": "",
+        "achternaam": "Elberts-Nijman",
+        "rol": "leraar basisschool (betrokkene bij dochter van verdachte)"
+      },
+      {
+        "voornamen": "Josephine",
+        "voorvoegsel": "",
+        "achternaam": "Jonkman",
+        "rol": "medewerker Landelijk Expertise Team Jeugdzorg"
+      },
+      {
+        "voornamen": "Mike",
+        "voorvoegsel": "van",
+        "achternaam": "Daal-Smit",
+        "rol": "medewerker Landelijk Expertise Team Jeugdzorg"
+      },
+      {
+        "voornamen": "Tijmen",
+        "voorvoegsel": "van",
+        "achternaam": "Mil",
+        "rol": "medewerker Landelijk Expertise Team Jeugdzorg"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-12-15",
+        "soort_rechtsprekend_forum": "Team straf 3",
+        "rechtsprekende_instantie": "Rechtbank Rotterdam",
+        "kanton": null,
+        "datum_zitting": "2020-12-01",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 270,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 263,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 7,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S-2",
+        "volgnummer": "2",
+        "soort_sanctie": "Vrijheidsbeperkende maatregel (art. 38v Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "Gebiedsgebod (100m rondom Johan de Wittstraat 40B te Dordrecht) en contactverbod met Stan van den Broek, Jan de Mol, Maarten Soos en Noortje Elberts-Nijman voor de duur van 5 jaren",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 5,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "10-03-2016 t/m 29-07-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Dordrecht",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F-1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "belaging, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 285b",
+                "omschrijving": "Belaging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 57",
+                "omschrijving": "Meermalen plegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "13-12-2017 t/m 04-07-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Dordrecht",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Gorinchem",
+                "plaats": {
+                  "naam": "Gorinchem"
+                },
+                "gemeente": {
+                  "naam": "Gorinchem"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F-2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "belaging",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 285b",
+                "omschrijving": "Belaging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 57",
+                "omschrijving": "Meermalen plegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "01-08-2018 t/m 09-08-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Dordrecht",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F-3",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "bedreiging met zware mishandeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 285",
+                "omschrijving": "Bedreiging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 57",
+                "omschrijving": "Meermalen plegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S-1",
+        "referentie_strafbaar_feit": "F-1"
+      },
+      {
+        "referentie_sanctie": "S-1",
+        "referentie_strafbaar_feit": "F-2"
+      },
+      {
+        "referentie_sanctie": "S-1",
+        "referentie_strafbaar_feit": "F-3"
+      },
+      {
+        "referentie_sanctie": "S-2",
+        "referentie_strafbaar_feit": "F-1"
+      },
+      {
+        "referentie_sanctie": "S-2",
+        "referentie_strafbaar_feit": "F-2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "M1",
+        "opmerking": "Geboortedatum verdachte in vonnis (2015-09-14) lijkt onrealistisch gegeven de feiten; verifiëren in BRP/dossier en corrigeren indien OCR- of anonimiseerfout."
+      },
+      {
+        "id": "M2",
+        "opmerking": "Adresregel verdachte bevat mogelijk twee verschillende adressen/postcodes (Timlaan 6, 7200 WQ Zevenaar en 5951 SW Harskamp). Controleren welk adres actueel/juist is en normaliseren postcode met spatie."
+      },
+      {
+        "id": "M3",
+        "opmerking": "Geboortejaren/gegevens slachtoffers in maatregel (bij Beslissing) lijken onjuist (1927, 1922, 2019). Nagaan of dit OCR/anonimiseerfouten zijn; controleer in brondossier."
+      },
+      {
+        "id": "M4",
+        "opmerking": "Onvoorwaardelijk deel gevangenisstraf is afgeleid als 7 dagen (270 totaal - 263 voorwaardelijk). Bevestigen met executiedocumentatie."
+      },
+      {
+        "id": "M5",
+        "opmerking": "Vrijheidsbeperkende maatregel (art. 38v Sr) kent vervangende hechtenis: 2 weken per overtreding, max 6 maanden. Specificatie hiervan past niet eenduidig in 'vervangende_sanctie'-structuur; verifiëren of aanvullende registratie vereist is."
+      },
+      {
+        "id": "M6",
+        "opmerking": "Koppeling maatregel 38v aan feiten is gezet op F-1 en F-2 (belaging). Bevestigen of ook F-3 (bedreiging) mede grondslag geeft."
+      },
+      {
+        "id": "M7",
+        "opmerking": "Controleer of wetsartikelen per feit conform tenlastelegging/bewijsopgave moeten worden uitgebreid (bijv. art. 38v/38w Sr voor maatregel, art. 14a-c voor proeftijd) of uitsluitend delictsartikelen registreren."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 103186,
+    "output_tokens": 1283
+  },
+  "error": null
+}

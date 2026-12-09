@@ -1,0 +1,532 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2024_17417_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:48:09.213894+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBDHA:2024:17417\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2024-10-25\",\n  \"datum_publicatie\": \"2024-10-25\",\n  \"parketnummer\": \"09/276240-23\",\n  \"veroordeelde_achternaam\": \"Hellevoort\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Jaylinn\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jaylinn\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Hellevoort\"\n    },\n    {\n      \"voornamen\": \"Ilse\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Tuithof-Duivenvoorden\"\n    },\n    {\n      \"voornamen\": \"Daphne\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Bovenen\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Joost\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Genefaas-Aalts\",\n      \"rol\": \"overleden slachtoffer (feit 1: doodslag)\"\n    },\n    {\n      \"voornamen\": \"Lieve\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Vandenbergh-Janssen\",\n      \"rol\": \"getuige; slachtoffer beïnvloeding verklaringsvrijheid (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Jorn\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Oversteeg\",\n      \"rol\": \"getuige; slachtoffer beïnvloeding verklaringsvrijheid (feit 2)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2024-10-25\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 12,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 1750000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 17500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                \"bedrag\": \"EUR 17500.00\",\n                \"omschrijving\": \"Affectieschade (Azra Rouwenhorst)\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 122,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 1860870,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 17500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                \"bedrag\": \"EUR 17500.00\",\n                \"omschrijving\": \"Affectieschade (Maxim Reimes)\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 168.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-30\",\n                \"bedrag\": \"EUR 168.00\",\n                \"omschrijving\": \"Uitvaartkosten\"\n              }\n            },\n            {\n              \"bedrag\": \"EUR 630.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2024-07-09\",\n                \"bedrag\": \"EUR 630.00\",\n                \"omschrijving\": \"Uitvaartkosten\"\n              }\n            },\n            {\n              \"bedrag\": \"EUR 225.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-02\",\n                \"bedrag\": \"EUR 225.00\",\n                \"omschrijving\": \"Uitvaartkosten\"\n              }\n            },\n            {\n              \"bedrag\": \"EUR 40.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-30\",\n                \"bedrag\": \"EUR 40.00\",\n                \"omschrijving\": \"Uitvaartkosten\"\n              }\n            },\n            {\n              \"bedrag\": \"EUR 45.70\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-02\",\n                \"bedrag\": \"EUR 45.70\",\n                \"omschrijving\": \"Uitvaartkosten\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 128,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S4\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 3312400,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 20000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                \"bedrag\": \"EUR 20000.00\",\n                \"omschrijving\": \"Affectieschade (Julia Perrono)\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 13124.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                \"bedrag\": \"EUR 13124.00\",\n                \"omschrijving\": \"Gederfd levensonderhoud\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 200,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"id\": \"I1\",\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"13-10-2023 t/m 18-10-2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Sanderhof 94, De Lier\",\n              \"plaats\": { \"naam\": \"De Lier\" },\n              \"gemeente\": { \"naam\": \"Westland\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Doodslag\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 287 Sr\",\n              \"omschrijving\": \"Doodslag\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"id\": \"I2\",\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"13-10-2023 t/m 14-10-2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Diverse plaatsen in De Lier (woning met balkon)\",\n              \"plaats\": { \"naam\": \"De Lier\" },\n              \"gemeente\": { \"naam\": \"Westland\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Beïnvloeden van verklaringsvrijheid (medeplegen)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 285a Sr\",\n              \"omschrijving\": \"Beïnvloeden van verklaringsvrijheid\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"art. 47 Sr\",\n              \"omschrijving\": \"Medeplegen\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"I1\"\n    },\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"I2\"\n    },\n    {\n      \"referentie_sanctie\": \"S2\",\n      \"referentie_strafbaar_feit\": \"I1\"\n    },\n    {\n      \"referentie_sanctie\": \"S3\",\n      \"referentie_strafbaar_feit\": \"I1\"\n    },\n    {\n      \"referentie_sanctie\": \"S4\",\n      \"referentie_strafbaar_feit\": \"I1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"FO-001\",\n      \"opmerking\": \"Controleer geboortedatum/jaar van de veroordeelde: in de kop staat 'geboren op 01-06-2000 1996 te Epe (Letland)'. Dit is inconsistent; exact geboortedatum en geboortejaar bevestigen.\"\n    },\n    {\n      \"id\": \"FO-002\",\n      \"opmerking\": \"Adres veroordeelde niet vermeld; alleen detentielocatie genoemd. Indien beschikbaar, aanvullen met straat, huisnummer, postcode en woonplaats.\"\n    },\n    {\n      \"id\": \"FO-003\",\n      \"opmerking\": \"Controleer de locatieaanduiding 'Sanderhof 94, De Lier'; in de tekst komen onlogische combinaties voor (bijv. '4028NM Noord-Sleen in De Lier'). Bevestig juiste adres/plaats.\"\n    },\n    {\n      \"id\": \"FO-004\",\n      \"opmerking\": \"Verifieer schrijfwijze namen slachtoffers/benadeelden (bijv. 'Genefaas-Aalts', 'Vandenbergh-Janssen', 'Perrono', 'Reimes', 'Rouwenhorst') i.v.m. mogelijke varianten/vertalingen.\"\n    },\n    {\n      \"id\": \"FO-005\",\n      \"opmerking\": \"Bevestig dat de lijst 'verdachten' alleen de in dit vonnis behandelde verdachte moet bevatten of ook medeverdachten in gerelateerde zaken. Nu zijn Jaylinn Hellevoort, Ilse Tuithof-Duivenvoorden en Daphne van Bovenen opgenomen.\"\n    },\n    {\n      \"id\": \"FO-006\",\n      \"opmerking\": \"Schadevergoedingsmaatregel: controleer rente-ingangsdata en bedragen (Maxim Reimes kent meerdere kostenposten met verschillende data).\"\n    },\n    {\n      \"id\": \"FO-007\",\n      \"opmerking\": \"Controleer of de koppeling van de gevangenisstraf (S1) aan beide feiten (I1 en I2) gewenst is of alleen aan feit 1.\"\n    },\n    {\n      \"id\": \"FO-008\",\n      \"opmerking\": \"Incident-beslissingscode is ingevuld met 'Strafbaar' (code '?') wegens ontbrekende expliciete code in tabel; verifieer juiste codering.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2024:17417",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2024-10-25",
+    "datum_publicatie": "2024-10-25",
+    "parketnummer": "09/276240-23",
+    "veroordeelde_achternaam": "Hellevoort",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jaylinn",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Jaylinn",
+        "voorvoegsel": "",
+        "achternaam": "Hellevoort"
+      },
+      {
+        "voornamen": "Ilse",
+        "voorvoegsel": "",
+        "achternaam": "Tuithof-Duivenvoorden"
+      },
+      {
+        "voornamen": "Daphne",
+        "voorvoegsel": "van",
+        "achternaam": "Bovenen"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Joost",
+        "voorvoegsel": "",
+        "achternaam": "Genefaas-Aalts",
+        "rol": "overleden slachtoffer (feit 1: doodslag)"
+      },
+      {
+        "voornamen": "Lieve",
+        "voorvoegsel": "",
+        "achternaam": "Vandenbergh-Janssen",
+        "rol": "getuige; slachtoffer beïnvloeding verklaringsvrijheid (feit 2)"
+      },
+      {
+        "voornamen": "Jorn",
+        "voorvoegsel": "",
+        "achternaam": "Oversteeg",
+        "rol": "getuige; slachtoffer beïnvloeding verklaringsvrijheid (feit 2)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-10-25",
+        "soort_rechtsprekend_forum": "Meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 12,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1750000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 17500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 17500.00",
+                  "omschrijving": "Affectieschade (Azra Rouwenhorst)"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 122,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S3",
+        "volgnummer": "3",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1860870,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 17500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 17500.00",
+                  "omschrijving": "Affectieschade (Maxim Reimes)"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 168.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-30",
+                  "bedrag": "EUR 168.00",
+                  "omschrijving": "Uitvaartkosten"
+                }
+              },
+              {
+                "bedrag": "EUR 630.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2024-07-09",
+                  "bedrag": "EUR 630.00",
+                  "omschrijving": "Uitvaartkosten"
+                }
+              },
+              {
+                "bedrag": "EUR 225.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-02",
+                  "bedrag": "EUR 225.00",
+                  "omschrijving": "Uitvaartkosten"
+                }
+              },
+              {
+                "bedrag": "EUR 40.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-30",
+                  "bedrag": "EUR 40.00",
+                  "omschrijving": "Uitvaartkosten"
+                }
+              },
+              {
+                "bedrag": "EUR 45.70",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-02",
+                  "bedrag": "EUR 45.70",
+                  "omschrijving": "Uitvaartkosten"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 128,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S4",
+        "volgnummer": "4",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 3312400,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 20000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 20000.00",
+                  "omschrijving": "Affectieschade (Julia Perrono)"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 13124.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 13124.00",
+                  "omschrijving": "Gederfd levensonderhoud"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 200,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "id": "I1",
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "13-10-2023 t/m 18-10-2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Sanderhof 94, De Lier",
+                "plaats": {
+                  "naam": "De Lier"
+                },
+                "gemeente": {
+                  "naam": "Westland"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Doodslag",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 287 Sr",
+                "omschrijving": "Doodslag",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "id": "I2",
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "13-10-2023 t/m 14-10-2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Diverse plaatsen in De Lier (woning met balkon)",
+                "plaats": {
+                  "naam": "De Lier"
+                },
+                "gemeente": {
+                  "naam": "Westland"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Beïnvloeden van verklaringsvrijheid (medeplegen)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 285a Sr",
+                "omschrijving": "Beïnvloeden van verklaringsvrijheid",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "art. 47 Sr",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "I1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "I2"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "I1"
+      },
+      {
+        "referentie_sanctie": "S3",
+        "referentie_strafbaar_feit": "I1"
+      },
+      {
+        "referentie_sanctie": "S4",
+        "referentie_strafbaar_feit": "I1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-001",
+        "opmerking": "Controleer geboortedatum/jaar van de veroordeelde: in de kop staat 'geboren op 01-06-2000 1996 te Epe (Letland)'. Dit is inconsistent; exact geboortedatum en geboortejaar bevestigen."
+      },
+      {
+        "id": "FO-002",
+        "opmerking": "Adres veroordeelde niet vermeld; alleen detentielocatie genoemd. Indien beschikbaar, aanvullen met straat, huisnummer, postcode en woonplaats."
+      },
+      {
+        "id": "FO-003",
+        "opmerking": "Controleer de locatieaanduiding 'Sanderhof 94, De Lier'; in de tekst komen onlogische combinaties voor (bijv. '4028NM Noord-Sleen in De Lier'). Bevestig juiste adres/plaats."
+      },
+      {
+        "id": "FO-004",
+        "opmerking": "Verifieer schrijfwijze namen slachtoffers/benadeelden (bijv. 'Genefaas-Aalts', 'Vandenbergh-Janssen', 'Perrono', 'Reimes', 'Rouwenhorst') i.v.m. mogelijke varianten/vertalingen."
+      },
+      {
+        "id": "FO-005",
+        "opmerking": "Bevestig dat de lijst 'verdachten' alleen de in dit vonnis behandelde verdachte moet bevatten of ook medeverdachten in gerelateerde zaken. Nu zijn Jaylinn Hellevoort, Ilse Tuithof-Duivenvoorden en Daphne van Bovenen opgenomen."
+      },
+      {
+        "id": "FO-006",
+        "opmerking": "Schadevergoedingsmaatregel: controleer rente-ingangsdata en bedragen (Maxim Reimes kent meerdere kostenposten met verschillende data)."
+      },
+      {
+        "id": "FO-007",
+        "opmerking": "Controleer of de koppeling van de gevangenisstraf (S1) aan beide feiten (I1 en I2) gewenst is of alleen aan feit 1."
+      },
+      {
+        "id": "FO-008",
+        "opmerking": "Incident-beslissingscode is ingevuld met 'Strafbaar' (code '?') wegens ontbrekende expliciete code in tabel; verifieer juiste codering."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 112325,
+    "output_tokens": 1425
+  },
+  "error": null
+}

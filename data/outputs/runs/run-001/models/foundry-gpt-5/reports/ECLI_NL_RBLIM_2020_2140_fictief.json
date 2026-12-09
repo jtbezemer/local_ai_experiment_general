@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBLIM_2020_2140_fictief",
+  "source_file": "ECLI_NL_RBLIM_2020_2140_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 93277,
+    "output_tokens": 1202
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "03/659193-18",
+      "actual": "03/659193-18"
+    }
+  },
+  "judge": {
+    "score": 3.2,
+    "rationale": "The candidate captures the core case, offense, and principal sanction amounts, but omits a separate civil payment sanction, pretrial-detention deduction, several conditions and legal provisions, and important enforcement safeguards.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.3,
+        "rationale": "Court, case identifiers, dates, names, address, and procedural metadata match. The convicted person's birth date and sex are omitted, and the victim's role is less complete."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.7,
+        "rationale": "Principal imprisonment, probation, community-service, compensation, and replacement durations match. However, the separate civil payment obligation and pretrial-detention deduction are missing; 183 days is incorrectly presented as executable without deduction. Several conditions, deadlines, sanction parts, and payment safeguards are omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.8,
+        "rationale": "The single offense, decision, qualification, date, and principal location are correct. Only article 282 is registered; the other seven expected legal provisions are absent. Incident timing and location detail are incomplete."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The three recorded sanctions correctly reference the offense, and no related cases are invented. The fourth sanction and its link are missing, as are reciprocal payment-discharge provisions and the clarification that detention does not extinguish the debt."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes most major sections and flags identity inconsistencies and coding uncertainty. Required fields and nested structures are incomplete or misplaced. Review flags do not adequately address unknown pretrial deduction, duplicate-payment safeguards, joint liability, detention terminology, or historical statutory versions."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.2,\n  \"rationale\": \"The candidate captures the core case, offense, and principal sanction amounts, but omits a separate civil payment sanction, pretrial-detention deduction, several conditions and legal provisions, and important enforcement safeguards.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4.3,\n      \"rationale\": \"Court, case identifiers, dates, names, address, and procedural metadata match. The convicted person's birth date and sex are omitted, and the victim's role is less complete.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.7,\n      \"rationale\": \"Principal imprisonment, probation, community-service, compensation, and replacement durations match. However, the separate civil payment obligation and pretrial-detention deduction are missing; 183 days is incorrectly presented as executable without deduction. Several conditions, deadlines, sanction parts, and payment safeguards are omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.8,\n      \"rationale\": \"The single offense, decision, qualification, date, and principal location are correct. Only article 282 is registered; the other seven expected legal provisions are absent. Incident timing and location detail are incomplete.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The three recorded sanctions correctly reference the offense, and no related cases are invented. The fourth sanction and its link are missing, as are reciprocal payment-discharge provisions and the clarification that detention does not extinguish the debt.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes most major sections and flags identity inconsistencies and coding uncertainty. Required fields and nested structures are incomplete or misplaced. Review flags do not adequately address unknown pretrial deduction, duplicate-payment safeguards, joint liability, detention terminology, or historical statutory versions.\"\n    }\n  ]\n}"
+  }
+}

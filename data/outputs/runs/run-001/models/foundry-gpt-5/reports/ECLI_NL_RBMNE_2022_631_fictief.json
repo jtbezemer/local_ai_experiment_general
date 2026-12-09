@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2022_631_fictief",
+  "source_file": "ECLI_NL_RBMNE_2022_631_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 80899,
+    "output_tokens": 914
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "16/180716-21",
+      "actual": "16/180716-21"
+    }
+  },
+  "judge": {
+    "score": 2.7,
+    "rationale": "The answer captures the core case metadata, conviction, prison sentence, and compensation principal, but omits two sanctions, most legal provisions, all sanction-to-offense links, and several required personal details and review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, case identifiers, dates, names, and most address fields match. Initials, birth-date field, birth year, and sex are missing or incorrect; Hank is supplied despite the expected unresolved residence. The victim's age is omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records six months' imprisonment, four conditional, three years' probation, the compensation principal and breakdown, interest date, and 31-day detention. Omits the separate civil payment and costs sanctions, reciprocal payment-discharge conditions, and continued liability after detention. Compensation claim-part amounts incorrectly read zero, and several sanction-part structures differ."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "The single offense, decision, qualification, date, and Article 245 are substantially correct. Eight expected legal provisions and the nearby park location are omitted."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "The empty related-case and payment-plan arrays match, but F1 is absent and all four required sanction-to-offense references are missing. The explanation concerning the earlier conviction and absence of enforcement is also omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON with many expected sections and an address ambiguity flag, but required fields, sanctions, references, and compensation nesting are incomplete or inconsistent. Review notes omit birth and sex uncertainty, multiple hearing dates, pretrial-detention deduction, double-payment prevention, costs mapping, decision-code uncertainty, and legal-reference scope."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.7,\n  \"rationale\": \"The answer captures the core case metadata, conviction, prison sentence, and compensation principal, but omits two sanctions, most legal provisions, all sanction-to-offense links, and several required personal details and review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, case identifiers, dates, names, and most address fields match. Initials, birth-date field, birth year, and sex are missing or incorrect; Hank is supplied despite the expected unresolved residence. The victim's age is omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records six months' imprisonment, four conditional, three years' probation, the compensation principal and breakdown, interest date, and 31-day detention. Omits the separate civil payment and costs sanctions, reciprocal payment-discharge conditions, and continued liability after detention. Compensation claim-part amounts incorrectly read zero, and several sanction-part structures differ.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"The single offense, decision, qualification, date, and Article 245 are substantially correct. Eight expected legal provisions and the nearby park location are omitted.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"The empty related-case and payment-plan arrays match, but F1 is absent and all four required sanction-to-offense references are missing. The explanation concerning the earlier conviction and absence of enforcement is also omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON with many expected sections and an address ambiguity flag, but required fields, sanctions, references, and compensation nesting are incomplete or inconsistent. Review notes omit birth and sex uncertainty, multiple hearing dates, pretrial-detention deduction, double-payment prevention, costs mapping, decision-code uncertainty, and legal-reference scope.\"\n    }\n  ]\n}"
+  }
+}

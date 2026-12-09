@@ -1,0 +1,245 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2024_6331_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:05:37.659434+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBMNE:2024:6331\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n    \"datum_uitspraak\": \"2024-10-30\",\n    \"datum_publicatie\": \"2024-11-22\",\n    \"parketnummer\": \"16-081893-24\",\n    \"veroordeelde_achternaam\": \"Verda-Willems\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Samuel\",\n    \"veroordeelde_voorletters\": \"S.\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Samuel\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Verda-Willems\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2024-10-30\",\n            \"soort_rechtsprekend_forum\": \"Meervoudige kamer\",\n            \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2024-10-16\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"SAN1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"gevangenisstraf\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 5,\n                        \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"\",\n                \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 0,\n                    \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2024-03-08\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"A12 vanaf Woerden in de richting van Rotterdam/Den Haag\",\n                            \"plaats\": { \"naam\": \"Woerden\" },\n                            \"gemeente\": { \"naam\": \"Woerden\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"identificatie_code\": \"FEIT1\",\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Opzettelijk handelen in strijd met het in artikel 2 onder B Opiumwet gegeven verbod (vervoeren van MDMA/XTC)\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"Opiumwet art. 2 onder B\", \"omschrijving\": \"\", \"uitvaardigende_instantie\": \"\" },\n                        { \"code\": \"Opiumwet art. 10\", \"omschrijving\": \"\", \"uitvaardigende_instantie\": \"\" },\n                        { \"code\": \"Opiumwet art. 13\", \"omschrijving\": \"\", \"uitvaardigende_instantie\": \"\" }\n                    ]\n                },\n                {\n                    \"identificatie_code\": \"FEIT2\",\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Een reisdocument afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden dat het vals of vervalst is\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"Sr art. 231\", \"omschrijving\": \"\", \"uitvaardigende_instantie\": \"\" }\n                    ]\n                },\n                {\n                    \"identificatie_code\": \"FEIT3\",\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Een identiteitsbewijs afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden dat het vals of vervalst is (gekwalificeerd onder Sr art. 231 lid 2)\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"Sr art. 231 lid 2\", \"omschrijving\": \"\", \"uitvaardigende_instantie\": \"\" }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        { \"referentie_sanctie\": \"SAN1\", \"referentie_strafbaar_feit\": \"FEIT1\" },\n        { \"referentie_sanctie\": \"SAN1\", \"referentie_strafbaar_feit\": \"FEIT2\" },\n        { \"referentie_sanctie\": \"SAN1\", \"referentie_strafbaar_feit\": \"FEIT3\" }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"M1\",\n            \"opmerking\": \"Controleer en normaliseer het parketnummer. Document vermeldt 'Parketnummer: 16.081893.24 (P)'; in JSON is '16-081893-24' ingevuld.\"\n        },\n        {\n            \"id\": \"M2\",\n            \"opmerking\": \"Adres van veroordeelde is inconsistent in het vonnis ('Liamstraat 15 7887QP Jouswier , 4837EA te Veen'). Door inconsistentie zijn straat, huisnummer, postcode en woonplaats leeg gelaten. Graag adresgegevens verifiëren.\"\n        },\n        {\n            \"id\": \"M3\",\n            \"opmerking\": \"Valse identiteit 'Owen Smith-van Haeften' komt voor in dossier maar is geen verdachte. Bevestig dat er geen andere verdachten in deze zaak zijn.\"\n        },\n        {\n            \"id\": \"M4\",\n            \"opmerking\": \"Bevestig of bij gevangenisstraf nog een afzonderlijk sanctiedeel 'Aftrek voorarrest' geregistreerd moet worden met specifieke duur/dagen. In vonnis is aftrek voorarrest bepaald maar niet gekwantificeerd.\"\n        },\n        {\n            \"id\": \"M5\",\n            \"opmerking\": \"Controleer de gebruikte incidentbeslissingscode. Voor bewezenverklaring is 'Strafbaar' gebruikt (code '?'), omdat tabel geen expliciete code voor 'Schuldig met strafoplegging' bevat.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2024:6331",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2024-10-30",
+    "datum_publicatie": "2024-11-22",
+    "parketnummer": "16-081893-24",
+    "veroordeelde_achternaam": "Verda-Willems",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Samuel",
+    "veroordeelde_voorletters": "S.",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Samuel",
+        "voorvoegsel": "",
+        "achternaam": "Verda-Willems"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-10-30",
+        "soort_rechtsprekend_forum": "Meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "kanton": "",
+        "datum_zitting": "2024-10-16",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN1",
+        "volgnummer": "1",
+        "soort_sanctie": "gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 5,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-03-08",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "A12 vanaf Woerden in de richting van Rotterdam/Den Haag",
+                "plaats": {
+                  "naam": "Woerden"
+                },
+                "gemeente": {
+                  "naam": "Woerden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk handelen in strijd met het in artikel 2 onder B Opiumwet gegeven verbod (vervoeren van MDMA/XTC)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Opiumwet art. 2 onder B",
+                "omschrijving": "",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Opiumwet art. 10",
+                "omschrijving": "",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Opiumwet art. 13",
+                "omschrijving": "",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          },
+          {
+            "identificatie_code": "FEIT2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Een reisdocument afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden dat het vals of vervalst is",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr art. 231",
+                "omschrijving": "",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          },
+          {
+            "identificatie_code": "FEIT3",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Een identiteitsbewijs afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden dat het vals of vervalst is (gekwalificeerd onder Sr art. 231 lid 2)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr art. 231 lid 2",
+                "omschrijving": "",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN1",
+        "referentie_strafbaar_feit": "FEIT1"
+      },
+      {
+        "referentie_sanctie": "SAN1",
+        "referentie_strafbaar_feit": "FEIT2"
+      },
+      {
+        "referentie_sanctie": "SAN1",
+        "referentie_strafbaar_feit": "FEIT3"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "M1",
+        "opmerking": "Controleer en normaliseer het parketnummer. Document vermeldt 'Parketnummer: 16.081893.24 (P)'; in JSON is '16-081893-24' ingevuld."
+      },
+      {
+        "id": "M2",
+        "opmerking": "Adres van veroordeelde is inconsistent in het vonnis ('Liamstraat 15 7887QP Jouswier , 4837EA te Veen'). Door inconsistentie zijn straat, huisnummer, postcode en woonplaats leeg gelaten. Graag adresgegevens verifiëren."
+      },
+      {
+        "id": "M3",
+        "opmerking": "Valse identiteit 'Owen Smith-van Haeften' komt voor in dossier maar is geen verdachte. Bevestig dat er geen andere verdachten in deze zaak zijn."
+      },
+      {
+        "id": "M4",
+        "opmerking": "Bevestig of bij gevangenisstraf nog een afzonderlijk sanctiedeel 'Aftrek voorarrest' geregistreerd moet worden met specifieke duur/dagen. In vonnis is aftrek voorarrest bepaald maar niet gekwantificeerd."
+      },
+      {
+        "id": "M5",
+        "opmerking": "Controleer de gebruikte incidentbeslissingscode. Voor bewezenverklaring is 'Strafbaar' gebruikt (code '?'), omdat tabel geen expliciete code voor 'Schuldig met strafoplegging' bevat."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 74869,
+    "output_tokens": 755
+  },
+  "error": null
+}

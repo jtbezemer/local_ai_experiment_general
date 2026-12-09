@@ -1,0 +1,152 @@
+{
+  "case_id": "ECLI_NL_GHSHE_2025_3800_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:40:03.414106+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHSHE:2025:3800\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof 's-Hertogenbosch\",\n  \"datum_uitspraak\": \"2025-11-14\",\n  \"datum_publicatie\": \"2026-02-18\",\n  \"parketnummer\": \"20-002636-21\",\n  \"veroordeelde_achternaam\": \"Neustrië\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Daniël Luitgardis\",\n  \"veroordeelde_voorletters\": \"D.L.\",\n  \"straatnaam\": \"Diondreef\",\n  \"huisnummer\": \"2\",\n  \"postcode\": \"6662 EL\",\n  \"woonplaats\": \"Oudenhoorn\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Daniël Luitgardis\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Neustrië\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2025-11-14\",\n      \"soort_rechtsprekend_forum\": \"Economische kamer\",\n      \"rechtsprekende_instantie\": \"Gerechtshof 's-Hertogenbosch\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Ontnemingsmaatregel ex art. 36e Sr\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Hoofdelijke betalingsverplichting aan de Staat ter ontneming van wederrechtelijk verkregen voordeel\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 6667600,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (bij gebreke van betaling)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 1080,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    { \"id\": \"FO-001\", \"opmerking\": \"Geboortedatum in het document is inconsistent: 'geboren ... op 03-10-2013 1969'. Waarschijnlijk 1969-10-03; graag controleren in bronbestand/BRP.\" },\n    { \"id\": \"FO-002\", \"opmerking\": \"Adrescontrole: 'Diondreef 2, 6662 EL Oudenhoorn' lijkt een mismatch (postcode 6662 EL hoort niet bij Oudenhoorn). Verifieer correcte postcode/woonplaats.\" },\n    { \"id\": \"FO-003\", \"opmerking\": \"Bevestig classificatie 'soort_beslissing' als 'SOPL' voor ontnemingsarrest in hoger beroep (OWV). Indien specifiek label voor ontneming beschikbaar in systeem, graag aanpassen.\" },\n    { \"id\": \"FO-004\", \"opmerking\": \"Controleer of 'Sas BV (de v.o.f.)' als medebetrokkene/vennootschap separaat geregistreerd moet worden. Tekst is inconsistent (BV vs v.o.f.).\" },\n    { \"id\": \"FO-005\", \"opmerking\": \"Verifieer maximale gijzeling: hof bepaalt 1080 dagen. Controleer of dit conform lokale registratieregels als vervangende maatregel moet worden vastgelegd.\" },\n    { \"id\": \"FO-006\", \"opmerking\": \"Bevestig dat toegepaste strafrecht 'Volwassenenstrafrecht' juist is, afhankelijk van gecorrigeerde geboortedatum.\" },\n    { \"id\": \"FO-007\", \"opmerking\": \"Overweeg koppeling van sanctie aan onderliggende strafbare feiten (Meststoffenwet, periode 2015-2016) indien systeem dit vereist voor OWV-registratie.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHSHE:2025:3800",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof 's-Hertogenbosch",
+    "datum_uitspraak": "2025-11-14",
+    "datum_publicatie": "2026-02-18",
+    "parketnummer": "20-002636-21",
+    "veroordeelde_achternaam": "Neustrië",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Daniël Luitgardis",
+    "veroordeelde_voorletters": "D.L.",
+    "straatnaam": "Diondreef",
+    "huisnummer": "2",
+    "postcode": "6662 EL",
+    "woonplaats": "Oudenhoorn",
+    "verdachten": [
+      {
+        "voornamen": "Daniël Luitgardis",
+        "voorvoegsel": "van",
+        "achternaam": "Neustrië"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-11-14",
+        "soort_rechtsprekend_forum": "Economische kamer",
+        "rechtsprekende_instantie": "Gerechtshof 's-Hertogenbosch",
+        "kanton": "",
+        "datum_zitting": "",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN1",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel ex art. 36e Sr",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Hoofdelijke betalingsverplichting aan de Staat ter ontneming van wederrechtelijk verkregen voordeel",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 6667600,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (bij gebreke van betaling)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 1080,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-001",
+        "opmerking": "Geboortedatum in het document is inconsistent: 'geboren ... op 03-10-2013 1969'. Waarschijnlijk 1969-10-03; graag controleren in bronbestand/BRP."
+      },
+      {
+        "id": "FO-002",
+        "opmerking": "Adrescontrole: 'Diondreef 2, 6662 EL Oudenhoorn' lijkt een mismatch (postcode 6662 EL hoort niet bij Oudenhoorn). Verifieer correcte postcode/woonplaats."
+      },
+      {
+        "id": "FO-003",
+        "opmerking": "Bevestig classificatie 'soort_beslissing' als 'SOPL' voor ontnemingsarrest in hoger beroep (OWV). Indien specifiek label voor ontneming beschikbaar in systeem, graag aanpassen."
+      },
+      {
+        "id": "FO-004",
+        "opmerking": "Controleer of 'Sas BV (de v.o.f.)' als medebetrokkene/vennootschap separaat geregistreerd moet worden. Tekst is inconsistent (BV vs v.o.f.)."
+      },
+      {
+        "id": "FO-005",
+        "opmerking": "Verifieer maximale gijzeling: hof bepaalt 1080 dagen. Controleer of dit conform lokale registratieregels als vervangende maatregel moet worden vastgelegd."
+      },
+      {
+        "id": "FO-006",
+        "opmerking": "Bevestig dat toegepaste strafrecht 'Volwassenenstrafrecht' juist is, afhankelijk van gecorrigeerde geboortedatum."
+      },
+      {
+        "id": "FO-007",
+        "opmerking": "Overweeg koppeling van sanctie aan onderliggende strafbare feiten (Meststoffenwet, periode 2015-2016) indien systeem dit vereist voor OWV-registratie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 86774,
+    "output_tokens": 499
+  },
+  "error": null
+}

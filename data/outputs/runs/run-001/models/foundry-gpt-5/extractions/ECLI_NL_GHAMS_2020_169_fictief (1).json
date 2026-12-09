@@ -1,0 +1,236 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief (1)",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:24:34.972252+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHAMS:2020:169\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n  \"datum_uitspraak\": \"2020-01-28\",\n  \"datum_publicatie\": \"2020-02-03\",\n  \"parketnummer\": \"23-001118-19\",\n  \"veroordeelde_achternaam\": \"Willigen-Zijlmans\",\n  \"veroordeelde_voorvoegsel\": \"Uit de\",\n  \"veroordeelde_voornamen\": \"Jesse\",\n  \"veroordeelde_voorletters\": \"J.\",\n  \"straatnaam\": \"Ibrahimsingel\",\n  \"huisnummer\": \"97\",\n  \"postcode\": \"1433 TL\",\n  \"woonplaats\": \"Overdinkel\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jesse\",\n      \"voorvoegsel\": \"Uit de\",\n      \"achternaam\": \"Willigen-Zijlmans\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Kick\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Landen\",\n      \"rol\": \"Hoofdconductrice Nederlandse Spoorwegen (NS)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SZOVS\", \"omschrijving\": \"Schuldigverklaring zonder oplegging van een straf\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2020-01-28\",\n      \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-01-14\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 10000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 100.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-01-02\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 2 januari 2018\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (bij gebreke van betaling)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 2,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2018-01-02\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Amsterdam\" },\n              \"gemeente\": { \"naam\": \"Amsterdam\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"7\", \"omschrijving\": \"Schuldigverklaring zonder oplegging van straf of maatregel\" },\n          \"kwalificatie\": \"Eenvoudige belediging, aangedaan aan een ambtenaar gedurende of ter zake van de rechtmatige uitoefening van zijn/haar bediening\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"art. 266 Sr\", \"omschrijving\": \"Eenvoudige belediging\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht (Sr)\" },\n            { \"code\": \"art. 267 Sr\", \"omschrijving\": \"Belediging van ambtenaar in functie (verzwarende omstandigheid)\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht (Sr)\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"F1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"HF-001\",\n      \"opmerking\": \"Geboortedatum in de bron is inconsistent: '26-10-2003 1990'. Verifieer juiste geboortejaar/datum en pas 'indicatie_minderjarig' en toegepast strafrecht zo nodig aan.\"\n    },\n    {\n      \"id\": \"HF-002\",\n      \"opmerking\": \"Adresgegevens lijken intern inconsistent (postcode 1433 TL hoort niet bij Overdinkel). Bevestig juiste postcode/woonplaats.\"\n    },\n    {\n      \"id\": \"HF-003\",\n      \"opmerking\": \"Controleer naam-splitting: is 'Uit de' het voorvoegsel en 'Willigen-Zijlmans' de achternaam? Zo nodig corrigeren.\"\n    },\n    {\n      \"id\": \"HF-004\",\n      \"opmerking\": \"Bevestig kwalificatie/wetsartikelen (art. 266 en 267 Sr) voor de bewezenverklaring.\"\n    },\n    {\n      \"id\": \"HF-005\",\n      \"opmerking\": \"Controleer of 'Schuldigverklaring zonder oplegging van straf of maatregel' (art. 9a Sr) correct is gecodeerd als SZOVS in beslissing_rechtspraak en als incidentbeslissing code 7.\"\n    },\n    {\n      \"id\": \"HF-006\",\n      \"opmerking\": \"Controleer TEGENSPRAAK: bron vermeldt 'TEGENSPRAAK (gemachtigd raadsman)'.\"\n    },\n    {\n      \"id\": \"HF-007\",\n      \"opmerking\": \"Schadevergoedingsmaatregel: wettelijke rente is toegewezen vanaf 2018-01-02; het exacte rente-bedrag is niet bekend. Laat velden voor rente-bedrag open of vul conform systeemregels.\"\n    },\n    {\n      \"id\": \"HF-008\",\n      \"opmerking\": \"Koppeling referentie_strafbaar_feit 'F1' is synthetisch; het sjabloon bevat geen expliciet ID-veld voor feiten. Leg de juiste interne referentie conform systeempraktijk vast.\"\n    },\n    {\n      \"id\": \"HF-009\",\n      \"opmerking\": \"Parketnummer: gebruik in dit dossier het hof-parketnummer 23-001118-19. Er zijn onderliggende eerste aanleg dossiers (13-035979-18 en 13-248060-18) die hier niet als gerelateerde zaak zijn opgenomen; verifiëren of koppeling nodig is.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2020:169",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-01-28",
+    "datum_publicatie": "2020-02-03",
+    "parketnummer": "23-001118-19",
+    "veroordeelde_achternaam": "Willigen-Zijlmans",
+    "veroordeelde_voorvoegsel": "Uit de",
+    "veroordeelde_voornamen": "Jesse",
+    "veroordeelde_voorletters": "J.",
+    "straatnaam": "Ibrahimsingel",
+    "huisnummer": "97",
+    "postcode": "1433 TL",
+    "woonplaats": "Overdinkel",
+    "verdachten": [
+      {
+        "voornamen": "Jesse",
+        "voorvoegsel": "Uit de",
+        "achternaam": "Willigen-Zijlmans"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Kick",
+        "voorvoegsel": "van",
+        "achternaam": "Landen",
+        "rol": "Hoofdconductrice Nederlandse Spoorwegen (NS)"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SZOVS",
+          "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-01-28",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2020-01-14",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 10000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 100.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-01-02",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 2 januari 2018"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (bij gebreke van betaling)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-01-02",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "7",
+              "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+            },
+            "kwalificatie": "Eenvoudige belediging, aangedaan aan een ambtenaar gedurende of ter zake van de rechtmatige uitoefening van zijn/haar bediening",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 266 Sr",
+                "omschrijving": "Eenvoudige belediging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht (Sr)"
+              },
+              {
+                "code": "art. 267 Sr",
+                "omschrijving": "Belediging van ambtenaar in functie (verzwarende omstandigheid)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht (Sr)"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "HF-001",
+        "opmerking": "Geboortedatum in de bron is inconsistent: '26-10-2003 1990'. Verifieer juiste geboortejaar/datum en pas 'indicatie_minderjarig' en toegepast strafrecht zo nodig aan."
+      },
+      {
+        "id": "HF-002",
+        "opmerking": "Adresgegevens lijken intern inconsistent (postcode 1433 TL hoort niet bij Overdinkel). Bevestig juiste postcode/woonplaats."
+      },
+      {
+        "id": "HF-003",
+        "opmerking": "Controleer naam-splitting: is 'Uit de' het voorvoegsel en 'Willigen-Zijlmans' de achternaam? Zo nodig corrigeren."
+      },
+      {
+        "id": "HF-004",
+        "opmerking": "Bevestig kwalificatie/wetsartikelen (art. 266 en 267 Sr) voor de bewezenverklaring."
+      },
+      {
+        "id": "HF-005",
+        "opmerking": "Controleer of 'Schuldigverklaring zonder oplegging van straf of maatregel' (art. 9a Sr) correct is gecodeerd als SZOVS in beslissing_rechtspraak en als incidentbeslissing code 7."
+      },
+      {
+        "id": "HF-006",
+        "opmerking": "Controleer TEGENSPRAAK: bron vermeldt 'TEGENSPRAAK (gemachtigd raadsman)'."
+      },
+      {
+        "id": "HF-007",
+        "opmerking": "Schadevergoedingsmaatregel: wettelijke rente is toegewezen vanaf 2018-01-02; het exacte rente-bedrag is niet bekend. Laat velden voor rente-bedrag open of vul conform systeemregels."
+      },
+      {
+        "id": "HF-008",
+        "opmerking": "Koppeling referentie_strafbaar_feit 'F1' is synthetisch; het sjabloon bevat geen expliciet ID-veld voor feiten. Leg de juiste interne referentie conform systeempraktijk vast."
+      },
+      {
+        "id": "HF-009",
+        "opmerking": "Parketnummer: gebruik in dit dossier het hof-parketnummer 23-001118-19. Er zijn onderliggende eerste aanleg dossiers (13-035979-18 en 13-248060-18) die hier niet als gerelateerde zaak zijn opgenomen; verifiëren of koppeling nodig is."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 59094,
+    "output_tokens": 771
+  },
+  "error": null
+}

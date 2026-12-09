@@ -1,0 +1,542 @@
+{
+  "case_id": "ECLI_NL_RBNHO_2025_11725_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:07:35.977126+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBNHO:2025:11725\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Holland\",\n  \"datum_uitspraak\": \"2025-09-24\",\n  \"datum_publicatie\": \"2025-10-14\",\n  \"parketnummer\": \"15/332793-23\",\n  \"veroordeelde_achternaam\": \"Walsteijn-Janse\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Roos\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Ivanstraat\",\n  \"huisnummer\": \"254\",\n  \"postcode\": \"6682ZD\",\n  \"woonplaats\": \"Kockengen\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Roos\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Walsteijn-Janse\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Victoria\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Kasteelen\",\n      \"rol\": \"slachtoffer feit 1\"\n    },\n    {\n      \"voornamen\": \"Lily\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Friehus\",\n      \"rol\": \"slachtoffer feiten 2 en 3\"\n    },\n    {\n      \"voornamen\": \"Sarah\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Avoirt\",\n      \"rol\": \"slachtoffer feiten 2 en 3\"\n    },\n    {\n      \"voornamen\": \"Mirthe\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Honing\",\n      \"rol\": \"slachtoffer feit 4\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": true,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"01\", \"omschrijving\": \"Jeugdstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2025-09-24\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer jeugdstrafzaken\",\n      \"rechtsprekende_instantie\": \"Rechtbank Noord-Holland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2025-09-10\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANCTIE_JD_1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Jeugddetentie\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 29,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"04\", \"omschrijving\": \"Aftrek voorarrest\" },\n          \"hoeveelheid\": {\n            \"aantal\": 29,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANCTIE_SVM_VK_2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) t.b.v. Victoria van Kasteelen\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel voor totaalbedrag EUR 860,00 incl. wettelijke rente vanaf 2023-12-14\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 86000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 800.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-14\",\n                \"bedrag\": \"EUR 800.00\",\n                \"omschrijving\": \"Immateriële schade met wettelijke rente\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 60.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-14\",\n                \"bedrag\": \"EUR 60.00\",\n                \"omschrijving\": \"Materiële schade (jas) met wettelijke rente\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (bij gebreke van betaling)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANCTIE_SVM_MH_3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) t.b.v. Mirthe Honing\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel voor totaalbedrag EUR 320,00 incl. wettelijke rente vanaf 2023-11-27\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 32000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 300.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-27\",\n                \"bedrag\": \"EUR 300.00\",\n                \"omschrijving\": \"Immateriële schade met wettelijke rente\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 20.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-27\",\n                \"bedrag\": \"EUR 20.00\",\n                \"omschrijving\": \"Materiële schade (pinbedrag) met wettelijke rente\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (bij gebreke van betaling)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Nieuwe Noord (openbare weg)\",\n              \"plaats\": { \"naam\": \"Hoorn\" },\n              \"gemeente\": { \"naam\": \"Hoorn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afpersing, gepleegd op de openbare weg en door twee of meer verenigde personen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Sr 317\", \"omschrijving\": \"Afpersing\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Stationsplein (openbare weg)\",\n              \"plaats\": { \"naam\": \"Hoorn\" },\n              \"gemeente\": { \"naam\": \"Hoorn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Diefstal met geweld en bedreiging met geweld op de openbare weg, door twee of meer verenigde personen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Sr 312\", \"omschrijving\": \"Diefstal met geweld\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n            { \"code\": \"Sr 55\", \"omschrijving\": \"Eendaadse samenloop\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Stationsplein (openbare weg)\",\n              \"plaats\": { \"naam\": \"Hoorn\" },\n              \"gemeente\": { \"naam\": \"Hoorn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afpersing op de openbare weg, door twee of meer verenigde personen (eendaadse samenloop met diefstal met geweld)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Sr 317\", \"omschrijving\": \"Afpersing\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n            { \"code\": \"Sr 55\", \"omschrijving\": \"Eendaadse samenloop\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-11-27\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Amsterdam\" },\n              \"gemeente\": { \"naam\": \"Amsterdam\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afpersing, gepleegd door twee of meer verenigde personen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Sr 317\", \"omschrijving\": \"Afpersing\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANCTIE_JD_1\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"SANCTIE_JD_1\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"SANCTIE_JD_1\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"SANCTIE_JD_1\", \"referentie_strafbaar_feit\": \"F4\" },\n    { \"referentie_sanctie\": \"SANCTIE_SVM_VK_2\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"SANCTIE_SVM_MH_3\", \"referentie_strafbaar_feit\": \"F4\" }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"HFU-001\",\n      \"opmerking\": \"Identiteitsgegevens verdachte: naam en geboortedatum (22-02-1949) wijken af van context (jeugdstraf, verdachte is volgens motivering ~19 jaar). Verifieer naam, geboortedatum en of gegevens per abuis geanonimiseerd/verwisseld zijn.\"\n    },\n    {\n      \"id\": \"HFU-002\",\n      \"opmerking\": \"Parketnummer veld accepteert 1 waarde; vonnis bevat twee parketnummers (15/332793-23 en 13/065922-24). Bevestig of beide moeten worden geregistreerd en hoe dit in de ketenopslag wordt gemodelleerd.\"\n    },\n    {\n      \"id\": \"HFU-003\",\n      \"opmerking\": \"Schadevergoedingsmaatregel: 'bij gebreke' 0 dagen gijzeling is ongebruikelijk; controleer of en hoe dit als vervangende sanctie moet worden vastgelegd (huidig aantal=0).\"\n    },\n    {\n      \"id\": \"HFU-004\",\n      \"opmerking\": \"Incident 'soort_beslissing' is als 'Strafbaar' met code '?' ingevuld wegens tabeldefinitie. Verifieer juiste code in productietabel (TSRTBESLRI/incident_beslissing).\"\n    },\n    {\n      \"id\": \"HFU-005\",\n      \"opmerking\": \"Adres parsing: controleer of 'Ivanstraat 254, 6682ZD Kockengen' correct is overgenomen als BPR-adres.\"\n    },\n    {\n      \"id\": \"HFU-006\",\n      \"opmerking\": \"Controleer spelling slachtoffers (met name 'Sarah van der Avoirt' en 'Lily Friehus') zoals in BRP/PL of slachtofferregistratie.\"\n    },\n    {\n      \"id\": \"HFU-007\",\n      \"opmerking\": \"Koppeling sancties aan feiten: jeugddetentie aan feiten 1-4; SVM aan feit 1 (Victoria) en feit 4 (Mirthe). Bevestig juiste koppeling in registratiesysteem.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBNHO:2025:11725",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+    "datum_uitspraak": "2025-09-24",
+    "datum_publicatie": "2025-10-14",
+    "parketnummer": "15/332793-23",
+    "veroordeelde_achternaam": "Walsteijn-Janse",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Roos",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Ivanstraat",
+    "huisnummer": "254",
+    "postcode": "6682ZD",
+    "woonplaats": "Kockengen",
+    "verdachten": [
+      {
+        "voornamen": "Roos",
+        "voorvoegsel": "",
+        "achternaam": "Walsteijn-Janse"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Victoria",
+        "voorvoegsel": "van",
+        "achternaam": "Kasteelen",
+        "rol": "slachtoffer feit 1"
+      },
+      {
+        "voornamen": "Lily",
+        "voorvoegsel": "",
+        "achternaam": "Friehus",
+        "rol": "slachtoffer feiten 2 en 3"
+      },
+      {
+        "voornamen": "Sarah",
+        "voorvoegsel": "van der",
+        "achternaam": "Avoirt",
+        "rol": "slachtoffer feiten 2 en 3"
+      },
+      {
+        "voornamen": "Mirthe",
+        "voorvoegsel": "",
+        "achternaam": "Honing",
+        "rol": "slachtoffer feit 4"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "01",
+      "omschrijving": "Jeugdstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-09-24",
+        "soort_rechtsprekend_forum": "Meervoudige kamer jeugdstrafzaken",
+        "rechtsprekende_instantie": "Rechtbank Noord-Holland",
+        "kanton": "",
+        "datum_zitting": "2025-09-10",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANCTIE_JD_1",
+        "volgnummer": "1",
+        "soort_sanctie": "Jeugddetentie",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 29,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": 29,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANCTIE_SVM_VK_2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) t.b.v. Victoria van Kasteelen",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel voor totaalbedrag EUR 860,00 incl. wettelijke rente vanaf 2023-12-14",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 86000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 800.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-14",
+                  "bedrag": "EUR 800.00",
+                  "omschrijving": "Immateriële schade met wettelijke rente"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 60.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-14",
+                  "bedrag": "EUR 60.00",
+                  "omschrijving": "Materiële schade (jas) met wettelijke rente"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (bij gebreke van betaling)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANCTIE_SVM_MH_3",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) t.b.v. Mirthe Honing",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel voor totaalbedrag EUR 320,00 incl. wettelijke rente vanaf 2023-11-27",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 32000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 300.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-27",
+                  "bedrag": "EUR 300.00",
+                  "omschrijving": "Immateriële schade met wettelijke rente"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 20.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-27",
+                  "bedrag": "EUR 20.00",
+                  "omschrijving": "Materiële schade (pinbedrag) met wettelijke rente"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (bij gebreke van betaling)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-12-14",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Nieuwe Noord (openbare weg)",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing, gepleegd op de openbare weg en door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 317",
+                "omschrijving": "Afpersing",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-12-14",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Stationsplein (openbare weg)",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal met geweld en bedreiging met geweld op de openbare weg, door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 312",
+                "omschrijving": "Diefstal met geweld",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 55",
+                "omschrijving": "Eendaadse samenloop",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-12-14",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Stationsplein (openbare weg)",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing op de openbare weg, door twee of meer verenigde personen (eendaadse samenloop met diefstal met geweld)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 317",
+                "omschrijving": "Afpersing",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Sr 55",
+                "omschrijving": "Eendaadse samenloop",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-11-27",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing, gepleegd door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 317",
+                "omschrijving": "Afpersing",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANCTIE_JD_1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "SANCTIE_JD_1",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "SANCTIE_JD_1",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "SANCTIE_JD_1",
+        "referentie_strafbaar_feit": "F4"
+      },
+      {
+        "referentie_sanctie": "SANCTIE_SVM_VK_2",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "SANCTIE_SVM_MH_3",
+        "referentie_strafbaar_feit": "F4"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "HFU-001",
+        "opmerking": "Identiteitsgegevens verdachte: naam en geboortedatum (22-02-1949) wijken af van context (jeugdstraf, verdachte is volgens motivering ~19 jaar). Verifieer naam, geboortedatum en of gegevens per abuis geanonimiseerd/verwisseld zijn."
+      },
+      {
+        "id": "HFU-002",
+        "opmerking": "Parketnummer veld accepteert 1 waarde; vonnis bevat twee parketnummers (15/332793-23 en 13/065922-24). Bevestig of beide moeten worden geregistreerd en hoe dit in de ketenopslag wordt gemodelleerd."
+      },
+      {
+        "id": "HFU-003",
+        "opmerking": "Schadevergoedingsmaatregel: 'bij gebreke' 0 dagen gijzeling is ongebruikelijk; controleer of en hoe dit als vervangende sanctie moet worden vastgelegd (huidig aantal=0)."
+      },
+      {
+        "id": "HFU-004",
+        "opmerking": "Incident 'soort_beslissing' is als 'Strafbaar' met code '?' ingevuld wegens tabeldefinitie. Verifieer juiste code in productietabel (TSRTBESLRI/incident_beslissing)."
+      },
+      {
+        "id": "HFU-005",
+        "opmerking": "Adres parsing: controleer of 'Ivanstraat 254, 6682ZD Kockengen' correct is overgenomen als BPR-adres."
+      },
+      {
+        "id": "HFU-006",
+        "opmerking": "Controleer spelling slachtoffers (met name 'Sarah van der Avoirt' en 'Lily Friehus') zoals in BRP/PL of slachtofferregistratie."
+      },
+      {
+        "id": "HFU-007",
+        "opmerking": "Koppeling sancties aan feiten: jeugddetentie aan feiten 1-4; SVM aan feit 1 (Victoria) en feit 4 (Mirthe). Bevestig juiste koppeling in registratiesysteem."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 90641,
+    "output_tokens": 1526
+  },
+  "error": null
+}

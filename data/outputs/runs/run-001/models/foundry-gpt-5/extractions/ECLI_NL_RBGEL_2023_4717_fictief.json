@@ -1,0 +1,85 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_4717_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:57:12.205930+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBGEL:2023:4717\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2023-08-02\",\n  \"datum_publicatie\": \"2023-08-17\",\n  \"parketnummer\": \"05/142703-22\",\n  \"veroordeelde_achternaam\": \"\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Tirza\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Terry\",\n      \"rol\": \"levensgezel / beschermde persoon (contact- en locatieverbod ex art. 38v Sr)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [],\n  \"toezicht\": [],\n  \"sanctie\": [],\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"MO-001\",\n      \"opmerking\": \"Vonnis is een Beschikking (raadkamer) met beslissing: verzoeker niet-ontvankelijk. Er is geen nieuwe veroordeling in deze uitspraak; veroordeelde-velden leeg gelaten.\"\n    },\n    {\n      \"id\": \"MO-002\",\n      \"opmerking\": \"Naam verzoeker: 'Luca Rijntjes-Coreth von und zu Coredo und Starkenberg'. Complexe naamstructuur met mogelijk voorvoegsel 'von und zu'; niet opgesplitst in verdachten/veroordeelde-velden vanwege geen veroordeling in deze zaak.\"\n    },\n    {\n      \"id\": \"MO-003\",\n      \"opmerking\": \"Geboortedatum in tekst lijkt OCR-fout: 'geboren op 01-10-2013 1987 te Garmerwolde'. Waarschijnlijk 01-10-1987. Verifiëren en corrigeren in bron.\"\n    },\n    {\n      \"id\": \"MO-004\",\n      \"opmerking\": \"Adres verzoeker in tekst: 'Jillring 15 4231EU Schiphol' (correspondentieadres). Postcode 4231EU correspondeert niet met Schiphol. Verifiëren correcte adresgegevens.\"\n    },\n    {\n      \"id\": \"MO-005\",\n      \"opmerking\": \"Slachtoffer/beschermde persoon genoemd als 'Tirza Terry'. Verifiëren schrijfwijze en volledige naam indien beschikbaar.\"\n    },\n    {\n      \"id\": \"MO-006\",\n      \"opmerking\": \"Niet 'beslissing_rechtspraak' gevuld omdat type_uitspraak een Beschikking is; template-opmerking stelt dat in dit blok type_uitspraak geen Beschikking mag zijn.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2023:4717",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2023-08-02",
+    "datum_publicatie": "2023-08-17",
+    "parketnummer": "05/142703-22",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [],
+    "slachtoffers": [
+      {
+        "voornamen": "Tirza",
+        "voorvoegsel": "",
+        "achternaam": "Terry",
+        "rol": "levensgezel / beschermde persoon (contact- en locatieverbod ex art. 38v Sr)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-001",
+        "opmerking": "Vonnis is een Beschikking (raadkamer) met beslissing: verzoeker niet-ontvankelijk. Er is geen nieuwe veroordeling in deze uitspraak; veroordeelde-velden leeg gelaten."
+      },
+      {
+        "id": "MO-002",
+        "opmerking": "Naam verzoeker: 'Luca Rijntjes-Coreth von und zu Coredo und Starkenberg'. Complexe naamstructuur met mogelijk voorvoegsel 'von und zu'; niet opgesplitst in verdachten/veroordeelde-velden vanwege geen veroordeling in deze zaak."
+      },
+      {
+        "id": "MO-003",
+        "opmerking": "Geboortedatum in tekst lijkt OCR-fout: 'geboren op 01-10-2013 1987 te Garmerwolde'. Waarschijnlijk 01-10-1987. Verifiëren en corrigeren in bron."
+      },
+      {
+        "id": "MO-004",
+        "opmerking": "Adres verzoeker in tekst: 'Jillring 15 4231EU Schiphol' (correspondentieadres). Postcode 4231EU correspondeert niet met Schiphol. Verifiëren correcte adresgegevens."
+      },
+      {
+        "id": "MO-005",
+        "opmerking": "Slachtoffer/beschermde persoon genoemd als 'Tirza Terry'. Verifiëren schrijfwijze en volledige naam indien beschikbaar."
+      },
+      {
+        "id": "MO-006",
+        "opmerking": "Niet 'beslissing_rechtspraak' gevuld omdat type_uitspraak een Beschikking is; template-opmerking stelt dat in dit blok type_uitspraak geen Beschikking mag zijn."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 45218,
+    "output_tokens": 324
+  },
+  "error": null
+}

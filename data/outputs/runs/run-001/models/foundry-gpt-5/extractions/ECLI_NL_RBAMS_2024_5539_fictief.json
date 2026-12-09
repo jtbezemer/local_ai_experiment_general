@@ -1,0 +1,404 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2024_5539_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:41:30.344070+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBAMS:2024:5539\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Amsterdam\",\n    \"datum_uitspraak\": \"2024-09-05\",\n    \"datum_publicatie\": \"2024-09-06\",\n    \"parketnummer\": \"13/178049-23\",\n    \"veroordeelde_achternaam\": \"Cadefau\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Finn\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Joëlhof\",\n    \"huisnummer\": \"215\",\n    \"postcode\": \"1508 SU\",\n    \"woonplaats\": \"Ee\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Finn\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Cadefau\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Hailey\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Cant\",\n            \"rol\": \"slachtoffer (voetgangster), letsel door aanrijding\"\n        },\n        {\n            \"voornamen\": \"Daan\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Schrik\",\n            \"rol\": \"benadeelde partij (materiële schade; eigen risico)\"\n        },\n        {\n            \"voornamen\": \"Mara\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Adelaar\",\n            \"rol\": \"vertegenwoordiger van benadeelde partij Daan Schrik; tevens als mogelijke betrokkene met schade genoemd\"\n        },\n        {\n            \"voornamen\": \"Joy\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Mater-Kerkhof\",\n            \"rol\": \"genoemd als mogelijke betrokkene met schade\"\n        }\n    ],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2024-09-05\",\n            \"soort_rechtsprekend_forum\": \"meervoudige kamer strafzaken\",\n            \"rechtsprekende_instantie\": \"Rechtbank Amsterdam\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2024-08-22\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S-001\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 50000,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 10,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        },\n        {\n            \"identificatie_code\": \"S-002\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 50000,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 10,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        },\n        {\n            \"identificatie_code\": \"S-003\",\n            \"volgnummer\": \"3\",\n            \"soort_sanctie\": \"Ontzegging bevoegdheid motorrijtuigen te besturen\",\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [\n                {\n                    \"hoeveelheid\": {\n                        \"aantal\": 1,\n                        \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n                    }\n                }\n            ],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 3,\n                        \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 3,\n                        \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 0,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        },\n        {\n            \"identificatie_code\": \"S-004\",\n            \"volgnummer\": \"4\",\n            \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 50000,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 50000,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [\n                {\n                    \"immateriele_schade\": [],\n                    \"materiele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 500.00\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-01-01\",\n                                \"bedrag\": \"\",\n                                \"omschrijving\": \"Wettelijke rente vanaf 1 januari 2023\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 10,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2023-01-01\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Plantage Middenlaan / Plantage Parklaan (bocht) nabij huisnr. 12-13\",\n                            \"plaats\": { \"naam\": \"Amsterdam\" },\n                            \"gemeente\": { \"naam\": \"Amsterdam\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Overtreding van artikel 5 van de Wegenverkeerswet 1994\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"WVW 1994 art. 5\",\n                            \"omschrijving\": \"Gevaar/hinder op de weg veroorzaken\",\n                            \"uitvaardigende_instantie\": \"Wegenverkeerswet 1994\"\n                        }\n                    ]\n                },\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Overtreding van artikel 7, eerste lid, onderdeel b, van de Wegenverkeerswet 1994 (verlaten plaats ongeval)\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"WVW 1994 art. 7 lid 1 onder b\",\n                            \"omschrijving\": \"Verlaten plaats ongeval\",\n                            \"uitvaardigende_instantie\": \"Wegenverkeerswet 1994\"\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"FO-001\",\n            \"opmerking\": \"Geboortedatum verdachte onduidelijk: in het vonnis staat 'geboren te Lutjewinkel op 18-06-1946 1986'. Verifieer juiste geboortedatum/jaar.\"\n        },\n        {\n            \"id\": \"FO-002\",\n            \"opmerking\": \"Adrescontrole: Postcode 1508 SU correspondeert met Zaandam, terwijl woonplaats als 'Ee' is vermeld. Verifieer juiste woonplaats bij Joëlhof 215.\"\n        },\n        {\n            \"id\": \"FO-003\",\n            \"opmerking\": \"In rubriek 4/5 wordt eenmaal 'Feit 2: bewezenverklaring artikel 107 WVW' genoemd; dit lijkt een kennelijke schrijffout voor artikel 7 WVW. Bevestigen in brondocument.\"\n        },\n        {\n            \"id\": \"FO-004\",\n            \"opmerking\": \"Boetes zijn in 2 maandelijkse termijnen toegestaan. Indien registratie van betalingsregelingen vereist is, voer aparte betalingsregelingen per boete (2 termijnen van EUR 250) in en koppel aan S-001 en S-002.\"\n        },\n        {\n            \"id\": \"FO-005\",\n            \"opmerking\": \"Voorletters van veroordeelde ontbreken in vonnis; aanvullen indien beschikbaar.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBAMS:2024:5539",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+    "datum_uitspraak": "2024-09-05",
+    "datum_publicatie": "2024-09-06",
+    "parketnummer": "13/178049-23",
+    "veroordeelde_achternaam": "Cadefau",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Finn",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Joëlhof",
+    "huisnummer": "215",
+    "postcode": "1508 SU",
+    "woonplaats": "Ee",
+    "verdachten": [
+      {
+        "voornamen": "Finn",
+        "voorvoegsel": "",
+        "achternaam": "Cadefau"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Hailey",
+        "voorvoegsel": "",
+        "achternaam": "Cant",
+        "rol": "slachtoffer (voetgangster), letsel door aanrijding"
+      },
+      {
+        "voornamen": "Daan",
+        "voorvoegsel": "",
+        "achternaam": "Schrik",
+        "rol": "benadeelde partij (materiële schade; eigen risico)"
+      },
+      {
+        "voornamen": "Mara",
+        "voorvoegsel": "",
+        "achternaam": "Adelaar",
+        "rol": "vertegenwoordiger van benadeelde partij Daan Schrik; tevens als mogelijke betrokkene met schade genoemd"
+      },
+      {
+        "voornamen": "Joy",
+        "voorvoegsel": "",
+        "achternaam": "Mater-Kerkhof",
+        "rol": "genoemd als mogelijke betrokkene met schade"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-09-05",
+        "soort_rechtsprekend_forum": "meervoudige kamer strafzaken",
+        "rechtsprekende_instantie": "Rechtbank Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2024-08-22",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S-001",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S-002",
+        "volgnummer": "2",
+        "soort_sanctie": "Geldboete",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S-003",
+        "volgnummer": "3",
+        "soort_sanctie": "Ontzegging bevoegdheid motorrijtuigen te besturen",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S-004",
+        "volgnummer": "4",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-01-01",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 1 januari 2023"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-01-01",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Plantage Middenlaan / Plantage Parklaan (bocht) nabij huisnr. 12-13",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Overtreding van artikel 5 van de Wegenverkeerswet 1994",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "WVW 1994 art. 5",
+                "omschrijving": "Gevaar/hinder op de weg veroorzaken",
+                "uitvaardigende_instantie": "Wegenverkeerswet 1994"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Overtreding van artikel 7, eerste lid, onderdeel b, van de Wegenverkeerswet 1994 (verlaten plaats ongeval)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "WVW 1994 art. 7 lid 1 onder b",
+                "omschrijving": "Verlaten plaats ongeval",
+                "uitvaardigende_instantie": "Wegenverkeerswet 1994"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-001",
+        "opmerking": "Geboortedatum verdachte onduidelijk: in het vonnis staat 'geboren te Lutjewinkel op 18-06-1946 1986'. Verifieer juiste geboortedatum/jaar."
+      },
+      {
+        "id": "FO-002",
+        "opmerking": "Adrescontrole: Postcode 1508 SU correspondeert met Zaandam, terwijl woonplaats als 'Ee' is vermeld. Verifieer juiste woonplaats bij Joëlhof 215."
+      },
+      {
+        "id": "FO-003",
+        "opmerking": "In rubriek 4/5 wordt eenmaal 'Feit 2: bewezenverklaring artikel 107 WVW' genoemd; dit lijkt een kennelijke schrijffout voor artikel 7 WVW. Bevestigen in brondocument."
+      },
+      {
+        "id": "FO-004",
+        "opmerking": "Boetes zijn in 2 maandelijkse termijnen toegestaan. Indien registratie van betalingsregelingen vereist is, voer aparte betalingsregelingen per boete (2 termijnen van EUR 250) in en koppel aan S-001 en S-002."
+      },
+      {
+        "id": "FO-005",
+        "opmerking": "Voorletters van veroordeelde ontbreken in vonnis; aanvullen indien beschikbaar."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 97959,
+    "output_tokens": 1104
+  },
+  "error": null
+}

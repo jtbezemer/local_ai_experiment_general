@@ -1,0 +1,167 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2022_738_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:56:03.032851+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBGEL:2022:738\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2022-02-15\",\n  \"datum_publicatie\": \"2022-02-15\",\n  \"parketnummer\": \"05/115642-21\",\n  \"veroordeelde_achternaam\": \"Schenk\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Merijn\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Joëllesingel\",\n  \"huisnummer\": \"39\",\n  \"postcode\": \"9514 JU\",\n  \"woonplaats\": \"Emmen\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Merijn\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Schenk\"\n    },\n    {\n      \"voornamen\": \"Mara\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Veldrijn\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Mason\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Spanhaak\",\n      \"rol\": \"kind\"\n    },\n    {\n      \"voornamen\": \"Adriana\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Korstman\",\n      \"rol\": \"kind\"\n    },\n    {\n      \"voornamen\": \"Cornelia\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"de Strigter\",\n      \"rol\": \"kind\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SZOVS\", \"omschrijving\": \"Schuldigverklaring zonder oplegging van een straf\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2022-02-15\",\n      \"soort_rechtsprekend_forum\": \"meervoudige kamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2022-02-01\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"sanctie\": [],\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 juli 2019 tot en met 27 november 2019\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Doetinchem\",\n              \"plaats\": { \"naam\": \"Doetinchem\" },\n              \"gemeente\": { \"naam\": \"Doetinchem\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"7\", \"omschrijving\": \"Schuldigverklaring zonder oplegging van straf of maatregel\" },\n          \"kwalificatie\": \"mishandeling, begaan tegen zijn kind, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Sr 300\",\n              \"omschrijving\": \"Mishandeling (art. 300 Wetboek van Strafrecht)\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"HF-001\",\n      \"opmerking\": \"Controleer geboortedatum/jaar van de veroordeelde: tekst bevat tegenstrijdige aanduiding 'geboren op 13-03-1996 1994'. Exacte geboortedatum vaststellen uit bronbestand of BRP.\"\n    },\n    {\n      \"id\": \"HF-002\",\n      \"opmerking\": \"Bevestig of 'Mara Veldrijn' daadwerkelijk mede-verdachte in deze zaak/dossier is, of enkel in bewijsoverwegingen wordt genoemd. Pas lijst 'verdachten' aan indien nodig.\"\n    },\n    {\n      \"id\": \"HF-003\",\n      \"opmerking\": \"Verifieer schrijfwijze en exactheid van de slachtoffersnamen (mogelijk geanonimiseerd of geobfusceerd in bron): Mason Spanhaak, Adriana Korstman, Cornelia de Strigter.\"\n    },\n    {\n      \"id\": \"HF-004\",\n      \"opmerking\": \"Verifieer pleegplaats: in bewijsdeel wordt ook een adresregel genoemd met 'Sint Philipsland' en postcode '7088 MY' bij Doetinchem; vermoedelijk een anonimiseerfout. Pleegplaats voor registratie op 'Doetinchem' bevestigd?\"\n    },\n    {\n      \"id\": \"HF-005\",\n      \"opmerking\": \"Controleer of soort_beslissing in hoofdgroep correct is (SZOVS). Tekst vermeldt expliciet geen straf of maatregel (art. 9a Sr), dus SZOVS lijkt correct.\"\n    },\n    {\n      \"id\": \"HF-006\",\n      \"opmerking\": \"Bevestig adresgegevens (Joëllesingel 39, 9514 JU Emmen) en eventuele diacritics in straatnaam voor consistente registratie.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2022:738",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2022-02-15",
+    "datum_publicatie": "2022-02-15",
+    "parketnummer": "05/115642-21",
+    "veroordeelde_achternaam": "Schenk",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Merijn",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Joëllesingel",
+    "huisnummer": "39",
+    "postcode": "9514 JU",
+    "woonplaats": "Emmen",
+    "verdachten": [
+      {
+        "voornamen": "Merijn",
+        "voorvoegsel": "",
+        "achternaam": "Schenk"
+      },
+      {
+        "voornamen": "Mara",
+        "voorvoegsel": "",
+        "achternaam": "Veldrijn"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mason",
+        "voorvoegsel": "",
+        "achternaam": "Spanhaak",
+        "rol": "kind"
+      },
+      {
+        "voornamen": "Adriana",
+        "voorvoegsel": "",
+        "achternaam": "Korstman",
+        "rol": "kind"
+      },
+      {
+        "voornamen": "Cornelia",
+        "voorvoegsel": "",
+        "achternaam": "de Strigter",
+        "rol": "kind"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SZOVS",
+          "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2022-02-15",
+        "soort_rechtsprekend_forum": "meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": "",
+        "datum_zitting": "2022-02-01",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 juli 2019 tot en met 27 november 2019",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Doetinchem",
+                "plaats": {
+                  "naam": "Doetinchem"
+                },
+                "gemeente": {
+                  "naam": "Doetinchem"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "7",
+              "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+            },
+            "kwalificatie": "mishandeling, begaan tegen zijn kind, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 300",
+                "omschrijving": "Mishandeling (art. 300 Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "HF-001",
+        "opmerking": "Controleer geboortedatum/jaar van de veroordeelde: tekst bevat tegenstrijdige aanduiding 'geboren op 13-03-1996 1994'. Exacte geboortedatum vaststellen uit bronbestand of BRP."
+      },
+      {
+        "id": "HF-002",
+        "opmerking": "Bevestig of 'Mara Veldrijn' daadwerkelijk mede-verdachte in deze zaak/dossier is, of enkel in bewijsoverwegingen wordt genoemd. Pas lijst 'verdachten' aan indien nodig."
+      },
+      {
+        "id": "HF-003",
+        "opmerking": "Verifieer schrijfwijze en exactheid van de slachtoffersnamen (mogelijk geanonimiseerd of geobfusceerd in bron): Mason Spanhaak, Adriana Korstman, Cornelia de Strigter."
+      },
+      {
+        "id": "HF-004",
+        "opmerking": "Verifieer pleegplaats: in bewijsdeel wordt ook een adresregel genoemd met 'Sint Philipsland' en postcode '7088 MY' bij Doetinchem; vermoedelijk een anonimiseerfout. Pleegplaats voor registratie op 'Doetinchem' bevestigd?"
+      },
+      {
+        "id": "HF-005",
+        "opmerking": "Controleer of soort_beslissing in hoofdgroep correct is (SZOVS). Tekst vermeldt expliciet geen straf of maatregel (art. 9a Sr), dus SZOVS lijkt correct."
+      },
+      {
+        "id": "HF-006",
+        "opmerking": "Bevestig adresgegevens (Joëllesingel 39, 9514 JU Emmen) en eventuele diacritics in straatnaam voor consistente registratie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 69038,
+    "output_tokens": 542
+  },
+  "error": null
+}

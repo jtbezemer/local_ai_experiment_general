@@ -1,0 +1,241 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_4225_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:36:55.064973+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHARL:2020:4225\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n    \"datum_uitspraak\": \"2020-06-03\",\n    \"datum_publicatie\": \"2020-06-09\",\n    \"parketnummer\": \"21-005217-19\",\n    \"veroordeelde_achternaam\": \"Huijzing\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Emir\",\n    \"veroordeelde_voorletters\": \"E.\",\n    \"straatnaam\": \"Frederiquehof\",\n    \"huisnummer\": \"3\",\n    \"postcode\": \"4202BG\",\n    \"woonplaats\": \"Grevenbicht\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Emir\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Huijzing\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Mirte\",\n            \"voorvoegsel\": \"van\",\n            \"achternaam\": \"Haspengouw Hesbaye\",\n            \"rol\": \"slachtoffer/aangever\"\n        }\n    ],\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": true,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"01\", \"omschrijving\": \"Jeugdstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [\n        {\n            \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Overijssel\",\n            \"parketnummer\": \"08-147070-19\",\n            \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n            \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" }\n        }\n    ],\n    \"beslissing_rechtspraak\": [{\n        \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n        \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n        \"datum_uitspraak\": \"2020-06-03\",\n        \"soort_rechtsprekend_forum\": \"Meervoudige kamer, afdeling strafrecht\",\n        \"rechtsprekende_instantie\": \"Gerechtshof Arnhem-Leeuwarden\",\n        \"kanton\": \"\",\n        \"datum_zitting\": \"2020-05-20\",\n        \"indicatie_verstek\": false,\n        \"indicatie_tegenspraak\": true\n    }],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Taakstraf (werkstraf)\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [{\n                \"hoeveelheid\": {\n                    \"aantal\": 1,\n                    \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n                }\n            }],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 10,\n                        \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 10,\n                        \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Jeugddetentie\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 5,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [{\n        \"pleegdatum\": \"2018-11-28\",\n        \"pleegtijdstip\": \"\",\n        \"pleegperiode\": \"\",\n        \"locatie\": [{\n            \"plaatsbepaling\": [{\n                \"locatieaanduiding\": \"Gemeente Linderveld\",\n                \"plaats\": { \"naam\": \"Linderveld\" },\n                \"gemeente\": { \"naam\": \"Linderveld\" },\n                \"land\": { \"naam\": \"Nederland\" }\n            }]\n        }],\n        \"strafbaar_feit\": [{\n            \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n            \"kwalificatie\": \"mishandeling\",\n            \"indicatie_ad_informandum\": false,\n            \"wetsartikel\": [{\n                \"code\": \"art. 300 Sr\",\n                \"omschrijving\": \"mishandeling\",\n                \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }]\n        }],\n        \"betalingsregeling\": []\n    }],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [{\n        \"referentie_sanctie\": \"S1\",\n        \"referentie_strafbaar_feit\": \"F1\"\n    }],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Controleer geboortedatum: in de uitspraak staat 'geboren ... op 09-09-1966 2006'. Vermoedelijk 09-09-2006 (jeugdstrafrecht toegepast), maar dubbel jaartal is inconsistent.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer adres: 'wonende te Dronten, Frederiquehof 3 4202BG Grevenbicht'. Dronten en Grevenbicht zijn verschillende plaatsen en postcode 4202BG hoort bij Gorinchem. Verifieer correcte woonplaats en postcode.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Verifieer schrijfwijze namen: 'Mirte van Haspengouw Hesbaye', 'Jip Leguit-van Vlaanderen', 'Marinus Ponci' (getuigen).\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Controleer of 'Linderveld' een correcte (gemeente)naam is in deze context; zo niet, corrigeer locatie.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Bevestig dat sanctie exact is: werkstraf 10 uur geheel voorwaardelijk, proeftijd 1 jaar, vervangende jeugddetentie 5 dagen.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Koppeling sanctie-feit: er is een referentie_strafbaar_feit 'F1' gebruikt; koppel dit in het doelsysteem aan het enige feit in deze zaak conform lokale sleutelconventies.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2020:4225",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2020-06-03",
+    "datum_publicatie": "2020-06-09",
+    "parketnummer": "21-005217-19",
+    "veroordeelde_achternaam": "Huijzing",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Emir",
+    "veroordeelde_voorletters": "E.",
+    "straatnaam": "Frederiquehof",
+    "huisnummer": "3",
+    "postcode": "4202BG",
+    "woonplaats": "Grevenbicht",
+    "verdachten": [
+      {
+        "voornamen": "Emir",
+        "voorvoegsel": "",
+        "achternaam": "Huijzing"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mirte",
+        "voorvoegsel": "van",
+        "achternaam": "Haspengouw Hesbaye",
+        "rol": "slachtoffer/aangever"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "01",
+      "omschrijving": "Jeugdstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Overijssel",
+        "parketnummer": "08-147070-19",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "01",
+          "omschrijving": "Strafzaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-06-03",
+        "soort_rechtsprekend_forum": "Meervoudige kamer, afdeling strafrecht",
+        "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+        "kanton": "",
+        "datum_zitting": "2020-05-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf (werkstraf)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 10,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 10,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Jeugddetentie",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 5,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-11-28",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Gemeente Linderveld",
+                "plaats": {
+                  "naam": "Linderveld"
+                },
+                "gemeente": {
+                  "naam": "Linderveld"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "mishandeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 300 Sr",
+                "omschrijving": "mishandeling",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer geboortedatum: in de uitspraak staat 'geboren ... op 09-09-1966 2006'. Vermoedelijk 09-09-2006 (jeugdstrafrecht toegepast), maar dubbel jaartal is inconsistent."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer adres: 'wonende te Dronten, Frederiquehof 3 4202BG Grevenbicht'. Dronten en Grevenbicht zijn verschillende plaatsen en postcode 4202BG hoort bij Gorinchem. Verifieer correcte woonplaats en postcode."
+      },
+      {
+        "id": "3",
+        "opmerking": "Verifieer schrijfwijze namen: 'Mirte van Haspengouw Hesbaye', 'Jip Leguit-van Vlaanderen', 'Marinus Ponci' (getuigen)."
+      },
+      {
+        "id": "4",
+        "opmerking": "Controleer of 'Linderveld' een correcte (gemeente)naam is in deze context; zo niet, corrigeer locatie."
+      },
+      {
+        "id": "5",
+        "opmerking": "Bevestig dat sanctie exact is: werkstraf 10 uur geheel voorwaardelijk, proeftijd 1 jaar, vervangende jeugddetentie 5 dagen."
+      },
+      {
+        "id": "6",
+        "opmerking": "Koppeling sanctie-feit: er is een referentie_strafbaar_feit 'F1' gebruikt; koppel dit in het doelsysteem aan het enige feit in deze zaak conform lokale sleutelconventies."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 81672,
+    "output_tokens": 634
+  },
+  "error": null
+}

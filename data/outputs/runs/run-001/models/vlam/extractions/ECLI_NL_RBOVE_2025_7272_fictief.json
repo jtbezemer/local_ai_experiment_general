@@ -1,0 +1,9 @@
+{
+  "case_id": "ECLI_NL_RBOVE_2025_7272_fictief",
+  "model_id": "vlam",
+  "created_at": "2026-12-09T14:24:33.870147+00:00",
+  "raw": null,
+  "output": null,
+  "metrics": null,
+  "error": "Set VLAM_API_KEY or OPENAI_API_KEY before benchmarking VLAM."
+}

@@ -1,0 +1,431 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_9629_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:46:34.390074+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBDHA:2020:9629\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2020-10-02\",\n  \"datum_publicatie\": \"2020-10-02\",\n  \"parketnummer\": \"09/857035-18\",\n  \"veroordeelde_achternaam\": \"Strigt\",\n  \"veroordeelde_voorvoegsel\": \"van der\",\n  \"veroordeelde_voornamen\": \"Keano\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Kerkeplaat\",\n  \"huisnummer\": \"25\",\n  \"postcode\": \"3313 LC\",\n  \"woonplaats\": \"Dordrecht\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Keano\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Strigt\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2020-10-02\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige strafkamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-09-18\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN-1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 30,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2018-01-29\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Voorhanden hebben van een vals of vervalst reisdocument/identiteitsbewijs\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 231 Sr\",\n              \"omschrijving\": \"Valsheid/gebruik betreffende reisdocumenten (identiteitsbewijzen)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2018-01-29\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Opzettelijk gebruik van een vervalst reisdocument\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 231 Sr\",\n              \"omschrijving\": \"Valsheid/gebruik betreffende reisdocumenten\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2017-11-21\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Breda\" },\n              \"gemeente\": { \"naam\": \"Breda\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Opzettelijk gebruik van een vervalst reisdocument (bij oprichting rechtspersoon)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 231 Sr\",\n              \"omschrijving\": \"Valsheid/gebruik betreffende reisdocumenten\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2017-11-22\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Witwassen (overdragen van 62.100 euro)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 420bis Sr\",\n              \"omschrijving\": \"Witwassen\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2018-01-29\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Voorhanden hebben van een wapen categorie I onder 7° (balletjespistool)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 13 WWM\",\n              \"omschrijving\": \"Verbod voorwerpen categorie I WWM\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2018-02-14\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Dordrecht\" },\n              \"gemeente\": { \"naam\": \"Dordrecht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Witwassen (voorhanden hebben 4.105.492,66 euro)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 420bis Sr\",\n              \"omschrijving\": \"Witwassen\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"07-07-2017 tot en met 20-07-2017\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Maastricht\" },\n              \"gemeente\": { \"naam\": \"Maastricht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"Oplichting (vrijspraak)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": []\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    { \"id\": \"MO-001\", \"opmerking\": \"Geboortedatum in het vonnis komt inconsequent voor als '29-03-1968 1988'. Controleer in BRP/PROKEUR het juiste geboortejaar en vul zo nodig de geboortedatum.\" },\n    { \"id\": \"MO-002\", \"opmerking\": \"Adres van de veroordeelde is overgenomen als detentieadres (PI Dordrecht: Kerkeplaat 25, 3313 LC). Verifieer of een woonadres bekend is; zo ja, woonadres prefereren.\" },\n    { \"id\": \"MO-003\", \"opmerking\": \"Overweeg registratie van bijkomende straf 'verbeurdverklaring' (personenauto, banksaldo, contanten) in passende module; huidige sanctiesectie bevat slechts gevangenisstraf.\" },\n    { \"id\": \"MO-004\", \"opmerking\": \"Koppel de gevangenisstraf aan de relevante feiten (minimaal één feit) zodra interne feit-identificaties beschikbaar zijn. Template biedt geen expliciete feit-ID; koppelingsveld is nu leeg.\" },\n    { \"id\": \"MO-005\", \"opmerking\": \"Controleer of 'indicatie_strafrechtelijk_beslag' of 'indicatie_conservatoir_beslag' gemarkeerd moet worden (in vonnis staat dat op ruim 4 miljoen euro beslag is gelegd; aard van beslag niet expliciet vermeld).\" },\n    { \"id\": \"MO-006\", \"opmerking\": \"Voorletters van de veroordeelde ontbreken in het vonnis. Aanvullen indien beschikbaar.\" },\n    { \"id\": \"MO-007\", \"opmerking\": \"Feit 4 vermeldt adres 'Vincentpad 075 3807YQ Assen' in gemeente Alphen aan den Rijn; dit lijkt inconsistent. Verifieer juiste adres/plaats in bronstukken.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2020:9629",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2020-10-02",
+    "datum_publicatie": "2020-10-02",
+    "parketnummer": "09/857035-18",
+    "veroordeelde_achternaam": "Strigt",
+    "veroordeelde_voorvoegsel": "van der",
+    "veroordeelde_voornamen": "Keano",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Kerkeplaat",
+    "huisnummer": "25",
+    "postcode": "3313 LC",
+    "woonplaats": "Dordrecht",
+    "verdachten": [
+      {
+        "voornamen": "Keano",
+        "voorvoegsel": "van der",
+        "achternaam": "Strigt"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-10-02",
+        "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2020-09-18",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 30,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-01-29",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Voorhanden hebben van een vals of vervalst reisdocument/identiteitsbewijs",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 231 Sr",
+                "omschrijving": "Valsheid/gebruik betreffende reisdocumenten (identiteitsbewijzen)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2018-01-29",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk gebruik van een vervalst reisdocument",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 231 Sr",
+                "omschrijving": "Valsheid/gebruik betreffende reisdocumenten",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2017-11-21",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Breda"
+                },
+                "gemeente": {
+                  "naam": "Breda"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk gebruik van een vervalst reisdocument (bij oprichting rechtspersoon)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 231 Sr",
+                "omschrijving": "Valsheid/gebruik betreffende reisdocumenten",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2017-11-22",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Witwassen (overdragen van 62.100 euro)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 420bis Sr",
+                "omschrijving": "Witwassen",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2018-01-29",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Voorhanden hebben van een wapen categorie I onder 7° (balletjespistool)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 13 WWM",
+                "omschrijving": "Verbod voorwerpen categorie I WWM",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2018-02-14",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Witwassen (voorhanden hebben 4.105.492,66 euro)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 420bis Sr",
+                "omschrijving": "Witwassen",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "07-07-2017 tot en met 20-07-2017",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Maastricht"
+                },
+                "gemeente": {
+                  "naam": "Maastricht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "Oplichting (vrijspraak)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-001",
+        "opmerking": "Geboortedatum in het vonnis komt inconsequent voor als '29-03-1968 1988'. Controleer in BRP/PROKEUR het juiste geboortejaar en vul zo nodig de geboortedatum."
+      },
+      {
+        "id": "MO-002",
+        "opmerking": "Adres van de veroordeelde is overgenomen als detentieadres (PI Dordrecht: Kerkeplaat 25, 3313 LC). Verifieer of een woonadres bekend is; zo ja, woonadres prefereren."
+      },
+      {
+        "id": "MO-003",
+        "opmerking": "Overweeg registratie van bijkomende straf 'verbeurdverklaring' (personenauto, banksaldo, contanten) in passende module; huidige sanctiesectie bevat slechts gevangenisstraf."
+      },
+      {
+        "id": "MO-004",
+        "opmerking": "Koppel de gevangenisstraf aan de relevante feiten (minimaal één feit) zodra interne feit-identificaties beschikbaar zijn. Template biedt geen expliciete feit-ID; koppelingsveld is nu leeg."
+      },
+      {
+        "id": "MO-005",
+        "opmerking": "Controleer of 'indicatie_strafrechtelijk_beslag' of 'indicatie_conservatoir_beslag' gemarkeerd moet worden (in vonnis staat dat op ruim 4 miljoen euro beslag is gelegd; aard van beslag niet expliciet vermeld)."
+      },
+      {
+        "id": "MO-006",
+        "opmerking": "Voorletters van de veroordeelde ontbreken in het vonnis. Aanvullen indien beschikbaar."
+      },
+      {
+        "id": "MO-007",
+        "opmerking": "Feit 4 vermeldt adres 'Vincentpad 075 3807YQ Assen' in gemeente Alphen aan den Rijn; dit lijkt inconsistent. Verifieer juiste adres/plaats in bronstukken."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 94671,
+    "output_tokens": 1186
+  },
+  "error": null
+}

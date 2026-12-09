@@ -1,0 +1,273 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_5693_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:57:57.624980+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBGEL:2023:5693\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2023-10-18\",\n    \"datum_publicatie\": \"2023-10-27\",\n    \"parketnummer\": \"05/881443-19\",\n    \"veroordeelde_achternaam\": \"Bökenkamp\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Amira\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Amira\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Bökenkamp\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2023-10-18\",\n            \"soort_rechtsprekend_forum\": \"Team strafrecht, meervoudige kamer\",\n            \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"SAN-001\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel (art. 36e Sr)\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 22158334,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 22158334,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling bij gebreke van betaling (art. 6:6:25 Sv)\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 3,\n                    \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"identificatie_code\": \"INC-001\",\n            \"pleegdatum\": \"\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"2020-05-05 t/m 2020-06-29\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Bakel (Nederland)\",\n                            \"plaats\": { \"naam\": \"Bakel\" },\n                            \"gemeente\": { \"naam\": \"\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Medeplegen van opzettelijk handelen in strijd met art. 2 onder B, C en D Opiumwet (productie/vervaardiging metamfetamine/ICE)\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"Opiumwet art. 2 (B, C, D)\", \"omschrijving\": \"Verboden handelingen m.b.t. middelen van lijst I\", \"uitvaardigende_instantie\": \"\" },\n                        { \"code\": \"Opiumwet art. 10\", \"omschrijving\": \"Strafbepalingen Opiumwet\", \"uitvaardigende_instantie\": \"\" }\n                    ],\n                    \"identificatie_code\": \"FEIT-001\"\n                }\n            ],\n            \"betalingsregeling\": []\n        },\n        {\n            \"identificatie_code\": \"INC-002\",\n            \"pleegdatum\": \"\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"Verkoopdata: 10, 15, 22, 24, 30 april en 2 mei (jaartal niet vastgesteld)\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Onbekende exacte locatie (Nederland)\",\n                            \"plaats\": { \"naam\": \"\" },\n                            \"gemeente\": { \"naam\": \"\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Verkoop/handel in metamfetamine (ICE), 23 kg\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"Opiumwet art. 2 (B)\", \"omschrijving\": \"Handel/afleveren/verkopen van middelen van lijst I\", \"uitvaardigende_instantie\": \"\" },\n                        { \"code\": \"Opiumwet art. 10\", \"omschrijving\": \"Strafbepalingen Opiumwet\", \"uitvaardigende_instantie\": \"\" }\n                    ],\n                    \"identificatie_code\": \"FEIT-002\"\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"SAN-001\",\n            \"referentie_strafbaar_feit\": \"FEIT-001\"\n        },\n        {\n            \"referentie_sanctie\": \"SAN-001\",\n            \"referentie_strafbaar_feit\": \"FEIT-002\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"CHK-001\",\n            \"opmerking\": \"Controleer geboortedatum: tekst bevat 'geboren op 27-03-1919 1989'; vermoedelijk 27-03-1989. Corrigeer OCR-fout.\"\n        },\n        {\n            \"id\": \"CHK-002\",\n            \"opmerking\": \"Bevestig type_uitspraak: ontnemingsbeslissingen worden soms als 'Vonnis' of 'Beschikking' geclassificeerd. Nu ingesteld op 'Vonnis'.\"\n        },\n        {\n            \"id\": \"CHK-003\",\n            \"opmerking\": \"Adresgegevens van veroordeelde ontbreken (allen 'thans gedetineerd in Marrum' bekend). Aanvullen indien beschikbaar.\"\n        },\n        {\n            \"id\": \"CHK-004\",\n            \"opmerking\": \"Bevestig dat alleen Amira Bökenkamp als verdachte moet worden geregistreerd; namen 'Esther Walter' en 'Noa van Wickerode' komen voor in notities maar zijn niet als verdachten aangeduid.\"\n        },\n        {\n            \"id\": \"CHK-005\",\n            \"opmerking\": \"Verifieer dat gijzeling (maximaal 3 jaren) als 'vervangende_sanctie' juist is vastgelegd; dit is feitelijk een dwangmaatregel die de betalingsplicht niet opheft.\"\n        },\n        {\n            \"id\": \"CHK-006\",\n            \"opmerking\": \"Controleer koppeling sanction-feit: ontnemingsmaatregel is gebaseerd op productie in Bakel en verkoop 23 kg. Koppelingen zijn aangebracht naar beide feiten.\"\n        },\n        {\n            \"id\": \"CHK-007\",\n            \"opmerking\": \"Verifieer dat bedrag ontneming correct is geconverteerd naar eurocent (221.583,34 EUR -> 22.158.334 cent).\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2023:5693",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2023-10-18",
+    "datum_publicatie": "2023-10-27",
+    "parketnummer": "05/881443-19",
+    "veroordeelde_achternaam": "Bökenkamp",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Amira",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Amira",
+        "voorvoegsel": "",
+        "achternaam": "Bökenkamp"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2023-10-18",
+        "soort_rechtsprekend_forum": "Team strafrecht, meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": "",
+        "datum_zitting": "",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN-001",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel (art. 36e Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 22158334,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 22158334,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling (art. 6:6:25 Sv)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "identificatie_code": "INC-001",
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "2020-05-05 t/m 2020-06-29",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Bakel (Nederland)",
+                "plaats": {
+                  "naam": "Bakel"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Medeplegen van opzettelijk handelen in strijd met art. 2 onder B, C en D Opiumwet (productie/vervaardiging metamfetamine/ICE)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Opiumwet art. 2 (B, C, D)",
+                "omschrijving": "Verboden handelingen m.b.t. middelen van lijst I",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Opiumwet art. 10",
+                "omschrijving": "Strafbepalingen Opiumwet",
+                "uitvaardigende_instantie": ""
+              }
+            ],
+            "identificatie_code": "FEIT-001"
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "INC-002",
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "Verkoopdata: 10, 15, 22, 24, 30 april en 2 mei (jaartal niet vastgesteld)",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Onbekende exacte locatie (Nederland)",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Verkoop/handel in metamfetamine (ICE), 23 kg",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Opiumwet art. 2 (B)",
+                "omschrijving": "Handel/afleveren/verkopen van middelen van lijst I",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Opiumwet art. 10",
+                "omschrijving": "Strafbepalingen Opiumwet",
+                "uitvaardigende_instantie": ""
+              }
+            ],
+            "identificatie_code": "FEIT-002"
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN-001",
+        "referentie_strafbaar_feit": "FEIT-001"
+      },
+      {
+        "referentie_sanctie": "SAN-001",
+        "referentie_strafbaar_feit": "FEIT-002"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "CHK-001",
+        "opmerking": "Controleer geboortedatum: tekst bevat 'geboren op 27-03-1919 1989'; vermoedelijk 27-03-1989. Corrigeer OCR-fout."
+      },
+      {
+        "id": "CHK-002",
+        "opmerking": "Bevestig type_uitspraak: ontnemingsbeslissingen worden soms als 'Vonnis' of 'Beschikking' geclassificeerd. Nu ingesteld op 'Vonnis'."
+      },
+      {
+        "id": "CHK-003",
+        "opmerking": "Adresgegevens van veroordeelde ontbreken (allen 'thans gedetineerd in Marrum' bekend). Aanvullen indien beschikbaar."
+      },
+      {
+        "id": "CHK-004",
+        "opmerking": "Bevestig dat alleen Amira Bökenkamp als verdachte moet worden geregistreerd; namen 'Esther Walter' en 'Noa van Wickerode' komen voor in notities maar zijn niet als verdachten aangeduid."
+      },
+      {
+        "id": "CHK-005",
+        "opmerking": "Verifieer dat gijzeling (maximaal 3 jaren) als 'vervangende_sanctie' juist is vastgelegd; dit is feitelijk een dwangmaatregel die de betalingsplicht niet opheft."
+      },
+      {
+        "id": "CHK-006",
+        "opmerking": "Controleer koppeling sanction-feit: ontnemingsmaatregel is gebaseerd op productie in Bakel en verkoop 23 kg. Koppelingen zijn aangebracht naar beide feiten."
+      },
+      {
+        "id": "CHK-007",
+        "opmerking": "Verifieer dat bedrag ontneming correct is geconverteerd naar eurocent (221.583,34 EUR -> 22.158.334 cent)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 90002,
+    "output_tokens": 818
+  },
+  "error": null
+}

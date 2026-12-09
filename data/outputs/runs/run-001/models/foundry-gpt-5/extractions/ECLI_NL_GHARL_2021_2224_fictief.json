@@ -1,0 +1,98 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:38:16.890610+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHARL:2021:2224\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n    \"datum_uitspraak\": \"2021-03-09\",\n    \"datum_publicatie\": \"2021-03-09\",\n    \"parketnummer\": \"21-001287-20\",\n    \"veroordeelde_achternaam\": \"\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Job\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Jacobs\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n    \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n    \"land\": \"\",\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [],\n    \"toezicht\": [],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"MF-001\",\n            \"opmerking\": \"Geboortedatum verdachte onduidelijk weergegeven als '09-09-1921 1948' in bron. Waarschijnlijk 09-09-1948 (aangegeven leeftijd 72 in 2021), verifieer in bronsysteem.\"\n        },\n        {\n            \"id\": \"MF-002\",\n            \"opmerking\": \"Er is sprake van een tussenarrest (heropening onderzoek en verwijzing naar meervoudige kamer). Geen eindbeslissing/soort_beslissing uit de tabel toepasbaar. Beoordeel of en hoe dit geregistreerd moet worden in beslissingsrubriek.\"\n        },\n        {\n            \"id\": \"MF-003\",\n            \"opmerking\": \"Controleer of 'TEGENSPRAAK' correct is vertaald naar indicatie_tegenspraak=true indien beslissingsrecord alsnog wordt vastgelegd.\"\n        },\n        {\n            \"id\": \"MF-004\",\n            \"opmerking\": \"Parketnummer bevestigd als 21-001287-20 (hof). Eerste aanleg parketnummer 16-041455-20 is slechts ter informatie; geen koppeling opgenomen. Controleer of een gerelateerde zaak moet worden geregistreerd.\"\n        },\n        {\n            \"id\": \"MF-005\",\n            \"opmerking\": \"Geen sancties opgelegd in deze tussenuitspraak; bevestig dat geen maatregelen of voorwaarden (bv. schorsingsvoorwaarden) elders zijn vastgelegd.\"\n        },\n        {\n            \"id\": \"MF-006\",\n            \"opmerking\": \"Adresgegevens verdachte ontbreken (alleen 'wonende te Ritthem'). Indien later nodig, aanvullen met straat, huisnummer en postcode.\"\n        },\n        {\n            \"id\": \"MF-007\",\n            \"opmerking\": \"Datum zitting hof genoteerd als 2021-02-23 op basis van tekst; indien beslissingsrecord wordt ingevoerd, deze datum als datum_zitting opnemen.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2021:2224",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2021-03-09",
+    "datum_publicatie": "2021-03-09",
+    "parketnummer": "21-001287-20",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Job",
+        "voorvoegsel": "",
+        "achternaam": "Jacobs"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "MF-001",
+        "opmerking": "Geboortedatum verdachte onduidelijk weergegeven als '09-09-1921 1948' in bron. Waarschijnlijk 09-09-1948 (aangegeven leeftijd 72 in 2021), verifieer in bronsysteem."
+      },
+      {
+        "id": "MF-002",
+        "opmerking": "Er is sprake van een tussenarrest (heropening onderzoek en verwijzing naar meervoudige kamer). Geen eindbeslissing/soort_beslissing uit de tabel toepasbaar. Beoordeel of en hoe dit geregistreerd moet worden in beslissingsrubriek."
+      },
+      {
+        "id": "MF-003",
+        "opmerking": "Controleer of 'TEGENSPRAAK' correct is vertaald naar indicatie_tegenspraak=true indien beslissingsrecord alsnog wordt vastgelegd."
+      },
+      {
+        "id": "MF-004",
+        "opmerking": "Parketnummer bevestigd als 21-001287-20 (hof). Eerste aanleg parketnummer 16-041455-20 is slechts ter informatie; geen koppeling opgenomen. Controleer of een gerelateerde zaak moet worden geregistreerd."
+      },
+      {
+        "id": "MF-005",
+        "opmerking": "Geen sancties opgelegd in deze tussenuitspraak; bevestig dat geen maatregelen of voorwaarden (bv. schorsingsvoorwaarden) elders zijn vastgelegd."
+      },
+      {
+        "id": "MF-006",
+        "opmerking": "Adresgegevens verdachte ontbreken (alleen 'wonende te Ritthem'). Indien later nodig, aanvullen met straat, huisnummer en postcode."
+      },
+      {
+        "id": "MF-007",
+        "opmerking": "Datum zitting hof genoteerd als 2021-02-23 op basis van tekst; indien beslissingsrecord wordt ingevoerd, deze datum als datum_zitting opnemen."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 37708,
+    "output_tokens": 365
+  },
+  "error": null
+}

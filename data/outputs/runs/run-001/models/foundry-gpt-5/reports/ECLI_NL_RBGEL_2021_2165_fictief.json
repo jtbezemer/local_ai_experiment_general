@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_2165_fictief",
+  "source_file": "ECLI_NL_RBGEL_2021_2165_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 79068,
+    "output_tokens": 760
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/720347-17",
+      "actual": "05/720347-17"
+    }
+  },
+  "judge": {
+    "score": 3.5,
+    "rationale": "Captures the core case, convicted preparation offense, and 21-month prison sentence, but omits both acquitted offenses, Enexis, and the pretrial-detention deduction. Several personal fields, the hearing date, and required uncertainty handling are incomplete or incorrect.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, court, case number, judgment/publication dates, address, and defendants match. Initials are blank instead of J.; birth fields and sex are missing, Enexis is omitted, and the hearing date is incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.5,
+        "rationale": "Correctly records 21 months of imprisonment without conditions or an imposed fine. Omits the required pretrial-detention deduction part and uses an empty replacement-sanction object instead of null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "The preparation conviction, period, qualification, and four substantive legal provisions are captured. Both the production acquittal and electricity-theft acquittal are missing; legal-provision codes and issuing-authority values differ from the expected representation."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "Related cases and payment links are correctly empty. The prison sanction is linked exclusively to the preparation conviction through internally consistent identifiers."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON and useful flags cover birth, address, location, surname, sentence, detention duration, and defendant uncertainty. Required fields and incidents are missing, several nulls become empty strings or objects, and follow-up omits proof-format ambiguity, technical coding, hearing-date selection, and Enexis registration."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.5,\n  \"rationale\": \"Captures the core case, convicted preparation offense, and 21-month prison sentence, but omits both acquitted offenses, Enexis, and the pretrial-detention deduction. Several personal fields, the hearing date, and required uncertainty handling are incomplete or incorrect.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, court, case number, judgment/publication dates, address, and defendants match. Initials are blank instead of J.; birth fields and sex are missing, Enexis is omitted, and the hearing date is incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly records 21 months of imprisonment without conditions or an imposed fine. Omits the required pretrial-detention deduction part and uses an empty replacement-sanction object instead of null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"The preparation conviction, period, qualification, and four substantive legal provisions are captured. Both the production acquittal and electricity-theft acquittal are missing; legal-provision codes and issuing-authority values differ from the expected representation.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"Related cases and payment links are correctly empty. The prison sanction is linked exclusively to the preparation conviction through internally consistent identifiers.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON and useful flags cover birth, address, location, surname, sentence, detention duration, and defendant uncertainty. Required fields and incidents are missing, several nulls become empty strings or objects, and follow-up omits proof-format ambiguity, technical coding, hearing-date selection, and Enexis registration.\"\n    }\n  ]\n}"
+  }
+}

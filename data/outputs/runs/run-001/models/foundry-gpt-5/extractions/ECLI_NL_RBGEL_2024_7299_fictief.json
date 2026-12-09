@@ -1,0 +1,152 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_7299_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:00:25.994330+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBGEL:2024:7299\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2024-09-25\",\n  \"datum_publicatie\": \"2024-10-23\",\n  \"parketnummer\": \"96/023120-20\",\n  \"veroordeelde_achternaam\": \"Haack\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Brian\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Brian\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Haack\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Taakstraf (werkstraf)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [\n        { \"parketnummer\": \"96/023120-20\" }\n      ],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Restant taakstraf te verrichten; rechtbank bepaalt resterend aantal uren en voltooiingstermijn\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [\n            {\n              \"aantal\": 9,\n              \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n            }\n          ],\n          \"omschrijving\": \"Voltooi de taakstraf binnen 9 maanden na 25-09-2024\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 42,\n            \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Hechtenis (vervangend)\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": {\n          \"aantal\": 21,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"HF-001\",\n      \"opmerking\": \"Controleer geboortedatum: in de tekst staat 'geboren op 09-03-1965 1985 te Yerseke' (mogelijk OCR-fout). Vaststellen juiste geboortedatum (waarschijnlijk 09-03-1985 of 09-03-1965).\"\n    },\n    {\n      \"id\": \"HF-002\",\n      \"opmerking\": \"Adres van veroordeelde ontbreekt (zonder vaste woon- of verblijfplaats). Bevestig dat adresvelden leeg mogen blijven.\"\n    },\n    {\n      \"id\": \"HF-003\",\n      \"opmerking\": \"Deze uitspraak is een Beschikking op bezwaar m.b.t. uitvoering/omzetting taakstraf, geen nieuwe strafoplegging. De registratie van 'sanctie' hier representeert de door de rechtbank vastgestelde resterende taakstraf (42 uur) en vervangende hechtenis (21 dagen). Bevestigen dat dit op deze manier geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"HF-004\",\n      \"opmerking\": \"De rechtbank bepaalt dat 9 dagen reeds ondergane hechtenis in mindering komt. Indien het systeem hiervoor een specifiek sanctiedeel (bijv. aftrek) vereist, verifieer juiste codering en of dit apart vastgelegd moet worden.\"\n    },\n    {\n      \"id\": \"HF-005\",\n      \"opmerking\": \"Verifieer of 'type_procedure' hier als 'Eerste aanleg' correct is voor een raadkamer-beschikking op bezwaar. Indien anders, aanpassen conform interne richtlijnen.\"\n    },\n    {\n      \"id\": \"HF-006\",\n      \"opmerking\": \"Bevestig dat 'beslissing_rechtspraak' voor een Beschikking achterwege moet blijven in deze registratie (developer-notitie gaf restrictie).\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2024:7299",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2024-09-25",
+    "datum_publicatie": "2024-10-23",
+    "parketnummer": "96/023120-20",
+    "veroordeelde_achternaam": "Haack",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Brian",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Brian",
+        "voorvoegsel": "",
+        "achternaam": "Haack"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf (werkstraf)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [
+          {
+            "parketnummer": "96/023120-20"
+          }
+        ],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Restant taakstraf te verrichten; rechtbank bepaalt resterend aantal uren en voltooiingstermijn",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [
+              {
+                "aantal": 9,
+                "eenheid": {
+                  "code": "04",
+                  "omschrijving": "Maanden"
+                }
+              }
+            ],
+            "omschrijving": "Voltooi de taakstraf binnen 9 maanden na 25-09-2024"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 42,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis (vervangend)",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 21,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "HF-001",
+        "opmerking": "Controleer geboortedatum: in de tekst staat 'geboren op 09-03-1965 1985 te Yerseke' (mogelijk OCR-fout). Vaststellen juiste geboortedatum (waarschijnlijk 09-03-1985 of 09-03-1965)."
+      },
+      {
+        "id": "HF-002",
+        "opmerking": "Adres van veroordeelde ontbreekt (zonder vaste woon- of verblijfplaats). Bevestig dat adresvelden leeg mogen blijven."
+      },
+      {
+        "id": "HF-003",
+        "opmerking": "Deze uitspraak is een Beschikking op bezwaar m.b.t. uitvoering/omzetting taakstraf, geen nieuwe strafoplegging. De registratie van 'sanctie' hier representeert de door de rechtbank vastgestelde resterende taakstraf (42 uur) en vervangende hechtenis (21 dagen). Bevestigen dat dit op deze manier geregistreerd moet worden."
+      },
+      {
+        "id": "HF-004",
+        "opmerking": "De rechtbank bepaalt dat 9 dagen reeds ondergane hechtenis in mindering komt. Indien het systeem hiervoor een specifiek sanctiedeel (bijv. aftrek) vereist, verifieer juiste codering en of dit apart vastgelegd moet worden."
+      },
+      {
+        "id": "HF-005",
+        "opmerking": "Verifieer of 'type_procedure' hier als 'Eerste aanleg' correct is voor een raadkamer-beschikking op bezwaar. Indien anders, aanpassen conform interne richtlijnen."
+      },
+      {
+        "id": "HF-006",
+        "opmerking": "Bevestig dat 'beslissing_rechtspraak' voor een Beschikking achterwege moet blijven in deze registratie (developer-notitie gaf restrictie)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 60763,
+    "output_tokens": 519
+  },
+  "error": null
+}

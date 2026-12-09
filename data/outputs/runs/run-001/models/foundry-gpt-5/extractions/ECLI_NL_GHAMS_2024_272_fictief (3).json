@@ -1,0 +1,207 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief (3)",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:31:53.563721+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHAMS:2024:272\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2024-02-06\",\n    \"datum_publicatie\": \"2024-02-09\",\n    \"parketnummer\": \"23-001730-23\",\n    \"veroordeelde_achternaam\": \"Laffray-de Gratie\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Maud\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Tychosteeg\",\n    \"huisnummer\": \"66\",\n    \"postcode\": \"3937 OE\",\n    \"woonplaats\": \"Lageland\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Maud\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Laffray-de Gratie\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n            \"datum_uitspraak\": \"2024-02-06\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2024-01-23\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel (art. 36e Sr) - verplichting tot betaling aan de Staat\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 1912512,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling (maximaal)\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 382,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2021-04-22\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"12-11-2020 t/m 22-04-2021 (diefstal elektriciteit); 22-04-2021 (telen hennep)\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Woning van betrokkene (kwekerij)\",\n                            \"plaats\": { \"naam\": \"Lageland\" },\n                            \"gemeente\": { \"naam\": \"\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Opzettelijk telen van hennepplanten\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                },\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Diefstal van elektriciteit door middel van verbreking (in vereniging)\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"MF-001\",\n            \"opmerking\": \"Controleer geboortedatum: in bron staat 'geboren te Eibergen op 19-02-1959 1976,' wat inconsistent is. Bevestig juiste geboortedatum/jaar.\"\n        },\n        {\n            \"id\": \"MF-002\",\n            \"opmerking\": \"Verifieer adresgegevens: 'Tychosteeg 66, 3937 OE Lageland' rechtstreeks overgenomen; bevestig dat dit de toenmalige woonadres is.\"\n        },\n        {\n            \"id\": \"MF-003\",\n            \"opmerking\": \"Bevestig dat parketnummer '23-001730-23' (ontnemingsarrest) correct is gebruikt voor dit dossier; er is ook een onderliggend ontnemingsparketnummer '13-174584-21' genoemd.\"\n        },\n        {\n            \"id\": \"MF-004\",\n            \"opmerking\": \"Sanctiebedrag omgerekend naar eurocent (19125,12 EUR -> 1.912.512 cent). Controleer afronding en conversie.\"\n        },\n        {\n            \"id\": \"MF-005\",\n            \"opmerking\": \"Gijzeling (maximaal 382 dagen) is als 'vervangende_sanctie' gemodelleerd. Bevestig dat dit conform registratiestandaard is voor ontnemingsmaatregelen.\"\n        },\n        {\n            \"id\": \"MF-006\",\n            \"opmerking\": \"Incident/wetsartikelen: artikelen niet expliciet vermeld in uitspraak; overgelaten. Overweeg aanvullen (bijv. Opiumwet art. 3, Sr art. 311) indien zeker.\"\n        },\n        {\n            \"id\": \"MF-007\",\n            \"opmerking\": \"Koppeling sanctie aan strafbaar feit is leeg gelaten; voeg referenties toe indien er een interne ID-strategie bestaat voor strafbare feiten.\"\n        },\n        {\n            \"id\": \"MF-008\",\n            \"opmerking\": \"Bevestig dat 'TEGENSPRAAK' correct is vertaald naar indicatie_tegenspraak=true en indicatie_verstek=false.\"\n        },\n        {\n            \"id\": \"MF-009\",\n            \"opmerking\": \"Naamcontrole: 'Laffray-de Gratie' inclusief koppelteken en diacritische gevoeligheid verifiëren.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:272",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-02-06",
+    "datum_publicatie": "2024-02-09",
+    "parketnummer": "23-001730-23",
+    "veroordeelde_achternaam": "Laffray-de Gratie",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Maud",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Tychosteeg",
+    "huisnummer": "66",
+    "postcode": "3937 OE",
+    "woonplaats": "Lageland",
+    "verdachten": [
+      {
+        "voornamen": "Maud",
+        "voorvoegsel": "",
+        "achternaam": "Laffray-de Gratie"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-02-06",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2024-01-23",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel (art. 36e Sr) - verplichting tot betaling aan de Staat",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1912512,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (maximaal)",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 382,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2021-04-22",
+        "pleegtijdstip": "",
+        "pleegperiode": "12-11-2020 t/m 22-04-2021 (diefstal elektriciteit); 22-04-2021 (telen hennep)",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Woning van betrokkene (kwekerij)",
+                "plaats": {
+                  "naam": "Lageland"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk telen van hennepplanten",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal van elektriciteit door middel van verbreking (in vereniging)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "MF-001",
+        "opmerking": "Controleer geboortedatum: in bron staat 'geboren te Eibergen op 19-02-1959 1976,' wat inconsistent is. Bevestig juiste geboortedatum/jaar."
+      },
+      {
+        "id": "MF-002",
+        "opmerking": "Verifieer adresgegevens: 'Tychosteeg 66, 3937 OE Lageland' rechtstreeks overgenomen; bevestig dat dit de toenmalige woonadres is."
+      },
+      {
+        "id": "MF-003",
+        "opmerking": "Bevestig dat parketnummer '23-001730-23' (ontnemingsarrest) correct is gebruikt voor dit dossier; er is ook een onderliggend ontnemingsparketnummer '13-174584-21' genoemd."
+      },
+      {
+        "id": "MF-004",
+        "opmerking": "Sanctiebedrag omgerekend naar eurocent (19125,12 EUR -> 1.912.512 cent). Controleer afronding en conversie."
+      },
+      {
+        "id": "MF-005",
+        "opmerking": "Gijzeling (maximaal 382 dagen) is als 'vervangende_sanctie' gemodelleerd. Bevestig dat dit conform registratiestandaard is voor ontnemingsmaatregelen."
+      },
+      {
+        "id": "MF-006",
+        "opmerking": "Incident/wetsartikelen: artikelen niet expliciet vermeld in uitspraak; overgelaten. Overweeg aanvullen (bijv. Opiumwet art. 3, Sr art. 311) indien zeker."
+      },
+      {
+        "id": "MF-007",
+        "opmerking": "Koppeling sanctie aan strafbaar feit is leeg gelaten; voeg referenties toe indien er een interne ID-strategie bestaat voor strafbare feiten."
+      },
+      {
+        "id": "MF-008",
+        "opmerking": "Bevestig dat 'TEGENSPRAAK' correct is vertaald naar indicatie_tegenspraak=true en indicatie_verstek=false."
+      },
+      {
+        "id": "MF-009",
+        "opmerking": "Naamcontrole: 'Laffray-de Gratie' inclusief koppelteken en diacritische gevoeligheid verifiëren."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 90097,
+    "output_tokens": 646
+  },
+  "error": null
+}

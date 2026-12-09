@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBOVE_2025_7272_fictief",
+  "source_file": "ECLI_NL_RBOVE_2025_7272_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 73390,
+    "output_tokens": 796
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "84.267243.24",
+      "actual": "84.267243.24 (P)"
+    }
+  },
+  "judge": {
+    "score": 3.6,
+    "rationale": "The candidate captures the core judgment, fine, offense, legal article codes, and sanction-to-offense link, but differs materially in party identification, address handling, sanction representation, and required human-review coverage.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, ECLI, judgment/publication dates, and hearing date match. However, the company name is incorrectly split into personal-name fields, four defendants and the State victim are omitted, the parketnummer includes an extra suffix, and an ambiguous address is populated instead of left blank."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records the sole EUR 46,000 fine in eurocents, with no probation or conditions. It adds an unsupported 'Uit te voeren' part, uses false instead of null for immediate enforceability, and supplies an empty replacement-sanction object instead of null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "The single offense, decision, qualification, period, and all four legal article codes are substantially correct. Legal descriptions are abbreviated, statutes are incorrectly entered as issuing authorities, and the location wording omits the fallback 'in elk geval in Nederland'."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "The sanction-to-offense references resolve consistently despite different identifier labels. Related cases, enforcement references, and payment-plan links are correctly empty."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "The JSON is valid and largely complete, with useful review notes on corporate identity, addresses, hearing dates, and replacement sanctions. It misses expected review issues concerning acquittal of co-perpetration, conflicting offense dates, code-table uncertainty, other companies' identities, and the State's victim status versus fiscal loss. Several expected null values are replaced with empty strings or placeholder objects."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.6,\n  \"rationale\": \"The candidate captures the core judgment, fine, offense, legal article codes, and sanction-to-offense link, but differs materially in party identification, address handling, sanction representation, and required human-review coverage.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, ECLI, judgment/publication dates, and hearing date match. However, the company name is incorrectly split into personal-name fields, four defendants and the State victim are omitted, the parketnummer includes an extra suffix, and an ambiguous address is populated instead of left blank.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records the sole EUR 46,000 fine in eurocents, with no probation or conditions. It adds an unsupported 'Uit te voeren' part, uses false instead of null for immediate enforceability, and supplies an empty replacement-sanction object instead of null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"The single offense, decision, qualification, period, and all four legal article codes are substantially correct. Legal descriptions are abbreviated, statutes are incorrectly entered as issuing authorities, and the location wording omits the fallback 'in elk geval in Nederland'.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"The sanction-to-offense references resolve consistently despite different identifier labels. Related cases, enforcement references, and payment-plan links are correctly empty.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"The JSON is valid and largely complete, with useful review notes on corporate identity, addresses, hearing dates, and replacement sanctions. It misses expected review issues concerning acquittal of co-perpetration, conflicting offense dates, code-table uncertainty, other companies' identities, and the State's victim status versus fiscal loss. Several expected null values are replaced with empty strings or placeholder objects.\"\n    }\n  ]\n}"
+  }
+}

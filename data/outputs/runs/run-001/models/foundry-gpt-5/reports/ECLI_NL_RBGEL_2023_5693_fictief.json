@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_5693_fictief",
+  "source_file": "ECLI_NL_RBGEL_2023_5693_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 90002,
+    "output_tokens": 818
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/881443-19",
+      "actual": "05/881443-19"
+    }
+  },
+  "judge": {
+    "score": 3.6,
+    "rationale": "The candidate captures the main case metadata, monetary measure, three-year gijzeling, two incidents, and sanction-to-offense links. It nevertheless omits personal fields and Esther Walter, overstates some offense provisions, changes the replacement-sanction classification, and incompletely addresses the required uncertainties.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, case number, dates, and empty address fields match. Initials should be A.; Esther Walter is missing; birth date, birth year, and sex fields are omitted; minority status is incorrectly false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Both monetary parts and the three-year gijzeling match. However, gijzeling is classified as 'Uit te voeren' rather than 'Totaal', immediate enforceability is false instead of null, and structured statutory grounds—including article 36e, second paragraph—are missing."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "The two offenses and their periods are separated correctly. The production offense improperly adds Opiumwet article 2 B and C, and both offenses add article 10. Qualifications omit the distinct adjudicative status and attributed benefits. The second incident introduces an unsupported Netherlands location."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "The sanction is consistently linked to both offenses using valid internal references. Related-case and payment-link arrays are correctly empty, and the earlier seven-year prison sentence is not added as a sanction."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The JSON is valid and includes useful checks for birth data, address, classification, participant registration, and gijzeling. Required nullable personal fields are missing, and several review issues are absent or inadequately expressed: the conflicting primary identity, sex uncertainty, hearing date, differing offense adjudication, missing sale location/year, statutory mapping, and default indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.6,\n  \"rationale\": \"The candidate captures the main case metadata, monetary measure, three-year gijzeling, two incidents, and sanction-to-offense links. It nevertheless omits personal fields and Esther Walter, overstates some offense provisions, changes the replacement-sanction classification, and incompletely addresses the required uncertainties.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, case number, dates, and empty address fields match. Initials should be A.; Esther Walter is missing; birth date, birth year, and sex fields are omitted; minority status is incorrectly false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Both monetary parts and the three-year gijzeling match. However, gijzeling is classified as 'Uit te voeren' rather than 'Totaal', immediate enforceability is false instead of null, and structured statutory grounds—including article 36e, second paragraph—are missing.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"The two offenses and their periods are separated correctly. The production offense improperly adds Opiumwet article 2 B and C, and both offenses add article 10. Qualifications omit the distinct adjudicative status and attributed benefits. The second incident introduces an unsupported Netherlands location.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"The sanction is consistently linked to both offenses using valid internal references. Related-case and payment-link arrays are correctly empty, and the earlier seven-year prison sentence is not added as a sanction.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The JSON is valid and includes useful checks for birth data, address, classification, participant registration, and gijzeling. Required nullable personal fields are missing, and several review issues are absent or inadequately expressed: the conflicting primary identity, sex uncertainty, hearing date, differing offense adjudication, missing sale location/year, statutory mapping, and default indicators.\"\n    }\n  ]\n}"
+  }
+}

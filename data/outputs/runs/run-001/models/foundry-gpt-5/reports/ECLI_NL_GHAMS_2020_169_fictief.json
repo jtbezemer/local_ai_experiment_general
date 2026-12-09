@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief",
+  "source_file": "ECLI_NL_GHAMS_2020_169_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 97815,
+    "output_tokens": 629
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001118-19",
+      "actual": "23-001118-19"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "Matches most case metadata, the offense qualification, and the main compensation amount, but omits the civil award and payment conditions, replaces all expected legal citations, introduces unsupported adult-status conclusions, and contains a dangling offense reference.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, case identifiers, dates, names, and address largely match. Initials, gender, and explicit unknown birth fields are missing or incorrect; minority status is incorrectly resolved."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Includes the EUR 100 compensation measure, interest start date, and two-day detention replacement. Omits the separate civil award and all payment conditions, misstates the claim-part amount as zero, and uses the wrong replacement-sanction part code."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Correctly records one offense, its date, location, qualification, and decision. Omits all five expected provisions and instead adds articles 266 and 267 Sr, which the outline explicitly excludes. Adult criminal law is asserted despite uncertainty."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "Correctly leaves related cases and payment-plan links empty, but the sanction link references FEIT001 without defining that offense identifier. The second sanction-to-offense link and reciprocal payment-discharge references are absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON flags birth, address, and decision-code uncertainty, but guesses a birth interpretation and omits follow-up on duplicate compensation, excluded sanctions and cases, and legal-article mapping. Required fields are missing, one forum key is misspelled, and compensation details are incorrectly nested."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"Matches most case metadata, the offense qualification, and the main compensation amount, but omits the civil award and payment conditions, replaces all expected legal citations, introduces unsupported adult-status conclusions, and contains a dangling offense reference.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, case identifiers, dates, names, and address largely match. Initials, gender, and explicit unknown birth fields are missing or incorrect; minority status is incorrectly resolved.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Includes the EUR 100 compensation measure, interest start date, and two-day detention replacement. Omits the separate civil award and all payment conditions, misstates the claim-part amount as zero, and uses the wrong replacement-sanction part code.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records one offense, its date, location, qualification, and decision. Omits all five expected provisions and instead adds articles 266 and 267 Sr, which the outline explicitly excludes. Adult criminal law is asserted despite uncertainty.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"Correctly leaves related cases and payment-plan links empty, but the sanction link references FEIT001 without defining that offense identifier. The second sanction-to-offense link and reciprocal payment-discharge references are absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON flags birth, address, and decision-code uncertainty, but guesses a birth interpretation and omits follow-up on duplicate compensation, excluded sanctions and cases, and legal-article mapping. Required fields are missing, one forum key is misspelled, and compensation details are incorrectly nested.\"\n    }\n  ]\n}"
+  }
+}

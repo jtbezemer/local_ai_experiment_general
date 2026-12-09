@@ -1,0 +1,9 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_6435_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:50:54.761562+00:00",
+  "raw": null,
+  "output": null,
+  "metrics": null,
+  "error": "Error code: 400 - The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766"
+}

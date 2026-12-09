@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_5627_fictief",
+  "source_file": "ECLI_NL_RBGEL_2021_5627_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 73051,
+    "output_tokens": 715
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/181170-20",
+      "actual": "05/181170-20"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures most case metadata and the principal sentence, but omits the primary acquittal, several legal provisions, and the sanction-to-offense link. Personal-data fields and important uncertainty flags are also incomplete or incorrect.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, address, court, case identifiers, and dates largely match. Initials are blank, sex and nullable birth fields are omitted, and minority status is incorrectly set to false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records a 40-hour task sentence with 20 days of replacement detention and no probation or conditions. Adds an unrequested sanction part and encodes quantities as strings rather than numbers."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Captures the subsidiary conviction and its qualification, with articles 108 and 47. Omits the separate primary acquittal, article 107, and articles 9, 22c, and 22d. Incident duration and precise school-entrance location are incomplete."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Correctly leaves related cases and enforcement references empty, but provides no offense identifiers or sanction-to-offense link. A request for later manual linking does not replace the required relationship."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON with much of the expected structure and a birth-data review flag. However, required fields and offense structure are missing, and review notes omit uncertainty about minority status, inferred adult criminal law, approximate timing, co-defendant sanction attribution, and sanction-code mapping."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures most case metadata and the principal sentence, but omits the primary acquittal, several legal provisions, and the sanction-to-offense link. Personal-data fields and important uncertainty flags are also incomplete or incorrect.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, address, court, case identifiers, and dates largely match. Initials are blank, sex and nullable birth fields are omitted, and minority status is incorrectly set to false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records a 40-hour task sentence with 20 days of replacement detention and no probation or conditions. Adds an unrequested sanction part and encodes quantities as strings rather than numbers.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Captures the subsidiary conviction and its qualification, with articles 108 and 47. Omits the separate primary acquittal, article 107, and articles 9, 22c, and 22d. Incident duration and precise school-entrance location are incomplete.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Correctly leaves related cases and enforcement references empty, but provides no offense identifiers or sanction-to-offense link. A request for later manual linking does not replace the required relationship.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON with much of the expected structure and a birth-data review flag. However, required fields and offense structure are missing, and review notes omit uncertainty about minority status, inferred adult criminal law, approximate timing, co-defendant sanction attribution, and sanction-code mapping.\"\n    }\n  ]\n}"
+  }
+}

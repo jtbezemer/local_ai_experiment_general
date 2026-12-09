@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_26467_fictief",
+  "source_file": "ECLI_NL_RBDHA_2026_26467_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 52912,
+    "output_tokens": 389
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "09/767178-13; 09/817921-14",
+      "actual": "09/767178-13"
+    }
+  },
+  "judge": {
+    "score": 3.2,
+    "rationale": "Most identity, court, date, address, and structural fields match, and no sanctions are incorrectly recorded. However, the declaratory termination is incorrectly classified as sentencing, unsupported criminal-law and appearance statuses are asserted, and the joined case numbers are represented incorrectly. Human-review notes identify several uncertainties but omit important expected safeguards.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, dates, and address match. The main case-number field omits 09/817921-14, initials M. are missing, and minority status is incorrectly set to false rather than left undetermined."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Sanctions, supervision, incidents, and payment-link arrays are correctly empty. Neither the original claim nor the paid settlement is incorrectly recorded as an imposed sanction."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "The decision is incorrectly coded and described as Strafoplegging instead of termination by operation of law with an unknown code. Adult criminal law is asserted despite being undetermined. Article 6:4:18 Sv and the declaratory nature are correctly acknowledged only in a review note."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The second joined case number is incorrectly represented as a related case, whereas the expected related-case array is empty and both numbers belong in parketnummer. Sanction and payment references are correctly empty."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The JSON structure and required fields are present. Review notes cover birth ambiguity, address, case numbers, decision coding, appearance status, and gender. They omit the personal-data registration caveat and settlement/payment context, and do not adequately preserve uncertainty about minority or applicable criminal law. Unsupported verstek and tegenspraak values remain populated, and kanton is an empty string rather than null."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.2,\n  \"rationale\": \"Most identity, court, date, address, and structural fields match, and no sanctions are incorrectly recorded. However, the declaratory termination is incorrectly classified as sentencing, unsupported criminal-law and appearance statuses are asserted, and the joined case numbers are represented incorrectly. Human-review notes identify several uncertainties but omit important expected safeguards.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, dates, and address match. The main case-number field omits 09/817921-14, initials M. are missing, and minority status is incorrectly set to false rather than left undetermined.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Sanctions, supervision, incidents, and payment-link arrays are correctly empty. Neither the original claim nor the paid settlement is incorrectly recorded as an imposed sanction.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"The decision is incorrectly coded and described as Strafoplegging instead of termination by operation of law with an unknown code. Adult criminal law is asserted despite being undetermined. Article 6:4:18 Sv and the declaratory nature are correctly acknowledged only in a review note.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The second joined case number is incorrectly represented as a related case, whereas the expected related-case array is empty and both numbers belong in parketnummer. Sanction and payment references are correctly empty.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The JSON structure and required fields are present. Review notes cover birth ambiguity, address, case numbers, decision coding, appearance status, and gender. They omit the personal-data registration caveat and settlement/payment context, and do not adequately preserve uncertainty about minority or applicable criminal law. Unsupported verstek and tegenspraak values remain populated, and kanton is an empty string rather than null.\"\n    }\n  ]\n}"
+  }
+}

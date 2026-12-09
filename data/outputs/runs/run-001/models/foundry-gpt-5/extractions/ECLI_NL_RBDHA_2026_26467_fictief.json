@@ -1,0 +1,115 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_26467_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:50:01.700375+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBDHA:2026:26467\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n    \"datum_uitspraak\": \"2026-09-11\",\n    \"datum_publicatie\": \"2026-09-22\",\n    \"parketnummer\": \"09/767178-13\",\n    \"veroordeelde_achternaam\": \"Mansveld\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Milou\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Frederiquesteeg\",\n    \"huisnummer\": \"21\",\n    \"postcode\": \"2314IL\",\n    \"woonplaats\": \"Heiloo\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Milou\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Mansveld\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [\n        {\n            \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n            \"parketnummer\": \"09/817921-14\",\n            \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n            \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" }\n        }\n    ],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2026-09-11\",\n            \"soort_rechtsprekend_forum\": \"Meervoudige kamer\",\n            \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2026-08-28\",\n            \"indicatie_verstek\": true,\n            \"indicatie_tegenspraak\": false\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"FO-01\",\n            \"opmerking\": \"Geboortedatum in tekst is ambigu: 'geboren op 06-11-1988 1986 te Homoet'. Vaststellen juiste geboortedatum/jaar.\"\n        },\n        {\n            \"id\": \"FO-02\",\n            \"opmerking\": \"Controleer adres: BRP-adres vermeld als 'Frederiquesteeg 21, 2314IL Heiloo'. Postcode 2314IL correspondeert normaal met Leiden, niet met Heiloo. Verifieer juiste postcode/woonplaats.\"\n        },\n        {\n            \"id\": \"FO-03\",\n            \"opmerking\": \"Er zijn twee parketnummers genoemd. Primair is nu 09/767178-13 vastgelegd; verifieer of dit correct is en of 09/817921-14 als gerelateerde zaak volstaat.\"\n        },\n        {\n            \"id\": \"FO-04\",\n            \"opmerking\": \"Soort beslissing is nu als 'SOPL' geregistreerd. Dit vonnis is declaratoir (zaak van rechtswege geëindigd ex art. 6:4:18 Sv). Controleer juiste codering in TSRTBESLRI voor deze situatie.\"\n        },\n        {\n            \"id\": \"FO-05\",\n            \"opmerking\": \"Indicatie verstek/tegenspraak: veroordeelde en raadsman zijn niet verschenen; verstek op 'true' gezet. Verifieer of in ontnemingsprocedure dit als verstek moet worden vastgelegd.\"\n        },\n        {\n            \"id\": \"FO-06\",\n            \"opmerking\": \"Voorletters en geslacht van veroordeelde onbekend in vonnis. Aanvullen indien beschikbaar in bronadministratie.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2026:26467",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2026-09-11",
+    "datum_publicatie": "2026-09-22",
+    "parketnummer": "09/767178-13",
+    "veroordeelde_achternaam": "Mansveld",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Milou",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Frederiquesteeg",
+    "huisnummer": "21",
+    "postcode": "2314IL",
+    "woonplaats": "Heiloo",
+    "verdachten": [
+      {
+        "voornamen": "Milou",
+        "voorvoegsel": "",
+        "achternaam": "Mansveld"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+        "parketnummer": "09/817921-14",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "02",
+          "omschrijving": "Ontnemingszaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2026-09-11",
+        "soort_rechtsprekend_forum": "Meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2026-08-28",
+        "indicatie_verstek": true,
+        "indicatie_tegenspraak": false
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-01",
+        "opmerking": "Geboortedatum in tekst is ambigu: 'geboren op 06-11-1988 1986 te Homoet'. Vaststellen juiste geboortedatum/jaar."
+      },
+      {
+        "id": "FO-02",
+        "opmerking": "Controleer adres: BRP-adres vermeld als 'Frederiquesteeg 21, 2314IL Heiloo'. Postcode 2314IL correspondeert normaal met Leiden, niet met Heiloo. Verifieer juiste postcode/woonplaats."
+      },
+      {
+        "id": "FO-03",
+        "opmerking": "Er zijn twee parketnummers genoemd. Primair is nu 09/767178-13 vastgelegd; verifieer of dit correct is en of 09/817921-14 als gerelateerde zaak volstaat."
+      },
+      {
+        "id": "FO-04",
+        "opmerking": "Soort beslissing is nu als 'SOPL' geregistreerd. Dit vonnis is declaratoir (zaak van rechtswege geëindigd ex art. 6:4:18 Sv). Controleer juiste codering in TSRTBESLRI voor deze situatie."
+      },
+      {
+        "id": "FO-05",
+        "opmerking": "Indicatie verstek/tegenspraak: veroordeelde en raadsman zijn niet verschenen; verstek op 'true' gezet. Verifieer of in ontnemingsprocedure dit als verstek moet worden vastgelegd."
+      },
+      {
+        "id": "FO-06",
+        "opmerking": "Voorletters en geslacht van veroordeelde onbekend in vonnis. Aanvullen indien beschikbaar in bronadministratie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 52912,
+    "output_tokens": 389
+  },
+  "error": null
+}

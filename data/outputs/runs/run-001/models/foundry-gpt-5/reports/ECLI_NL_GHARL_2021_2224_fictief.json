@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "source_file": "ECLI_NL_GHARL_2021_2224_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 37708,
+    "output_tokens": 365
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001287-20",
+      "actual": "21-001287-20"
+    }
+  },
+  "judge": {
+    "score": 3.8,
+    "rationale": "Most core metadata and empty sanction/reference collections match. However, the required judicial decision record is omitted, minority status and applicable criminal law are asserted despite expected uncertainty, and human-review notes only partially cover the required issues.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, principal dates, and address fields match. The decision record is missing, including chamber, hearing date, judgment type, and appearance indicators. Minority status incorrectly uses false rather than an unknown value."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly records no sanctions, supervision, incident decisions, or payment-plan links for this interlocutory judgment."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Correctly avoids inventing offenses, guilt findings, or statutory citations, but incorrectly specifies adult criminal law where the expected code and description are null."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.5,
+        "rationale": "Related-case and sanction-to-offense collections correctly remain empty, and the first-instance case number is noted. The review note omits the first-instance court and judgment date and does not clearly explain the absence of conditional-sentence enforcement."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON flags the interlocutory judgment and inconsistent birth information, but omits the required populated decision record. It fails to flag uncertainty about minority status and applicable criminal law, omits several required absence-of-evidence explanations, and adds an unsupported residence claim."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.8,\n  \"rationale\": \"Most core metadata and empty sanction/reference collections match. However, the required judicial decision record is omitted, minority status and applicable criminal law are asserted despite expected uncertainty, and human-review notes only partially cover the required issues.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, principal dates, and address fields match. The decision record is missing, including chamber, hearing date, judgment type, and appearance indicators. Minority status incorrectly uses false rather than an unknown value.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly records no sanctions, supervision, incident decisions, or payment-plan links for this interlocutory judgment.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly avoids inventing offenses, guilt findings, or statutory citations, but incorrectly specifies adult criminal law where the expected code and description are null.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.5,\n      \"rationale\": \"Related-case and sanction-to-offense collections correctly remain empty, and the first-instance case number is noted. The review note omits the first-instance court and judgment date and does not clearly explain the absence of conditional-sentence enforcement.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON flags the interlocutory judgment and inconsistent birth information, but omits the required populated decision record. It fails to flag uncertainty about minority status and applicable criminal law, omits several required absence-of-evidence explanations, and adds an unsupported residence claim.\"\n    }\n  ]\n}"
+  }
+}

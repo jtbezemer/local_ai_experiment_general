@@ -1,0 +1,173 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2022_4961_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:09:06.757189+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBNNE:2022:4961\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n    \"datum_uitspraak\": \"2022-12-06\",\n    \"datum_publicatie\": \"2022-12-30\",\n    \"parketnummer\": \"17/880426-11\",\n    \"veroordeelde_achternaam\": \"Kramer\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Helena\",\n    \"veroordeelde_voorletters\": \"H.\",\n    \"straatnaam\": \"Elizabethring\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Zuidveen\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Helena\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Kramer\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n    \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n    \"land\": \"\",\n    \"gerelateerde_zaak\": [\n        {\n            \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n            \"parketnummer\": \"18/255164-22\",\n            \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n            \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" }\n        }\n    ],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2022-12-06\",\n            \"soort_rechtsprekend_forum\": \"Afdeling strafrecht, meervoudige kamer\",\n            \"rechtsprekende_instantie\": \"Rechtbank Noord-Nederland, locatie Leeuwarden\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2022-12-06\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"SAN001\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gedeeltelijke herroeping voorwaardelijke invrijheidstelling (tenuitvoerlegging strafrestant)\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 100,\n                        \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"\",\n                \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 0,\n                    \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Controleer geboortedatum: in de tekst staat 'geboren op 02-01-1951 1992 te Drogteropslagen'; vermoedelijk is dit 02-01-1951 en is '1992' een zetfout.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Er is een inconsistentie tussen de naam 'Helena' (vrouwelijk) en het gebruik van mannelijke voornaamwoorden ('hij/zijn'). Verifieer geslacht/naam in brondocumentatie.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Huisnummer en postcode ontbreken in het vonnis (adres: 'Elizabethring, Zuidveen'). Probeer deze via BRP of dossier te verifiëren.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Type uitspraak is als 'Vonnis' geregistreerd om aan systeemeisen te voldoen, maar het document is getiteld 'beslissing' (mogelijk 'Beschikking'). Verifieer juiste type_uitspraak en pas indien nodig aan.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Soort_beslissing is als 'SOPL' (Strafoplegging) gemapt voor de gedeeltelijke herroeping van de v.i.; verifieer of er een specifiekere code bestaat voor herroeping v.i. in het doelsysteem.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Er is geen koppeling van de sanctie aan een strafbaar feit opgenomen, omdat het gaat om herroeping van v.i. en niet om een nieuw feit. Bevestig dat dit conform procesafspraken is.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBNNE:2022:4961",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+    "datum_uitspraak": "2022-12-06",
+    "datum_publicatie": "2022-12-30",
+    "parketnummer": "17/880426-11",
+    "veroordeelde_achternaam": "Kramer",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Helena",
+    "veroordeelde_voorletters": "H.",
+    "straatnaam": "Elizabethring",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Zuidveen",
+    "verdachten": [
+      {
+        "voornamen": "Helena",
+        "voorvoegsel": "",
+        "achternaam": "Kramer"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+        "parketnummer": "18/255164-22",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "01",
+          "omschrijving": "Strafzaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2022-12-06",
+        "soort_rechtsprekend_forum": "Afdeling strafrecht, meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Noord-Nederland, locatie Leeuwarden",
+        "kanton": "",
+        "datum_zitting": "2022-12-06",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN001",
+        "volgnummer": "1",
+        "soort_sanctie": "Gedeeltelijke herroeping voorwaardelijke invrijheidstelling (tenuitvoerlegging strafrestant)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer geboortedatum: in de tekst staat 'geboren op 02-01-1951 1992 te Drogteropslagen'; vermoedelijk is dit 02-01-1951 en is '1992' een zetfout."
+      },
+      {
+        "id": "2",
+        "opmerking": "Er is een inconsistentie tussen de naam 'Helena' (vrouwelijk) en het gebruik van mannelijke voornaamwoorden ('hij/zijn'). Verifieer geslacht/naam in brondocumentatie."
+      },
+      {
+        "id": "3",
+        "opmerking": "Huisnummer en postcode ontbreken in het vonnis (adres: 'Elizabethring, Zuidveen'). Probeer deze via BRP of dossier te verifiëren."
+      },
+      {
+        "id": "4",
+        "opmerking": "Type uitspraak is als 'Vonnis' geregistreerd om aan systeemeisen te voldoen, maar het document is getiteld 'beslissing' (mogelijk 'Beschikking'). Verifieer juiste type_uitspraak en pas indien nodig aan."
+      },
+      {
+        "id": "5",
+        "opmerking": "Soort_beslissing is als 'SOPL' (Strafoplegging) gemapt voor de gedeeltelijke herroeping van de v.i.; verifieer of er een specifiekere code bestaat voor herroeping v.i. in het doelsysteem."
+      },
+      {
+        "id": "6",
+        "opmerking": "Er is geen koppeling van de sanctie aan een strafbaar feit opgenomen, omdat het gaat om herroeping van v.i. en niet om een nieuw feit. Bevestig dat dit conform procesafspraken is."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 54768,
+    "output_tokens": 560
+  },
+  "error": null
+}

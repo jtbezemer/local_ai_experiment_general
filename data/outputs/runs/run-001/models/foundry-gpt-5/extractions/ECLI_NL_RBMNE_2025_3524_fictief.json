@@ -1,0 +1,79 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2025_3524_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:06:52.676217+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBMNE:2025:3524\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n    \"datum_uitspraak\": \"2025-07-18\",\n    \"datum_publicatie\": \"2025-08-13\",\n    \"parketnummer\": \"\",\n    \"veroordeelde_achternaam\": \"\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [],\n    \"toezicht\": [],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"FO-001\",\n            \"opmerking\": \"De aangeleverde uitspraak betreft een bestuursrechtelijke zaak (EMG/CBR), geen strafzaak. Verifieer of deze zaak in de strafrechtelijke verwerkingsstraat thuishoort of moet worden uitgesloten/anders gerouteerd.\"\n        },\n        {\n            \"id\": \"FO-002\",\n            \"opmerking\": \"Parketnummer ontbreekt (bestuursrecht kent doorgaans geen parketnummer). Bevestig of het zaaknummer UTR 24/6429 als referentie moet worden vastgelegd in een ander veld/systeem.\"\n        },\n        {\n            \"id\": \"FO-003\",\n            \"opmerking\": \"Er is geen veroordeelde in de strafrechtelijke zin. Velden voor veroordeelde zijn leeg gelaten; controleren of dit conform proces is voor bestuursrechtelijke uitspraken.\"\n        },\n        {\n            \"id\": \"FO-004\",\n            \"opmerking\": \"Type_zaak voorlopig op 'Strafzaak' gezet om verplichte tabelwaarden te vullen; dit is inhoudelijk onjuist voor bestuursrecht. Graag corrigeren of alternatieve codering toevoegen voor bestuursrecht.\"\n        },\n        {\n            \"id\": \"FO-005\",\n            \"opmerking\": \"Geen sancties geregistreerd. EMG is een bestuursrechtelijke maatregel opgelegd door CBR en geen strafsanctie van de rechter. Bevestig dat er geen registratie in het sanctieblok nodig is.\"\n        },\n        {\n            \"id\": \"FO-006\",\n            \"opmerking\": \"Geen 'beslissing_rechtspraak' conform strafrecht-tabellen opgenomen, omdat 'beroep ongegrond' niet past in de beschikbare codetabel. Controleer of mapping nodig is of dat dit veld voor bestuursrechtelijke zaken niet ingevuld moet worden.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2025:3524",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2025-07-18",
+    "datum_publicatie": "2025-08-13",
+    "parketnummer": "",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-001",
+        "opmerking": "De aangeleverde uitspraak betreft een bestuursrechtelijke zaak (EMG/CBR), geen strafzaak. Verifieer of deze zaak in de strafrechtelijke verwerkingsstraat thuishoort of moet worden uitgesloten/anders gerouteerd."
+      },
+      {
+        "id": "FO-002",
+        "opmerking": "Parketnummer ontbreekt (bestuursrecht kent doorgaans geen parketnummer). Bevestig of het zaaknummer UTR 24/6429 als referentie moet worden vastgelegd in een ander veld/systeem."
+      },
+      {
+        "id": "FO-003",
+        "opmerking": "Er is geen veroordeelde in de strafrechtelijke zin. Velden voor veroordeelde zijn leeg gelaten; controleren of dit conform proces is voor bestuursrechtelijke uitspraken."
+      },
+      {
+        "id": "FO-004",
+        "opmerking": "Type_zaak voorlopig op 'Strafzaak' gezet om verplichte tabelwaarden te vullen; dit is inhoudelijk onjuist voor bestuursrecht. Graag corrigeren of alternatieve codering toevoegen voor bestuursrecht."
+      },
+      {
+        "id": "FO-005",
+        "opmerking": "Geen sancties geregistreerd. EMG is een bestuursrechtelijke maatregel opgelegd door CBR en geen strafsanctie van de rechter. Bevestig dat er geen registratie in het sanctieblok nodig is."
+      },
+      {
+        "id": "FO-006",
+        "opmerking": "Geen 'beslissing_rechtspraak' conform strafrecht-tabellen opgenomen, omdat 'beroep ongegrond' niet past in de beschikbare codetabel. Controleer of mapping nodig is of dat dit veld voor bestuursrechtelijke zaken niet ingevuld moet worden."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 43158,
+    "output_tokens": 343
+  },
+  "error": null
+}

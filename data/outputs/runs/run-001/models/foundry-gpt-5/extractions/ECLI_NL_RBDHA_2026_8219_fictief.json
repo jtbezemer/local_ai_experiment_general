@@ -1,0 +1,345 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_8219_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:51:53.655052+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBDHA:2026:8219\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n    \"datum_uitspraak\": \"2026-04-08\",\n    \"datum_publicatie\": \"2026-04-08\",\n    \"parketnummer\": \"09/185016-23\",\n    \"veroordeelde_achternaam\": \"Leeuw-Steenbakkers\",\n    \"veroordeelde_voorvoegsel\": \"de\",\n    \"veroordeelde_voornamen\": \"Merijn\",\n    \"veroordeelde_voorletters\": \"M.\",\n    \"straatnaam\": \"Jillboulevard\",\n    \"huisnummer\": \"362\",\n    \"postcode\": \"2369 VZ\",\n    \"woonplaats\": \"Winsum\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Merijn\",\n            \"voorvoegsel\": \"de\",\n            \"achternaam\": \"Leeuw-Steenbakkers\"\n        },\n        {\n            \"voornamen\": \"Aimée\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Arens\"\n        },\n        {\n            \"voornamen\": \"Elif\",\n            \"voorvoegsel\": \"van\",\n            \"achternaam\": \"Daal\"\n        },\n        {\n            \"voornamen\": \"Julian\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Momberg\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Julius\",\n            \"voorvoegsel\": \"de\",\n            \"achternaam\": \"Vroege\",\n            \"rol\": \"Benadeelde partij; eigenaar weggenomen auto (feit 1)\"\n        },\n        {\n            \"voornamen\": \"Isa\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Boddaugh\",\n            \"rol\": \"Benadeelde partij; eigenaar weggenomen auto (feit 2; vrijspraak)\"\n        }\n    ],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n    \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n    \"land\": \"\",\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [{\n        \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n        \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n        \"datum_uitspraak\": \"2026-04-08\",\n        \"soort_rechtsprekend_forum\": \"Meervoudige kamer\",\n        \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n        \"kanton\": \"\",\n        \"datum_zitting\": \"2026-03-25\",\n        \"indicatie_verstek\": false,\n        \"indicatie_tegenspraak\": true\n    }],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Taakstraf\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 100,\n                        \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 50,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        },\n        {\n            \"identificatie_code\": \"S2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n            \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 269705,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [\n                {\n                    \"immateriele_schade\": [],\n                    \"materiele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 2697.05\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-07-12\",\n                                \"bedrag\": \"EUR 0.00\",\n                                \"omschrijving\": \"Wettelijke rente vanaf 12-07-2023 (toegewezen)\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling (bij gebreke)\",\n                \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 26,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"12 juli 2023 tot en met 13 juli 2023\",\n            \"locatie\": [{\n                \"plaatsbepaling\": [{\n                    \"locatieaanduiding\": \"Ayoublaan\",\n                    \"plaats\": { \"naam\": \"Den Haag\" },\n                    \"gemeente\": { \"naam\": \"Den Haag\" },\n                    \"land\": { \"naam\": \"Nederland\" }\n                }]\n            }],\n            \"strafbaar_feit\": [{\n                \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                \"kwalificatie\": \"Diefstal door twee of meer verenigde personen, waarbij het weg te nemen goed onder bereik is gebracht door middel van valse sleutels (autodiefstal Toyota RAV4)\",\n                \"indicatie_ad_informandum\": false,\n                \"wetsartikel\": [\n                    {\n                        \"code\": \"art. 311 Sr\",\n                        \"omschrijving\": \"Diefstal door twee of meer verenigde personen, met valse sleutels\",\n                        \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n                    }\n                ]\n            }],\n            \"betalingsregeling\": []\n        },\n        {\n            \"pleegdatum\": \"2023-07-08\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [{\n                \"plaatsbepaling\": [{\n                    \"locatieaanduiding\": \"\",\n                    \"plaats\": { \"naam\": \"Den Haag\" },\n                    \"gemeente\": { \"naam\": \"Den Haag\" },\n                    \"land\": { \"naam\": \"Nederland\" }\n                }]\n            }],\n            \"strafbaar_feit\": [{\n                \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n                \"kwalificatie\": \"Diefstal in vereniging (auto) door middel van valse sleutels (Toyota RAV4)\",\n                \"indicatie_ad_informandum\": false,\n                \"wetsartikel\": [\n                    {\n                        \"code\": \"art. 311 Sr\",\n                        \"omschrijving\": \"Diefstal door twee of meer verenigde personen, met valse sleutels\",\n                        \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n                    }\n                ]\n            }],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"S1\",\n            \"referentie_strafbaar_feit\": \"incident_1\"\n        },\n        {\n            \"referentie_sanctie\": \"S2\",\n            \"referentie_strafbaar_feit\": \"incident_1\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"HF-001\",\n            \"opmerking\": \"Geboortedatum verdachte is onduidelijk in bron (\\\"geboren op 20-09-1995 2003 te Ulestraten\\\"). Verifieer juiste geboortedatum en corrigeer brondocument/registratie.\"\n        },\n        {\n            \"id\": \"HF-002\",\n            \"opmerking\": \"Controleer correct splitsen van naam verdachte: 'Merijn de Leeuw-Steenbakkers' (voorvoegsel 'de', achternaam 'Leeuw-Steenbakkers').\"\n        },\n        {\n            \"id\": \"HF-003\",\n            \"opmerking\": \"Controleer BRP-adres: Jillboulevard 362, 2369 VZ, Winsum (combinatie postcode/woonplaats oogt mogelijk fictief of inconsistent).\"\n        },\n        {\n            \"id\": \"HF-004\",\n            \"opmerking\": \"Bevestig dat geen conservatoir beslag of overige maatregelen zijn uitgesproken; zo ja, aanvullen.\"\n        },\n        {\n            \"id\": \"HF-005\",\n            \"opmerking\": \"Verifieer of wettelijke rente enkel vanaf 12-07-2023 is toegewezen (benadeelde partij Julius de Vroege) en of extra specificatie nodig is.\"\n        },\n        {\n            \"id\": \"HF-006\",\n            \"opmerking\": \"Koppeling sancties aan strafbaar feit is met referentie 'incident_1' aangeleverd; bevestig of deze referentie conform interne identificatieconventies is of vul juiste feit-ID in.\"\n        },\n        {\n            \"id\": \"HF-007\",\n            \"opmerking\": \"Controleer of 'soort_beslissing' per incident met code '?' (Strafbaar) geaccepteerd wordt of dat een specifiekere code uit TSRTBESLRI gewenst is.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2026:8219",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2026-04-08",
+    "datum_publicatie": "2026-04-08",
+    "parketnummer": "09/185016-23",
+    "veroordeelde_achternaam": "Leeuw-Steenbakkers",
+    "veroordeelde_voorvoegsel": "de",
+    "veroordeelde_voornamen": "Merijn",
+    "veroordeelde_voorletters": "M.",
+    "straatnaam": "Jillboulevard",
+    "huisnummer": "362",
+    "postcode": "2369 VZ",
+    "woonplaats": "Winsum",
+    "verdachten": [
+      {
+        "voornamen": "Merijn",
+        "voorvoegsel": "de",
+        "achternaam": "Leeuw-Steenbakkers"
+      },
+      {
+        "voornamen": "Aimée",
+        "voorvoegsel": "",
+        "achternaam": "Arens"
+      },
+      {
+        "voornamen": "Elif",
+        "voorvoegsel": "van",
+        "achternaam": "Daal"
+      },
+      {
+        "voornamen": "Julian",
+        "voorvoegsel": "",
+        "achternaam": "Momberg"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Julius",
+        "voorvoegsel": "de",
+        "achternaam": "Vroege",
+        "rol": "Benadeelde partij; eigenaar weggenomen auto (feit 1)"
+      },
+      {
+        "voornamen": "Isa",
+        "voorvoegsel": "",
+        "achternaam": "Boddaugh",
+        "rol": "Benadeelde partij; eigenaar weggenomen auto (feit 2; vrijspraak)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2026-04-08",
+        "soort_rechtsprekend_forum": "Meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2026-03-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 50,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 269705,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 2697.05",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-07-12",
+                  "bedrag": "EUR 0.00",
+                  "omschrijving": "Wettelijke rente vanaf 12-07-2023 (toegewezen)"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (bij gebreke)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 26,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "12 juli 2023 tot en met 13 juli 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Ayoublaan",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal door twee of meer verenigde personen, waarbij het weg te nemen goed onder bereik is gebracht door middel van valse sleutels (autodiefstal Toyota RAV4)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 311 Sr",
+                "omschrijving": "Diefstal door twee of meer verenigde personen, met valse sleutels",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-07-08",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "Diefstal in vereniging (auto) door middel van valse sleutels (Toyota RAV4)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 311 Sr",
+                "omschrijving": "Diefstal door twee of meer verenigde personen, met valse sleutels",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "incident_1"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "incident_1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "HF-001",
+        "opmerking": "Geboortedatum verdachte is onduidelijk in bron (\"geboren op 20-09-1995 2003 te Ulestraten\"). Verifieer juiste geboortedatum en corrigeer brondocument/registratie."
+      },
+      {
+        "id": "HF-002",
+        "opmerking": "Controleer correct splitsen van naam verdachte: 'Merijn de Leeuw-Steenbakkers' (voorvoegsel 'de', achternaam 'Leeuw-Steenbakkers')."
+      },
+      {
+        "id": "HF-003",
+        "opmerking": "Controleer BRP-adres: Jillboulevard 362, 2369 VZ, Winsum (combinatie postcode/woonplaats oogt mogelijk fictief of inconsistent)."
+      },
+      {
+        "id": "HF-004",
+        "opmerking": "Bevestig dat geen conservatoir beslag of overige maatregelen zijn uitgesproken; zo ja, aanvullen."
+      },
+      {
+        "id": "HF-005",
+        "opmerking": "Verifieer of wettelijke rente enkel vanaf 12-07-2023 is toegewezen (benadeelde partij Julius de Vroege) en of extra specificatie nodig is."
+      },
+      {
+        "id": "HF-006",
+        "opmerking": "Koppeling sancties aan strafbaar feit is met referentie 'incident_1' aangeleverd; bevestig of deze referentie conform interne identificatieconventies is of vul juiste feit-ID in."
+      },
+      {
+        "id": "HF-007",
+        "opmerking": "Controleer of 'soort_beslissing' per incident met code '?' (Strafbaar) geaccepteerd wordt of dat een specifiekere code uit TSRTBESLRI gewenst is."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 96833,
+    "output_tokens": 984
+  },
+  "error": null
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:33:23.816402+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHAMS:2024:272\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n  \"datum_uitspraak\": \"2024-02-06\",\n  \"datum_publicatie\": \"2024-02-09\",\n  \"parketnummer\": \"23-001730-23\",\n  \"veroordeelde_achternaam\": \"Laffray-de Gratie\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Maud\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Tychosteeg\",\n  \"huisnummer\": \"66\",\n  \"postcode\": \"3937 OE\",\n  \"woonplaats\": \"Lageland\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Maud\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Laffray-de Gratie\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2024-02-06\",\n      \"soort_rechtsprekend_forum\": \"meervoudige strafkamer\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2024-01-23\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN-001\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Ontnemingsmaatregel (art. 36e Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 1912512,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 1912512,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (bij gebreke van betaling)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 382,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"CHK-001\",\n      \"opmerking\": \"Controleer geboortedatum: in de koptekst staat 'geboren te Eibergen op 19-02-1959 1976' wat inconsistent is. Exacte geboortedatum/jaar verifiëren in brondocument.\"\n    },\n    {\n      \"id\": \"CHK-002\",\n      \"opmerking\": \"Verifieer achternaamspelling en koppeltekens: 'Laffray-de Gratie' is overgenomen zoals in het vonnis, bevestig schrijfwijze.\"\n    },\n    {\n      \"id\": \"CHK-003\",\n      \"opmerking\": \"Bevestig dat 'parketnummer' 23-001730-23 het juiste nummer is voor dit arrest (Hof). Andere verwijzingen naar parketnummer 13-174584-21 zijn genegeerd conform instructie.\"\n    },\n    {\n      \"id\": \"CHK-004\",\n      \"opmerking\": \"Controleer of soort_beslissing 'SOPL' (Strafoplegging) correct is voor ontnemingsmaatregel; alternatief zou een specifiekere code kunnen bestaan in interne tabel.\"\n    },\n    {\n      \"id\": \"CHK-005\",\n      \"opmerking\": \"Bedrag ontneming omgerekend naar eurocent: 19.125,12 EUR -> 1.912.512 cent. Verifieer afronding/plaatsing van decimalen.\"\n    },\n    {\n      \"id\": \"CHK-006\",\n      \"opmerking\": \"Gijzeling duur overgenomen als 382 dagen; bevestig of dit exact uit arrest is afgeleid en geen typefout.\"\n    },\n    {\n      \"id\": \"CHK-007\",\n      \"opmerking\": \"Adres (Tychosteeg 66, 3937 OE Lageland) overgenomen uit arrest; bevestig straatnaam/postcode/plaats (bijv. bestaan van 'Lageland').\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:272",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-02-06",
+    "datum_publicatie": "2024-02-09",
+    "parketnummer": "23-001730-23",
+    "veroordeelde_achternaam": "Laffray-de Gratie",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Maud",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Tychosteeg",
+    "huisnummer": "66",
+    "postcode": "3937 OE",
+    "woonplaats": "Lageland",
+    "verdachten": [
+      {
+        "voornamen": "Maud",
+        "voorvoegsel": "",
+        "achternaam": "Laffray-de Gratie"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-02-06",
+        "soort_rechtsprekend_forum": "meervoudige strafkamer",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2024-01-23",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN-001",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel (art. 36e Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 1912512,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1912512,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (bij gebreke van betaling)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 382,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "CHK-001",
+        "opmerking": "Controleer geboortedatum: in de koptekst staat 'geboren te Eibergen op 19-02-1959 1976' wat inconsistent is. Exacte geboortedatum/jaar verifiëren in brondocument."
+      },
+      {
+        "id": "CHK-002",
+        "opmerking": "Verifieer achternaamspelling en koppeltekens: 'Laffray-de Gratie' is overgenomen zoals in het vonnis, bevestig schrijfwijze."
+      },
+      {
+        "id": "CHK-003",
+        "opmerking": "Bevestig dat 'parketnummer' 23-001730-23 het juiste nummer is voor dit arrest (Hof). Andere verwijzingen naar parketnummer 13-174584-21 zijn genegeerd conform instructie."
+      },
+      {
+        "id": "CHK-004",
+        "opmerking": "Controleer of soort_beslissing 'SOPL' (Strafoplegging) correct is voor ontnemingsmaatregel; alternatief zou een specifiekere code kunnen bestaan in interne tabel."
+      },
+      {
+        "id": "CHK-005",
+        "opmerking": "Bedrag ontneming omgerekend naar eurocent: 19.125,12 EUR -> 1.912.512 cent. Verifieer afronding/plaatsing van decimalen."
+      },
+      {
+        "id": "CHK-006",
+        "opmerking": "Gijzeling duur overgenomen als 382 dagen; bevestig of dit exact uit arrest is afgeleid en geen typefout."
+      },
+      {
+        "id": "CHK-007",
+        "opmerking": "Adres (Tychosteeg 66, 3937 OE Lageland) overgenomen uit arrest; bevestig straatnaam/postcode/plaats (bijv. bestaan van 'Lageland')."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 57867,
+    "output_tokens": 517
+  },
+  "error": null
+}

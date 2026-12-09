@@ -1,0 +1,322 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:43:08.441197+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBAMS:2025:5609\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Amsterdam\",\n  \"datum_uitspraak\": \"2025-07-30\",\n  \"datum_publicatie\": \"2025-07-31\",\n  \"parketnummer\": \"13/121200-24\",\n  \"veroordeelde_achternaam\": \"Zeldenrust-Texier\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Amelia\",\n  \"veroordeelde_voorletters\": \"A.\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Amelia\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Zeldenrust-Texier\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Laurens\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Boer\",\n      \"rol\": \"slachtoffer; stiefvader van verdachte\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2025-07-30\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer strafrecht\",\n      \"rechtsprekende_instantie\": \"Rechtbank Amsterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2025-07-16\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN001\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN002\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking (art. 38z Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"gedragsbeïnvloedende en vrijheidsbeperkende maatregel ex art. 38z Sr\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN003\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Laurens de Boer\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 500,\n            \"eenheid\": { \"code\": \"06\", \"omschrijving\": \"Euro\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2022-10-04\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 4 oktober 2022\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling (bij gebreke van betaling en verhaal)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 10,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2022-10-04\",\n      \"pleegtijdstip\": \"05:00\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Michapad 135, 1786 JY, Ravenswaaij\",\n              \"plaats\": { \"naam\": \"Ravenswaaij\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"poging tot doodslag\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 45 Sr\",\n              \"omschrijving\": \"Poging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Art. 287 Sr\",\n              \"omschrijving\": \"Doodslag\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ],\n          \"identificatie\": \"SF001\"\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SAN001\", \"referentie_strafbaar_feit\": \"SF001\" },\n    { \"referentie_sanctie\": \"SAN002\", \"referentie_strafbaar_feit\": \"SF001\" },\n    { \"referentie_sanctie\": \"SAN003\", \"referentie_strafbaar_feit\": \"SF001\" }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Controleer geboortegegevens: regel vermeldt 'geboren te Stiens (Kazachstan) op 21-12-2000 2001', dit is inconsistent (plaats en datum/jaar).\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Naam 'Amelia' is typisch vrouwelijk, maar verdachte wordt als 'hij/zoon' aangeduid. Bevestig geslacht/naamspelling in BRP/dossier.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Locatiegegevens mogelijk inconsistent: adres 'Michapad 135, 1786 JY, Ravenswaaij' — postcode 1786 JY correspondeert niet met Ravenswaaij. Verifieer juiste adres/postcode en gemeente.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Geen vaste woon- of verblijfplaats; adresgegevens veroordeelde leeg gelaten. Bevestig of registratie als 'ZVWS' volstaat.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"Art. 38z-maatregel opgelegd zonder specificatie van duur/inhoudelijke modaliteiten. Controleer of aanvullende modaliteiten/voorwaarden administratief moeten worden vastgelegd.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Schadevergoedingsmaatregel: wettelijke rente vanaf 2022-10-04 toegewezen; check of renteconfiguratie (variabel/doorlopend) in systeem apart geparametriseerd moet worden.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Verifieer of koppeling van alle sancties aan het enkele feit SF001 voldoet aan lokale registratieregels.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBAMS:2025:5609",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+    "datum_uitspraak": "2025-07-30",
+    "datum_publicatie": "2025-07-31",
+    "parketnummer": "13/121200-24",
+    "veroordeelde_achternaam": "Zeldenrust-Texier",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Amelia",
+    "veroordeelde_voorletters": "A.",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Amelia",
+        "voorvoegsel": "",
+        "achternaam": "Zeldenrust-Texier"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Laurens",
+        "voorvoegsel": "de",
+        "achternaam": "Boer",
+        "rol": "slachtoffer; stiefvader van verdachte"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-07-30",
+        "soort_rechtsprekend_forum": "Meervoudige kamer strafrecht",
+        "rechtsprekende_instantie": "Rechtbank Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2025-07-16",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN001",
+        "volgnummer": "1",
+        "soort_sanctie": "gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN002",
+        "volgnummer": "2",
+        "soort_sanctie": "maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking (art. 38z Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "gedragsbeïnvloedende en vrijheidsbeperkende maatregel ex art. 38z Sr",
+        "voorwaarde": [],
+        "sanctiedeel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN003",
+        "volgnummer": "3",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Laurens de Boer",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": ""
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 500,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2022-10-04",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 4 oktober 2022"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling (bij gebreke van betaling en verhaal)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2022-10-04",
+        "pleegtijdstip": "05:00",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Michapad 135, 1786 JY, Ravenswaaij",
+                "plaats": {
+                  "naam": "Ravenswaaij"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot doodslag",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 45 Sr",
+                "omschrijving": "Poging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Art. 287 Sr",
+                "omschrijving": "Doodslag",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ],
+            "identificatie": "SF001"
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN001",
+        "referentie_strafbaar_feit": "SF001"
+      },
+      {
+        "referentie_sanctie": "SAN002",
+        "referentie_strafbaar_feit": "SF001"
+      },
+      {
+        "referentie_sanctie": "SAN003",
+        "referentie_strafbaar_feit": "SF001"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer geboortegegevens: regel vermeldt 'geboren te Stiens (Kazachstan) op 21-12-2000 2001', dit is inconsistent (plaats en datum/jaar)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Naam 'Amelia' is typisch vrouwelijk, maar verdachte wordt als 'hij/zoon' aangeduid. Bevestig geslacht/naamspelling in BRP/dossier."
+      },
+      {
+        "id": "3",
+        "opmerking": "Locatiegegevens mogelijk inconsistent: adres 'Michapad 135, 1786 JY, Ravenswaaij' — postcode 1786 JY correspondeert niet met Ravenswaaij. Verifieer juiste adres/postcode en gemeente."
+      },
+      {
+        "id": "4",
+        "opmerking": "Geen vaste woon- of verblijfplaats; adresgegevens veroordeelde leeg gelaten. Bevestig of registratie als 'ZVWS' volstaat."
+      },
+      {
+        "id": "5",
+        "opmerking": "Art. 38z-maatregel opgelegd zonder specificatie van duur/inhoudelijke modaliteiten. Controleer of aanvullende modaliteiten/voorwaarden administratief moeten worden vastgelegd."
+      },
+      {
+        "id": "6",
+        "opmerking": "Schadevergoedingsmaatregel: wettelijke rente vanaf 2022-10-04 toegewezen; check of renteconfiguratie (variabel/doorlopend) in systeem apart geparametriseerd moet worden."
+      },
+      {
+        "id": "7",
+        "opmerking": "Verifieer of koppeling van alle sancties aan het enkele feit SF001 voldoet aan lokale registratieregels."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 89451,
+    "output_tokens": 890
+  },
+  "error": null
+}

@@ -1,0 +1,214 @@
+{
+  "case_id": "ECLI_NL_GHDHA_2025_1564_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:38:54.737717+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHDHA:2025:1564\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Den Haag\",\n  \"datum_uitspraak\": \"2025-07-30\",\n  \"datum_publicatie\": \"2025-08-13\",\n  \"parketnummer\": \"09-026739-24\",\n  \"veroordeelde_achternaam\": \"Verschuere\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Rosalie\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Elizabethlaan\",\n  \"huisnummer\": \"89\",\n  \"postcode\": \"2572SN\",\n  \"woonplaats\": \"Ven-Zelderheide\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Rosalie\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Verschuere\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"James\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Drysdale-Nedermeijer\",\n      \"rol\": \"zoon van verdachte\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2025-07-30\",\n      \"soort_rechtsprekend_forum\": \"meervoudige kamer voor strafzaken\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": null,\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n    ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Geldboete\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 75000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Hechtenis\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 15,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2024-01-23\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Valkenburg, gemeente Katwijk\",\n              \"plaats\": { \"naam\": \"Valkenburg\" },\n              \"gemeente\": { \"naam\": \"Katwijk\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"mishandeling\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"art. 300 Sr\", \"omschrijving\": \"Mishandeling\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"art. 304 Sr\", \"omschrijving\": \"Mishandeling gepleegd tegen eigen kind (strafverzwarend)\", \"uitvaardigende_instantie\": \"\" }\n          ],\n          \"identificatie_code\": \"F1\"\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"F1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"MO-1\",\n      \"opmerking\": \"Controleer de geboortedatum van de veroordeelde: in het stuk staat 'geboren te Saasveld op 28-01-1920 1969' (waarschijnlijk OCR-fout). Vaststellen juiste geboortedatum/jaar.\"\n    },\n    {\n      \"id\": \"MO-2\",\n      \"opmerking\": \"Adresgegevens lijken inconsistent: 'Elizabethlaan 89 2572SN Ven-Zelderheide, Borne'. Postcode 2572SN duidt op Den Haag; woonplaats is vermeld als 'Ven-Zelderheide, Borne' (twee plaatsen). Verifieer juiste woonplaats en postcode.\"\n    },\n    {\n      \"id\": \"MO-3\",\n      \"opmerking\": \"Naam/gender-inconsistentie: zaaktekst spreekt over 'vader', terwijl de verdachte 'Rosalie Verschuere' wordt genoemd. Verifieer juiste naam verdachte.\"\n    },\n    {\n      \"id\": \"MO-4\",\n      \"opmerking\": \"Bevestig of art. 304 Sr daadwerkelijk is toegepast (vermeld bij toepasselijke wettelijke voorschriften).\"\n    },\n    {\n      \"id\": \"MO-5\",\n      \"opmerking\": \"Bevestig dat de vervangende hechtenis 15 dagen is en dat er geen aanvullende voorwaarden zijn opgenomen.\"\n    },\n    {\n      \"id\": \"MO-6\",\n      \"opmerking\": \"Verifieer of koppeling sanctie-feit met referenties S1-F1 conform registratiesysteem is toegestaan; zo niet, koppel volgens lokale richtlijnen.\"\n    },\n    {\n      \"id\": \"MO-7\",\n      \"opmerking\": \"Controleer of 'TEGENSPRAAK' correct is geregistreerd (indicatie_tegenspraak=true, indicatie_verstek=false).\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHDHA:2025:1564",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Den Haag",
+    "datum_uitspraak": "2025-07-30",
+    "datum_publicatie": "2025-08-13",
+    "parketnummer": "09-026739-24",
+    "veroordeelde_achternaam": "Verschuere",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Rosalie",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Elizabethlaan",
+    "huisnummer": "89",
+    "postcode": "2572SN",
+    "woonplaats": "Ven-Zelderheide",
+    "verdachten": [
+      {
+        "voornamen": "Rosalie",
+        "voorvoegsel": "",
+        "achternaam": "Verschuere"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "James",
+        "voorvoegsel": "",
+        "achternaam": "Drysdale-Nedermeijer",
+        "rol": "zoon van verdachte"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-07-30",
+        "soort_rechtsprekend_forum": "meervoudige kamer voor strafzaken",
+        "rechtsprekende_instantie": "Gerechtshof Den Haag",
+        "kanton": "",
+        "datum_zitting": null,
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 75000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 15,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-01-23",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Valkenburg, gemeente Katwijk",
+                "plaats": {
+                  "naam": "Valkenburg"
+                },
+                "gemeente": {
+                  "naam": "Katwijk"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "mishandeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 300 Sr",
+                "omschrijving": "Mishandeling",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "art. 304 Sr",
+                "omschrijving": "Mishandeling gepleegd tegen eigen kind (strafverzwarend)",
+                "uitvaardigende_instantie": ""
+              }
+            ],
+            "identificatie_code": "F1"
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-1",
+        "opmerking": "Controleer de geboortedatum van de veroordeelde: in het stuk staat 'geboren te Saasveld op 28-01-1920 1969' (waarschijnlijk OCR-fout). Vaststellen juiste geboortedatum/jaar."
+      },
+      {
+        "id": "MO-2",
+        "opmerking": "Adresgegevens lijken inconsistent: 'Elizabethlaan 89 2572SN Ven-Zelderheide, Borne'. Postcode 2572SN duidt op Den Haag; woonplaats is vermeld als 'Ven-Zelderheide, Borne' (twee plaatsen). Verifieer juiste woonplaats en postcode."
+      },
+      {
+        "id": "MO-3",
+        "opmerking": "Naam/gender-inconsistentie: zaaktekst spreekt over 'vader', terwijl de verdachte 'Rosalie Verschuere' wordt genoemd. Verifieer juiste naam verdachte."
+      },
+      {
+        "id": "MO-4",
+        "opmerking": "Bevestig of art. 304 Sr daadwerkelijk is toegepast (vermeld bij toepasselijke wettelijke voorschriften)."
+      },
+      {
+        "id": "MO-5",
+        "opmerking": "Bevestig dat de vervangende hechtenis 15 dagen is en dat er geen aanvullende voorwaarden zijn opgenomen."
+      },
+      {
+        "id": "MO-6",
+        "opmerking": "Verifieer of koppeling sanctie-feit met referenties S1-F1 conform registratiesysteem is toegestaan; zo niet, koppel volgens lokale richtlijnen."
+      },
+      {
+        "id": "MO-7",
+        "opmerking": "Controleer of 'TEGENSPRAAK' correct is geregistreerd (indicatie_tegenspraak=true, indicatie_verstek=false)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 68528,
+    "output_tokens": 612
+  },
+  "error": null
+}

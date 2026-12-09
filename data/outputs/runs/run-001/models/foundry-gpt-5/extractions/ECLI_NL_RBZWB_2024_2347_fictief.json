@@ -1,0 +1,343 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_2347_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:20:48.071227+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBZWB:2024:2347\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2024-04-09\",\n  \"datum_publicatie\": \"2024-04-09\",\n  \"parketnummer\": \"02/821099-18\",\n  \"veroordeelde_achternaam\": \"Rooij\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Loïs\",\n  \"veroordeelde_voorletters\": \"L.\",\n  \"straatnaam\": \"Alyssadreef\",\n  \"huisnummer\": \"2\",\n  \"postcode\": \"5278 TR\",\n  \"woonplaats\": \"Well\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Loïs\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Rooij\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Faye\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Zijl\",\n      \"rol\": \"directeur/eigenaar Dümmen Orange B.V.; benadeelde partij (niet-ontvankelijk verklaard)\"\n    },\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Dümmen Orange B.V.\",\n      \"rol\": \"werkgever / benadeelde (rechtspersoon)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2024-04-09\",\n      \"soort_rechtsprekend_forum\": \"meervoudige kamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2024-03-26\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN001\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Taakstraf (werkstraf)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 1,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Algemene voorwaarde: gedurende de proeftijd geen strafbaar feit plegen.\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 40,\n            \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": {\n            \"aantal\": 40,\n            \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"14-05-2017 t/m 29-06-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Usquert\" },\n              \"gemeente\": { \"naam\": \"Hilvarenbeek\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Computervredebreuk (art. 138ab Sr), met overname van gegevens\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Art. 138ab Sr\", \"omschrijving\": \"Computervredebreuk\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-01-2015 t/m 17-06-2015\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Usquert\" },\n              \"gemeente\": { \"naam\": \"Hilvarenbeek\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Computervredebreuk (art. 138ab Sr), met overname van gegevens\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Art. 138ab Sr\", \"omschrijving\": \"Computervredebreuk\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"06-06-2018 t/m 07-02-2019\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Nieuwendijk\" },\n              \"gemeente\": { \"naam\": \"Bladel\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT4\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Voorhanden hebben van computerwachtwoorden en toegangscodes met oogmerk computervredebreuk (art. 139d Sr)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Art. 139d Sr\", \"omschrijving\": \"Voorhanden hebben van middelen voor computervredebreuk\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SAN001\", \"referentie_strafbaar_feit\": \"FEIT1\" },\n    { \"referentie_sanctie\": \"SAN001\", \"referentie_strafbaar_feit\": \"FEIT2\" },\n    { \"referentie_sanctie\": \"SAN001\", \"referentie_strafbaar_feit\": \"FEIT4\" }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"CHECK-001\",\n      \"opmerking\": \"Controleer geboortedatum in de kop: tekst toont 'geboren op 15-08-2008 1979 te Wilnis' (mogelijk OCR-fout). Waarschijnlijk 15-08-1979. Verifieer in brondocument.\"\n    },\n    {\n      \"id\": \"CHECK-002\",\n      \"opmerking\": \"Controleer adres: 'Alyssadreef 2, 5278 TR, Well' — de combinatie woonplaats/postcode lijkt inconsistent (5278 TR lijkt niet bij Well te horen). Verifieer exacte woonplaats.\"\n    },\n    {\n      \"id\": \"CHECK-003\",\n      \"opmerking\": \"Bevestig schrijfwijze naam veroordeelde met diakritische tekens: 'Loïs van Rooij'.\"\n    },\n    {\n      \"id\": \"CHECK-004\",\n      \"opmerking\": \"Locaties in bewezenverklaring: 'te Usquert, gemeente Hilvarenbeek' lijkt inconsistent (Usquert ligt niet in Hilvarenbeek). Controleer locatie en gemeente aanduiding.\"\n    },\n    {\n      \"id\": \"CHECK-005\",\n      \"opmerking\": \"Bevestig kwalificatie en wetsartikelen: feiten 1 en 2 onder art. 138ab Sr; feit 4 onder art. 139d Sr (beslissing noemt art. 139d).\"\n    },\n    {\n      \"id\": \"CHECK-006\",\n      \"opmerking\": \"Parketnummer: document toont zowel 'Zaaknummer 02-821099-18' als 'parketnummer: 02/821099-18'. Bevestig te registreren vorm.\"\n    },\n    {\n      \"id\": \"CHECK-007\",\n      \"opmerking\": \"Sanctie-type label: rechtbank legt 'voorwaardelijke taakstraf 40 uur, proeftijd 1 jaar' op. Controleer of intern als 'werkstraf' (taakstraf) moet worden gecodeerd.\"\n    },\n    {\n      \"id\": \"CHECK-008\",\n      \"opmerking\": \"Slachtoffers: Faye van der Zijl (benadeelde partij, niet-ontvankelijk) en Dümmen Orange B.V. (rechtspersoon). Bevestig of beide als slachtoffers geregistreerd dienen te worden.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:2347",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-04-09",
+    "datum_publicatie": "2024-04-09",
+    "parketnummer": "02/821099-18",
+    "veroordeelde_achternaam": "Rooij",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Loïs",
+    "veroordeelde_voorletters": "L.",
+    "straatnaam": "Alyssadreef",
+    "huisnummer": "2",
+    "postcode": "5278 TR",
+    "woonplaats": "Well",
+    "verdachten": [
+      {
+        "voornamen": "Loïs",
+        "voorvoegsel": "van",
+        "achternaam": "Rooij"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Faye",
+        "voorvoegsel": "van der",
+        "achternaam": "Zijl",
+        "rol": "directeur/eigenaar Dümmen Orange B.V.; benadeelde partij (niet-ontvankelijk verklaard)"
+      },
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Dümmen Orange B.V.",
+        "rol": "werkgever / benadeelde (rechtspersoon)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-04-09",
+        "soort_rechtsprekend_forum": "meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": "",
+        "datum_zitting": "2024-03-26",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN001",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf (werkstraf)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Algemene voorwaarde: gedurende de proeftijd geen strafbaar feit plegen."
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "14-05-2017 t/m 29-06-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Usquert"
+                },
+                "gemeente": {
+                  "naam": "Hilvarenbeek"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Computervredebreuk (art. 138ab Sr), met overname van gegevens",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 138ab Sr",
+                "omschrijving": "Computervredebreuk",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-01-2015 t/m 17-06-2015",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Usquert"
+                },
+                "gemeente": {
+                  "naam": "Hilvarenbeek"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Computervredebreuk (art. 138ab Sr), met overname van gegevens",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 138ab Sr",
+                "omschrijving": "Computervredebreuk",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "06-06-2018 t/m 07-02-2019",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Nieuwendijk"
+                },
+                "gemeente": {
+                  "naam": "Bladel"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT4",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Voorhanden hebben van computerwachtwoorden en toegangscodes met oogmerk computervredebreuk (art. 139d Sr)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 139d Sr",
+                "omschrijving": "Voorhanden hebben van middelen voor computervredebreuk",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN001",
+        "referentie_strafbaar_feit": "FEIT1"
+      },
+      {
+        "referentie_sanctie": "SAN001",
+        "referentie_strafbaar_feit": "FEIT2"
+      },
+      {
+        "referentie_sanctie": "SAN001",
+        "referentie_strafbaar_feit": "FEIT4"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "CHECK-001",
+        "opmerking": "Controleer geboortedatum in de kop: tekst toont 'geboren op 15-08-2008 1979 te Wilnis' (mogelijk OCR-fout). Waarschijnlijk 15-08-1979. Verifieer in brondocument."
+      },
+      {
+        "id": "CHECK-002",
+        "opmerking": "Controleer adres: 'Alyssadreef 2, 5278 TR, Well' — de combinatie woonplaats/postcode lijkt inconsistent (5278 TR lijkt niet bij Well te horen). Verifieer exacte woonplaats."
+      },
+      {
+        "id": "CHECK-003",
+        "opmerking": "Bevestig schrijfwijze naam veroordeelde met diakritische tekens: 'Loïs van Rooij'."
+      },
+      {
+        "id": "CHECK-004",
+        "opmerking": "Locaties in bewezenverklaring: 'te Usquert, gemeente Hilvarenbeek' lijkt inconsistent (Usquert ligt niet in Hilvarenbeek). Controleer locatie en gemeente aanduiding."
+      },
+      {
+        "id": "CHECK-005",
+        "opmerking": "Bevestig kwalificatie en wetsartikelen: feiten 1 en 2 onder art. 138ab Sr; feit 4 onder art. 139d Sr (beslissing noemt art. 139d)."
+      },
+      {
+        "id": "CHECK-006",
+        "opmerking": "Parketnummer: document toont zowel 'Zaaknummer 02-821099-18' als 'parketnummer: 02/821099-18'. Bevestig te registreren vorm."
+      },
+      {
+        "id": "CHECK-007",
+        "opmerking": "Sanctie-type label: rechtbank legt 'voorwaardelijke taakstraf 40 uur, proeftijd 1 jaar' op. Controleer of intern als 'werkstraf' (taakstraf) moet worden gecodeerd."
+      },
+      {
+        "id": "CHECK-008",
+        "opmerking": "Slachtoffers: Faye van der Zijl (benadeelde partij, niet-ontvankelijk) en Dümmen Orange B.V. (rechtspersoon). Bevestig of beide als slachtoffers geregistreerd dienen te worden."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 88276,
+    "output_tokens": 985
+  },
+  "error": null
+}

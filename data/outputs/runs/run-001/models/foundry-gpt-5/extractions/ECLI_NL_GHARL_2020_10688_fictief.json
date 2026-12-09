@@ -1,0 +1,286 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:35:27.109885+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHARL:2020:10688\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n  \"datum_uitspraak\": \"2020-12-21\",\n  \"datum_publicatie\": \"2020-12-22\",\n  \"parketnummer\": \"21-001589-20\",\n  \"veroordeelde_achternaam\": \"Wit\",\n  \"veroordeelde_voorvoegsel\": \"de\",\n  \"veroordeelde_voornamen\": \"Dewi\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"Heelsum\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Dewi\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Wit\"\n    },\n    {\n      \"voornamen\": \"Tygo\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Aalts\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Bastiaan\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Elbertse\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Jelte\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Moenen\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Kyan\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Romijn-van Haspengouw Hesbaye\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Stijn\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Jansen\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Amy\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Hoes\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Timo\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"de Boer\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Olivia\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van den Broek\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Liam\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kunen\",\n      \"rol\": \"benadeelde partij\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [\n    {\n      \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n      \"parketnummer\": \"05-880339-17\",\n      \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n      \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" }\n    }\n  ],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2020-12-21\",\n      \"soort_rechtsprekend_forum\": \"Afdeling strafrecht, meervoudige kamer\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Arnhem-Leeuwarden\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-12-07\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Ontnemingsmaatregel (verplichting tot betaling aan de Staat ex art. 36e Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 2897893,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 2897893,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 1080,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2017-04-11\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"11 april 2017 tussen 12:45 en 13:00\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Sennastraat 406, 4619NL Oploo\",\n              \"plaats\": { \"naam\": \"Oploo\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Gekwalificeerde diefstal (diefstal in vereniging)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 311 Sr\",\n              \"omschrijving\": \"Diefstal vergezeld van verzwarende omstandigheden (o.a. door twee of meer verenigde personen)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"FO-001\",\n      \"opmerking\": \"Geboortedatum betrokkene is inconsistent in bron ('geboren ... op 20-02-1931 1963'). Verifieer juiste geboortedatum (vermoedelijk 20-02-1963) en vul indien beschikbaar in.\"\n    },\n    {\n      \"id\": \"FO-002\",\n      \"opmerking\": \"Adres betrokkene enkel als woonplaats 'Heelsum' vermeld. Controleer of straatnaam, huisnummer en postcode beschikbaar zijn in brondossier.\"\n    },\n    {\n      \"id\": \"FO-003\",\n      \"opmerking\": \"Lijst met benadeelden/slachtoffers is afgeleid uit een minder goed opgemaakte tabel in het arrest. Verifieer schrijfwijzen van namen (met name 'Kyan Romijn-van Haspengouw Hesbaye') en volledigheid.\"\n    },\n    {\n      \"id\": \"FO-004\",\n      \"opmerking\": \"Wetsartikel voor het incident is op basis van kwalificatie ingevuld (art. 311 Sr). Bevestig exacte toepassing (enkel/medeplegen) en eventueel aanvullende artikelen uit het vonnis in de hoofdzaak.\"\n    },\n    {\n      \"id\": \"FO-005\",\n      \"opmerking\": \"Koppeling tussen sanctie (ontnemingsmaatregel) en specifieke strafbare feiten niet aangeleverd wegens ontbrekende identificatiecodes voor feiten in de bron. Beoordeel of koppeling vereist is binnen het doelsysteem en vul referenties aan.\"\n    },\n    {\n      \"id\": \"FO-006\",\n      \"opmerking\": \"Controleer of 'gijzeling bij gebreke' (1080 dagen) correct is geregistreerd als vervangende sanctie volgens interne registratieregels.\"\n    },\n    {\n      \"id\": \"FO-007\",\n      \"opmerking\": \"Beoordelen of 'hoofdelijke' component (EUR 2.842,65 voor twee medepleegsfeiten) apart administratief moet worden vastgelegd in het systeem (bijv. als aansprakelijkheidsaanduiding).\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2020:10688",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2020-12-21",
+    "datum_publicatie": "2020-12-22",
+    "parketnummer": "21-001589-20",
+    "veroordeelde_achternaam": "Wit",
+    "veroordeelde_voorvoegsel": "de",
+    "veroordeelde_voornamen": "Dewi",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Heelsum",
+    "verdachten": [
+      {
+        "voornamen": "Dewi",
+        "voorvoegsel": "de",
+        "achternaam": "Wit"
+      },
+      {
+        "voornamen": "Tygo",
+        "voorvoegsel": "",
+        "achternaam": "Aalts"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Bastiaan",
+        "voorvoegsel": "",
+        "achternaam": "Elbertse",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Jelte",
+        "voorvoegsel": "",
+        "achternaam": "Moenen",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Kyan",
+        "voorvoegsel": "",
+        "achternaam": "Romijn-van Haspengouw Hesbaye",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Stijn",
+        "voorvoegsel": "",
+        "achternaam": "Jansen",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Amy",
+        "voorvoegsel": "",
+        "achternaam": "Hoes",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Timo",
+        "voorvoegsel": "",
+        "achternaam": "de Boer",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Olivia",
+        "voorvoegsel": "",
+        "achternaam": "van den Broek",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Liam",
+        "voorvoegsel": "",
+        "achternaam": "Kunen",
+        "rol": "benadeelde partij"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+        "parketnummer": "05-880339-17",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "02",
+          "omschrijving": "Ontnemingszaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-12-21",
+        "soort_rechtsprekend_forum": "Afdeling strafrecht, meervoudige kamer",
+        "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+        "kanton": "",
+        "datum_zitting": "2020-12-07",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN1",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel (verplichting tot betaling aan de Staat ex art. 36e Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2897893,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 2897893,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 1080,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2017-04-11",
+        "pleegtijdstip": "",
+        "pleegperiode": "11 april 2017 tussen 12:45 en 13:00",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Sennastraat 406, 4619NL Oploo",
+                "plaats": {
+                  "naam": "Oploo"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Gekwalificeerde diefstal (diefstal in vereniging)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 311 Sr",
+                "omschrijving": "Diefstal vergezeld van verzwarende omstandigheden (o.a. door twee of meer verenigde personen)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-001",
+        "opmerking": "Geboortedatum betrokkene is inconsistent in bron ('geboren ... op 20-02-1931 1963'). Verifieer juiste geboortedatum (vermoedelijk 20-02-1963) en vul indien beschikbaar in."
+      },
+      {
+        "id": "FO-002",
+        "opmerking": "Adres betrokkene enkel als woonplaats 'Heelsum' vermeld. Controleer of straatnaam, huisnummer en postcode beschikbaar zijn in brondossier."
+      },
+      {
+        "id": "FO-003",
+        "opmerking": "Lijst met benadeelden/slachtoffers is afgeleid uit een minder goed opgemaakte tabel in het arrest. Verifieer schrijfwijzen van namen (met name 'Kyan Romijn-van Haspengouw Hesbaye') en volledigheid."
+      },
+      {
+        "id": "FO-004",
+        "opmerking": "Wetsartikel voor het incident is op basis van kwalificatie ingevuld (art. 311 Sr). Bevestig exacte toepassing (enkel/medeplegen) en eventueel aanvullende artikelen uit het vonnis in de hoofdzaak."
+      },
+      {
+        "id": "FO-005",
+        "opmerking": "Koppeling tussen sanctie (ontnemingsmaatregel) en specifieke strafbare feiten niet aangeleverd wegens ontbrekende identificatiecodes voor feiten in de bron. Beoordeel of koppeling vereist is binnen het doelsysteem en vul referenties aan."
+      },
+      {
+        "id": "FO-006",
+        "opmerking": "Controleer of 'gijzeling bij gebreke' (1080 dagen) correct is geregistreerd als vervangende sanctie volgens interne registratieregels."
+      },
+      {
+        "id": "FO-007",
+        "opmerking": "Beoordelen of 'hoofdelijke' component (EUR 2.842,65 voor twee medepleegsfeiten) apart administratief moet worden vastgelegd in het systeem (bijv. als aansprakelijkheidsaanduiding)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 87787,
+    "output_tokens": 875
+  },
+  "error": null
+}

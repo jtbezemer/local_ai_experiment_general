@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHSHE_2025_3800_fictief",
+  "source_file": "ECLI_NL_GHSHE_2025_3800_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 86774,
+    "output_tokens": 499
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "20-002636-21",
+      "actual": "20-002636-21"
+    }
+  },
+  "judge": {
+    "score": 2.8,
+    "rationale": "Correctly captures the core case metadata and imposed monetary amount and gijzeling duration, but omits the underlying offense and its sanction linkage, incompletely records sanction conditions, and resolves uncertain personal details without support.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, dates, case number, and address match. Sas BV and birth/gender fields are omitted; minority and adult criminal law are asserted despite unresolved birth information. The forum omits 'Meervoudige'."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records EUR 66,676 and 1080 days of gijzeling. Omits the total monetary sanction part and the condition reducing the obligation when co-offenders pay. Gijzeling is incorrectly classified as 'Uit te voeren' rather than 'Totaal', and immediate enforceability is false instead of unknown."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "The incident array is empty, omitting the offense, qualification, decision, period, and article 20(1) Meststoffenwet. Follow-up briefly mentions the underlying offenses, and the sanction name mentions article 36e Sr, but these do not replace the expected structured records."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "Empty related-case and enforcement-reference arrays match, but the required sanction-to-offense linkage is absent. Follow-up suggests a possible linkage without identifying the underlying case numbers or explaining their exclusion from related cases."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON flags birth, address, company-form, classification, and gijzeling uncertainties. However, required fields and records are missing, and follow-up omits important distinctions concerning benefit versus payment, continuing liability after gijzeling, additional legal bases, missing hearing/location data, and default indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.8,\n  \"rationale\": \"Correctly captures the core case metadata and imposed monetary amount and gijzeling duration, but omits the underlying offense and its sanction linkage, incompletely records sanction conditions, and resolves uncertain personal details without support.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, dates, case number, and address match. Sas BV and birth/gender fields are omitted; minority and adult criminal law are asserted despite unresolved birth information. The forum omits 'Meervoudige'.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records EUR 66,676 and 1080 days of gijzeling. Omits the total monetary sanction part and the condition reducing the obligation when co-offenders pay. Gijzeling is incorrectly classified as 'Uit te voeren' rather than 'Totaal', and immediate enforceability is false instead of unknown.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"The incident array is empty, omitting the offense, qualification, decision, period, and article 20(1) Meststoffenwet. Follow-up briefly mentions the underlying offenses, and the sanction name mentions article 36e Sr, but these do not replace the expected structured records.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"Empty related-case and enforcement-reference arrays match, but the required sanction-to-offense linkage is absent. Follow-up suggests a possible linkage without identifying the underlying case numbers or explaining their exclusion from related cases.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON flags birth, address, company-form, classification, and gijzeling uncertainties. However, required fields and records are missing, and follow-up omits important distinctions concerning benefit versus payment, continuing liability after gijzeling, additional legal bases, missing hearing/location data, and default indicators.\"\n    }\n  ]\n}"
+  }
+}

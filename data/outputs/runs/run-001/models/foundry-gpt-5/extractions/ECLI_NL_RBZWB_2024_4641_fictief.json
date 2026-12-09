@@ -1,0 +1,172 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_4641_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:23:44.939876+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBZWB:2024:4641\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n    \"datum_uitspraak\": \"2024-07-09\",\n    \"datum_publicatie\": \"2024-07-09\",\n    \"parketnummer\": \"02/324469-21\",\n    \"veroordeelde_achternaam\": \"\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Hidde\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Hulst\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Emma\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Wooning\",\n            \"rol\": \"Benadeelde partij; moeder en nabestaande van Lisa die Pelser\"\n        },\n        {\n            \"voornamen\": \"Mara\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Lathrope\",\n            \"rol\": \"Benadeelde partij; zoon en nabestaande van Sterre Hagendoorn-Dachgelder\"\n        },\n        {\n            \"voornamen\": \"Lisa\",\n            \"voorvoegsel\": \"die\",\n            \"achternaam\": \"Pelser\",\n            \"rol\": \"Overledene/ slachtoffer (genoemd via nabestaande)\"\n        },\n        {\n            \"voornamen\": \"Sterre\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Hagendoorn-Dachgelder\",\n            \"rol\": \"Overledene/ slachtoffer (genoemd via nabestaande)\"\n        }\n    ],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": true,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [],\n    \"toezicht\": [],\n    \"sanctie\": [],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"06-11-2020 tot en met 02-11-2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n                    \"kwalificatie\": \"Hulp bij zelfdoding van zeven personen door het verstrekken van de benodigde poeder, terwijl de zelfdoding is gevolgd\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ],\n            \"betalingsregeling\": []\n        },\n        {\n            \"pleegdatum\": \"\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"16-01-2020 tot en met 23-02-2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n                    \"kwalificatie\": \"Witwassen van ongeveer 75.000\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ],\n            \"betalingsregeling\": []\n        },\n        {\n            \"pleegdatum\": \"\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"16-01-2020 tot en met 23-02-2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n                    \"kwalificatie\": \"Meermalen niet op de voorgeschreven wijze vervoeren van gevaarlijke stoffen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Globale beslissing is 'OM niet ontvankelijk'; mapping naar soort_beslissing (TSRTBESL) ontbreekt. Overweeg of dit in 'beslissing_rechtspraak' moet worden vastgelegd of uitsluitend per incident met incident_beslissing code 48.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer geboortedatum verdachte: tekst bevat 'geboren op 09-08-1985 1947 te Teteringen' (mogelijk OCR-fout met twee jaren). Exacte geboortedatum/-jaar verifiëren.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Controleer adres verdachte: 'Bentebaan 4, 8210BQ Castricum' oogt inconsistent (8210 reeks lijkt niet te passen bij Castricum). Verifieer straatnaam en postcode/woonplaats.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Verifieer spelling namen slachtoffers/nabestaanden: 'Lisa die Pelser' (voorvoegsel mogelijk 'de' i.p.v. 'die') en 'Sterre Hagendoorn-Dachgelder'.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Overweeg of onttrekking aan het verkeer/teruggave van inbeslaggenomen voorwerpen als aparte beslissingen of maatregelen moeten worden vastgelegd in het systeem; in dit JSON niet als sanctie opgenomen.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Wetsartikelen bij de tenlastegelegde feiten zijn niet expliciet vermeld in de tekst. Voeg waar mogelijk artikelen toe (bijv. hulp bij zelfdoding art. 294 Sr; witwassen art. 420bis/ter Sr; vervoer gevaarlijke stoffen relevante wet/regelgeving) na verificatie.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Controleer of 'indicatie_strafrechtelijk_beslag' op true gewenst is in deze context (er zijn beslagbeslissingen, maar geen geldelijke sancties).\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"Bevestig dat 'indicatie_tegenspraak' op waar moet staan in 'beslissing_rechtspraak' (Bijzondere kenmerken: Op tegenspraak) en of 'beslissing_rechtspraak' object alsnog gevuld moet worden.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:4641",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-07-09",
+    "datum_publicatie": "2024-07-09",
+    "parketnummer": "02/324469-21",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Hidde",
+        "voorvoegsel": "",
+        "achternaam": "Hulst"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Emma",
+        "voorvoegsel": "",
+        "achternaam": "Wooning",
+        "rol": "Benadeelde partij; moeder en nabestaande van Lisa die Pelser"
+      },
+      {
+        "voornamen": "Mara",
+        "voorvoegsel": "",
+        "achternaam": "Lathrope",
+        "rol": "Benadeelde partij; zoon en nabestaande van Sterre Hagendoorn-Dachgelder"
+      },
+      {
+        "voornamen": "Lisa",
+        "voorvoegsel": "die",
+        "achternaam": "Pelser",
+        "rol": "Overledene/ slachtoffer (genoemd via nabestaande)"
+      },
+      {
+        "voornamen": "Sterre",
+        "voorvoegsel": "",
+        "achternaam": "Hagendoorn-Dachgelder",
+        "rol": "Overledene/ slachtoffer (genoemd via nabestaande)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "06-11-2020 tot en met 02-11-2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "Hulp bij zelfdoding van zeven personen door het verstrekken van de benodigde poeder, terwijl de zelfdoding is gevolgd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "16-01-2020 tot en met 23-02-2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "Witwassen van ongeveer 75.000",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "16-01-2020 tot en met 23-02-2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "Meermalen niet op de voorgeschreven wijze vervoeren van gevaarlijke stoffen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Globale beslissing is 'OM niet ontvankelijk'; mapping naar soort_beslissing (TSRTBESL) ontbreekt. Overweeg of dit in 'beslissing_rechtspraak' moet worden vastgelegd of uitsluitend per incident met incident_beslissing code 48."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer geboortedatum verdachte: tekst bevat 'geboren op 09-08-1985 1947 te Teteringen' (mogelijk OCR-fout met twee jaren). Exacte geboortedatum/-jaar verifiëren."
+      },
+      {
+        "id": "3",
+        "opmerking": "Controleer adres verdachte: 'Bentebaan 4, 8210BQ Castricum' oogt inconsistent (8210 reeks lijkt niet te passen bij Castricum). Verifieer straatnaam en postcode/woonplaats."
+      },
+      {
+        "id": "4",
+        "opmerking": "Verifieer spelling namen slachtoffers/nabestaanden: 'Lisa die Pelser' (voorvoegsel mogelijk 'de' i.p.v. 'die') en 'Sterre Hagendoorn-Dachgelder'."
+      },
+      {
+        "id": "5",
+        "opmerking": "Overweeg of onttrekking aan het verkeer/teruggave van inbeslaggenomen voorwerpen als aparte beslissingen of maatregelen moeten worden vastgelegd in het systeem; in dit JSON niet als sanctie opgenomen."
+      },
+      {
+        "id": "6",
+        "opmerking": "Wetsartikelen bij de tenlastegelegde feiten zijn niet expliciet vermeld in de tekst. Voeg waar mogelijk artikelen toe (bijv. hulp bij zelfdoding art. 294 Sr; witwassen art. 420bis/ter Sr; vervoer gevaarlijke stoffen relevante wet/regelgeving) na verificatie."
+      },
+      {
+        "id": "7",
+        "opmerking": "Controleer of 'indicatie_strafrechtelijk_beslag' op true gewenst is in deze context (er zijn beslagbeslissingen, maar geen geldelijke sancties)."
+      },
+      {
+        "id": "8",
+        "opmerking": "Bevestig dat 'indicatie_tegenspraak' op waar moet staan in 'beslissing_rechtspraak' (Bijzondere kenmerken: Op tegenspraak) en of 'beslissing_rechtspraak' object alsnog gevuld moet worden."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 65042,
+    "output_tokens": 670
+  },
+  "error": null
+}

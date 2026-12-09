@@ -1,0 +1,144 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_3979_fictief (2)",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:27:12.248902+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHAMS:2020:3979\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n  \"datum_uitspraak\": \"2020-09-03\",\n  \"datum_publicatie\": \"2021-10-20\",\n  \"parketnummer\": \"23-004379-18\",\n  \"veroordeelde_achternaam\": \"Höning\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Alex\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Guusjelaan\",\n  \"huisnummer\": \"645\",\n  \"postcode\": \"2908 OF\",\n  \"woonplaats\": \"Bladel\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Alex\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Höning\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2020-09-03\",\n      \"soort_rechtsprekend_forum\": \"Afdeling strafrecht\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-08-20\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2018-04-06\",\n      \"pleegtijdstip\": \"20:35\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Jan Boonplein, De Rijp\",\n              \"plaats\": { \"naam\": \"De Rijp\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Taxivervoer verrichten zonder taxameter/boordcomputer (economisch delict)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": []\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"FO-001\",\n      \"opmerking\": \"Geboortedatum in het document is waarschijnlijk OCR-fout ('05-03-2020 1950'). Verifieer correcte geboortedatum (vermoedelijk 05-03-1950).\"\n    },\n    {\n      \"id\": \"FO-002\",\n      \"opmerking\": \"Controleer adres: 'Guusjelaan 645, 2908 OF, Bladel' lijkt inconsistent (postcode 2908 OF past niet bij Bladel). Verifieer straat, huisnummer en juiste postcode/woonplaats.\"\n    },\n    {\n      \"id\": \"FO-003\",\n      \"opmerking\": \"Sancties worden in dit arrest niet expliciet benoemd (vonnis bevestigd). Verifieer uit vonnis eerste aanleg welke straf is opgelegd en voeg deze toe.\"\n    },\n    {\n      \"id\": \"FO-004\",\n      \"opmerking\": \"Wetsartikelen voor de kwalificatie (Wet personenvervoer 2000/Regeling boordcomputer taxi/WED) zijn niet in de tekst genoemd. Voeg exacte wetsartikelen toe na verificatie.\"\n    },\n    {\n      \"id\": \"FO-005\",\n      \"opmerking\": \"Gemeente bij locatie 'De Rijp' niet ingevuld. Overweeg invullen (thans gemeente Alkmaar) na verificatie.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2020:3979",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-09-03",
+    "datum_publicatie": "2021-10-20",
+    "parketnummer": "23-004379-18",
+    "veroordeelde_achternaam": "Höning",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Alex",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Guusjelaan",
+    "huisnummer": "645",
+    "postcode": "2908 OF",
+    "woonplaats": "Bladel",
+    "verdachten": [
+      {
+        "voornamen": "Alex",
+        "voorvoegsel": "",
+        "achternaam": "Höning"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-09-03",
+        "soort_rechtsprekend_forum": "Afdeling strafrecht",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2020-08-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": "2018-04-06",
+        "pleegtijdstip": "20:35",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Jan Boonplein, De Rijp",
+                "plaats": {
+                  "naam": "De Rijp"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Taxivervoer verrichten zonder taxameter/boordcomputer (economisch delict)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "FO-001",
+        "opmerking": "Geboortedatum in het document is waarschijnlijk OCR-fout ('05-03-2020 1950'). Verifieer correcte geboortedatum (vermoedelijk 05-03-1950)."
+      },
+      {
+        "id": "FO-002",
+        "opmerking": "Controleer adres: 'Guusjelaan 645, 2908 OF, Bladel' lijkt inconsistent (postcode 2908 OF past niet bij Bladel). Verifieer straat, huisnummer en juiste postcode/woonplaats."
+      },
+      {
+        "id": "FO-003",
+        "opmerking": "Sancties worden in dit arrest niet expliciet benoemd (vonnis bevestigd). Verifieer uit vonnis eerste aanleg welke straf is opgelegd en voeg deze toe."
+      },
+      {
+        "id": "FO-004",
+        "opmerking": "Wetsartikelen voor de kwalificatie (Wet personenvervoer 2000/Regeling boordcomputer taxi/WED) zijn niet in de tekst genoemd. Voeg exacte wetsartikelen toe na verificatie."
+      },
+      {
+        "id": "FO-005",
+        "opmerking": "Gemeente bij locatie 'De Rijp' niet ingevuld. Overweeg invullen (thans gemeente Alkmaar) na verificatie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 48727,
+    "output_tokens": 425
+  },
+  "error": null
+}

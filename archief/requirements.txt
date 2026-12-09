@@ -1,0 +1,6 @@
+azure-identity>=1.17,<2
+fastapi>=0.115,<1
+openai>=1.50,<4
+PyYAML>=6,<7
+pypdf>=4,<8
+uvicorn[standard]>=0.30,<1

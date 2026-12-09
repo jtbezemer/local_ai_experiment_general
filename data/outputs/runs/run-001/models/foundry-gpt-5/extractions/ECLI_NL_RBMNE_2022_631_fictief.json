@@ -1,0 +1,319 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2022_631_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:04:16.565596+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBMNE:2022:631\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n  \"datum_uitspraak\": \"2022-02-21\",\n  \"datum_publicatie\": \"2023-01-06\",\n  \"parketnummer\": \"16/180716-21\",\n  \"veroordeelde_achternaam\": \"Breugelensis\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Sten\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Nikkisteeg\",\n  \"huisnummer\": \"563\",\n  \"postcode\": \"5982 LY\",\n  \"woonplaats\": \"Hank\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Sten\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Breugelensis\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Dylan\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Ridder-Visser\",\n      \"rol\": \"benadeelde partij (aangeefster)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2022-02-21\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer strafrecht\",\n      \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2022-02-07\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Algemene voorwaarde: gedurende de proeftijd geen strafbaar feit plegen\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 6,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": {\n            \"aantal\": 4,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Dylan Ridder-Visser, hoofdsom € 1.149,51, vermeerderd met wettelijke rente vanaf 2020-12-25\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 114951,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 1000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2020-12-25\",\n                \"bedrag\": \"EUR 0.00\",\n                \"omschrijving\": \"Wettelijke rente vanaf 25-12-2020 tot dag van volledige betaling\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 149.51\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2020-12-25\",\n                \"bedrag\": \"EUR 0.00\",\n                \"omschrijving\": \"Wettelijke rente vanaf 25-12-2020 tot dag van volledige betaling\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 31,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2020-12-25\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Station Breukelen, toiletruimte\",\n              \"plaats\": { \"naam\": \"Breukelen\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Met iemand die de leeftijd van twaalf jaren maar nog niet die van zestien jaren heeft bereikt, buiten echt, ontuchtige handelingen plegen die bestaan uit het seksueel binnendringen van het lichaam\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 245 Sr\",\n              \"omschrijving\": \"Seksueel binnendringen bij persoon tussen 12 en 16 jaar (buiten echt)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"MO-001\",\n      \"opmerking\": \"Controleer het adres van de veroordeelde: 'Nikkisteeg 563, 5982 LY Hank te Wieringerwerf' bevat mogelijk inconsistenties (plaatsnamen Hank en Wieringerwerf lijken beide genoemd). Bevestig juiste woonplaats en postcode.\"\n    },\n    {\n      \"id\": \"MO-002\",\n      \"opmerking\": \"Voorletters van veroordeelde niet expliciet vermeld; indien beschikbaar, aanvullen.\"\n    },\n    {\n      \"id\": \"MO-003\",\n      \"opmerking\": \"Bevestig dat tegenspraak juist is aangevinkt (vonnis op tegenspraak).\"\n    },\n    {\n      \"id\": \"MO-004\",\n      \"opmerking\": \"Verifieer dat de immateriële schade is toegewezen tot € 1.000,00 en materiële schade € 149,51; totale SVM € 1.149,51 met rente vanaf 25-12-2020.\"\n    },\n    {\n      \"id\": \"MO-005\",\n      \"opmerking\": \"Overweeg koppeling van sancties aan het strafbare feit in het systeem; huidige template bevat geen expliciete identificatie van het feit voor referentie.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2022:631",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2022-02-21",
+    "datum_publicatie": "2023-01-06",
+    "parketnummer": "16/180716-21",
+    "veroordeelde_achternaam": "Breugelensis",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Sten",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Nikkisteeg",
+    "huisnummer": "563",
+    "postcode": "5982 LY",
+    "woonplaats": "Hank",
+    "verdachten": [
+      {
+        "voornamen": "Sten",
+        "voorvoegsel": "",
+        "achternaam": "Breugelensis"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Dylan",
+        "voorvoegsel": "",
+        "achternaam": "Ridder-Visser",
+        "rol": "benadeelde partij (aangeefster)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2022-02-21",
+        "soort_rechtsprekend_forum": "Meervoudige kamer strafrecht",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "kanton": "",
+        "datum_zitting": "2022-02-07",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Algemene voorwaarde: gedurende de proeftijd geen strafbaar feit plegen"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 4,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Dylan Ridder-Visser, hoofdsom € 1.149,51, vermeerderd met wettelijke rente vanaf 2020-12-25",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 114951,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 1000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2020-12-25",
+                  "bedrag": "EUR 0.00",
+                  "omschrijving": "Wettelijke rente vanaf 25-12-2020 tot dag van volledige betaling"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 149.51",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2020-12-25",
+                  "bedrag": "EUR 0.00",
+                  "omschrijving": "Wettelijke rente vanaf 25-12-2020 tot dag van volledige betaling"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 31,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2020-12-25",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Station Breukelen, toiletruimte",
+                "plaats": {
+                  "naam": "Breukelen"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Met iemand die de leeftijd van twaalf jaren maar nog niet die van zestien jaren heeft bereikt, buiten echt, ontuchtige handelingen plegen die bestaan uit het seksueel binnendringen van het lichaam",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 245 Sr",
+                "omschrijving": "Seksueel binnendringen bij persoon tussen 12 en 16 jaar (buiten echt)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-001",
+        "opmerking": "Controleer het adres van de veroordeelde: 'Nikkisteeg 563, 5982 LY Hank te Wieringerwerf' bevat mogelijk inconsistenties (plaatsnamen Hank en Wieringerwerf lijken beide genoemd). Bevestig juiste woonplaats en postcode."
+      },
+      {
+        "id": "MO-002",
+        "opmerking": "Voorletters van veroordeelde niet expliciet vermeld; indien beschikbaar, aanvullen."
+      },
+      {
+        "id": "MO-003",
+        "opmerking": "Bevestig dat tegenspraak juist is aangevinkt (vonnis op tegenspraak)."
+      },
+      {
+        "id": "MO-004",
+        "opmerking": "Verifieer dat de immateriële schade is toegewezen tot € 1.000,00 en materiële schade € 149,51; totale SVM € 1.149,51 met rente vanaf 25-12-2020."
+      },
+      {
+        "id": "MO-005",
+        "opmerking": "Overweeg koppeling van sancties aan het strafbare feit in het systeem; huidige template bevat geen expliciete identificatie van het feit voor referentie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 80899,
+    "output_tokens": 914
+  },
+  "error": null
+}

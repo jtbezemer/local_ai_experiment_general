@@ -1,0 +1,11 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_4870_fictief",
+  "source_file": "ECLI_NL_RBGEL_2024_4870_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "failed",
+  "judge_status": "pending",
+  "model_metrics": null,
+  "error": "Set VLAM_API_KEY or OPENAI_API_KEY before benchmarking VLAM."
+}

@@ -1,0 +1,476 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2022_216_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:19:01.439805+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBZWB:2022:216\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2022-01-21\",\n  \"datum_publicatie\": \"2022-01-21\",\n  \"parketnummer\": \"02/216585-20\",\n  \"veroordeelde_achternaam\": \"Vegt\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Lily\",\n  \"veroordeelde_voorletters\": \"L.\",\n  \"straatnaam\": \"Daniëlhof\",\n  \"huisnummer\": \"2\",\n  \"postcode\": \"7389VK\",\n  \"woonplaats\": \"Schore\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Lily\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Vegt\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Nick\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Schuijt-Poncelet\",\n      \"rol\": \"slachtoffer (zwaar lichamelijk letsel)\"\n    },\n    {\n      \"voornamen\": \"Nadia\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kolster\",\n      \"rol\": \"moeder van slachtoffer (benadeelde partij)\"\n    },\n    {\n      \"voornamen\": \"Jens\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Reijers\",\n      \"rol\": \"zus van slachtoffer (benadeelde partij, niet-ontvankelijk)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [\n    {\n      \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"parketnummer\": \"02/700227-17\",\n      \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n      \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" }\n    }\n  ],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2022-01-21\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer Strafrecht\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2022-01-07\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 30,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Nick van der Schuijt-Poncelet\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 24692011,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 200000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2020-08-26\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 46920.11\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2020-08-26\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 330,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Nadia Kolster\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 2538581,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 15000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2020-08-26\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 10385.81\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2020-08-26\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 35,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN4\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"tenuitvoerlegging voorwaardelijke gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [\n        { \"parketnummer\": \"02/700227-17\" }\n      ],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Tenuitvoerlegging eerder opgelegde voorwaardelijke gevangenisstraf\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2020-08-26\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-04-2020 t/m 26-08-2020\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Middelburg\" },\n              \"gemeente\": { \"naam\": \"Middelburg\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Aan zijn schuld te wijten zijn dat een ander zwaar lichamelijk letsel bekomt (art. 308 Sr)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Sr 308\", \"omschrijving\": \"Artikel 308 Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ],\n          \"identificatie_code\": \"FEIT1\"\n        },\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Handelen in strijd met art. 26 lid 1 Wet wapens en munitie m.b.t. vuurwapen cat. III, binnen 5 jaar na eerdere veroordeling\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"WWM 26 lid 1\", \"omschrijving\": \"Artikel 26 lid 1 Wet wapens en munitie\", \"uitvaardigende_instantie\": \"Wet wapens en munitie\" },\n            { \"code\": \"WWM 55\", \"omschrijving\": \"Artikel 55 Wet wapens en munitie\", \"uitvaardigende_instantie\": \"Wet wapens en munitie\" }\n          ],\n          \"identificatie_code\": \"FEIT2\"\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"SAN1\",\n      \"referentie_strafbaar_feit\": \"FEIT1\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN1\",\n      \"referentie_strafbaar_feit\": \"FEIT2\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN2\",\n      \"referentie_strafbaar_feit\": \"FEIT1\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN3\",\n      \"referentie_strafbaar_feit\": \"FEIT1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"MO-001\",\n      \"opmerking\": \"Controleer geboortedatum veroordeelde: in de uitspraak staat 'geboren op 19-12-2013 1993', vermoedelijk 19-12-1993. Bevestiging nodig.\"\n    },\n    {\n      \"id\": \"MO-002\",\n      \"opmerking\": \"Adresgegevens lijken inconsistent (postcode 7389VK hoort mogelijk niet bij Schore). Verifieer juiste postcode/woonplaats.\"\n    },\n    {\n      \"id\": \"MO-003\",\n      \"opmerking\": \"Parketnummer gerelateerde zaak: in de kop staat 02/700227-17 (vord. tul), later wordt 02/700227-27 genoemd. Verifieer het juiste parketnummer voor de TUL.\"\n    },\n    {\n      \"id\": \"MO-004\",\n      \"opmerking\": \"Koppeling sanctie-feit: schema voorziet niet expliciet in identificatie van strafbare feiten; er zijn custom identificatie_codes (FEIT1/FEIT2) toegevoegd. Controleer en pas aan naar interne ID-conventies.\"\n    },\n    {\n      \"id\": \"MO-005\",\n      \"opmerking\": \"Schadevergoedingsmaatregelen: wettelijke rente is opgenomen met ingangsdatum 2020-08-26 maar zonder exacte rentebedragen. Vul zo mogelijk exacte rentebedragen in volgens interne berekeningsregels.\"\n    },\n    {\n      \"id\": \"MO-006\",\n      \"opmerking\": \"Controleer of indicatie_strafrechtelijk_beslag (openstaand bedrag) relevant is; er is onttrekking aan het verkeer van wapens en munitie, maar geen conservatoir beslag.\"\n    },\n    {\n      \"id\": \"MO-007\",\n      \"opmerking\": \"Overweeg of sanctiedeel 'Aftrek voorarrest' expliciet moet worden vastgelegd voor de gevangenisstraf; de uitspraak noemt aftrek, maar exacte duur ontbreekt.\"\n    },\n    {\n      \"id\": \"MO-008\",\n      \"opmerking\": \"Slachtoffernaam: in de bewezenverklaring wordt ook 'Nikki Brandt, thans genaamd Nick van der Schuijt-Poncelet' vermeld. Bevestig de juiste huidige naam voor registratiesystemen.\"\n    },\n    {\n      \"id\": \"MO-009\",\n      \"opmerking\": \"Pleegtijdstip schietincident: tekst noemt schot rond 15:58 met later 112-telefoontje om 18:17. Indien noodzakelijk, leg exact tijdstip vast.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2022:216",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2022-01-21",
+    "datum_publicatie": "2022-01-21",
+    "parketnummer": "02/216585-20",
+    "veroordeelde_achternaam": "Vegt",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Lily",
+    "veroordeelde_voorletters": "L.",
+    "straatnaam": "Daniëlhof",
+    "huisnummer": "2",
+    "postcode": "7389VK",
+    "woonplaats": "Schore",
+    "verdachten": [
+      {
+        "voornamen": "Lily",
+        "voorvoegsel": "",
+        "achternaam": "Vegt"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Nick",
+        "voorvoegsel": "van der",
+        "achternaam": "Schuijt-Poncelet",
+        "rol": "slachtoffer (zwaar lichamelijk letsel)"
+      },
+      {
+        "voornamen": "Nadia",
+        "voorvoegsel": "",
+        "achternaam": "Kolster",
+        "rol": "moeder van slachtoffer (benadeelde partij)"
+      },
+      {
+        "voornamen": "Jens",
+        "voorvoegsel": "",
+        "achternaam": "Reijers",
+        "rol": "zus van slachtoffer (benadeelde partij, niet-ontvankelijk)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+        "parketnummer": "02/700227-17",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "01",
+          "omschrijving": "Strafzaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2022-01-21",
+        "soort_rechtsprekend_forum": "Meervoudige kamer Strafrecht",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": "",
+        "datum_zitting": "2022-01-07",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN1",
+        "volgnummer": "1",
+        "soort_sanctie": "gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 30,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN2",
+        "volgnummer": "2",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Nick van der Schuijt-Poncelet",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 24692011,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 200000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2020-08-26",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 46920.11",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2020-08-26",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 330,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN3",
+        "volgnummer": "3",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Nadia Kolster",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 2538581,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 15000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2020-08-26",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 10385.81",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2020-08-26",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 2020-08-26 tot aan de dag der voldoening"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 35,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN4",
+        "volgnummer": "4",
+        "soort_sanctie": "tenuitvoerlegging voorwaardelijke gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [
+          {
+            "parketnummer": "02/700227-17"
+          }
+        ],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Tenuitvoerlegging eerder opgelegde voorwaardelijke gevangenisstraf",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2020-08-26",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-04-2020 t/m 26-08-2020",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Middelburg"
+                },
+                "gemeente": {
+                  "naam": "Middelburg"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Aan zijn schuld te wijten zijn dat een ander zwaar lichamelijk letsel bekomt (art. 308 Sr)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 308",
+                "omschrijving": "Artikel 308 Wetboek van Strafrecht",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ],
+            "identificatie_code": "FEIT1"
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Handelen in strijd met art. 26 lid 1 Wet wapens en munitie m.b.t. vuurwapen cat. III, binnen 5 jaar na eerdere veroordeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "WWM 26 lid 1",
+                "omschrijving": "Artikel 26 lid 1 Wet wapens en munitie",
+                "uitvaardigende_instantie": "Wet wapens en munitie"
+              },
+              {
+                "code": "WWM 55",
+                "omschrijving": "Artikel 55 Wet wapens en munitie",
+                "uitvaardigende_instantie": "Wet wapens en munitie"
+              }
+            ],
+            "identificatie_code": "FEIT2"
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN1",
+        "referentie_strafbaar_feit": "FEIT1"
+      },
+      {
+        "referentie_sanctie": "SAN1",
+        "referentie_strafbaar_feit": "FEIT2"
+      },
+      {
+        "referentie_sanctie": "SAN2",
+        "referentie_strafbaar_feit": "FEIT1"
+      },
+      {
+        "referentie_sanctie": "SAN3",
+        "referentie_strafbaar_feit": "FEIT1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-001",
+        "opmerking": "Controleer geboortedatum veroordeelde: in de uitspraak staat 'geboren op 19-12-2013 1993', vermoedelijk 19-12-1993. Bevestiging nodig."
+      },
+      {
+        "id": "MO-002",
+        "opmerking": "Adresgegevens lijken inconsistent (postcode 7389VK hoort mogelijk niet bij Schore). Verifieer juiste postcode/woonplaats."
+      },
+      {
+        "id": "MO-003",
+        "opmerking": "Parketnummer gerelateerde zaak: in de kop staat 02/700227-17 (vord. tul), later wordt 02/700227-27 genoemd. Verifieer het juiste parketnummer voor de TUL."
+      },
+      {
+        "id": "MO-004",
+        "opmerking": "Koppeling sanctie-feit: schema voorziet niet expliciet in identificatie van strafbare feiten; er zijn custom identificatie_codes (FEIT1/FEIT2) toegevoegd. Controleer en pas aan naar interne ID-conventies."
+      },
+      {
+        "id": "MO-005",
+        "opmerking": "Schadevergoedingsmaatregelen: wettelijke rente is opgenomen met ingangsdatum 2020-08-26 maar zonder exacte rentebedragen. Vul zo mogelijk exacte rentebedragen in volgens interne berekeningsregels."
+      },
+      {
+        "id": "MO-006",
+        "opmerking": "Controleer of indicatie_strafrechtelijk_beslag (openstaand bedrag) relevant is; er is onttrekking aan het verkeer van wapens en munitie, maar geen conservatoir beslag."
+      },
+      {
+        "id": "MO-007",
+        "opmerking": "Overweeg of sanctiedeel 'Aftrek voorarrest' expliciet moet worden vastgelegd voor de gevangenisstraf; de uitspraak noemt aftrek, maar exacte duur ontbreekt."
+      },
+      {
+        "id": "MO-008",
+        "opmerking": "Slachtoffernaam: in de bewezenverklaring wordt ook 'Nikki Brandt, thans genaamd Nick van der Schuijt-Poncelet' vermeld. Bevestig de juiste huidige naam voor registratiesystemen."
+      },
+      {
+        "id": "MO-009",
+        "opmerking": "Pleegtijdstip schietincident: tekst noemt schot rond 15:58 met later 112-telefoontje om 18:17. Indien noodzakelijk, leg exact tijdstip vast."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 106496,
+    "output_tokens": 1421
+  },
+  "error": null
+}

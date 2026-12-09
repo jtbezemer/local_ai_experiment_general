@@ -1,0 +1,236 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_2165_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:53:30.630930+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBGEL:2021:2165\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2021-04-15\",\n  \"datum_publicatie\": \"2021-05-21\",\n  \"parketnummer\": \"05/720347-17\",\n  \"veroordeelde_achternaam\": \"Dennenberg-van den Nieuwenhuijsen\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Jari\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Fayring\",\n  \"huisnummer\": \"280\",\n  \"postcode\": \"5583 JF\",\n  \"woonplaats\": \"Noordscheschut\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jari\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Dennenberg-van den Nieuwenhuijsen\"\n    },\n    {\n      \"voornamen\": \"Twan\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Carnotte\"\n    },\n    {\n      \"voornamen\": \"Bilal\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Krabbe-Heyne\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2021-04-15\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer (Team strafrecht)\",\n      \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2021-03-25\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN001\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 21,\n            \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"2 oktober 2017 tot en met 31 oktober 2017\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Perceel aan de Davidbaan 9 8210 PU Zaltbommel\",\n              \"plaats\": {\n                \"naam\": \"Zuidwolde\"\n              },\n              \"gemeente\": {\n                \"naam\": \"De Wolden\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT001\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Medeplegen van: om een feit, bedoeld in het vierde lid van artikel 10 Opiumwet, voor te bereiden of te bevorderen, voorwerpen en stoffen voorhanden hebben, waarvan hij weet of ernstige reden heeft om te vermoeden dat zij bestemd zijn tot het plegen van dat feit\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Opiumwet art. 10a\",\n              \"omschrijving\": \"Voorbereidingshandelingen Opiumwet\",\n              \"uitvaardigende_instantie\": \"Opiumwet\"\n            },\n            {\n              \"code\": \"Wetboek van Strafrecht art. 47\",\n              \"omschrijving\": \"Medeplegen\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Wetboek van Strafrecht art. 63\",\n              \"omschrijving\": \"Samenloop/recidive (art. 63 Sr)\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Opiumwet art. 13\",\n              \"omschrijving\": \"Bepalingen inzake Opiumwet\",\n              \"uitvaardigende_instantie\": \"Opiumwet\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"SAN001\",\n      \"referentie_strafbaar_feit\": \"FEIT001\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"MF-001\",\n      \"opmerking\": \"Controleer geboortedatum: tekst bevat 'geboren op 24-07-1993 1988', vermoedelijk OCR-fout. Vaststellen juiste geboortedatum/jaar.\"\n    },\n    {\n      \"id\": \"MF-002\",\n      \"opmerking\": \"Controleer adresgegevens: 'Fayring 280, 5583 JF Noordscheschut' lijkt inconsistent (postcode 5583 JF hoort niet bij Noordscheschut). Overnemen uit brondocument of BRP verifiëren.\"\n    },\n    {\n      \"id\": \"MF-003\",\n      \"opmerking\": \"Controleer locatie-informatie: Tenlastelegging noemt 'Zuidwolde, gemeente De Wolden' terwijl adresregel telkens 'Davidbaan 9 8210 PU Zaltbommel' vermeldt. Vaststellen juiste plaats/locatie.\"\n    },\n    {\n      \"id\": \"MF-004\",\n      \"opmerking\": \"Verifieer schrijfwijze achternaam veroordeelde (hyphen en eventuele voorvoegsels) voor uniforme registratie.\"\n    },\n    {\n      \"id\": \"MF-005\",\n      \"opmerking\": \"Bevestig dat alleen gevangenisstraf (21 maanden) is opgelegd en geen geldboete of overige maatregelen; OM-eis vermeldde boete maar rechtbank wees af.\"\n    },\n    {\n      \"id\": \"MF-006\",\n      \"opmerking\": \"Overweeg of 'aftrek voorarrest' als sanctiedeel (code 04) met hoeveelheid moet worden vastgelegd; in vonnis ontbreekt exacte duur.\"\n    },\n    {\n      \"id\": \"MF-007\",\n      \"opmerking\": \"Controleer of mede-verdachtenlijst compleet is (Twan Carnotte, Bilal Krabbe-Heyne). 'Amin Schipper' werd genoemd in observaties, maar onduidelijk of formeel verdachte.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2021:2165",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2021-04-15",
+    "datum_publicatie": "2021-05-21",
+    "parketnummer": "05/720347-17",
+    "veroordeelde_achternaam": "Dennenberg-van den Nieuwenhuijsen",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jari",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Fayring",
+    "huisnummer": "280",
+    "postcode": "5583 JF",
+    "woonplaats": "Noordscheschut",
+    "verdachten": [
+      {
+        "voornamen": "Jari",
+        "voorvoegsel": "",
+        "achternaam": "Dennenberg-van den Nieuwenhuijsen"
+      },
+      {
+        "voornamen": "Twan",
+        "voorvoegsel": "",
+        "achternaam": "Carnotte"
+      },
+      {
+        "voornamen": "Bilal",
+        "voorvoegsel": "",
+        "achternaam": "Krabbe-Heyne"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2021-04-15",
+        "soort_rechtsprekend_forum": "Meervoudige kamer (Team strafrecht)",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": "",
+        "datum_zitting": "2021-03-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN001",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 21,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "2 oktober 2017 tot en met 31 oktober 2017",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Perceel aan de Davidbaan 9 8210 PU Zaltbommel",
+                "plaats": {
+                  "naam": "Zuidwolde"
+                },
+                "gemeente": {
+                  "naam": "De Wolden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT001",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Medeplegen van: om een feit, bedoeld in het vierde lid van artikel 10 Opiumwet, voor te bereiden of te bevorderen, voorwerpen en stoffen voorhanden hebben, waarvan hij weet of ernstige reden heeft om te vermoeden dat zij bestemd zijn tot het plegen van dat feit",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Opiumwet art. 10a",
+                "omschrijving": "Voorbereidingshandelingen Opiumwet",
+                "uitvaardigende_instantie": "Opiumwet"
+              },
+              {
+                "code": "Wetboek van Strafrecht art. 47",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Wetboek van Strafrecht art. 63",
+                "omschrijving": "Samenloop/recidive (art. 63 Sr)",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Opiumwet art. 13",
+                "omschrijving": "Bepalingen inzake Opiumwet",
+                "uitvaardigende_instantie": "Opiumwet"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN001",
+        "referentie_strafbaar_feit": "FEIT001"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MF-001",
+        "opmerking": "Controleer geboortedatum: tekst bevat 'geboren op 24-07-1993 1988', vermoedelijk OCR-fout. Vaststellen juiste geboortedatum/jaar."
+      },
+      {
+        "id": "MF-002",
+        "opmerking": "Controleer adresgegevens: 'Fayring 280, 5583 JF Noordscheschut' lijkt inconsistent (postcode 5583 JF hoort niet bij Noordscheschut). Overnemen uit brondocument of BRP verifiëren."
+      },
+      {
+        "id": "MF-003",
+        "opmerking": "Controleer locatie-informatie: Tenlastelegging noemt 'Zuidwolde, gemeente De Wolden' terwijl adresregel telkens 'Davidbaan 9 8210 PU Zaltbommel' vermeldt. Vaststellen juiste plaats/locatie."
+      },
+      {
+        "id": "MF-004",
+        "opmerking": "Verifieer schrijfwijze achternaam veroordeelde (hyphen en eventuele voorvoegsels) voor uniforme registratie."
+      },
+      {
+        "id": "MF-005",
+        "opmerking": "Bevestig dat alleen gevangenisstraf (21 maanden) is opgelegd en geen geldboete of overige maatregelen; OM-eis vermeldde boete maar rechtbank wees af."
+      },
+      {
+        "id": "MF-006",
+        "opmerking": "Overweeg of 'aftrek voorarrest' als sanctiedeel (code 04) met hoeveelheid moet worden vastgelegd; in vonnis ontbreekt exacte duur."
+      },
+      {
+        "id": "MF-007",
+        "opmerking": "Controleer of mede-verdachtenlijst compleet is (Twan Carnotte, Bilal Krabbe-Heyne). 'Amin Schipper' werd genoemd in observaties, maar onduidelijk of formeel verdachte."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 79068,
+    "output_tokens": 760
+  },
+  "error": null
+}

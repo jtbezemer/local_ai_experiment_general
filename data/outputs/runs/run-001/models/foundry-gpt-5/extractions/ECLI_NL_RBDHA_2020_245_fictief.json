@@ -1,0 +1,683 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_245_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:44:38.029628+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBDHA:2020:245\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2020-01-16\",\n  \"datum_publicatie\": \"2020-01-16\",\n  \"parketnummer\": \"09/842297-18\",\n  \"veroordeelde_achternaam\": \"Nuwenhuijzen-Scardino\",\n  \"veroordeelde_voorvoegsel\": \"van den\",\n  \"veroordeelde_voornamen\": \"Silke\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Alistraat\",\n  \"huisnummer\": \"5\",\n  \"postcode\": \"2331 DC\",\n  \"woonplaats\": \"De Rijp\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Silke\",\n      \"voorvoegsel\": \"van den\",\n      \"achternaam\": \"Nuwenhuijzen-Scardino\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Mason\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Genefaas\",\n      \"rol\": \"slachtoffer; benadeelde partij (feit 1)\"\n    },\n    {\n      \"voornamen\": \"Sep\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Eerden\",\n      \"rol\": \"slachtoffer; benadeelde partij (feiten 3 en 4)\"\n    },\n    {\n      \"voornamen\": \"Alyssa\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Le Grand\",\n      \"rol\": \"slachtoffer (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Liza\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Strik\",\n      \"rol\": \"slachtoffer (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Sarah\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van der Veen\",\n      \"rol\": \"slachtoffer; benadeelde partij (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Alexander\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kloppert-Nijman\",\n      \"rol\": \"slachtoffer (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Dex\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Fremie\",\n      \"rol\": \"slachtoffer (feit 3)\"\n    },\n    {\n      \"voornamen\": \"Juliette\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Hermans-Henric van den Nuwenhuse\",\n      \"rol\": \"slachtoffer; benadeelde partij (feit 3)\"\n    },\n    {\n      \"voornamen\": \"Aya\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van den Broek\",\n      \"rol\": \"slachtoffer (feit 3)\"\n    },\n    {\n      \"voornamen\": \"Iris\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van der Stael de Jonge\",\n      \"rol\": \"slachtoffer; benadeelde partij (feit 3)\"\n    },\n    {\n      \"voornamen\": \"Dex\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van Bruchem\",\n      \"rol\": \"slachtoffer (OM niet-ontvankelijk; feit 3)\"\n    },\n    {\n      \"voornamen\": \"Zoë\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Dachgelt\",\n      \"rol\": \"slachtoffer (OM niet-ontvankelijk; feit 3)\"\n    },\n    {\n      \"voornamen\": \"Jasper\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Pratt\",\n      \"rol\": \"slachtoffer (OM niet-ontvankelijk; feit 3)\"\n    },\n    {\n      \"voornamen\": \"Feline\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Persijn-Blom\",\n      \"rol\": \"slachtoffer (OM niet-ontvankelijk; feit 3)\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"kader_buitenlandse_zaak\": { \"code\": \"\", \"omschrijving\": \"\" },\n  \"land\": \"\",\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2020-01-16\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2019-12-19\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN-GEVANG-001\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 6,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN-SV-MASON\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) - Mason Genefaas\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Mason Genefaas\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 537127,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 61,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN-SV-SEP\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) - Sep Eerden\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Sep Eerden\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 758000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 72,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN-SV-JULIETTE\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) - Juliette Hermans-Henric van den Nuwenhuse\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Juliette Hermans-Henric van den Nuwenhuse\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 50000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 10,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN-SV-IRIS\",\n      \"volgnummer\": \"5\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) - Iris van der Stael de Jonge\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Iris van der Stael de Jonge\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 57853,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 11,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"SAN-SV-SARAH\",\n      \"volgnummer\": \"6\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel (art. 36f Sr) - Sarah van der Veen\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel t.b.v. Sarah van der Veen\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 50000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling bij gebreke van betaling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 10,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"04-07-2018 tot en met 06-07-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Slaapkamer woning verdachte\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Verkrachting\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 242 Sr\",\n              \"omschrijving\": \"Verkrachting\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-02-2018 tot en met 31-08-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Divers, o.a. online via sociale media\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Poging tot afdreiging, meermalen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 45 Sr\",\n              \"omschrijving\": \"Poging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            },\n            {\n              \"code\": \"Art. 318 Sr\",\n              \"omschrijving\": \"Afdreiging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-10-2017 tot en met 27-11-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Divers, o.a. online via sociale media\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afdreiging, meermalen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 318 Sr\",\n              \"omschrijving\": \"Afdreiging\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-05-2018 tot en met 13-11-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Woning verdachte; openbare wc/ruimte\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        },\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Invalidentoilet universiteitsgebouw (VU faculteit rechten)\",\n              \"plaats\": { \"naam\": \"Amstelveen\" },\n              \"gemeente\": { \"naam\": \"Amstelveen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Verkrachting, meermalen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 242 Sr\",\n              \"omschrijving\": \"Verkrachting\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"SAN-GEVANG-001\",\n      \"referentie_strafbaar_feit\": \"AN50::NN FEIT1\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN-SV-MASON\",\n      \"referentie_strafbaar_feit\": \"AN50::NN FEIT1\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN-SV-SEP\",\n      \"referentie_strafbaar_feit\": \"AN50::NN FEIT4\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN-SV-JULIETTE\",\n      \"referentie_strafbaar_feit\": \"AN50::NN FEIT3\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN-SV-IRIS\",\n      \"referentie_strafbaar_feit\": \"AN50::NN FEIT3\"\n    },\n    {\n      \"referentie_sanctie\": \"SAN-SV-SARAH\",\n      \"referentie_strafbaar_feit\": \"AN50::NN FEIT2\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"HF-001\",\n      \"opmerking\": \"Controleer persoonsgegevens veroordeelde. In de PDF staat 'Silke van den Nuwenhuijzen-Scardino' met mogelijk OCR-fouten. Ook de geboortedatum/jaar en woonplaats/postcode (2331 DC hoort bij Leiden, niet De Rijp) lijken inconsistent.\"\n    },\n    {\n      \"id\": \"HF-002\",\n      \"opmerking\": \"Bevestig of indicatie_strafrechtelijk_beslag true moet zijn (er is beslag met verbeurdverklaring van tablet en telefoon).\"\n    },\n    {\n      \"id\": \"HF-003\",\n      \"opmerking\": \"Verifieer dat de tegenspraak-indicatie correct is (header vermeldt 'Tegenspraak').\"\n    },\n    {\n      \"id\": \"HF-004\",\n      \"opmerking\": \"Controleer koppeling van schadevergoedingsmaatregelen aan feiten: Sep Eerden is toegewezen voor zowel feiten 3 en 4; in de huidige koppeling is deze aan feit 4 gehangen.\"\n    },\n    {\n      \"id\": \"HF-005\",\n      \"opmerking\": \"Overweeg het opnemen van maatregel 'verbeurdverklaring' als aparte sanctie indien systeem dit ondersteunt; thans niet gemodelleerd.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2020:245",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2020-01-16",
+    "datum_publicatie": "2020-01-16",
+    "parketnummer": "09/842297-18",
+    "veroordeelde_achternaam": "Nuwenhuijzen-Scardino",
+    "veroordeelde_voorvoegsel": "van den",
+    "veroordeelde_voornamen": "Silke",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Alistraat",
+    "huisnummer": "5",
+    "postcode": "2331 DC",
+    "woonplaats": "De Rijp",
+    "verdachten": [
+      {
+        "voornamen": "Silke",
+        "voorvoegsel": "van den",
+        "achternaam": "Nuwenhuijzen-Scardino"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mason",
+        "voorvoegsel": "",
+        "achternaam": "Genefaas",
+        "rol": "slachtoffer; benadeelde partij (feit 1)"
+      },
+      {
+        "voornamen": "Sep",
+        "voorvoegsel": "",
+        "achternaam": "Eerden",
+        "rol": "slachtoffer; benadeelde partij (feiten 3 en 4)"
+      },
+      {
+        "voornamen": "Alyssa",
+        "voorvoegsel": "",
+        "achternaam": "Le Grand",
+        "rol": "slachtoffer (feit 2)"
+      },
+      {
+        "voornamen": "Liza",
+        "voorvoegsel": "",
+        "achternaam": "Strik",
+        "rol": "slachtoffer (feit 2)"
+      },
+      {
+        "voornamen": "Sarah",
+        "voorvoegsel": "",
+        "achternaam": "van der Veen",
+        "rol": "slachtoffer; benadeelde partij (feit 2)"
+      },
+      {
+        "voornamen": "Alexander",
+        "voorvoegsel": "",
+        "achternaam": "Kloppert-Nijman",
+        "rol": "slachtoffer (feit 2)"
+      },
+      {
+        "voornamen": "Dex",
+        "voorvoegsel": "",
+        "achternaam": "Fremie",
+        "rol": "slachtoffer (feit 3)"
+      },
+      {
+        "voornamen": "Juliette",
+        "voorvoegsel": "",
+        "achternaam": "Hermans-Henric van den Nuwenhuse",
+        "rol": "slachtoffer; benadeelde partij (feit 3)"
+      },
+      {
+        "voornamen": "Aya",
+        "voorvoegsel": "",
+        "achternaam": "van den Broek",
+        "rol": "slachtoffer (feit 3)"
+      },
+      {
+        "voornamen": "Iris",
+        "voorvoegsel": "",
+        "achternaam": "van der Stael de Jonge",
+        "rol": "slachtoffer; benadeelde partij (feit 3)"
+      },
+      {
+        "voornamen": "Dex",
+        "voorvoegsel": "",
+        "achternaam": "van Bruchem",
+        "rol": "slachtoffer (OM niet-ontvankelijk; feit 3)"
+      },
+      {
+        "voornamen": "Zoë",
+        "voorvoegsel": "",
+        "achternaam": "Dachgelt",
+        "rol": "slachtoffer (OM niet-ontvankelijk; feit 3)"
+      },
+      {
+        "voornamen": "Jasper",
+        "voorvoegsel": "",
+        "achternaam": "Pratt",
+        "rol": "slachtoffer (OM niet-ontvankelijk; feit 3)"
+      },
+      {
+        "voornamen": "Feline",
+        "voorvoegsel": "",
+        "achternaam": "Persijn-Blom",
+        "rol": "slachtoffer (OM niet-ontvankelijk; feit 3)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "kader_buitenlandse_zaak": {
+      "code": "",
+      "omschrijving": ""
+    },
+    "land": "",
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-01-16",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2019-12-19",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN-GEVANG-001",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN-SV-MASON",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) - Mason Genefaas",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Mason Genefaas",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 537127,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 61,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN-SV-SEP",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) - Sep Eerden",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Sep Eerden",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 758000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 72,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN-SV-JULIETTE",
+        "volgnummer": "4",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) - Juliette Hermans-Henric van den Nuwenhuse",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Juliette Hermans-Henric van den Nuwenhuse",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN-SV-IRIS",
+        "volgnummer": "5",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) - Iris van der Stael de Jonge",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Iris van der Stael de Jonge",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 57853,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 11,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SAN-SV-SARAH",
+        "volgnummer": "6",
+        "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr) - Sarah van der Veen",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel t.b.v. Sarah van der Veen",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling bij gebreke van betaling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "04-07-2018 tot en met 06-07-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Slaapkamer woning verdachte",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Verkrachting",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 242 Sr",
+                "omschrijving": "Verkrachting",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-02-2018 tot en met 31-08-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Divers, o.a. online via sociale media",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Poging tot afdreiging, meermalen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 45 Sr",
+                "omschrijving": "Poging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "Art. 318 Sr",
+                "omschrijving": "Afdreiging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-10-2017 tot en met 27-11-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Divers, o.a. online via sociale media",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afdreiging, meermalen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 318 Sr",
+                "omschrijving": "Afdreiging",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-05-2018 tot en met 13-11-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Woning verdachte; openbare wc/ruimte",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          },
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Invalidentoilet universiteitsgebouw (VU faculteit rechten)",
+                "plaats": {
+                  "naam": "Amstelveen"
+                },
+                "gemeente": {
+                  "naam": "Amstelveen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Verkrachting, meermalen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 242 Sr",
+                "omschrijving": "Verkrachting",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN-GEVANG-001",
+        "referentie_strafbaar_feit": "AN50::NN FEIT1"
+      },
+      {
+        "referentie_sanctie": "SAN-SV-MASON",
+        "referentie_strafbaar_feit": "AN50::NN FEIT1"
+      },
+      {
+        "referentie_sanctie": "SAN-SV-SEP",
+        "referentie_strafbaar_feit": "AN50::NN FEIT4"
+      },
+      {
+        "referentie_sanctie": "SAN-SV-JULIETTE",
+        "referentie_strafbaar_feit": "AN50::NN FEIT3"
+      },
+      {
+        "referentie_sanctie": "SAN-SV-IRIS",
+        "referentie_strafbaar_feit": "AN50::NN FEIT3"
+      },
+      {
+        "referentie_sanctie": "SAN-SV-SARAH",
+        "referentie_strafbaar_feit": "AN50::NN FEIT2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "HF-001",
+        "opmerking": "Controleer persoonsgegevens veroordeelde. In de PDF staat 'Silke van den Nuwenhuijzen-Scardino' met mogelijk OCR-fouten. Ook de geboortedatum/jaar en woonplaats/postcode (2331 DC hoort bij Leiden, niet De Rijp) lijken inconsistent."
+      },
+      {
+        "id": "HF-002",
+        "opmerking": "Bevestig of indicatie_strafrechtelijk_beslag true moet zijn (er is beslag met verbeurdverklaring van tablet en telefoon)."
+      },
+      {
+        "id": "HF-003",
+        "opmerking": "Verifieer dat de tegenspraak-indicatie correct is (header vermeldt 'Tegenspraak')."
+      },
+      {
+        "id": "HF-004",
+        "opmerking": "Controleer koppeling van schadevergoedingsmaatregelen aan feiten: Sep Eerden is toegewezen voor zowel feiten 3 en 4; in de huidige koppeling is deze aan feit 4 gehangen."
+      },
+      {
+        "id": "HF-005",
+        "opmerking": "Overweeg het opnemen van maatregel 'verbeurdverklaring' als aparte sanctie indien systeem dit ondersteunt; thans niet gemodelleerd."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 116211,
+    "output_tokens": 1886
+  },
+  "error": null
+}

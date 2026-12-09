@@ -1,0 +1,193 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_1669_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T14:28:51.391789+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHAMS:2024:1669\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2024-06-03\",\n    \"datum_publicatie\": \"2024-06-21\",\n    \"parketnummer\": \"23-002737-23\",\n    \"veroordeelde_achternaam\": \"Reimes-van Salmen\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Bart\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Muurlaan\",\n    \"huisnummer\": \"18\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Duinwarden\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Bart\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Reimes-van Salmen\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n            \"datum_uitspraak\": \"2024-06-03\",\n            \"soort_rechtsprekend_forum\": \"enkelvoudige strafkamer\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"gevangenisstraf\",\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 2,\n                        \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n                    }\n                }\n            ]\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2023-09-24\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"\",\n                            \"plaats\": { \"naam\": \"Amsterdam\" },\n                            \"gemeente\": { \"naam\": \"Amsterdam\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"poging tot diefstal door twee of meer verenigde personen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"art. 45 Sr\", \"omschrijving\": \"Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n                        { \"code\": \"art. 311 Sr\", \"omschrijving\": \"Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n                        { \"code\": \"art. 63 Sr\", \"omschrijving\": \"Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"S1\",\n            \"referentie_strafbaar_feit\": \"F1\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        { \"id\": \"MO-001\", \"opmerking\": \"Controleer geboortedatum: tekst bevat 'op 31-12-2003 1998', onduidelijk of dit 1998-12-31 of 2003-12-31 is.\" },\n        { \"id\": \"MO-002\", \"opmerking\": \"Controleer geboorteplaats en -land: vermeld 'Dieverbrug (Falklandeilanden)' is inconsistent (Dieverbrug ligt in Nederland).\" },\n        { \"id\": \"MO-003\", \"opmerking\": \"Adres betreft 'thans verblijvende in de PI Duinwarden, Muurlaan 18, Duinwarden'; geen postcode aanwezig. Bevestig of detentieadres gebruikt mag worden en of postcode beschikbaar is.\" },\n        { \"id\": \"MO-004\", \"opmerking\": \"Bevestig parsing van naam: 'Reimes-van Salmen' als achternaam zonder apart voorvoegsel.\" },\n        { \"id\": \"MO-005\", \"opmerking\": \"Koppeling sanctie-feit: referentie_strafbaar_feit is placeholder 'F1' (incidentsectie kent geen expliciet ID). Voeg of verifieer intern feit-ID en koppel correct.\" },\n        { \"id\": \"MO-006\", \"opmerking\": \"Aftrek voorarrest (art. 27 Sr) is vermeld; sanctiedeel 'Aftrek voorarrest' niet gekwantificeerd. Indien vereist door systeem, vastleggen duur/dagen van voorarrest.\" },\n        { \"id\": \"MO-007\", \"opmerking\": \"Controleer of art. 63 Sr (samenloop/recidive) als wetsartikel bij het feit moet worden geregistreerd of uitsluitend als toepasselijke bepaling.\" }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:1669",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-06-03",
+    "datum_publicatie": "2024-06-21",
+    "parketnummer": "23-002737-23",
+    "veroordeelde_achternaam": "Reimes-van Salmen",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Bart",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Muurlaan",
+    "huisnummer": "18",
+    "postcode": "",
+    "woonplaats": "Duinwarden",
+    "verdachten": [
+      {
+        "voornamen": "Bart",
+        "voorvoegsel": "",
+        "achternaam": "Reimes-van Salmen"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-06-03",
+        "soort_rechtsprekend_forum": "enkelvoudige strafkamer",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "gevangenisstraf",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-09-24",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot diefstal door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 45 Sr",
+                "omschrijving": "Wetboek van Strafrecht",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "art. 311 Sr",
+                "omschrijving": "Wetboek van Strafrecht",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "art. 63 Sr",
+                "omschrijving": "Wetboek van Strafrecht",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-001",
+        "opmerking": "Controleer geboortedatum: tekst bevat 'op 31-12-2003 1998', onduidelijk of dit 1998-12-31 of 2003-12-31 is."
+      },
+      {
+        "id": "MO-002",
+        "opmerking": "Controleer geboorteplaats en -land: vermeld 'Dieverbrug (Falklandeilanden)' is inconsistent (Dieverbrug ligt in Nederland)."
+      },
+      {
+        "id": "MO-003",
+        "opmerking": "Adres betreft 'thans verblijvende in de PI Duinwarden, Muurlaan 18, Duinwarden'; geen postcode aanwezig. Bevestig of detentieadres gebruikt mag worden en of postcode beschikbaar is."
+      },
+      {
+        "id": "MO-004",
+        "opmerking": "Bevestig parsing van naam: 'Reimes-van Salmen' als achternaam zonder apart voorvoegsel."
+      },
+      {
+        "id": "MO-005",
+        "opmerking": "Koppeling sanctie-feit: referentie_strafbaar_feit is placeholder 'F1' (incidentsectie kent geen expliciet ID). Voeg of verifieer intern feit-ID en koppel correct."
+      },
+      {
+        "id": "MO-006",
+        "opmerking": "Aftrek voorarrest (art. 27 Sr) is vermeld; sanctiedeel 'Aftrek voorarrest' niet gekwantificeerd. Indien vereist door systeem, vastleggen duur/dagen van voorarrest."
+      },
+      {
+        "id": "MO-007",
+        "opmerking": "Controleer of art. 63 Sr (samenloop/recidive) als wetsartikel bij het feit moet worden geregistreerd of uitsluitend als toepasselijke bepaling."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 72227,
+    "output_tokens": 581
+  },
+  "error": null
+}

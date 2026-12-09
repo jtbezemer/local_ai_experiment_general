@@ -1,0 +1,25 @@
+name: localai
+channels:
+  - Microsoft
+  - conda-forge
+  - anaconda
+  - defaults
+dependencies:
+  - azure-ai-ml=2026.09.01
+  - azure-core=2026.09.01
+  - azure-identity=2026.09.01
+  - azureml=0.2.7
+  - ipykernel=7.4.0
+  - mlflow=3.18.0
+  - pandas=3.1.2
+  - numpy=2.5.5
+  - openai=3.66.0
+  - pandas=3.1.2
+- PyYAML
+  - pypdf=7.3.1
+  - pip=26.3
+  - python=3.15.2
+  - scikit-learn=1.9.1
+  - snowflake-connector-python=5.2.0
+  - snowflake-sqlalchemy=2.1.0
+  - sqlalchemy=2.1.10

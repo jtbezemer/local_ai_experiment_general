@@ -1,0 +1,417 @@
+{
+  "case_id": "ECLI_NL_RBLIM_2020_2140_fictief",
+  "model_id": "foundry-gpt-5",
+  "created_at": "2026-12-09T15:01:26.896286+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBLIM:2020:2140\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Limburg\",\n  \"datum_uitspraak\": \"2020-03-13\",\n  \"datum_publicatie\": \"2020-03-13\",\n  \"parketnummer\": \"03/659193-18\",\n  \"veroordeelde_achternaam\": \"Swart\",\n  \"veroordeelde_voorvoegsel\": \"de\",\n  \"veroordeelde_voornamen\": \"Jenna\",\n  \"veroordeelde_voorletters\": \"J.\",\n  \"straatnaam\": \"Marijnpad\",\n  \"huisnummer\": \"654\",\n  \"postcode\": \"3201TT\",\n  \"woonplaats\": \"Hengstdijk\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jenna\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Swart\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Luke\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Everde\",\n      \"rol\": \"slachtoffer / benadeelde partij\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2020-03-13\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige strafkamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Limburg\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-02-28\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [\n    {\n      \"indicatie_buitenland\": false,\n      \"toezichthoudende_instantie\": {\n        \"instantie_code\": \"Reclassering Nederland\"\n      }\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"gevangenisstraf\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Meldplicht bij Reclassering Nederland en zich houden aan aanwijzingen van de reclassering\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Ambulante behandeling bij FFP de Horst of soortgelijke zorgverlener, te bepalen door de reclassering\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Drugsverbod; medewerking aan urinecontroles zoals door de reclassering bepaald\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Contactverbod met Luke Everde zolang het Openbaar Ministerie dit noodzakelijk acht\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Locatieverbod: Teundreef en Simonweg te Leeuwarden zolang het Openbaar Ministerie dit noodzakelijk acht\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 365,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": {\n            \"aantal\": 182,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 183,\n            \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"\",\n        \"soort_sanctiedeel\": { \"code\": \"\", \"omschrijving\": \"\" },\n        \"hoeveelheid\": {\n          \"aantal\": 0,\n          \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"taakstraf (werkstraf)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 60,\n            \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"hechtenis (vervangende hechtenis)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 30,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"S3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel (art. 36f Sr)\",\n      \"type_erkende_leerstraf\": { \"code\": \"\", \"omschrijving\": \"\" },\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Schadevergoedingsmaatregel ten behoeve van Luke Everde\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": {\n            \"aantal\": 100000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 1000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-06-06\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"Wettelijke rente vanaf 2018-06-06 tot aan de dag van volledige voldoening\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 0.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"\",\n                \"bedrag\": \"\",\n                \"omschrijving\": \"\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"gijzeling (bij gebreke van betaling)\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": {\n          \"aantal\": 20,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2018-06-06\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Kruising Teundreef en Simonweg\",\n              \"plaats\": { \"naam\": \"Leeuwarden\" },\n              \"gemeente\": { \"naam\": \"Leeuwarden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Opzettelijk iemand wederrechtelijk van de vrijheid beroven en beroofd houden\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Sr 282\",\n              \"omschrijving\": \"Opzettelijk iemand wederrechtelijk van de vrijheid beroven en beroofd houden\",\n              \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n            }\n          ],\n          \"identificatie_code\": \"F1\"\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S3\", \"referentie_strafbaar_feit\": \"F1\" }\n  ],\n  \"menselijke_opvolging\": [\n    { \"id\": \"MO-001\", \"opmerking\": \"Controleer geslacht/verwijzingen: verdachte 'Jenna de Swart' wordt in het vonnis consequent met 'hij/zijn' aangeduid. Naam lijkt vrouwelijk; verifiëren in BRP/dossier.\" },\n    { \"id\": \"MO-002\", \"opmerking\": \"Controleer geboortedata: in de aanhef staat 'geboren te 14 maart 1987 te Lindedam' (mogelijk typefout; bedoeld 'op 14 maart 1987').\" },\n    { \"id\": \"MO-003\", \"opmerking\": \"Controleer adres: Marijnpad 654, 3201TT Hengstdijk. Postcode/plaatscombinatie lijkt ongebruikelijk; verifiëren.\" },\n    { \"id\": \"MO-004\", \"opmerking\": \"Inconsistentie slachtofferleeftijd: tekst spreekt over zesjarig meisje, maar later (bij contactverbod) staat 'geboren op 22 augustus 1991'. Verifiëren identiteit/anonimisatie van het slachtoffer.\" },\n    { \"id\": \"MO-005\", \"opmerking\": \"Bevestig berekening sanctiedelen gevangenisstraf: totaal 365 dagen, waarvan 182 voorwaardelijk; uit te voeren 183 dagen.\" },\n    { \"id\": \"MO-006\", \"opmerking\": \"Schadevergoedingsmaatregel: wettelijke rente vanaf 2018-06-06 toegewezen; exact rentebedrag niet gekwantificeerd. Controleren of aanvullende registratie nodig is.\" },\n    { \"id\": \"MO-007\", \"opmerking\": \"Toezichthoudende instantie voor voorwaarden is 'Reclassering Nederland'. Indien codering vereist, vul de juiste instantiecode in.\" },\n    { \"id\": \"MO-008\", \"opmerking\": \"Controleer of aanvullende wetsartikelen (14a/b/c Sr, 22c/d Sr) t.b.v. strafmodaliteiten separaat moeten worden vastgelegd voor het strafbaar feit of uitsluitend bij sanctie.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBLIM:2020:2140",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Limburg",
+    "datum_uitspraak": "2020-03-13",
+    "datum_publicatie": "2020-03-13",
+    "parketnummer": "03/659193-18",
+    "veroordeelde_achternaam": "Swart",
+    "veroordeelde_voorvoegsel": "de",
+    "veroordeelde_voornamen": "Jenna",
+    "veroordeelde_voorletters": "J.",
+    "straatnaam": "Marijnpad",
+    "huisnummer": "654",
+    "postcode": "3201TT",
+    "woonplaats": "Hengstdijk",
+    "verdachten": [
+      {
+        "voornamen": "Jenna",
+        "voorvoegsel": "de",
+        "achternaam": "Swart"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Luke",
+        "voorvoegsel": "",
+        "achternaam": "Everde",
+        "rol": "slachtoffer / benadeelde partij"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-03-13",
+        "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+        "rechtsprekende_instantie": "Rechtbank Limburg",
+        "kanton": "",
+        "datum_zitting": "2020-02-28",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": "Reclassering Nederland"
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "gevangenisstraf",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Meldplicht bij Reclassering Nederland en zich houden aan aanwijzingen van de reclassering"
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Ambulante behandeling bij FFP de Horst of soortgelijke zorgverlener, te bepalen door de reclassering"
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Drugsverbod; medewerking aan urinecontroles zoals door de reclassering bepaald"
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Contactverbod met Luke Everde zolang het Openbaar Ministerie dit noodzakelijk acht"
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Locatieverbod: Teundreef en Simonweg te Leeuwarden zolang het Openbaar Ministerie dit noodzakelijk acht"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 365,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 182,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 183,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "",
+          "soort_sanctiedeel": {
+            "code": "",
+            "omschrijving": ""
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "",
+              "omschrijving": ""
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "taakstraf (werkstraf)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 60,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [],
+        "vervangende_sanctie": {
+          "soort_sanctie": "hechtenis (vervangende hechtenis)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 30,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S3",
+        "volgnummer": "3",
+        "soort_sanctie": "schadevergoedingsmaatregel (art. 36f Sr)",
+        "type_erkende_leerstraf": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Schadevergoedingsmaatregel ten behoeve van Luke Everde",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 1000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-06-06",
+                  "bedrag": "",
+                  "omschrijving": "Wettelijke rente vanaf 2018-06-06 tot aan de dag van volledige voldoening"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 0.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "",
+                  "bedrag": "",
+                  "omschrijving": ""
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling (bij gebreke van betaling)",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 20,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-06-06",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Kruising Teundreef en Simonweg",
+                "plaats": {
+                  "naam": "Leeuwarden"
+                },
+                "gemeente": {
+                  "naam": "Leeuwarden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk iemand wederrechtelijk van de vrijheid beroven en beroofd houden",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Sr 282",
+                "omschrijving": "Opzettelijk iemand wederrechtelijk van de vrijheid beroven en beroofd houden",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ],
+            "identificatie_code": "F1"
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S3",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-001",
+        "opmerking": "Controleer geslacht/verwijzingen: verdachte 'Jenna de Swart' wordt in het vonnis consequent met 'hij/zijn' aangeduid. Naam lijkt vrouwelijk; verifiëren in BRP/dossier."
+      },
+      {
+        "id": "MO-002",
+        "opmerking": "Controleer geboortedata: in de aanhef staat 'geboren te 14 maart 1987 te Lindedam' (mogelijk typefout; bedoeld 'op 14 maart 1987')."
+      },
+      {
+        "id": "MO-003",
+        "opmerking": "Controleer adres: Marijnpad 654, 3201TT Hengstdijk. Postcode/plaatscombinatie lijkt ongebruikelijk; verifiëren."
+      },
+      {
+        "id": "MO-004",
+        "opmerking": "Inconsistentie slachtofferleeftijd: tekst spreekt over zesjarig meisje, maar later (bij contactverbod) staat 'geboren op 22 augustus 1991'. Verifiëren identiteit/anonimisatie van het slachtoffer."
+      },
+      {
+        "id": "MO-005",
+        "opmerking": "Bevestig berekening sanctiedelen gevangenisstraf: totaal 365 dagen, waarvan 182 voorwaardelijk; uit te voeren 183 dagen."
+      },
+      {
+        "id": "MO-006",
+        "opmerking": "Schadevergoedingsmaatregel: wettelijke rente vanaf 2018-06-06 toegewezen; exact rentebedrag niet gekwantificeerd. Controleren of aanvullende registratie nodig is."
+      },
+      {
+        "id": "MO-007",
+        "opmerking": "Toezichthoudende instantie voor voorwaarden is 'Reclassering Nederland'. Indien codering vereist, vul de juiste instantiecode in."
+      },
+      {
+        "id": "MO-008",
+        "opmerking": "Controleer of aanvullende wetsartikelen (14a/b/c Sr, 22c/d Sr) t.b.v. strafmodaliteiten separaat moeten worden vastgelegd voor het strafbaar feit of uitsluitend bij sanctie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 93277,
+    "output_tokens": 1202
+  },
+  "error": null
+}

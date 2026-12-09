@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_4641_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_4641_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 65042,
+    "output_tokens": 670
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/324469-21",
+      "actual": "02/324469-21"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "Correctly captures core identifiers, people, and three incident-level non-admissibility decisions, but omits the court decision and both confiscation-related dispositions, incorrectly supplies offense qualifications and adult criminal law, and misses several required follow-up details.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identifiers, dates, names, and blank convicted-person/address fields match. However, the omitted court-decision record loses the hearing date, chamber, judgment type, and appearance indicators."
+      },
+      {
+        "name": "Sanctions",
+        "score": 1.0,
+        "rationale": "The sanctions array is empty instead of recording withdrawal from circulation and return of seized property to the defendant's heirs. Follow-up mentions these dispositions but does not capture them structurally or identify the relevant seized items."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Preserves three separate incidents, their substantive periods, decision code 48, and empty legal-article arrays. Incorrectly treats allegation summaries as judicial qualifications, supplies adult criminal law instead of null, and omits the global death-based decision and article 69 explanation."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Related-case and sanction-link arrays correctly remain empty, and family relationships are largely preserved through the beneficiaries' descriptions. Missing follow-up omits seized-item references and the explanation for not linking confiscation dispositions to offenses."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON includes useful flags for inconsistent birth data, address, names, and decision mapping. However, required decision and sanction records are empty; incident dates use different formatting and empty strings instead of null. Follow-up omits death details, missing annexes, textual contamination, civil claims and amounts, zero costs, and several expected contextual explanations."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"Correctly captures core identifiers, people, and three incident-level non-admissibility decisions, but omits the court decision and both confiscation-related dispositions, incorrectly supplies offense qualifications and adult criminal law, and misses several required follow-up details.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identifiers, dates, names, and blank convicted-person/address fields match. However, the omitted court-decision record loses the hearing date, chamber, judgment type, and appearance indicators.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 1,\n      \"rationale\": \"The sanctions array is empty instead of recording withdrawal from circulation and return of seized property to the defendant's heirs. Follow-up mentions these dispositions but does not capture them structurally or identify the relevant seized items.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Preserves three separate incidents, their substantive periods, decision code 48, and empty legal-article arrays. Incorrectly treats allegation summaries as judicial qualifications, supplies adult criminal law instead of null, and omits the global death-based decision and article 69 explanation.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Related-case and sanction-link arrays correctly remain empty, and family relationships are largely preserved through the beneficiaries' descriptions. Missing follow-up omits seized-item references and the explanation for not linking confiscation dispositions to offenses.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON includes useful flags for inconsistent birth data, address, names, and decision mapping. However, required decision and sanction records are empty; incident dates use different formatting and empty strings instead of null. Follow-up omits death details, missing annexes, textual contamination, civil claims and amounts, zero costs, and several expected contextual explanations.\"\n    }\n  ]\n}"
+  }
+}

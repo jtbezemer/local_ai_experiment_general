@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_6820_fictief",
+  "source_file": "ECLI_NL_RBZWB_2025_6820_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 95243,
+    "output_tokens": 1072
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/054079-25",
+      "actual": "02/054079-25"
+    }
+  },
+  "judge": {
+    "score": 3.5,
+    "rationale": "The candidate captures the case metadata, both proven offenses, principal sanctions, and all sanction-to-offense links, but omits several conditions, legal provisions, personal fields, and required uncertainty handling.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Court, case identifiers, dates, names, and residential address fields match. Birth-date/year null fields and gender are missing, the minority indicator is incorrectly false rather than unknown, and Molegraaf Groep is omitted from victims."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records 12 months imprisonment, 6 months suspended, two-year probation, and the two-year area ban without immediate enforceability. Omits pretrial-detention deduction, the general condition, and identity-verification condition; misclassifies supervision as a special condition. Replacement detention has an incorrect part code, and its cumulative maximum appears only in follow-up, while continued applicability of the measure is omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Both offenses remain separately identified with correct decisions and core qualifications. However, single-act concurrence is omitted, as are Opiumwet article 1(4) and Criminal Code articles 55(1), 14a–14c, 38v, and 38w from the legal-provision lists. Article 47 lacks the expected subsection precision."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "All four sanction-to-offense links are present and resolve correctly despite renamed identifiers. Related-case and payment-link arrays correctly remain empty."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON preserves most major sections and flags birth, geographic, and co-defendant inconsistencies. However, the supervision record is missing, separate incident records are collapsed, and several expected nulls become empty strings. Follow-up omits detention-deduction duration, supervision-provider ambiguity, sanction coding, victim-registration uncertainty, schema compatibility, and the scope of shared legal grounds."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.5,\n  \"rationale\": \"The candidate captures the case metadata, both proven offenses, principal sanctions, and all sanction-to-offense links, but omits several conditions, legal provisions, personal fields, and required uncertainty handling.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Court, case identifiers, dates, names, and residential address fields match. Birth-date/year null fields and gender are missing, the minority indicator is incorrectly false rather than unknown, and Molegraaf Groep is omitted from victims.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records 12 months imprisonment, 6 months suspended, two-year probation, and the two-year area ban without immediate enforceability. Omits pretrial-detention deduction, the general condition, and identity-verification condition; misclassifies supervision as a special condition. Replacement detention has an incorrect part code, and its cumulative maximum appears only in follow-up, while continued applicability of the measure is omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Both offenses remain separately identified with correct decisions and core qualifications. However, single-act concurrence is omitted, as are Opiumwet article 1(4) and Criminal Code articles 55(1), 14a–14c, 38v, and 38w from the legal-provision lists. Article 47 lacks the expected subsection precision.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"All four sanction-to-offense links are present and resolve correctly despite renamed identifiers. Related-case and payment-link arrays correctly remain empty.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON preserves most major sections and flags birth, geographic, and co-defendant inconsistencies. However, the supervision record is missing, separate incident records are collapsed, and several expected nulls become empty strings. Follow-up omits detention-deduction duration, supervision-provider ambiguity, sanction coding, victim-registration uncertainty, schema compatibility, and the scope of shared legal grounds.\"\n    }\n  ]\n}"
+  }
+}
