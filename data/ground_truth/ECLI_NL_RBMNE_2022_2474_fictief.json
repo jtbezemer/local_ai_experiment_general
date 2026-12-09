@@ -1,0 +1,450 @@
+{
+  "ecli": "ECLI:NL:RBMNE:2022:2474",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+  "datum_uitspraak": "2022-06-27",
+  "datum_publicatie": "2022-06-27",
+  "parketnummer": "16-271512-21",
+  "veroordeelde_achternaam": "Kramer-Giselmeyer",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Tijmen",
+  "veroordeelde_voorletters": "T.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": 1984,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "Lelystad",
+  "verdachten": [
+    {
+      "voornamen": "Tijmen",
+      "voorvoegsel": "",
+      "achternaam": "Kramer-Giselmeyer"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Pippa",
+      "voorvoegsel": "",
+      "achternaam": "Kuit-Vandenbergh",
+      "rol": "Overledene op wie feiten 1 en 2 betrekking hebben."
+    },
+    {
+      "voornamen": "Naud",
+      "voorvoegsel": "",
+      "achternaam": "Versluijs",
+      "rol": "Benadeelde partij; vordering niet-ontvankelijk verklaard."
+    },
+    {
+      "voornamen": "Ella",
+      "voorvoegsel": "",
+      "achternaam": "Strik",
+      "rol": "Benadeelde partij; vordering niet-ontvankelijk verklaard."
+    },
+    {
+      "voornamen": "Stijn Heribert",
+      "voorvoegsel": "van",
+      "achternaam": "Laon",
+      "rol": "Benadeelde partij; vordering niet-ontvankelijk verklaard."
+    },
+    {
+      "voornamen": "Wesley",
+      "voorvoegsel": "",
+      "achternaam": "Saxo",
+      "rol": "Benadeelde partij; vordering niet-ontvankelijk verklaard."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2022-06-27",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+      "kanton": null,
+      "datum_zitting": "2022-06-13",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 12,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": null
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Teruggave inbeslaggenomen voorwerpen aan degene die redelijkerwijs als rechthebbende kan worden aangemerkt",
+      "voorwerpen": [
+        {
+          "omschrijving": "1 telefoontoestel, Samsung",
+          "beslagreferentie": "PL0900-2021320568-G2888773"
+        },
+        {
+          "omschrijving": "1 telefoontoestel, onbekend",
+          "beslagreferentie": "PL0900-2021320568-G2888776"
+        },
+        {
+          "omschrijving": "1 telefoontoestel",
+          "beslagreferentie": "/MD3R021115_691150"
+        },
+        {
+          "omschrijving": "1 computer, tablet",
+          "beslagreferentie": "PL0900-2021320212-2888368"
+        },
+        {
+          "omschrijving": "1 telefoontoestel",
+          "beslagreferentie": "2888344"
+        },
+        {
+          "omschrijving": "1 telefoontoestel",
+          "beslagreferentie": "PL0900-2021320212-2888339"
+        },
+        {
+          "omschrijving": "1 telefoontoestel",
+          "beslagreferentie": "PL0900-2021320212-2888338"
+        },
+        {
+          "omschrijving": "1 mes",
+          "beslagreferentie": "PL0900-2021320212-2888315"
+        },
+        {
+          "omschrijving": "1 paar schoenen",
+          "beslagreferentie": "PL0900-2021320212-2889628"
+        },
+        {
+          "omschrijving": "1 handdoek",
+          "beslagreferentie": "PL0900-2021320212-2889616"
+        },
+        {
+          "omschrijving": "1 handdoek",
+          "beslagreferentie": "PL0900-2021320212-2889614"
+        },
+        {
+          "omschrijving": "1 vloerkleed",
+          "beslagreferentie": "PL0900-2021320212-2889613"
+        },
+        {
+          "omschrijving": "1 beddengoed",
+          "beslagreferentie": "PL0900-2021320212-2889612"
+        },
+        {
+          "omschrijving": "1 broek",
+          "beslagreferentie": "PL0900-2021320212-2889611"
+        },
+        {
+          "omschrijving": "1 shirt",
+          "beslagreferentie": "PL0900-2021320212-2889610"
+        },
+        {
+          "omschrijving": "1 tas",
+          "beslagreferentie": "PL0900-2021320212-2889606"
+        },
+        {
+          "omschrijving": "1 mat",
+          "beslagreferentie": "PL0900-2021320212-2887859"
+        },
+        {
+          "omschrijving": "1 mat",
+          "beslagreferentie": "PL0900-2021320212-2887849"
+        },
+        {
+          "omschrijving": "1 mat",
+          "beslagreferentie": "PL0900-2021320212-2887848"
+        },
+        {
+          "omschrijving": "1 handdoek",
+          "beslagreferentie": "PL0900-2021320212-2887847"
+        },
+        {
+          "omschrijving": "1 handdoek",
+          "beslagreferentie": "PL0900-2021320212-2887846"
+        },
+        {
+          "omschrijving": "1 dekbed",
+          "beslagreferentie": "PL0900-2021320212-2887845"
+        },
+        {
+          "omschrijving": "1 kleding",
+          "beslagreferentie": "PL0900-2021320212-2887844"
+        },
+        {
+          "omschrijving": "1 dekbed",
+          "beslagreferentie": "PL0900-2021320212-2887843"
+        },
+        {
+          "omschrijving": "1 jas",
+          "beslagreferentie": "PL0900-2021320212-2887842"
+        },
+        {
+          "omschrijving": "1 telefoontoestel, blauw, Samsung",
+          "beslagreferentie": "G2888775"
+        },
+        {
+          "omschrijving": "1 simkaart, KPN",
+          "beslagreferentie": "G2888769"
+        },
+        {
+          "omschrijving": "1 telefoontoestel, blauw, Samsung",
+          "beslagreferentie": "PL0900-2021320568-G2888779"
+        },
+        {
+          "omschrijving": "1 telefoontoestel, gebarsten display, zwart, Samsung",
+          "beslagreferentie": "PL0900-2021320568-G2892607"
+        }
+      ],
+      "sanctiedeel": [],
+      "vervangende_sanctie": null
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2021-09-29",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Chalet van verdachte",
+              "plaats": {
+                "naam": "Voorthuizen"
+              },
+              "gemeente": {
+                "naam": "Barneveld"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1_primair",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd: moord dan wel doodslag.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "287 Sr",
+              "omschrijving": "Doodslag",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "289 Sr",
+              "omschrijving": "Moord",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "feit_1_subsidiair",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd: zware mishandeling, terwijl het feit de dood ten gevolge heeft.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "302 lid 1 Sr",
+              "omschrijving": "Zware mishandeling",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "302 lid 2 Sr",
+              "omschrijving": "Zware mishandeling met de dood tot gevolg",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "feit_1_meer_subsidiair",
+          "soort_beslissing": {
+            "code": "54",
+            "omschrijving": "Ontslag van rechtsvervolging (nstrb)"
+          },
+          "kwalificatie": "Bewezen verklaard: mishandeling met de dood tot gevolg. Het feit is niet strafbaar wegens een geslaagd beroep op noodweer.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "300 lid 1 Sr",
+              "omschrijving": "Mishandeling",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "300 lid 3 Sr",
+              "omschrijving": "Mishandeling met de dood tot gevolg",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "41 lid 1 Sr",
+              "omschrijving": "Noodweer",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2021-09-29 tot en met 2021-10-07",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Chalet en parkeerplaats van het chaletpark",
+              "plaats": {
+                "naam": "Voorthuizen"
+              },
+              "gemeente": {
+                "naam": "Barneveld"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Parkeerplaats van hotel Hotel Maanweide",
+              "plaats": {
+                "naam": "Eemnes"
+              },
+              "gemeente": {
+                "naam": "Eemnes"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Een lijk verbergen of wegvoeren met het oogmerk om het feit of de oorzaak van het overlijden te verhelen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "151 Sr",
+              "omschrijving": "Een lijk verbergen of wegvoeren met het oogmerk om het feit of de oorzaak van het overlijden te verhelen",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de volledige geboortedatum en het verblijfsadres. De uitspraak vermeldt uitsluitend geboortejaar 1984, geboorteplaats Bantega en detentie in P.I. Lelystad. Straat, huisnummer en postcode ontbreken; Lelystad is ingevuld als plaats van verblijf."
+    },
+    {
+      "id": "2",
+      "opmerking": "Bereken de exacte aftrek van inverzekeringstelling en voorlopige hechtenis uit de detentiegegevens. De uitspraak noemt geen aantal dagen. Het bevel voorlopige hechtenis wordt opgeheven zodra de duur daarvan gelijk is aan de opgelegde gevangenisstraf."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de interne codering van sanctiesoorten en van de beslissing Strafbaar voor feit 2. Voor sanctiesoorten is geen mapping aangeleverd; de aangeleverde incidenttabel vermeldt voor Strafbaar uitsluitend de placeholder '?'."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de registratie van de gemengde beslissing: vrijspraak van feit 1 primair en subsidiair, ontslag van alle rechtsvervolging voor feit 1 meer subsidiair wegens noodweer, en strafoplegging uitsluitend voor feit 2. Op uitspraakniveau is SOPL opgenomen."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de rechthebbenden en uitvoering van de teruggave van alle 29 beslagposten. De rechtbank kon uit de beslaglijst niet vaststellen waar en onder wie de goederen waren beslaggenomen. Er is geen verbeurdverklaring opgelegd."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de interpretatie van indicatie_strafrechtelijk_beslag. Dit veld is op true gezet vanwege de daadwerkelijk inbeslaggenomen goederen waarover de rechtbank een teruggavebeslissing neemt; de templatehint verwijst daarentegen naar een openstaand bedrag."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer de acceptatie van de aanvullende velden voor geboortegegevens, geslacht, feitidentificaties en beslagvoorwerpen. Deze gegevens zijn toegevoegd om de extractie-instructies en koppelingen te kunnen uitvoeren, maar zijn niet als afzonderlijke velden in het template opgenomen. Geslacht is afgeleid uit de mannelijke verwijzingen naar verdachte."
+    },
+    {
+      "id": "8",
+      "opmerking": "De precieze familie- of andere relaties van de vier benadeelde partijen tot de overledene zijn niet eenduidig vermeld. Alle vorderingen zijn niet-ontvankelijk verklaard; de gevorderde bedragen zijn daarom niet als opgelegde schadevergoeding of schadevergoedingsmaatregel geregistreerd."
+    },
+    {
+      "id": "9",
+      "opmerking": "Als datum_zitting is de inhoudelijke behandeling van 13 juni 2022 opgenomen. Daarnaast waren er zittingen op 19 januari 2022 en 6 april 2022. Het exacte pleegtijdstip van feit 1 ontbreekt; de rechtbank situeert dit na 03:00 uur."
+    }
+  ]
+}

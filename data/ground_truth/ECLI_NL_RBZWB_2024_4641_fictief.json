@@ -1,0 +1,188 @@
+{
+  "ecli": "ECLI:NL:RBZWB:2024:4641",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+  "datum_uitspraak": "2024-07-09",
+  "datum_publicatie": "2024-07-09",
+  "parketnummer": "02/324469-21",
+  "veroordeelde_achternaam": "",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Hidde",
+      "voorvoegsel": "",
+      "achternaam": "Hulst"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Emma",
+      "voorvoegsel": "",
+      "achternaam": "Wooning",
+      "rol": "Benadeelde partij; moeder en nabestaande van Lisa die Pelser."
+    },
+    {
+      "voornamen": "Lisa",
+      "voorvoegsel": "die",
+      "achternaam": "Pelser",
+      "rol": "Overleden slachtoffer; dochter van Emma Wooning."
+    },
+    {
+      "voornamen": "Mara",
+      "voorvoegsel": "",
+      "achternaam": "Lathrope",
+      "rol": "Benadeelde partij; zoon en nabestaande van Sterre Hagendoorn-Dachgelder."
+    },
+    {
+      "voornamen": "Sterre",
+      "voorvoegsel": "",
+      "achternaam": "Hagendoorn-Dachgelder",
+      "rol": "Overleden slachtoffer; ouder van Mara Lathrope."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": null,
+        "omschrijving": "Openbaar Ministerie niet-ontvankelijk in de vervolging wegens overlijden van verdachte."
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2024-07-09",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+      "kanton": null,
+      "datum_zitting": "2024-06-25",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "beslag_onttrekking_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Onttrekking aan het verkeer",
+      "sanctiedeel": [],
+      "voorwaarde": [],
+      "proeftijd": []
+    },
+    {
+      "identificatie_code": "beslag_teruggave_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Teruggave van in beslag genomen voorwerpen aan de erven van verdachte",
+      "sanctiedeel": [],
+      "voorwaarde": [],
+      "proeftijd": []
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2020-11-06 tot en met 2022-11-02",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "48",
+            "omschrijving": "OM niet ontvankelijk"
+          },
+          "kwalificatie": null,
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2020-01-16 tot en met 2022-02-23",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "48",
+            "omschrijving": "OM niet ontvankelijk"
+          },
+          "kwalificatie": null,
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2020-01-16 tot en met 2022-02-23",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "48",
+            "omschrijving": "OM niet ontvankelijk"
+          },
+          "kwalificatie": null,
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Er is geen veroordeelde. Verdachte is op 29 juni 2024 overleden; het OM is op grond van artikel 69 Wetboek van Strafrecht niet-ontvankelijk verklaard. De velden voor veroordeelde zijn daarom leeg. De tabel soort_beslissing bevat geen passende code voor deze eindbeslissing; controleer de mapping. Er is geen vrijspraak of inhoudelijke schuldigverklaring."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de persoonsgegevens in de bron: de geboortevermelding luidt 'geboren op 09-08-1985 1947 te Teteringen' en bevat een tegenstrijdig geboortejaar. Beide genoemde geboortejaren impliceren meerderjarigheid tijdens de genoemde pleegperioden. Het adres luidt 'Bentebaan 4 8210BQ Castricum'; verifieer de combinatie van postcode en woonplaats indien deze persoonsgegevens elders worden geregistreerd."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de naam 'Lisa die Pelser'; 'die' is letterlijk uit de bron als voorvoegsel overgenomen. Mara Lathrope wordt in de bron aangeduid als 'De heer' en als zoon. De overige vijf personen uit de verdenking van hulp bij zelfdoding worden niet bij naam genoemd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Bijlage I met de volledige tenlastelegging ontbreekt. De drie incidenten volgen de samenvatting: feit 1 hulp bij zelfdoding van zeven personen; feit 2 witwassen van ongeveer EUR 75.000; feit 3 meermalen niet op de voorgeschreven wijze vervoeren van gevaarlijke stoffen. Er zijn geen rechterlijke kwalificaties vastgesteld en geen locaties of delictspecifieke wetsartikelen beschikbaar. Controleer tevens de kennelijke tekstvervuiling 'Schending van de motiveringsplicht' bij feit 1."
+    },
+    {
+      "id": "5",
+      "opmerking": "De beslaglijst ontbreekt. Onttrekking aan het verkeer betreft nummers 1 en 7 tot en met 14. Teruggave aan de erven betreft nummers 3, 4, 5 en 6, in de motivering aangeduid als computers. Controleer de voorwerpspecificaties en de sanctiecodering. Dit zijn beslagbeslissingen, geen aan een veroordeelde opgelegde straffen; koppeling aan een strafbaar feit is daarom niet opgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "Beide benadeelde partijen zijn niet-ontvankelijk verklaard en kunnen hun vordering bij de burgerlijke rechter aanbrengen. Emma Wooning vorderde EUR 24.258,36, bestaande uit EUR 4.258,36 materiële schade en EUR 20.000,00 affectieschade. Mara Lathrope vorderde EUR 16.167,00, bestaande uit EUR 1.167,00 materiële schade en EUR 15.000,00 affectieschade. Deze bedragen zijn niet toegewezen en er is geen schadevergoedingsmaatregel opgelegd. Hun kostenveroordelingen zijn begroot op nihil."
+    },
+    {
+      "id": "7",
+      "opmerking": "Toegepast strafrecht is niet ingevuld omdat de rechtbank niet aan een inhoudelijk oordeel toekomt. Conservatoir beslag, militaire status en buitenlandse overdracht worden niet vermeld; de betreffende indicaties zijn op basis van de beschikbare tekst als false geregistreerd."
+    }
+  ]
+}

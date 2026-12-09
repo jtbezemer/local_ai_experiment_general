@@ -1,0 +1,218 @@
+{
+  "ecli": "ECLI:NL:GHSHE:2025:3800",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof 's-Hertogenbosch",
+  "datum_uitspraak": "2025-11-14",
+  "datum_publicatie": "2026-02-18",
+  "parketnummer": "20-002636-21",
+  "veroordeelde_achternaam": "van Neustrië",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Daniël Luitgardis",
+  "veroordeelde_voorletters": "D.L.",
+  "straatnaam": "Diondreef",
+  "huisnummer": "2",
+  "postcode": "6662 EL",
+  "woonplaats": "Oudenhoorn",
+  "verdachten": [
+    {
+      "voornamen": "Daniël Luitgardis",
+      "voorvoegsel": "",
+      "achternaam": "van Neustrië"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Oost-Brabant",
+      "parketnummer": "01-995004-19",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2025-11-14",
+      "soort_rechtsprekend_forum": "Economische kamer",
+      "rechtsprekende_instantie": "Gerechtshof 's-Hertogenbosch",
+      "kanton": "",
+      "datum_zitting": "2025-11-14",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "ONTN_001",
+      "volgnummer": "001",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "type_erkende_leerstraf": null,
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "Ontneming van wederrechtelijk verkregen voordeel ex artikel 36e Wetboek van Strafrecht",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6667600,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 6667600,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [],
+              "materiele_schade": [
+                {
+                  "bedrag": 66676.0,
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": null,
+                    "bedrag": null,
+                    "omschrijving": null
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "15",
+          "omschrijving": "Uit te voeren"
+        },
+        "hoeveelheid": {
+          "aantal": 1080,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": null,
+      "pleegperiode": "01-01-2015 tot en met 31-12-2016",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": null,
+              "plaats": {
+                "naam": null
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "46",
+            "omschrijving": "Schuldigverklaringzonder oplegging van straf"
+          },
+          "kwalificatie": "overtreding van een voorschrift gesteld bij artikel 20, eerste lid, van de Meststoffenwet, opzettelijk begaan door een rechtspersoon, terwijl verdachte feitelijk leiding heeft gegeven aan de verboden gedraging, meermalen gepleegd",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "20 lid 1 Meststoffenwet",
+              "omschrijving": "Overtreding voorschrift artikel 20, eerste lid, Meststoffenwet",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "ONTN_001",
+      "referentie_strafbaar_feit": null
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer geboortedatum verdachte: in vonnis staat 'geboren te Wolvega op 03-10-2013 1969'. Gekozen voor 1969-10-03, maar dit kan interpretatiefout zijn."
+    },
+    {
+      "id": "2",
+      "opmerking": "Check of Sas BV als verdachte of medeverdachte moet worden toegevoegd. In vonnis wordt Sas BV genoemd als vennootschap waar verdachte leiding aan gaf, maar niet expliciet als verdachte."
+    },
+    {
+      "id": "3",
+      "opmerking": "Verifieer of de pleegperiode correct is geïnterpreteerd als '01-01-2015 tot en met 31-12-2016' op basis van de belangrijke data in het vonnis."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer of de gerelateerde zaak (parketnummer 01-995004-19) correct is gekoppeld als strafzaak in eerste aanleg."
+    },
+    {
+      "id": "5",
+      "opmerking": "Bevestig of de soort_sanctie 'Ontnemingsmaatregel' en de bijbehorende velden correct zijn ingevuld volgens het OM-systeem."
+    }
+  ]
+}

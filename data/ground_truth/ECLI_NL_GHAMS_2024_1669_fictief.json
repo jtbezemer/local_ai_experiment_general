@@ -1,0 +1,205 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:1669",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-06-03",
+  "datum_publicatie": "2024-06-21",
+  "parketnummer": "23-002737-23",
+  "veroordeelde_achternaam": "Reimes-van Salmen",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Bart",
+  "veroordeelde_voorletters": "B.",
+  "geboortedatum": null,
+  "geboortejaar": null,
+  "geslacht": "",
+  "straatnaam": "Muurlaan",
+  "huisnummer": "18",
+  "postcode": "",
+  "woonplaats": "Duinwarden",
+  "verdachten": [
+    {
+      "voornamen": "Bart",
+      "voorvoegsel": "",
+      "achternaam": "Reimes-van Salmen"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-06-03",
+      "soort_rechtsprekend_forum": "Enkelvoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": null,
+      "datum_zitting": null,
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2023-09-24",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Amsterdam",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Poging tot diefstal door twee of meer verenigde personen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "45 Sr",
+              "omschrijving": "Artikel 45 Wetboek van Strafrecht: poging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "311 Sr",
+              "omschrijving": "Artikel 311 Wetboek van Strafrecht: gekwalificeerde diefstal.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63 Sr",
+              "omschrijving": "Artikel 63 Wetboek van Strafrecht: straftoemeting bij een eerdere veroordeling.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "27 Sr",
+              "omschrijving": "Artikel 27, eerste lid, Wetboek van Strafrecht: aftrek van voorarrest.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de naamverdeling. Zowel bij 'naam' als bij 'voornamen' staat 'Bart Reimes-van Salmen'. Voorlopig is Bart als voornaam en Reimes-van Salmen als volledige samengestelde achternaam geregistreerd."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de tegenstrijdige geboortegegevens: de bron vermeldt 'op 31-12-2003 1998 te Dieverbrug (Falklandeilanden)'. Geboortedatum en geboortejaar zijn daarom niet ingevuld. Beide genoemde jaren betekenen meerderjarigheid op de pleegdatum. Ook de combinatie van geboorteplaats en geboorteland verdient controle."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer het verblijfsadres 'PI Duinwarden, Muurlaan 18, Duinwarden'. Een postcode ontbreekt. Het geslacht is niet expliciet vermeld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Bepaal de omvang van de aftrek van voorarrest. Het hof beveelt aftrek overeenkomstig artikel 27, eerste lid, Sr, uitsluitend voor zover deze tijd niet reeds op een andere straf in mindering is gebracht. Het aantal dagen en de resterende uitvoeringsduur zijn niet vermeld."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de systeemcodering voor gevangenisstraf en voor de incidentbeslissing 'Strafbaar'. Voor die laatste beslissing bevat de aangeleverde tabel uitsluitend de placeholder '?'. De feitidentificatie is toegevoegd om de verplichte sanctiekoppeling mogelijk te maken."
+    },
+    {
+      "id": "6",
+      "opmerking": "De artikelen 27 en 63 Sr zijn opgenomen omdat zij expliciet worden toegepast, maar betreffen straftoemeting en tenuitvoerlegging, niet de delictskwalificatie. Controleer of deze in het doelsysteem afzonderlijk moeten worden geregistreerd."
+    },
+    {
+      "id": "7",
+      "opmerking": "De datum van de zitting is niet afzonderlijk vermeld en is niet gelijkgesteld aan de uitspraakdatum. Het parketnummer eerste aanleg 13-243462-23 betreft het vernietigde vonnis van de rechtbank Amsterdam van 5 oktober 2023, niet een gelaste tenuitvoerlegging van een eerdere voorwaardelijke straf."
+    },
+    {
+      "id": "8",
+      "opmerking": "De beslag- en militaire indicaties zijn op false gezet wegens het ontbreken van vermeldingen. Overdracht naar het buitenland is niet vastgesteld en daarom null. De gevangenisstraf van drie maanden uit eerste aanleg is vernietigd en niet als actuele sanctie geregistreerd."
+    }
+  ]
+}

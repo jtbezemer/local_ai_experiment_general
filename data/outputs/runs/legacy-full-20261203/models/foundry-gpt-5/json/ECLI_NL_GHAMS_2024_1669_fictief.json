@@ -1,0 +1,205 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:1669",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-06-03",
+  "datum_publicatie": "2024-06-21",
+  "parketnummer": "23-002737-23",
+  "veroordeelde_achternaam": "Reimes-van Salmen",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Bart",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "Muurlaan",
+  "huisnummer": "18",
+  "postcode": "",
+  "woonplaats": "Duinwarden",
+  "verdachten": [
+    {
+      "voornamen": "Bart",
+      "voorvoegsel": "",
+      "achternaam": "Reimes-van Salmen"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "stroomrichting": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "kader_buitenlandse_zaak": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-06-03",
+      "soort_rechtsprekend_forum": "enkelvoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "gevangenisstraf",
+      "type_erkende_leerstraf": {
+        "code": "",
+        "omschrijving": ""
+      },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      ],
+      "schadevergoedingsmaatregel": [],
+      "vervangende_sanctie": {
+        "soort_sanctie": "",
+        "soort_sanctiedeel": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "hoeveelheid": {
+          "aantal": 0,
+          "eenheid": {
+            "code": "",
+            "omschrijving": ""
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2023-09-24",
+      "pleegtijdstip": "",
+      "pleegperiode": "",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "poging tot diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Sr 45",
+              "omschrijving": "Poging",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            },
+            {
+              "code": "Sr 311",
+              "omschrijving": "Diefstal in vereniging",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            },
+            {
+              "code": "Sr 63",
+              "omschrijving": "Samenloop/recidivebepaling",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer geboortedatum: in de bron staat 'geboren: op 31-12-2003 1998 te Dieverbrug (Falklandeilanden)'; dit lijkt een OCR-fout. Waarschijnlijke geboortedatum: 31-12-1998, maar verifiëren."
+    },
+    {
+      "id": "2",
+      "opmerking": "Verifieer naamsegmentatie: achternaam als 'Reimes-van Salmen' en voorvoegsel leeg. Indien 'van' als voorvoegsel bedoeld is, pas velden aan."
+    },
+    {
+      "id": "3",
+      "opmerking": "Adres betreft detentieadres (PI Duinwarden, Muurlaan 18, Duinwarden). Bevestig of een woonadres beschikbaar/vereist is."
+    },
+    {
+      "id": "4",
+      "opmerking": "Bevestig of 'soort_beslissing' op incidentniveau correct als 'Strafbaar' (code onbekend) moet worden geregistreerd, of dat alternatief codering gewenst is."
+    },
+    {
+      "id": "5",
+      "opmerking": "Bevestig opname van artikel 63 Sr in de wetsartikelen; dit staat onder toepasselijke wettelijke voorschriften maar is mogelijk alleen relevant voor strafoplegging."
+    },
+    {
+      "id": "6",
+      "opmerking": "Overweeg koppeling tussen sanctie en strafbaar feit in 'koppeling_sanctie_strafbaar_feit'; template biedt geen expliciete ID voor feiten. Indien nodig, voeg interne referenties toe."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer of gemeente/plaats correct is ingevuld als 'Amsterdam' op pleegdatum."
+    }
+  ]
+}

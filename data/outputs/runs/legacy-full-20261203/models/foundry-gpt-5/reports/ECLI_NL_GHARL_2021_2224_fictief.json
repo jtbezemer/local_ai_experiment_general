@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "source_file": "ECLI_NL_GHARL_2021_2224_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "5f1e98e7c2036cf64bf76ee1d6f4c3bd4978d7cb0410c4b1542e1fd6f160639e",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 56958,
+    "input_tokens": 7204,
+    "output_tokens": 5108,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001287-20",
+      "actual": "21-001287-20"
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "The candidate matches the core case metadata and correctly leaves sanctions and enforcement links empty for this interim judgment. However, it asserts adult criminal law and non-minority where the outline requires uncertainty, changes several null values, and omits important follow-up context.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.5,
+        "rationale": "Identity, court, case number, dates, and address fields match. The judicial forum is less specific, and the follow-up introduces Ritthem despite its absence from the expected outline."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly records no sanctions, supervision, incident decisions, or payment arrangements for the interim judgment."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Correctly avoids inventing offenses or substantive guilt decisions, but incorrectly specifies adult criminal law rather than leaving the applicable law unknown."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Related cases and sanction links are correctly empty. The first-instance case number is mentioned, but its court, judgment date, and explicit reason for excluding it as an enforcement-related case are omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes the required fields and flags the ambiguous birth details and missing decision code. However, minority is set to false despite the missing offense date, required nulls are replaced, and follow-up omits reopening the investigation, uncertainty about applicable law, and the basis for several false indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"The candidate matches the core case metadata and correctly leaves sanctions and enforcement links empty for this interim judgment. However, it asserts adult criminal law and non-minority where the outline requires uncertainty, changes several null values, and omits important follow-up context.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4.5,\n      \"rationale\": \"Identity, court, case number, dates, and address fields match. The judicial forum is less specific, and the follow-up introduces Ritthem despite its absence from the expected outline.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly records no sanctions, supervision, incident decisions, or payment arrangements for the interim judgment.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly avoids inventing offenses or substantive guilt decisions, but incorrectly specifies adult criminal law rather than leaving the applicable law unknown.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Related cases and sanction links are correctly empty. The first-instance case number is mentioned, but its court, judgment date, and explicit reason for excluding it as an enforcement-related case are omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes the required fields and flags the ambiguous birth details and missing decision code. However, minority is set to false despite the missing offense date, required nulls are replaced, and follow-up omits reopening the investigation, uncertainty about applicable law, and the basis for several false indicators.\"\n    }\n  ]\n}",
+    "latency_ms": 10832,
+    "input_tokens": 2473,
+    "output_tokens": 441,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHARL_2021_2224_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHARL_2021_2224_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHARL_2021_2224_fictief.txt"
+}

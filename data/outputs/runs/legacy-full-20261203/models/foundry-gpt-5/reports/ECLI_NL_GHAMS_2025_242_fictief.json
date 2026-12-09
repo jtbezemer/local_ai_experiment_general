@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2025_242_fictief",
+  "source_file": "ECLI_NL_GHAMS_2025_242_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "c1c8c0f9045e320da9185f51f89136e02add68b0d3eebbd669049a401a04efd2",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 71151,
+    "input_tokens": 8208,
+    "output_tokens": 6399,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-000482-24",
+      "actual": "23-000482-24"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The answer captures most case metadata and both principal sanctions, but uses the wrong address, omits both offense records and sanction-to-offense links, and lacks required sanction parts and several review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and procedure match. All four address fields differ, and the forum is 'Gerechtshof' rather than 'Meervoudige strafkamer'."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Both task-service totals and replacement detention durations match, with correct conditions and enforcement reference. Both 'Uit te voeren' parts are missing, and the second sanction type differs from the expected value."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "The incident array is empty, omitting both separate offenses, decisions, qualifications, and structured articles 310 and 311. A review note mentions the offenses and articles but does not register them."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.5,
+        "rationale": "The expected related TUL case and its enforcement reference are present. Both required sanction-to-offense links are absent, and two additional related cases are registered rather than reserved for review."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes most top-level fields and flags name, birth-date, address, and missing-link issues. However, required records and sanction parts are absent; unknown values become false or empty strings; and review notes omit general sentencing provisions, TUL verification, overturned imprisonment, and unconfirmed indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The answer captures most case metadata and both principal sanctions, but uses the wrong address, omits both offense records and sanction-to-offense links, and lacks required sanction parts and several review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and procedure match. All four address fields differ, and the forum is 'Gerechtshof' rather than 'Meervoudige strafkamer'.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Both task-service totals and replacement detention durations match, with correct conditions and enforcement reference. Both 'Uit te voeren' parts are missing, and the second sanction type differs from the expected value.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"The incident array is empty, omitting both separate offenses, decisions, qualifications, and structured articles 310 and 311. A review note mentions the offenses and articles but does not register them.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2.5,\n      \"rationale\": \"The expected related TUL case and its enforcement reference are present. Both required sanction-to-offense links are absent, and two additional related cases are registered rather than reserved for review.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes most top-level fields and flags name, birth-date, address, and missing-link issues. However, required records and sanction parts are absent; unknown values become false or empty strings; and review notes omit general sentencing provisions, TUL verification, overturned imprisonment, and unconfirmed indicators.\"\n    }\n  ]\n}",
+    "latency_ms": 12503,
+    "input_tokens": 5523,
+    "output_tokens": 489,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2025_242_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2025_242_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2025_242_fictief.txt"
+}

@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_3979_fictief (2)",
+  "source_file": "ECLI_NL_GHAMS_2020_3979_fictief (2).pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "99b7b3fd849f7ebe12627387f7ce7e0198ec0056989d1acc6498a18ef13bd04d",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 53975,
+    "input_tokens": 7906,
+    "output_tokens": 4810,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-004379-18",
+      "actual": "23-004379-18"
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "The candidate captures the core case, offense, decision, and empty sanction/reference arrays, but omits personal-data fields, retains an unverified postcode, changes unknown values, and provides incomplete human-review guidance.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case numbers, dates, and most address details match. Initials should be A.; birth year 1950 and null birthdate/sex fields are missing. The postcode should remain empty pending verification."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.5,
+        "rationale": "Empty sanction and supervision arrays correctly reflect unavailable details, and review of the first-instance judgment is requested. The follow-up does not explicitly cover replacement sanctions, supervision, and all associated links."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "The single offense, qualification, decision code, and empty legal-provision array match. Follow-up omits verification of the precise proven offense, qualification, placeholder code, and the distinction between procedural article 422(2) and substantive provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.5,
+        "rationale": "Related-case and sanction-link arrays match, and the first-instance judgment's date and case number are correctly referenced. Instructions to complete enforcement and sanction-to-offense links after obtaining that judgment are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes most required sections and flags major uncertainties. However, required personal and municipality fields are missing, several nulls become empty strings or false, and an extra incident field is added. Review omits SOPL uncertainty, approximate time and precise location, and unsupported negative indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"The candidate captures the core case, offense, decision, and empty sanction/reference arrays, but omits personal-data fields, retains an unverified postcode, changes unknown values, and provides incomplete human-review guidance.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case numbers, dates, and most address details match. Initials should be A.; birth year 1950 and null birthdate/sex fields are missing. The postcode should remain empty pending verification.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4.5,\n      \"rationale\": \"Empty sanction and supervision arrays correctly reflect unavailable details, and review of the first-instance judgment is requested. The follow-up does not explicitly cover replacement sanctions, supervision, and all associated links.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"The single offense, qualification, decision code, and empty legal-provision array match. Follow-up omits verification of the precise proven offense, qualification, placeholder code, and the distinction between procedural article 422(2) and substantive provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.5,\n      \"rationale\": \"Related-case and sanction-link arrays match, and the first-instance judgment's date and case number are correctly referenced. Instructions to complete enforcement and sanction-to-offense links after obtaining that judgment are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes most required sections and flags major uncertainties. However, required personal and municipality fields are missing, several nulls become empty strings or false, and an extra incident field is added. Review omits SOPL uncertainty, approximate time and precise location, and unsupported negative indicators.\"\n    }\n  ]\n}",
+    "latency_ms": 13286,
+    "input_tokens": 3193,
+    "output_tokens": 520,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2020_3979_fictief (2).json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2020_3979_fictief (2).json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2020_3979_fictief (2).txt"
+}

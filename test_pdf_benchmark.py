@@ -498,9 +498,12 @@ async def run_benchmark(
     smoke_test: bool = False,
     run_id: str | None = None,
     run_label: str | None = None,
+    case_ids: set[str] | None = None,
 ) -> int:
     suite, system_prompt = load_pdf_suite()
     suite = select_suite_cases(suite, smoke_test)
+    if case_ids is not None:
+        suite = {**suite, "cases": [case for case in suite["cases"] if str(case["id"]) in case_ids]}
     models = {str(model["id"]): model for model in load_models()}
     judge_config = load_judge()
     judge_model_id = str(judge_config["model_id"])

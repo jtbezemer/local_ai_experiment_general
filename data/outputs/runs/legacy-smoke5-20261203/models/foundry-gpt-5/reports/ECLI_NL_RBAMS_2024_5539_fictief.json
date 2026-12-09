@@ -1,0 +1,71 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2024_5539_fictief",
+  "source_file": "ECLI_NL_RBAMS_2024_5539_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "edb37da44cc777068cdead8240eb8bf214ba81d8ab62c6ef39944eee8ac118aa",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 99814,
+    "input_tokens": 11858,
+    "output_tokens": 8558,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/178049-23",
+      "actual": "13/178049-23"
+    }
+  },
+  "judge": {
+    "score": 2.8,
+    "rationale": "Captures most case metadata and the principal penalties, but omits the primary-charge acquittal, civil payment obligation, most legal provisions, payment schedules, and structured links. Several required details are missing or replaced with unsupported values.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.8,
+        "rationale": "Identity, court, case number, dates, and most address fields match. However, Zaandam replaces the expected Ee, initials are blank, birth fields and gender are omitted, and some victim-role details are incomplete."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records two EUR 500 fines with ten-day replacement detention, the three-month conditional driving ban with one-year probation, and EUR 500 compensation with ten-day gijzeling. Omits the civil payment obligation, driving-ban condition, compensation enforcement and reciprocal-discharge conditions, and compensation total part; replacement-sanction part codes also differ."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Separates and correctly qualifies the two punishable offenses, but omits the distinct article 6 primary charge and acquittal. Only articles 5 and 7 are recorded, leaving out the expected sentencing and enforcement provisions. Incident timing and location details are incomplete."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "Correctly reports no related cases, but all structured sanction-to-offense and payment-plan links are empty, and offense identifiers and both payment schedules are absent. Follow-up notes partially describe links, but incorrectly leave the driving-ban association open to both offenses."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.7,
+        "rationale": "Provides valid JSON and flags birth-date, address, article-number, and registration uncertainties. However, numerous expected fields and structures are missing or misplaced, unknown foreign transfer is asserted false, and follow-up omits key issues including the missing annex, civil/state double collection, excluded claims, and valid system codes."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.8,\n  \"rationale\": \"Captures most case metadata and the principal penalties, but omits the primary-charge acquittal, civil payment obligation, most legal provisions, payment schedules, and structured links. Several required details are missing or replaced with unsupported values.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.8,\n      \"rationale\": \"Identity, court, case number, dates, and most address fields match. However, Zaandam replaces the expected Ee, initials are blank, birth fields and gender are omitted, and some victim-role details are incomplete.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records two EUR 500 fines with ten-day replacement detention, the three-month conditional driving ban with one-year probation, and EUR 500 compensation with ten-day gijzeling. Omits the civil payment obligation, driving-ban condition, compensation enforcement and reciprocal-discharge conditions, and compensation total part; replacement-sanction part codes also differ.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Separates and correctly qualifies the two punishable offenses, but omits the distinct article 6 primary charge and acquittal. Only articles 5 and 7 are recorded, leaving out the expected sentencing and enforcement provisions. Incident timing and location details are incomplete.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"Correctly reports no related cases, but all structured sanction-to-offense and payment-plan links are empty, and offense identifiers and both payment schedules are absent. Follow-up notes partially describe links, but incorrectly leave the driving-ban association open to both offenses.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.7,\n      \"rationale\": \"Provides valid JSON and flags birth-date, address, article-number, and registration uncertainties. However, numerous expected fields and structures are missing or misplaced, unknown foreign transfer is asserted false, and follow-up omits key issues including the missing annex, civil/state double collection, excluded claims, and valid system codes.\"\n    }\n  ]\n}",
+    "latency_ms": 14527,
+    "input_tokens": 9760,
+    "output_tokens": 585,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/gpt5/smoke5-20261203/ECLI_NL_RBAMS_2024_5539_fictief.json",
+  "output_file": "data/outputs/runs/legacy-smoke5-20261203/models/foundry-gpt-5/json/ECLI_NL_RBAMS_2024_5539_fictief.json",
+  "response_file": "data/outputs/runs/legacy-smoke5-20261203/models/foundry-gpt-5/responses/ECLI_NL_RBAMS_2024_5539_fictief.txt"
+}

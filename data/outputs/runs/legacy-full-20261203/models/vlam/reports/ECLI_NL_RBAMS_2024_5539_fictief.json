@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2024_5539_fictief",
+  "source_file": "ECLI_NL_RBAMS_2024_5539_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "edb37da44cc777068cdead8240eb8bf214ba81d8ab62c6ef39944eee8ac118aa",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 67783,
+    "input_tokens": 13836,
+    "output_tokens": 3652,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/178049-23",
+      "actual": "13/178049-23"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "Captures the main case metadata and most sanction amounts and durations, but omits the civil payment obligation, misclassifies both convicted offenses as receiving no punishment, leaves references unresolved, and incompletely records required uncertainty checks.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, case numbers, dates, and address are substantially correct. Birth fields and sex are missing, two named victims are omitted, and foreign transfer is incorrectly recorded as false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Both fines, replacement detention, conditional driving ban, probation duration, and compensation amount and gijzeling are correct. Missing are the civil payment obligation, driving-ban total part and activation condition, compensation enforcement conditions, and complete separate monthly payment plans."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Separates the primary acquittal and two convicted offenses and identifies their principal provisions. However, both convictions are incorrectly labeled as convictions without punishment, most supporting legal provisions are absent, and the article 6 citation and description are inaccurate."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "The intended sanction-to-offense mappings mostly match, but all referenced offense and payment-plan identifiers lack corresponding definitions. Only one payment plan is present, the civil-obligation link is missing, and reciprocal discharge of the compensation obligations is not recorded."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Provides a broadly recognizable JSON structure and flags birth ambiguity, omitted victims, and payment-plan issues. Nevertheless, it assumes a birth date without justification, omits numerous required review issues, misplaces compensation detail, uses ambiguous numeric money fields, and leaves important fields and identifiers absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"Captures the main case metadata and most sanction amounts and durations, but omits the civil payment obligation, misclassifies both convicted offenses as receiving no punishment, leaves references unresolved, and incompletely records required uncertainty checks.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, case numbers, dates, and address are substantially correct. Birth fields and sex are missing, two named victims are omitted, and foreign transfer is incorrectly recorded as false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Both fines, replacement detention, conditional driving ban, probation duration, and compensation amount and gijzeling are correct. Missing are the civil payment obligation, driving-ban total part and activation condition, compensation enforcement conditions, and complete separate monthly payment plans.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Separates the primary acquittal and two convicted offenses and identifies their principal provisions. However, both convictions are incorrectly labeled as convictions without punishment, most supporting legal provisions are absent, and the article 6 citation and description are inaccurate.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"The intended sanction-to-offense mappings mostly match, but all referenced offense and payment-plan identifiers lack corresponding definitions. Only one payment plan is present, the civil-obligation link is missing, and reciprocal discharge of the compensation obligations is not recorded.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Provides a broadly recognizable JSON structure and flags birth ambiguity, omitted victims, and payment-plan issues. Nevertheless, it assumes a birth date without justification, omits numerous required review issues, misplaces compensation detail, uses ambiguous numeric money fields, and leaves important fields and identifiers absent.\"\n    }\n  ]\n}",
+    "latency_ms": 13572,
+    "input_tokens": 9662,
+    "output_tokens": 538,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_RBAMS_2024_5539_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_RBAMS_2024_5539_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_RBAMS_2024_5539_fictief.txt"
+}

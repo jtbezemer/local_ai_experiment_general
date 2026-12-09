@@ -1,0 +1,268 @@
+{
+  "ecli": "ECLI:NL:RBAMS:2025:5609",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+  "datum_uitspraak": "2025-07-30",
+  "datum_publicatie": "2025-07-31",
+  "parketnummer": "13/121200-24",
+  "veroordeelde_achternaam": "Zeldenrust-Texier",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Amelia",
+  "veroordeelde_voorletters": "A",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Amelia",
+      "voorvoegsel": "",
+      "achternaam": "Zeldenrust-Texier"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Laurens",
+      "voorvoegsel": "",
+      "achternaam": "de Boer",
+      "rol": "slachtoffer van poging doodslag"
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2025-07-30",
+      "soort_rechtsprekend_forum": "meervoudige kamer voor de behandeling van strafzaken",
+      "rechtsprekende_instantie": "Rechtbank Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2025-07-16",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "SANCTIE_001",
+      "volgnummer": "01",
+      "soort_sanctie": "Gevangenisstraf",
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": null
+    },
+    {
+      "identificatie_code": "SANCTIE_002",
+      "volgnummer": "02",
+      "soort_sanctie": "Maatregel gedragsbeïnvloeding en vrijheidsbeperking (art. 38z Sr)",
+      "indicatie_dadelijk_uitvoerbaar": true,
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 1,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "SANCTIE_003",
+      "volgnummer": "03",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "schadevergoedingsmaatregel": [
+        {
+          "immateriele_schade": [
+            {
+              "bedrag": 500.0,
+              "vorderingsdeel": {
+                "ingangsdatum_wettelijke_rente": "2022-10-04",
+                "bedrag": 500.0,
+                "omschrijving": "Immateriële schade"
+              }
+            }
+          ],
+          "materiele_schade": []
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 10,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2022-10-04",
+      "pleegtijdstip": "05:00",
+      "pleegperiode": "",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Michapad 135",
+              "plaats": {
+                "naam": "Ravenswaaij"
+              },
+              "gemeente": {
+                "naam": ""
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "46",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+          },
+          "kwalificatie": "Poging doodslag",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "287 Sr",
+              "omschrijving": "Poging doodslag",
+              "uitvaardigende_instantie": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "SANCTIE_001",
+      "referentie_strafbaar_feit": "FEIT_001"
+    },
+    {
+      "referentie_sanctie": "SANCTIE_002",
+      "referentie_strafbaar_feit": "FEIT_001"
+    },
+    {
+      "referentie_sanctie": "SANCTIE_003",
+      "referentie_strafbaar_feit": "FEIT_001"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer of de geboortedatum van de veroordeelde (21-12-2000 of 2001) correct is ingescand. In de tekst staat 'geboren te ... op 21-12-2000 2001'. Dit moet handmatig geverifieerd worden."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer of de woonplaats en adresgegevens van de veroordeelde correct zijn. In het vonnis staat 'zonder vaste woon- of verblijfplaats in Nederland, momenteel gedetineerd in de PI Linderveld'. Voorlopig leeg gelaten."
+    },
+    {
+      "id": "3",
+      "opmerking": "De locatie 'Michapad 135 1786 JY Ravenswaaij' is in de JSON gesplitst in straatnaam/huisnummer en gemeente. Controleer of '1786 JY' de postcode is en 'Ravenswaaij' de gemeente/wonplaats."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer of de koppeling tussen sancties en strafbare feiten (referentie_strafbaar_feit: FEIT_001) correct is. FEIT_001 is niet expliciet gedefinieerd in de incidentsectie."
+    }
+  ]
+}

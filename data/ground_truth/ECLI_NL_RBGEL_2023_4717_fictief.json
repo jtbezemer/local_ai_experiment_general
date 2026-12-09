@@ -1,0 +1,82 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2023:4717",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2023-08-02",
+  "datum_publicatie": "2023-08-17",
+  "parketnummer": "05/142703-22",
+  "veroordeelde_achternaam": "",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [],
+  "slachtoffers": [
+    {
+      "voornamen": "Tirza",
+      "voorvoegsel": "",
+      "achternaam": "Terry",
+      "rol": "Slachtoffer van de eerder berechte mishandelingen, levensgezel van verzoeker en moeder van zijn dochter; persoon ten aanzien van wie het contactverbod is opgelegd."
+    }
+  ],
+  "type_procedure": {
+    "code": null,
+    "omschrijving": null
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [],
+  "toezicht": [],
+  "sanctie": [],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Dit is een beschikking in een raadkamerprocedure over een verzoek tot opheffing van een eerder opgelegde maatregel, geen nieuw veroordelend vonnis. De beslissing van 2 augustus 2023 luidt: verzoeker niet-ontvankelijk wegens het ontbreken van een wettelijke grondslag. Het verzoek om aanhouding wordt eveneens afgewezen. Controleer de registratie: de tabel type_procedure bevat geen passende raadkamerprocedure en het template sluit een beschikking uit binnen beslissing_rechtspraak. Daarom zijn type_procedure en beslissing_rechtspraak niet inhoudelijk ingevuld. Type uitspraak zou buiten die beperking code 03, Beschikking, zijn. Raadkamernummer: 23-015602; zittingsdatum: 2023-08-02; enkelvoudige strafkamer, zittingsplaats Arnhem."
+    },
+    {
+      "id": "2",
+      "opmerking": "In deze beschikking wordt niemand opnieuw veroordeeld. Daarom zijn de veroordeeldevelden leeg en is verzoeker niet als actuele verdachte geregistreerd. Verzoeker is Luca Rijntjes-Coreth von und zu Coredo und Starkenberg. Hij is volgens de beschikking op 15 augustus 2022 door de politierechter van Rechtbank Gelderland veroordeeld voor onder meer tweemaal mishandeling van zijn levensgezel. Controleer aan de hand van dat oorspronkelijke vonnis de registratie van de veroordeelde en de opsplitsing van zijn samengestelde achternaam."
+    },
+    {
+      "id": "3",
+      "opmerking": "De geboortevermelding van verzoeker is tegenstrijdig: 'geboren op 01-10-2013 1987 te Garmerwolde'. Verifieer de geboortedatum en het geboortejaar in de oorspronkelijke bron. Minderjarigheid op de pleegdatum kan niet worden vastgesteld, mede omdat de pleegdata ontbreken. Het geslacht wordt niet expliciet vermeld; de tekst gebruikt mannelijke voornaamwoorden."
+    },
+    {
+      "id": "4",
+      "opmerking": "Het opgegeven correspondentieadres van verzoeker is Jillring 15, 4231EU Schiphol. Dit is niet bevestigd als verblijfsadres. Het Openbaar Ministerie vermeldt bovendien dat verzoeker geen verblijfsadres heeft. Controleer het actuele adres voordat adresgegevens van een veroordeelde worden geregistreerd."
+    },
+    {
+      "id": "5",
+      "opmerking": "De beschikking vermeldt uitsluitend eerder opgelegde sancties en legt geen nieuwe sancties op. Daarom is sanctie leeg. Het vonnis van 15 augustus 2022 legde een maatregel op grond van artikel 38v Sr op, bestaande uit een contactverbod ten aanzien van Tirza Terry en een locatieverbod binnen een straal van 500 meter van Lottelaan 42, 3476UR Dalfsen. Beide verboden gelden twee jaar en zijn dadelijk uitvoerbaar verklaard. Voor iedere overtreding kan maximaal twee weken hechtenis worden opgelegd, met een maximum van zes maanden. Controleer en registreer deze historische maatregelen bij het oorspronkelijke vonnis; het verzoek tot opheffing is niet inhoudelijk toegewezen."
+    },
+    {
+      "id": "6",
+      "opmerking": "De historische feiten betreffen onder meer tweemaal mishandeling van de levensgezel. Pleegdata, pleegplaatsen en de volledige bewezenverklaring ontbreken. Daarom zijn geen incidenten aangemaakt. Raadpleeg het oorspronkelijke vonnis voor feitregistratie en sanctiekoppelingen."
+    },
+    {
+      "id": "7",
+      "opmerking": "Er wordt reclasseringstoezicht in een andere zaak genoemd, dat negatief is geretourneerd, evenals een beëindigde opname in FPK De Woenselse Poort. Het parketnummer, de oorspronkelijke voorwaarden en de toezichthoudende instantie zijn niet vermeld. Deze verwijzingen zijn niet als nieuwe sancties, toezicht of tenuitvoerlegging geregistreerd."
+    },
+    {
+      "id": "8",
+      "opmerking": "De wettelijke grondslagen die deze beschikking bespreekt zijn artikel 38v Wetboek van Strafrecht en artikel 6:6:23a1 Wetboek van Strafvordering. Het laatste artikel wordt elders in de tekst geschreven als 6.6.23a1. Dit zijn grondslagen voor de maatregel en de verzoekprocedure, niet de kwalificatieartikelen van de historische mishandelingen."
+    }
+  ]
+}

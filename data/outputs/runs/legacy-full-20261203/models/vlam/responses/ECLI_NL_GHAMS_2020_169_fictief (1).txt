@@ -1,0 +1,197 @@
+```json
+{
+    "ecli": "ECLI:NL:GHAMS:2020:169",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-01-28",
+    "datum_publicatie": "2020-02-03",
+    "parketnummer": "23-001118-19",
+
+    "veroordeelde_achternaam": "Uit de Willigen-Zijlmans",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jesse",
+    "veroordeelde_voorletters": "J",
+    "straatnaam": "Ibrahimsingel",
+    "huisnummer": "97",
+    "postcode": "1433 TL",
+    "woonplaats": "Overdinkel",
+
+    "verdachten": [
+        {
+            "voornamen": "Jesse",
+            "voorvoegsel": "",
+            "achternaam": "Uit de Willigen-Zijlmans"
+        }
+    ],
+
+    "slachtoffers": [
+        {
+            "voornamen": "Kick",
+            "voorvoegsel": "van",
+            "achternaam": "Landen",
+            "rol": "hoofdconductrice van de Nederlandse Spoorwegen"
+        }
+    ],
+
+    "type_procedure": {
+        "code": "02",
+        "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+
+    "gerelateerde_zaak": [
+        {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+            "parketnummer": "13-035979-18",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        },
+        {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+            "parketnummer": "13-248060-18",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        }
+    ],
+
+    "beslissing_rechtspraak": [{
+        "soort_beslissing": {
+            "code": "SZOVS",
+            "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+            "code": "02",
+            "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-01-28",
+        "soort_rechtsprekend_forum": "meervoudige strafkamer",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+    }],
+
+    "sanctie": [
+        {
+            "identificatie_code": "SANCTIE_SV_001",
+            "volgnummer": "1",
+            "soort_sanctie": "Schadevergoedingsmaatregel",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "sanctiedeel": [
+                {
+                    "soort_sanctiedeel": {
+                        "code": "15",
+                        "omschrijving": "Uit te voeren"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 10000,
+                        "eenheid": {
+                            "code": "07",
+                            "omschrijving": "Eurocent"
+                        }
+                    },
+                    "schadevergoedingsmaatregel": [
+                        {
+                            "immateriele_schade": [
+                                {
+                                    "bedrag": 100.00,
+                                    "vorderingsdeel": {
+                                        "ingangsdatum_wettelijke_rente": "2018-01-02",
+                                        "bedrag": 100.00,
+                                        "omschrijving": "Immateriële schadevergoeding"
+                                    }
+                                }
+                            ],
+                            "materiele_schade": []
+                        }
+                    ]
+                }
+            ],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Gijzeling",
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 2,
+                    "eenheid": {
+                        "code": "04",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        }
+    ],
+
+    "incident": [{
+        "pleegdatum": "2018-01-02",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [{
+            "plaatsbepaling": [{
+                "locatieaanduiding": "Amsterdam",
+                "plaats": {
+                    "naam": "Amsterdam"
+                },
+                "gemeente": {
+                    "naam": "Amsterdam"
+                },
+                "land": {
+                    "naam": "Nederland"
+                }
+            }]
+        }],
+        "strafbaar_feit": [{
+            "soort_beslissing": {
+                "code": "46",
+                "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+            },
+            "kwalificatie": "eenvoudige belediging, terwijl de belediging wordt aangedaan aan een ambtenaar gedurende of ter zake van de rechtmatige uitoefening van zijn bediening",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+                {
+                    "code": "9a Sr",
+                    "omschrijving": "Eenvoudige belediging ambtenaar in functie"
+                }
+            ]
+        }]
+    }],
+
+    "koppeling_sanctie_strafbaar_feit": [
+        {
+            "referentie_sanctie": "SANCTIE_SV_001",
+            "referentie_strafbaar_feit": "INCIDENT_001"
+        }
+    ],
+
+    "menselijke_opvolging": [
+        {
+            "id": "DOB_001",
+            "opmerking": "Geboortedatum verdachte is in het vonnis onvolledig/conflict: 'geboren te Reek op 26-10-2003 1990'. Controleer of geboortedatum 26-10-2003 of 26-10-1990 is."
+        }
+    ]
+}
+```

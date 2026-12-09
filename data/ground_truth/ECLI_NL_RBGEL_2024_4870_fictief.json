@@ -1,0 +1,273 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2024:4870",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2024-06-21",
+  "datum_publicatie": "2024-07-31",
+  "parketnummer": "05/062807-23",
+  "veroordeelde_achternaam": "Kok",
+  "veroordeelde_voorvoegsel": "de",
+  "veroordeelde_voornamen": "Bart",
+  "veroordeelde_voorletters": "B.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Bart",
+      "voorvoegsel": "de",
+      "achternaam": "Kok"
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": ""
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Elias",
+      "voorvoegsel": "",
+      "achternaam": "Schokman",
+      "rol": "Aangever en benadeelde partij bij feit 1. Verdachte is van dit feit vrijgesproken; de vordering tot schadevergoeding is niet-ontvankelijk verklaard."
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Albert Heijn",
+      "rol": "Benadeelde organisatie en aangever van de winkeldiefstal bij feit 2; eigenaar van de weggenomen goederen."
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Nationale Politie",
+      "rol": "Benadeelde organisatie bij feit 3; eigenaar van het vernielde kussen. Namens deze organisatie is aangifte gedaan."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SZOVS",
+        "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2024-06-21",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Gelderland",
+      "kanton": null,
+      "datum_zitting": "2024-06-07",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [],
+  "incident": [
+    {
+      "pleegdatum": "2022-11-06",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Arnhem",
+              "plaats": {
+                "naam": "Arnhem"
+              },
+              "gemeente": {
+                "naam": "Arnhem"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd onder feit 1 primair: zware mishandeling. Niet bewezen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        },
+        {
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd onder feit 1 subsidiair: poging tot zware mishandeling. Niet bewezen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        },
+        {
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd onder feit 1 meer subsidiair: mishandeling met zwaar lichamelijk letsel tot gevolg. Niet bewezen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2022-06-16",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Albert Heijn; pleegplaats volgens de bewezenverklaring Arnhem, maar vermeld winkeladres Zoëpad 88, 8753ZE Beuningen Gld",
+              "plaats": {
+                "naam": "Arnhem"
+              },
+              "gemeente": {
+                "naam": "Arnhem"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "7",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "311",
+              "omschrijving": "Wetboek van Strafrecht: diefstal door twee of meer verenigde personen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "9a",
+              "omschrijving": "Wetboek van Strafrecht: schuldigverklaring zonder oplegging van straf of maatregel; toegepast op de bewezenverklaarde feiten 2 en 3.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "57",
+              "omschrijving": "Wetboek van Strafrecht: samenloop; genoemd als wettelijke grondslag van de beslissing.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63",
+              "omschrijving": "Wetboek van Strafrecht: samenloop met een eerdere veroordeling; genoemd als wettelijke grondslag van de beslissing.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2022-08-23",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Cel in het politiebureau in Arnhem",
+              "plaats": {
+                "naam": "Arnhem"
+              },
+              "gemeente": {
+                "naam": "Arnhem"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "7",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+          },
+          "kwalificatie": "Opzettelijk en wederrechtelijk enig goed dat geheel of ten dele aan een ander toebehoort, vernielen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "350",
+              "omschrijving": "Wetboek van Strafrecht: opzettelijke en wederrechtelijke vernieling van een goed dat aan een ander toebehoort.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in de oorspronkelijke bron. De aangeleverde tekst vermeldt letterlijk 'geboren op 21-03-1930 1995 in Meeden'. Deze vermelding is tegenstrijdig; geboortedatum en geboortejaar zijn daarom niet ingevuld. Beide genoemde geboortejaren wijzen op meerderjarigheid ten tijde van de feiten."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de verblijfplaats en het adres van veroordeelde. De tekst vermeldt uitsluitend dat hij op dat moment gedetineerd is in de PI Lauwerzijl; een straatadres, postcode en afzonderlijk vastgestelde woonplaats ontbreken."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de locatie van feit 2. De tenlastelegging en bewezenverklaring noemen Arnhem als pleegplaats, maar vermelden voor de Albert Heijn het adres 'Zoëpad 88 8753ZE Beuningen Gld'. De locatieaanduiding is door deze tegenstrijdige bronvermelding langer dan de templatehint AN100."
+    },
+    {
+      "id": "4",
+      "opmerking": "Bij feit 2 wordt een tweede verdachte/mededader genoemd zonder naam. Deze is als tweede, leeg naamobject opgenomen; controleer diens identiteit indien aanvulling nodig is."
+    },
+    {
+      "id": "5",
+      "opmerking": "Albert Heijn en Nationale Politie zijn organisaties. Hun namen zijn bij gebrek aan een organisatieveld onder 'achternaam' opgenomen; controleer de gewenste registratie van rechtspersonen of organisaties als slachtoffers."
+    },
+    {
+      "id": "6",
+      "opmerking": "Er zijn in deze zaak geen straffen of maatregelen opgelegd. De gevorderde gevangenisstraf van vier maanden, de bepleite voorwaardelijke geldboete en de verzochte schadevergoedingsmaatregel zijn niet opgelegd. De genoemde gevangenisstraf en TBS met dwangverpleging behoren tot een eerdere veroordeling van 15 november 2023 en zijn daarom niet als sancties van dit vonnis geregistreerd. Van die eerdere zaak ontbreken instantie en parketnummer; er is geen tenuitvoerlegging van een voorwaardelijke straf bevolen."
+    },
+    {
+      "id": "7",
+      "opmerking": "De algemene wettelijke grondslagen 9a, 57 en 63 Sr gelden voor de beslissing over de bewezenverklaarde feiten. Om dubbele wetsartikelen te vermijden zijn ze alleen bij feit 2 opgenomen. Controleer of het ontvangende systeem deze bepalingen op zaakniveau of bij beide feiten moet registreren."
+    },
+    {
+      "id": "8",
+      "opmerking": "De wetsartikelnummers voor de vrijgesproken varianten van feit 1 worden niet expliciet genoemd in het vonnis en zijn daarom niet ingevuld. Vul deze zo nodig aan na juridische controle van de tenlastelegging."
+    }
+  ]
+}

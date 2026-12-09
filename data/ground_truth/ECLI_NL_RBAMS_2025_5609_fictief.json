@@ -1,0 +1,377 @@
+{
+  "ecli": "ECLI:NL:RBAMS:2025:5609",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+  "datum_uitspraak": "2025-07-30",
+  "datum_publicatie": "2025-07-31",
+  "parketnummer": "13/121200-24",
+  "veroordeelde_achternaam": "Zeldenrust-Texier",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Amelia",
+  "veroordeelde_voorletters": "A.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Amelia",
+      "voorvoegsel": "",
+      "achternaam": "Zeldenrust-Texier"
+    },
+    {
+      "voornamen": "Dani",
+      "voorvoegsel": "",
+      "achternaam": "Boddaugh"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Laurens",
+      "voorvoegsel": "de",
+      "achternaam": "Boer",
+      "rol": "Slachtoffer van de bewezenverklaarde poging tot doodslag, benadeelde partij en stiefvader van de veroordeelde."
+    },
+    {
+      "voornamen": "Dani",
+      "voorvoegsel": "",
+      "achternaam": "Boddaugh",
+      "rol": "Moeder van de veroordeelde en destijds echtgenote van Laurens de Boer; in het vonnis genoemd als slachtoffer van mishandeling door Laurens de Boer, niet als slachtoffer van het bewezenverklaarde feit."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+      },
+      "datum_uitspraak": "2025-07-30",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Rechtbank Amsterdam",
+      "kanton": null,
+      "datum_zitting": "2025-07-16",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking (artikel 38z Wetboek van Strafrecht)",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": []
+    },
+    {
+      "identificatie_code": "sanctie_3",
+      "volgnummer": "3",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan de Staat ten behoeve van Laurens de Boer, vermeerderd met de wettelijke rente vanaf 4 oktober 2022 tot de dag van algehele voldoening."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Indien en voor zover aan de rechtstreeks aan Laurens de Boer opgelegde betalingsverplichting is voldaan, vervalt daarmee de betalingsverplichting aan de Staat, en omgekeerd. Toepassing van gijzeling heft de betalingsverplichting niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [
+                {
+                  "bedrag": "EUR 500.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2022-10-04",
+                    "bedrag": "EUR 500.00",
+                    "omschrijving": "Immateriële schade van Laurens de Boer wegens lichamelijk letsel door de poging tot doodslag."
+                  }
+                }
+              ],
+              "materiele_schade": []
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 10,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "sanctie_4",
+      "volgnummer": "4",
+      "soort_sanctie": "Civiele betalingsverplichting aan de benadeelde partij",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling van EUR 500.00 aan Laurens de Boer wegens immateriële schade, vermeerderd met de wettelijke rente vanaf 4 oktober 2022 tot de dag van algehele voldoening."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling op de schadevergoedingsmaatregel doet deze betalingsverplichting in dezelfde omvang vervallen, en omgekeerd. De proces- en tenuitvoerleggingskosten zijn tot op heden begroot op nihil."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2022-10-04",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Amsterdam; overeenkomstig de bewezenverklaring, nader adres onzeker.",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Poging tot doodslag",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "45 Sr",
+              "omschrijving": "Poging tot misdrijf",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "287 Sr",
+              "omschrijving": "Doodslag",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "36f Sr",
+              "omschrijving": "Schadevergoedingsmaatregel",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "38z Sr",
+              "omschrijving": "Maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_3",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_4",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de persoonsgegevens in de oorspronkelijke uitspraak. De geboortevermelding luidt '21-12-2000 2001' en is tegenstrijdig; geboortedatum en geboortejaar zijn daarom niet ingevuld. Ook 'Stiens (Kazachstan)' is inconsistent. Beide mogelijke geboortejaren wijzen op meerderjarigheid op de pleegdatum. Het geslacht is als man opgenomen op grond van expliciete verwijzingen naar zoon en mannelijk familielid."
+    },
+    {
+      "id": "2",
+      "opmerking": "De veroordeelde heeft geen vaste woon- of verblijfplaats in Nederland en verblijft volgens het vonnis in PI Linderveld. Een straatadres van deze inrichting ontbreekt; de adresvelden zijn leeg gelaten."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de plaats delict. De bewezenverklaring noemt Amsterdam, de incidentbeschrijving noemt Michapad 135, 1786 JY Ravenswaaij, en de verklaring van verdachte noemt Matthijsring. Voor de incidentlocatie is de bewezenverklaring gevolgd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Het exacte tijdstip van de messteek is niet vastgesteld. Omstreeks 05:00 uur betreft de politiemelding; verdachte verlaat de woning om 04:53:44 en de moeder belt 112 om 04:55:09. Pleegtijdstip is daarom null."
+    },
+    {
+      "id": "5",
+      "opmerking": "Bepaal de exacte aftrek van verzekering en voorlopige hechtenis aan de hand van de detentiegegevens. Het vonnis beveelt aftrek, maar vermeldt geen aantal dagen; het uit te voeren strafrestant is niet berekend."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de systeemmapping voor de sanctiesoorten, met name de maatregel van artikel 38z Sr en de civiele betalingsverplichting. Hiervoor zijn beschrijvende waarden gebruikt. Voor 'Strafbaar' bevat de aangeleverde tabel uitsluitend de code '?'; vervang deze zo nodig door de geldige systeemcode."
+    },
+    {
+      "id": "7",
+      "opmerking": "Voor de maatregel van artikel 38z Sr zijn geen concrete voorwaarden, duur, toezichthoudende instantie of bevel tot dadelijke uitvoerbaarheid vastgesteld. Neem de geadviseerde behandeling, de door de verdediging voorgestelde voorwaarden en de voorwaardelijke invrijheidstelling uit een andere zaak niet over als in dit vonnis opgelegde voorwaarden."
+    },
+    {
+      "id": "8",
+      "opmerking": "De civiele betalingsverplichting en de schadevergoedingsmaatregel betreffen dezelfde schade van EUR 500.00 en mogen niet worden opgeteld tot EUR 1,000.00. Verwerk betalingen wederzijds bevrijdend en bereken de wettelijke rente vanaf 4 oktober 2022. De tien dagen gijzeling heffen de betalingsverplichting niet op."
+    },
+    {
+      "id": "9",
+      "opmerking": "Dani Boddaugh is opgenomen bij verdachten omdat zij aanvankelijk als verdachte werd gehoord, maar zij is niet de berechte verdachte in dit vonnis. Zij is tevens genoemd als slachtoffer van mishandeling door Laurens de Boer, niet van het bewezenverklaarde feit. Controleer of deze rollen binnen de beoogde registratie moeten worden opgenomen."
+    },
+    {
+      "id": "10",
+      "opmerking": "Het vonnis vermeldt geen conservatoir of strafrechtelijk beslag en geen militaire hoedanigheid; de betreffende indicaties zijn op basis daarvan false. Overdracht naar het buitenland is niet vastgesteld. Het eerdere vertrek naar Mauritius rechtvaardigt geen registratie van buitenlandse overdracht."
+    },
+    {
+      "id": "11",
+      "opmerking": "Een andere zaak met recente voorwaardelijke invrijheidstelling wordt genoemd, maar zonder parketnummer en zonder beslissing tot tenuitvoerlegging van een eerdere voorwaardelijke straf. Daarom is geen gerelateerde zaak opgenomen."
+    },
+    {
+      "id": "12",
+      "opmerking": "Het aangeleverde template bevat een ongeldige JSON-nesting bij sanctiedeel en geen identificatieveld voor strafbare feiten. De nesting is hersteld en feit_1 is als identificatie_code toegevoegd om de verplichte sanctiekoppelingen mogelijk te maken. De velden voor geboortedatum, geboortejaar en geslacht zijn toegevoegd vanwege de extractie-instructies; controleer compatibiliteit met de ontvangende API."
+    }
+  ]
+}

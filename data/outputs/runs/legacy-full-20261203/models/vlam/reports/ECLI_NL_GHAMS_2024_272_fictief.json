@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief",
+  "source_file": "ECLI_NL_GHAMS_2024_272_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "e7a6d260e4e810536d45e08dcef950a5518d94ee66b177d782539b2aeea61835",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 34930,
+    "input_tokens": 10925,
+    "output_tokens": 2048,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001730-23",
+      "actual": "23-001730-23"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "Correctly captures most case metadata and the principal ontneming amount and gijzeling duration, but introduces unsupported sanctions and offense details, misregisters the related case, and leaves a broken offense reference. Required personal fields and several important review flags are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, case number, dates, name, address, and procedure largely match. Gender and explicit null birth fields are omitted, initials lack the period, and Liander N.V. is missing from victims."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "The ontneming amount, both sanction parts, and 382-day gijzeling match. However, an unsupported schadevergoedingsmaatregel is added, immediate enforceability is false instead of null, and required empty enforcement, probation, and condition arrays are omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Incorrectly assigns a guilty-without-punishment decision, combines electricity theft with the earlier cannabis harvest, extends the period, and invents an incident address. Article 36e lacks the required subsection, and Article 2 Sr is incorrectly labeled as theft."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Adds a related first-instance case where the outline requires an empty array and misclassifies it as a criminal case. The sanction reference resolves, but FEIT_01 has no corresponding offense identifier. Required empty reference arrays are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "Provides a parseable JSON body and flags birth ambiguity, legal provisions, and the arbitrary offense reference. However, required fields and arrays are missing, foreign transfer is false rather than null, and most expected review issues are absent, including uncertain location, absence of a new conviction, victim registration, and the precise legal status of gijzeling."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"Correctly captures most case metadata and the principal ontneming amount and gijzeling duration, but introduces unsupported sanctions and offense details, misregisters the related case, and leaves a broken offense reference. Required personal fields and several important review flags are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, case number, dates, name, address, and procedure largely match. Gender and explicit null birth fields are omitted, initials lack the period, and Liander N.V. is missing from victims.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"The ontneming amount, both sanction parts, and 382-day gijzeling match. However, an unsupported schadevergoedingsmaatregel is added, immediate enforceability is false instead of null, and required empty enforcement, probation, and condition arrays are omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Incorrectly assigns a guilty-without-punishment decision, combines electricity theft with the earlier cannabis harvest, extends the period, and invents an incident address. Article 36e lacks the required subsection, and Article 2 Sr is incorrectly labeled as theft.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Adds a related first-instance case where the outline requires an empty array and misclassifies it as a criminal case. The sanction reference resolves, but FEIT_01 has no corresponding offense identifier. Required empty reference arrays are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"Provides a parseable JSON body and flags birth ambiguity, legal provisions, and the arbitrary offense reference. However, required fields and arrays are missing, foreign transfer is false rather than null, and most expected review issues are absent, including uncertain location, absence of a new conviction, victim registration, and the precise legal status of gijzeling.\"\n    }\n  ]\n}",
+    "latency_ms": 12956,
+    "input_tokens": 4841,
+    "output_tokens": 552,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_GHAMS_2024_272_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_GHAMS_2024_272_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_GHAMS_2024_272_fictief.txt"
+}

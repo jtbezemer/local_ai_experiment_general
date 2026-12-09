@@ -1,0 +1,233 @@
+```json
+{
+    "ecli": "ECLI:NL:GHAMS:2025:242",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2025-01-30",
+    "datum_publicatie": "2025-02-03",
+    "parketnummer": "23-000482-24",
+
+    "veroordeelde_achternaam": "van Malsen",
+    "veroordeelde_voorvoegsel": "van Kuijc",
+    "veroordeelde_voornamen": "Ali",
+    "veroordeelde_voorletters": "A",
+    "straatnaam": "Limmenweg",
+    "huisnummer": "9",
+    "postcode": "5034AH",
+    "woonplaats": "Limmen",
+
+    "verdachten": [
+        {
+            "voornamen": "Ali",
+            "voorvoegsel": "van Kuijc",
+            "achternaam": "van Malsen"
+        }
+    ],
+
+    "slachtoffers": [],
+
+    "type_procedure": {
+        "code": "02",
+        "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+
+    "gerelateerde_zaak": [
+        {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+            "parketnummer": "15-095737-22",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        },
+        {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+            "parketnummer": "15-303749-23",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        },
+         {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+            "parketnummer": "15-314724-22",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        }
+    ],
+    "beslissing_rechtspraak": [{
+        "soort_beslissing": {
+            "code": "SOPL",
+            "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+            "code": "02",
+            "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-01-30",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2025-01-16",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+    }],
+
+    "sanctie": [
+        {
+            "identificatie_code": "SANCTIE_2025_242_001",
+            "volgnummer": "1",
+            "soort_sanctie": "Taakstraf",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [],
+            "omschrijving": "Taakstraf voor de duur van 30 uren",
+            "voorwaarde": [],
+            "sanctiedeel": [{
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 30,
+                    "eenheid": {
+                        "code": "01",
+                        "omschrijving": "Uren"
+                    }
+                }
+            }],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Hechtenis",
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 15,
+                    "eenheid": {
+                        "code": "02",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        },
+        {
+            "identificatie_code": "SANCTIE_2025_242_002",
+            "volgnummer": "2",
+            "soort_sanctie": "Taakstraf",
+            "tenuitvoerlegging_referentie": [{ "parketnummer": "15-095737-22" }],
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [],
+            "omschrijving": "Taakstraf voor de duur van 60 uren ter vervanging van tenuitvoerlegging voorwaardelijke gevangenisstraf",
+            "voorwaarde": [],
+            "sanctiedeel": [{
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 60,
+                    "eenheid": {
+                        "code": "01",
+                        "omschrijving": "Uren"
+                    }
+                }
+            }],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Hechtenis",
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 14,
+                    "eenheid": {
+                        "code": "02",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        }
+    ],
+
+    "incident": [
+        {
+            "pleegdatum": null,
+            "pleegtijdstip": null,
+            "pleegperiode": null,
+            "locatie": [],
+            "strafbaar_feit": [
+                {
+                    "soort_beslissing": {
+                        "code": "46",
+                        "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+                    },
+                    "kwalificatie": "winkeldiefstal en het in vereniging stelen van een tas met inhoud",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "310 Sr",
+                            "omschrijving": "Diefstal"
+                        },
+                        {
+                            "code": "311 Sr",
+                            "omschrijving": "Gekwalificeerde diefstal (in vereniging)"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+
+    "koppeling_sanctie_strafbaar_feit": [
+        {
+            "referentie_sanctie": "SANCTIE_2025_242_001",
+            "referentie_strafbaar_feit": "INCIDENT_2025_242_001"
+        },
+        {
+            "referentie_sanctie": "SANCTIE_2025_242_002",
+            "referentie_strafbaar_feit": "INCIDENT_2025_242_001"
+        }
+    ],
+
+    "menselijke_opvolging": [
+        {
+            "id": "1",
+            "opmerking": "Geboortedatum affectioneel: in tekst staat 'geboren te Bornerbroek op 12-03-1931 1970' - gekozen voor 12-03-1970. Controleer of dit correct is."
+        },
+         {
+            "id": "2",
+            "opmerking": "Adres in vonnis: 'Justinweg 9 5034AH Limmen' vs 'Lizzsingel 5 7489JI Voorst' in overwegingen. Gekozen voor Limmen. Controleer welk adres correct is als woonadres van de veroordeelde."
+        },
+        {
+            "id": "3",
+            "opmerking": "Vervangende sanctie voor SANCTIE_2025_242_002: 2 weken hechtenis = 14 dagen. Controleer of dit juist is."
+        }
+    ]
+}
+```

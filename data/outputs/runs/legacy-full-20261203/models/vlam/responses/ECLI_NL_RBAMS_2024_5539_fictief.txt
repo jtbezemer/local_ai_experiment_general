@@ -1,0 +1,402 @@
+```json
+{
+    "ecli": "ECLI:NL:RBAMS:2024:5539",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+    "datum_uitspraak": "2024-09-05",
+    "datum_publicatie": "2024-09-06",
+    "parketnummer": "13/178049-23",
+
+    "veroordeelde_achternaam": "Cadefau",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Finn",
+    "veroordeelde_voorletters": "F.",
+    "straatnaam": "Joëlhof",
+    "huisnummer": "215",
+    "postcode": "1508SU",
+    "woonplaats": "Ee",
+
+    "verdachten": [
+        {
+            "voornamen": "Finn",
+            "voorvoegsel": null,
+            "achternaam": "Cadefau"
+        }
+    ],
+
+    "slachtoffers": [
+        {
+            "voornamen": "Hailey",
+            "voorvoegsel": null,
+            "achternaam": "Cant",
+            "rol": "Voetgangster, bekneld geraakt tussen voertuigen"
+        },
+        {
+            "voornamen": "Daan",
+            "voorvoegsel": null,
+            "achternaam": "Schrik",
+            "rol": "Eigenaar Tesla, benadeelde partij"
+        }
+    ],
+
+    "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+
+    "gerelateerde_zaak": [],
+
+    "beslissing_rechtspraak": [{
+        "soort_beslissing": {
+            "code": "SOPL",
+            "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+            "code": "01",
+            "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-09-05",
+        "soort_rechtsprekend_forum": "meervoudige kamer voor de behandeling van strafzaken",
+        "rechtsprekende_instantie": "Rechtbank Amsterdam",
+        "kanton": null,
+        "datum_zitting": "2024-08-22",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+    }],
+
+    "toezicht": [],
+
+    "sanctie": [
+        {
+            "identificatie_code": "SANCTIE_001_Feit1",
+            "volgnummer": "1",
+            "soort_sanctie": "Geldboete",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [],
+            "omschrijving": null,
+            "voorwaarde": [],
+            "sanctiedeel": [
+                {
+                    "soort_sanctiedeel": {
+                        "code": "02",
+                        "omschrijving": "Totaal"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 50000,
+                        "eenheid": {
+                            "code": "07",
+                            "omschrijving": "Eurocent"
+                        }
+                    }
+                }
+            ],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Hechtenis",
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 10,
+                    "eenheid": {
+                        "code": "02",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        },
+        {
+            "identificatie_code": "SANCTIE_002_Feit1_OBM",
+            "volgnummer": "2",
+            "soort_sanctie": "Ontzegging van de bevoegdheid motorrijtuigen te besturen (OBM)",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [
+                {
+                    "hoeveelheid": {
+                        "aantal": 1,
+                        "eenheid": {
+                            "code": "05",
+                            "omschrijving": "Jaren"
+                        }
+                    }
+                }
+            ],
+            "omschrijving": "voorwaardelijke OBM voor 3 maanden met proeftijd van 1 jaar",
+            "voorwaarde": [],
+            "sanctiedeel": [
+                {
+                    "soort_sanctiedeel": {
+                        "code": "03",
+                        "omschrijving": "Voorwaardelijk"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 3,
+                        "eenheid": {
+                            "code": "04",
+                            "omschrijving": "Maanden"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "identificatie_code": "SANCTIE_003_Feit2",
+            "volgnummer": "3",
+            "soort_sanctie": "Geldboete",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [],
+            "omschrijving": null,
+            "voorwaarde": [],
+            "sanctiedeel": [
+                {
+                    "soort_sanctiedeel": {
+                        "code": "02",
+                        "omschrijving": "Totaal"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 50000,
+                        "eenheid": {
+                            "code": "07",
+                            "omschrijving": "Eurocent"
+                        }
+                    }
+                }
+            ],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Hechtenis",
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 10,
+                    "eenheid": {
+                        "code": "02",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        },
+        {
+            "identificatie_code": "SANCTIE_004_Schadevergoeding",
+            "volgnummer": "4",
+            "soort_sanctie": "Schadevergoedingsmaatregel",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [],
+            "omschrijving": "Verplichting tot betaling van €500,- voor Daan Schrik, vermeerderd met wettelijke rente vanaf 1 januari 2023",
+            "voorwaarde": [],
+            "sanctiedeel": [
+                {
+                    "soort_sanctiedeel": {
+                        "code": "02",
+                        "omschrijving": "Totaal"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 50000,
+                        "eenheid": {
+                            "code": "07",
+                            "omschrijving": "Eurocent"
+                        }
+                    }
+                },
+                {
+                    "soort_sanctiedeel": {
+                        "code": "15",
+                        "omschrijving": "Uit te voeren"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 50000,
+                        "eenheid": {
+                            "code": "07",
+                            "omschrijving": "Eurocent"
+                        }
+                    }
+                }
+            ],
+            "schadevergoedingsmaatregel": [
+                {
+                    "immateriele_schade": [],
+                    "materiele_schade": [
+                        {
+                            "bedrag": 50000,
+                            "vorderingsdeel": {
+                                "ingangsdatum_wettelijke_rente": "2023-01-01",
+                                "bedrag": 50000,
+                                "omschrijving": "Materiële schade eigen risico (€500,-)"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Gijzeling",
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 10,
+                    "eenheid": {
+                        "code": "02",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        }
+    ],
+
+    "incident": [
+        {
+            "pleegdatum": "2023-01-01",
+            "pleegtijdstip": null,
+            "pleegperiode": "vlak na middernacht",
+            "locatie": [
+                {
+                    "plaatsbepaling": [
+                        {
+                            "locatieaanduiding": "Plantage Middenlaan, bocht naar Plantage Parklaan, Amsterdam",
+                            "plaats": {
+                                "naam": "Amsterdam"
+                            },
+                            "gemeente": {
+                                "naam": "Amsterdam"
+                            },
+                            "land": {
+                                "naam": "Nederland"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "strafbaar_feit": [
+                {
+                    "soort_beslissing": {
+                        "code": "51",
+                        "omschrijving": "Vrijspraak"
+                    },
+                    "kwalificatie": "Overtreding artikel 6 Wegenverkeerswet 1994 (primair ten laste gelegd)",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "Sr 6 WVW",
+                            "omschrijving": "Schuld bij verkeersongeval met zwaar lichamelijk letsel of gevaar op de weg",
+                            "uitvaardigende_instantie": null
+                        }
+                    ]
+                },
+                {
+                    "soort_beslissing": {
+                        "code": "46",
+                        "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+                    },
+                    "kwalificatie": "Overtreding artikel 5 Wegenverkeerswet 1994",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "WVW 5",
+                            "omschrijving": "Gedraging veroorzaakt gevaar op de weg",
+                            "uitvaardigende_instantie": null
+                        }
+                    ]
+                },
+                {
+                    "soort_beslissing": {
+                        "code": "46",
+                        "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+                    },
+                    "kwalificatie": "Overtreding artikel 7, eerste lid, onderdeel b Wegenverkeerswet 1994",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "WVW 7.1b",
+                            "omschrijving": "Verlaten van de plaats van het verkeersongeval",
+                            "uitvaardigende_instantie": null
+                        }
+                    ]
+                }
+            ],
+            "betalingsregeling": [
+                {
+                    "datum_eerste_termijn": null,
+                    "betalingstermijn": [
+                        {
+                            "volgnummer": "1",
+                            "aantal_termijnen": 2,
+                            "termijn": 1,
+                            "termijn_bedrag": 25000
+                        },
+                        {
+                            "volgnummer": "1",
+                            "aantal_termijnen": 2,
+                            "termijn": 2,
+                            "termijn_bedrag": 25000
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+
+    "koppeling_sanctie_betalingsregeling": [
+        {
+            "referentie_sanctie": "SANCTIE_001_Feit1",
+            "referentie_betalingsregeling": "BETREG_001_Feit1"
+        },
+        {
+            "referentie_sanctie": "SANCTIE_003_Feit2",
+            "referentie_betalingsregeling": "BETREG_002_Feit2"
+        }
+    ],
+
+    "koppeling_sanctie_strafbaar_feit": [
+        {
+            "referentie_sanctie": "SANCTIE_001_Feit1",
+            "referentie_strafbaar_feit": "FEIT_001_Artikel5_WVW"
+        },
+        {
+            "referentie_sanctie": "SANCTIE_002_Feit1_OBM",
+            "referentie_strafbaar_feit": "FEIT_001_Artikel5_WVW"
+        },
+        {
+            "referentie_sanctie": "SANCTIE_003_Feit2",
+            "referentie_strafbaar_feit": "FEIT_002_Artikel7_WVW"
+        },
+        {
+            "referentie_sanctie": "SANCTIE_004_Schadevergoeding",
+            "referentie_strafbaar_feit": "FEIT_001_Artikel5_WVW"
+        }
+    ],
+
+    "menselijke_opvolging": [
+        {
+            "id": "1",
+            "opmerking": "Geboortedatum verdachte: in het vonnis staat 'geboren te Lutjewinkel op 18-06-1946 1986'. Dit lijkt een typefout. Aanname: 18-06-1986 (leeftijd past beter bij context). Controle effetsivos merken!"
+        },
+        {
+            "id": "2",
+            "opmerking": "Slachtoffers Daan Schrik, Mara Adelaar en Joy Mater-Kerkhof: In de bewezenverklaring (p.5) staan deze namen vermeld als betrokkenen bij schade. Echter, in het slachtofferblok zijn alleen Hailey Cant en Daan Schrik meegenomen. Joy Mater-Kerkhof en Mara Adelaar: zijn dit ook slachtoffers of alleen getuigen? Controleer of toevoegen als slachtoffer."
+        },
+        {
+            "id": "3",
+            "opmerking": "Betalingsregeling: De geldboetes voor feit 1 en 2 zijn elk €500,- in 2 termijnen van €250,-. In JSON zijn deze gekoppeld, maar de betalingsregeling is nu als één blok onder incident gezet. Controleer of dit correct is dan wel of apart moet worden gespecificeerd per sanctie."
+        },
+        {
+            "id": "4",
+            "opmerking": "Schadevergoedingsmaatregel: De rechtbank wijst €500,- toe aan Daan Schrik, maar in de schadevergoedingsmaatregel JSON is alleen materiële schade van €500,- ingevuld. Controleer of de wettelijke rente en gijzeling correct zijn meegenomen."
+        }
+    ]
+}
+```

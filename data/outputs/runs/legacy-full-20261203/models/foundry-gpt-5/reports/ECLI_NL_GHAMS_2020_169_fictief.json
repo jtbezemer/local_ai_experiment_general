@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief",
+  "source_file": "ECLI_NL_GHAMS_2020_169_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "001215759c955db658d0b2799fe3852dad57f875b34e2bf93b411dc6e69f8326",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 82634,
+    "input_tokens": 8985,
+    "output_tokens": 7241,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001118-19",
+      "actual": "23-001118-19"
+    }
+  },
+  "judge": {
+    "score": 2.8,
+    "rationale": "Correctly captures the core case identity, incident, decision, and EUR 100 compensation measure, but omits the separate civil award, misrepresents legal provisions, and incompletely handles uncertainty and required structure.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identifiers, names, address, and dates match. Birth fields and sex are omitted; adult criminal law and non-minority are asserted despite unresolved birth data. The forum lacks the specified multi-judge designation."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Includes EUR 100 compensation, the interest start date, and two days of gijzeling. Omits the separate civil award, total sanction parts, reciprocal discharge conditions, continued liability after gijzeling, partial inadmissibility, and costs. The claim component incorrectly records EUR 0, and compensation details are misplaced structurally."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "The single incident, date, location, guilty-without-punishment decision, and basic qualification are substantially correct. All five expected legal provisions are absent from the article list, replaced by articles 266 and 267 Sr, which the outline explicitly excludes."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The recorded sanction correctly links to the recorded offense, and related-case and payment-plan arrays are empty as expected. The second sanction-to-offense link is missing, and the follow-up explanations distinguishing other cases and excluded enforcement matters are absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON includes review flags for birth data, address, and decision coding. However, required fields and a sanction are missing, several null values become unsupported assertions, and review notes omit duplicate-payment safeguards, excluded prior sanctions and cases, and legal-provision mapping concerns."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.8,\n  \"rationale\": \"Correctly captures the core case identity, incident, decision, and EUR 100 compensation measure, but omits the separate civil award, misrepresents legal provisions, and incompletely handles uncertainty and required structure.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identifiers, names, address, and dates match. Birth fields and sex are omitted; adult criminal law and non-minority are asserted despite unresolved birth data. The forum lacks the specified multi-judge designation.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Includes EUR 100 compensation, the interest start date, and two days of gijzeling. Omits the separate civil award, total sanction parts, reciprocal discharge conditions, continued liability after gijzeling, partial inadmissibility, and costs. The claim component incorrectly records EUR 0, and compensation details are misplaced structurally.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"The single incident, date, location, guilty-without-punishment decision, and basic qualification are substantially correct. All five expected legal provisions are absent from the article list, replaced by articles 266 and 267 Sr, which the outline explicitly excludes.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The recorded sanction correctly links to the recorded offense, and related-case and payment-plan arrays are empty as expected. The second sanction-to-offense link is missing, and the follow-up explanations distinguishing other cases and excluded enforcement matters are absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON includes review flags for birth data, address, and decision coding. However, required fields and a sanction are missing, several null values become unsupported assertions, and review notes omit duplicate-payment safeguards, excluded prior sanctions and cases, and legal-provision mapping concerns.\"\n    }\n  ]\n}",
+    "latency_ms": 15357,
+    "input_tokens": 5578,
+    "output_tokens": 561,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2020_169_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2020_169_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2020_169_fictief.txt"
+}

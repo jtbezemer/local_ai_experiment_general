@@ -1,0 +1,260 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2023:5693",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2023-10-18",
+  "datum_publicatie": "2023-10-27",
+  "parketnummer": "05/881443-19",
+  "veroordeelde_achternaam": "Bökenkamp",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Amira",
+  "veroordeelde_voorletters": "A.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": null,
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Amira",
+      "voorvoegsel": "",
+      "achternaam": "Bökenkamp"
+    },
+    {
+      "voornamen": "Esther",
+      "voorvoegsel": "",
+      "achternaam": "Walter"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2023-10-18",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Gelderland",
+      "kanton": null,
+      "datum_zitting": null,
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "wetsartikel": [
+        {
+          "code": "Wetboek van Strafrecht, artikel 36e, tweede lid",
+          "omschrijving": "Ontneming van wederrechtelijk verkregen voordeel uit bewezenverklaarde en andere strafbare feiten",
+          "uitvaardigende_instantie": null
+        },
+        {
+          "code": "Wetboek van Strafvordering, artikel 6:6:25",
+          "omschrijving": "Gijzeling bij de tenuitvoerlegging van een ontnemingsmaatregel",
+          "uitvaardigende_instantie": null
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 22158334,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 22158334,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 3,
+          "eenheid": {
+            "code": "05",
+            "omschrijving": "Jaren"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2020-05-05 tot en met 2020-06-29",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Drugslab in Bakel",
+              "plaats": {
+                "naam": "Bakel"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Medeplegen van het opzettelijk vervaardigen van metamfetamine; bewezenverklaard in de hoofdzaak. Het hieruit verkregen voordeel is geschat op EUR 146833.34.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Opiumwet, artikel 2, onder D",
+              "omschrijving": "Verbod op het vervaardigen van middelen als bedoeld in lijst I",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "10, 15, 22, 24 en 30 april en 2 mei; jaartal onbekend",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Samen met een ander verkopen van 23 kg metamfetamine (ICE); in deze ontnemingszaak buiten redelijke twijfel vastgesteld als ander strafbaar feit. Het aan veroordeelde toegerekende voordeel bedraagt EUR 74750.00.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Opiumwet, artikel 2, onder B",
+              "omschrijving": "Verbod op onder meer het verkopen van middelen als bedoeld in lijst I",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de identiteit van de veroordeelde. De aanhef en voetnoten noemen Amira Bökenkamp, maar pagina 6 noemt Noa van Wickerode met de toevoeging '(veroordeelde)'. Amira Bökenkamp is op basis van de aanhef als primaire identiteit overgenomen; Noa van Wickerode is niet als afzonderlijke verdachte opgenomen."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de geboortedatum in het originele document of de hoofdzaak. De aangeleverde tekst luidt 'geboren op 27-03-1919 1989 in Oploo' en bevat tegenstrijdige geboortegegevens. Geboortedatum, geboortejaar en minderjarigheid op de pleegdatum zijn daarom niet vastgesteld."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer het geslacht en de verblijfplaats. De uitspraak gebruikt mannelijke voornaamwoorden, maar bevat geen eenduidig geslachtsgegeven. De verblijfsvermelding 'thans gedetineerd in de Marrum' levert geen betrouwbaar adres of zekere woonplaats op."
+    },
+    {
+      "id": "4",
+      "opmerking": "Esther Walter is opgenomen als andere verdachte omdat de rechtbank de gezamenlijke verkoop van ICE vaststelt. Controleer deze procesrol: deze persoon is geen formele procespartij in de aangeleverde ontnemingsuitspraak."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de systeemclassificatie van de ontnemingsbeslissing. De aangeleverde tabel bevat geen afzonderlijke code voor oplegging van een ontnemingsmaatregel; daarom is SOPL gebruikt. De uitspraak is als vonnis geclassificeerd, hoewel de kop uitsluitend 'uitspraak van de meervoudige kamer' vermeldt."
+    },
+    {
+      "id": "6",
+      "opmerking": "De datum van de inhoudelijke behandeling is niet vermeld. De openbare uitspraakdatum van 18 oktober 2023 is niet zonder meer als datum van de inhoudelijke zitting overgenomen."
+    },
+    {
+      "id": "7",
+      "opmerking": "De gevangenisstraf van zeven jaar met aftrek van voorarrest is opgelegd in de hoofdzaak op 16 maart 2022, niet in deze uitspraak. Deze straf is daarom niet als nieuwe sanctie opgenomen. De hoofdzaak heeft eveneens parketnummer 05/881443-19; de groep gerelateerde_zaak is leeg omdat geen tenuitvoerlegging van een eerdere voorwaardelijke straf is beslist."
+    },
+    {
+      "id": "8",
+      "opmerking": "De gijzeling betreft maximaal drie jaren die de officier van justitie kan vorderen, geen rechtstreeks uitvoerbare vervangende gevangenisstraf. Zij is overeenkomstig de extractie-instructie als vervangende_sanctie geregistreerd. Gijzeling heft de betalingsverplichting niet op."
+    },
+    {
+      "id": "9",
+      "opmerking": "Controleer de incidentregistratie: feit_1 is eerder bewezenverklaard in de hoofdzaak, terwijl feit_2 uitsluitend voor de ontneming buiten redelijke twijfel is vastgesteld. Deze uitspraak bevat geen nieuwe strafrechtelijke veroordeling voor deze feiten. De placeholdercode '?' uit de aangeleverde incidenttabel is gebruikt."
+    },
+    {
+      "id": "10",
+      "opmerking": "De verkoopdata van 23 kg ICE bevatten geen jaartal en geen plaats. De rechtbank kan deze verkoop niet verbinden aan de bewezenverklaarde productieperiode of drugslabs. Vul deze ontbrekende gegevens niet op basis van de hoofdzaak in."
+    },
+    {
+      "id": "11",
+      "opmerking": "Controleer de technische mapping van sanctie- en wetsartikelvelden. Voor sanctiesoorten is geen codetabel aangeleverd. Identificatiecodes bij strafbare feiten en wetsartikelen bij de sanctie zijn toegevoegd om koppelingen en de expliciete wettelijke grondslag vast te leggen. Artikel 2 onder B van de Opiumwet bij feit_2 is inhoudelijk afgeleid uit de vastgestelde verkoop."
+    },
+    {
+      "id": "12",
+      "opmerking": "De beslag-, militaire en buitenlandse-overdrachtindicaties zijn als false geregistreerd omdat de uitspraak deze omstandigheden niet vermeldt. Dit bevestigt niet dat beslag buiten deze uitspraak ontbreekt."
+    }
+  ]
+}

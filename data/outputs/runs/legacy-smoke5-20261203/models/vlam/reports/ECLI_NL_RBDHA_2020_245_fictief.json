@@ -1,0 +1,15 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_245_fictief",
+  "source_file": "ECLI_NL_RBDHA_2020_245_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "27a4297b7a76b9f0c53e3e7072d229929a18464d38ca346b32eb0914796366bf",
+  "status": "failed",
+  "judge_status": "pending",
+  "error": "Request timed out.",
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/vlam/smoke5-20261203/ECLI_NL_RBDHA_2020_245_fictief.json",
+  "output_file": null,
+  "response_file": null
+}

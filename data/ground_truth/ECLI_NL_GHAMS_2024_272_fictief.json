@@ -1,0 +1,203 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:272",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-02-06",
+  "datum_publicatie": "2024-02-09",
+  "parketnummer": "23-001730-23",
+  "veroordeelde_achternaam": "Laffray-de Gratie",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Maud",
+  "veroordeelde_voorletters": "M.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Tychosteeg",
+  "huisnummer": "66",
+  "postcode": "3937 OE",
+  "woonplaats": "Lageland",
+  "verdachten": [
+    {
+      "voornamen": "Maud",
+      "voorvoegsel": "",
+      "achternaam": "Laffray-de Gratie"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Liander N.V.",
+      "rol": "Rechtspersoon die aangifte heeft gedaan betreffende de elektriciteitsdiefstal in de onderliggende strafzaak; geen benadeelde partij met een toegewezen vordering in dit ontnemingsarrest."
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-02-06",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": null,
+      "datum_zitting": "2024-01-23",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 1912512,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 1912512,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 382,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "12 november 2020 tot 4 maart 2021; periode waarin het hof minstens één eerdere kweek met oogst aanneemt",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Opzettelijk telen van hennep; eerdere kweek met één voltooide oogst waarvoor voldoende aanwijzingen bestaan in de zin van artikel 36e, tweede lid, Wetboek van Strafrecht.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "36e lid 2 Sr",
+              "omschrijving": "Ontneming van wederrechtelijk verkregen voordeel uit het bewezenverklaarde feit of andere strafbare feiten waaromtrent voldoende aanwijzingen bestaan dat zij door de betrokkene zijn begaan.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortegegevens in het originele document of de persoonsregistratie. De aangeleverde tekst vermeldt tegenstrijdig: 'geboren te Eibergen op 19-02-1959 1976'. Geboortedatum en geboortejaar zijn daarom niet ingevuld."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de naamopbouw, het geslacht en het adres. 'Laffray-de Gratie' is als volledige samengestelde achternaam overgenomen. Het geslacht is uitsluitend afgeleid uit de verwijzingen 'hij' en 'hem' in het arrest. De postcode is letterlijk overgenomen als '3937 OE'."
+    },
+    {
+      "id": "3",
+      "opmerking": "Dit arrest betreft uitsluitend ontneming en bevat geen nieuwe bewezenverklaring. De betrokkene is volgens de procesgang wel veroordeeld in een afzonderlijk strafarrest van dezelfde datum. Controleer of SOPL in de gebruikte registratie ook de oplegging van een ontnemingsmaatregel dekt."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de registratie van het onderliggende feit. Het ontnomen voordeel komt uit een eerdere hennepoogst waarvoor voldoende aanwijzingen bestaan, niet uit een in dit arrest bewezenverklaard feit. Daarom is geen incidentbeslissingscode ingevuld. De genoemde periode is het tijdvak waarbinnen het hof de eerdere kweek met oogst aanneemt, geen exact vastgestelde pleegperiode."
+    },
+    {
+      "id": "5",
+      "opmerking": "De locatie van de hennepkwekerij is alleen aangeduid als de toenmalige woning van de betrokkene. Het arrest bevestigt niet dat dit het vermelde verblijfsadres is. Vul de incidentlocatie pas aan na controle van het strafdossier."
+    },
+    {
+      "id": "6",
+      "opmerking": "Artikel 36e, tweede lid, Sr is de expliciete grondslag van de ontneming, niet de strafbaarstelling van hennepteelt. Controleer de toepasselijke Opiumwetartikelen in het onderliggende strafarrest voordat deze als wetsartikelen van het strafbare feit worden geregistreerd."
+    },
+    {
+      "id": "7",
+      "opmerking": "De gijzeling van 382 dagen is de maximale duur die kan worden gevorderd, geen direct opgelegde vrijheidsstraf. Zij is conform het template als vervangende sanctie geregistreerd; toepassing heft de betalingsverplichting niet op."
+    },
+    {
+      "id": "8",
+      "opmerking": "Beslag en een militaire hoedanigheid worden niet vermeld. De betreffende indicaties zijn op basis van het ontbreken van vermeldingen op false gezet; dit stelt niet vast dat elders in het dossier geen beslag bestaat. Buitenlandse overdracht is niet vermeld."
+    },
+    {
+      "id": "9",
+      "opmerking": "Parketnummer 13-174584-21 betreft de ontnemingszaak in eerste aanleg bij de rechtbank Amsterdam, beslist op 13 juni 2023. Het is niet opgenomen als gerelateerde tenuitvoerleggingszaak, omdat dit arrest geen eerdere voorwaardelijke straf ten uitvoer legt."
+    },
+    {
+      "id": "10",
+      "opmerking": "Liander N.V. is als rechtspersoon onder slachtoffers opgenomen vanwege de elektriciteitsdiefstal in de onderliggende strafzaak. Controleer de gewenste registratievorm voor rechtspersonen. De gestelde schikking van EUR 2.000,00 is niet door het hof als kostenpost aanvaard en vormt geen in dit arrest opgelegde betalingsverplichting."
+    },
+    {
+      "id": "11",
+      "opmerking": "Controleer de systeemcodes voor ontnemingsmaatregel en gijzeling; het aangeleverde template bevat daarvoor geen codetabel. Aan het strafbare feit is een identificatie_code toegevoegd om de vereiste koppeling aan de sanctie mogelijk te maken."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2025:242",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2025-01-30",
+  "datum_publicatie": "2025-02-03",
+  "parketnummer": "23-000482-24",
+  "veroordeelde_achternaam": "Kuijc van Malsen",
+  "veroordeelde_voorvoegsel": "van",
+  "veroordeelde_voornamen": "Ali",
+  "veroordeelde_voorletters": "A.",
+  "straatnaam": "Justinweg",
+  "huisnummer": "9",
+  "postcode": "5034AH",
+  "woonplaats": "Limmen",
+  "verdachten": [
+    {
+      "voornamen": "Ali",
+      "voorvoegsel": "van",
+      "achternaam": "Kuijc van Malsen"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "stroomrichting": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "kader_buitenlandse_zaak": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "land": "",
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+      "parketnummer": "15-095737-22",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    },
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+      "parketnummer": "15-303749-23",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    },
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+      "parketnummer": "15-314724-22",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2025-01-30",
+      "soort_rechtsprekend_forum": "Gerechtshof",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2025-01-16",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Taakstraf",
+      "type_erkende_leerstraf": {
+        "code": "",
+        "omschrijving": ""
+      },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 30,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 15,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "Taakstraf (i.p.v. TUL voorw. gevangenisstraf)",
+      "type_erkende_leerstraf": {
+        "code": "",
+        "omschrijving": ""
+      },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [
+        {
+          "parketnummer": "15-095737-22"
+        }
+      ],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 60,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 2,
+          "eenheid": {
+            "code": "03",
+            "omschrijving": "Weken"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer geboortedatum: in de bron staat 'geboren ... op 12-03-1931 1970'. Waarschijnlijk OCR-fout; vermoedelijk 12-03-1970. Bevestiging nodig."
+    },
+    {
+      "id": "2",
+      "opmerking": "Verifieer naamsegmentatie: aangenomen voorvoegsel 'van' en achternaam 'Kuijc van Malsen'. Bevestigen of volledige achternaam inclusief beide 'van' correct is."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer adres: 'Justinweg 9, 5034AH Limmen' lijkt inconsistent (postcode 5034AH correspondeert normaliter niet met Limmen). Bevestig correcte postcode/woonplaats."
+    },
+    {
+      "id": "4",
+      "opmerking": "In tekst wordt ook genoemd: 'Lizzsingel 5, 7489JI Voorst' als huidige verblijfplaats. Bevestigen of dit als correspondentieadres moet worden vastgelegd."
+    },
+    {
+      "id": "5",
+      "opmerking": "Overweeg opname van incidenten/feiten (winkeldiefstal en diefstal in vereniging) met artikelen 310/311 Sr en koppeling van sanctie S1. Bron bevat geen exacte pleegdatum/locatie."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer of 'soort_sanctie' waarden moeten worden gecodeerd conform TSRTBESLRI. Momenteel als tekst ('Taakstraf', 'Hechtenis') vastgelegd."
+    },
+    {
+      "id": "7",
+      "opmerking": "Bevestig of gerelateerde zaken 15-303749-23 en 15-314724-22 expliciet geregistreerd moeten worden als gerelateerde_zaak, of alleen TUL-zaak 15-095737-22."
+    },
+    {
+      "id": "8",
+      "opmerking": "Koppeling sanctie-feit ontbreekt wegens gebrek aan feit-ID's. Aanmaken/ontlenen van feit-record(s) en koppelen aan S1 is aanbevolen."
+    }
+  ]
+}

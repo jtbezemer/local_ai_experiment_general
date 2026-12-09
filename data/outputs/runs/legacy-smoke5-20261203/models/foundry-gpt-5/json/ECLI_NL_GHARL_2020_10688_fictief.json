@@ -1,0 +1,218 @@
+{
+  "ecli": "ECLI:NL:GHARL:2020:10688",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2020-12-21",
+  "datum_publicatie": "2020-12-22",
+  "parketnummer": "21-001589-20",
+  "veroordeelde_achternaam": "Wit",
+  "veroordeelde_voorvoegsel": "de",
+  "veroordeelde_voornamen": "Dewi",
+  "veroordeelde_voorletters": "D.",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "Heelsum",
+  "verdachten": [
+    {
+      "voornamen": "Dewi",
+      "voorvoegsel": "de",
+      "achternaam": "Wit"
+    },
+    {
+      "voornamen": "Tygo",
+      "voorvoegsel": "",
+      "achternaam": "Aalts"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Bastiaan",
+      "voorvoegsel": "",
+      "achternaam": "Elbertse",
+      "rol": "benadeelde partij / slachtoffer (onderliggende feiten)"
+    },
+    {
+      "voornamen": "Jelte",
+      "voorvoegsel": "",
+      "achternaam": "Moenen",
+      "rol": "slachtoffer (onderliggende feiten)"
+    },
+    {
+      "voornamen": "Stijn",
+      "voorvoegsel": "",
+      "achternaam": "Jansen",
+      "rol": "slachtoffer (onderliggende feiten)"
+    },
+    {
+      "voornamen": "Amy",
+      "voorvoegsel": "",
+      "achternaam": "Hoes",
+      "rol": "slachtoffer (onderliggende feiten)"
+    },
+    {
+      "voornamen": "Timo",
+      "voorvoegsel": "",
+      "achternaam": "de Boer",
+      "rol": "slachtoffer (onderliggende feiten)"
+    },
+    {
+      "voornamen": "Olivia",
+      "voorvoegsel": "van den",
+      "achternaam": "Broek",
+      "rol": "slachtoffer (onderliggende feiten)"
+    },
+    {
+      "voornamen": "Liam",
+      "voorvoegsel": "",
+      "achternaam": "Kunen",
+      "rol": "slachtoffer (onderliggende feiten)"
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "stroomrichting": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "kader_buitenlandse_zaak": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "land": "",
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+      "parketnummer": "05-880339-17",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2020-12-21",
+      "soort_rechtsprekend_forum": "Gerechtshof - Afdeling strafrecht",
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+      "kanton": "",
+      "datum_zitting": "2020-12-07",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "SAN-001",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel (artikel 36e Sr)",
+      "type_erkende_leerstraf": {
+        "code": "",
+        "omschrijving": ""
+      },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "Ontneming van wederrechtelijk verkregen voordeel",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2897893,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2897893,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling bij gebreke van betaling",
+        "soort_sanctiedeel": {
+          "code": "15",
+          "omschrijving": "Uit te voeren"
+        },
+        "hoeveelheid": {
+          "aantal": 1080,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "MO-001",
+      "opmerking": "Onzekerheid over geboortedatum in het arrest: 'geboren te Vilsteren op 20-02-1931 1963'. Verifieer juiste geboortedatum/jaar uit BRP of brondocument."
+    },
+    {
+      "id": "MO-002",
+      "opmerking": "Adres van betrokkene slechts als woonplaats 'Heelsum' vermeld. Geen straat/nummer/postcode beschikbaar; verifieer of aanvullende adresgegevens beschikbaar zijn."
+    },
+    {
+      "id": "MO-003",
+      "opmerking": "Lijst van slachtoffers/benadeelden is afgeleid uit een tabellarische weergave met opmaak-artefacten. Controleer spelling en volledigheid van namen (o.a. Jelte Moenen, Stijn Jansen, Amy Hoes, Timo de Boer, Olivia van den Broek, Liam Kunen)."
+    },
+    {
+      "id": "MO-004",
+      "opmerking": "Controleer of hoofdelijke aansprakelijkheid voor deelbedrag EUR 2.842,65 apart geregistreerd moet worden (eventueel als toelichting bij sanctie) in het operationele systeem."
+    },
+    {
+      "id": "MO-005",
+      "opmerking": "Verifieer of datum zitting hoger beroep (7 december 2020) correct is vastgelegd bij beslissing_rechtspraak."
+    }
+  ]
+}

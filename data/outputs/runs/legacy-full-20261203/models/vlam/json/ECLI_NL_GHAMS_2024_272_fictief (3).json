@@ -1,0 +1,191 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:272",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-02-06",
+  "datum_publicatie": "2024-02-09",
+  "parketnummer": "23-001730-23",
+  "veroordeelde_achternaam": "Laffray-de Gratie",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Maud",
+  "veroordeelde_voorletters": "M",
+  "straatnaam": "Tychosteeg",
+  "huisnummer": "66",
+  "postcode": "3937 OE",
+  "woonplaats": "Lageland",
+  "verdachten": [
+    {
+      "voornamen": "Maud",
+      "voorvoegsel": "",
+      "achternaam": "Laffray-de Gratie"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+      "parketnummer": "13-174584-21",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "02",
+        "omschrijving": "Ontnemingszaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-02-06",
+      "soort_rechtsprekend_forum": "meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2024-01-23",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "SANCTIE_001",
+      "volgnummer": "01",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "omschrijving": "Verplichting tot betaling aan de Staat ter ontneming van wederrechtelijk verkregen voordeel van €19.125,12",
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 1912512,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 1912512,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 382,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2021-04-22",
+      "pleegtijdstip": "",
+      "pleegperiode": "12 november 2020 tot en met 22 april 2021",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "voormalige woning van de betrokkene",
+              "land": {
+                "naam": "Nederland"
+              },
+              "gemeente": {
+                "naam": ""
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "46",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+          },
+          "kwalificatie": "diefstal van elektriciteit door middel van verbreking en het opzettelijk telen van hennepplanten",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "36e Sr",
+              "omschrijving": "Ontneming wederrechtelijk verkregen voordeel"
+            },
+            {
+              "code": "art. 1 Opiumwet",
+              "omschrijving": "Opzettelijk telen van hennepplanten"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "SANCTIE_001",
+      "referentie_strafbaar_feit": "FEIT_001"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "001",
+      "opmerking": "Controleer of de eerste oogst van de hennepkwekerij daadwerkelijk in de periode voor 4 maart 2021 heeft plaatsgevonden, geschat op basis van de kweekcyclus."
+    },
+    {
+      "id": "002",
+      "opmerking": "Valideer of de kostenpost van €1.534,20 correct is berekend (180 planten * €7,69 + €150,00)."
+    },
+    {
+      "id": "003",
+      "opmerking": "Controleer of de ontnemingsmaatregel van €19.125,12 (20.659,32 - 1.534,20) correct is afgerond en overgenomen uit de ontnemingsrapportage."
+    },
+    {
+      "id": "004",
+      "opmerking": "Bepaal of de gijzelingsduur van 382 dagen (€19.125,12 / €50 per dag) conform artikel 36e Sr is berekend."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "ecli": "ECLI:NL:GHARL:2020:4225",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2020-06-03",
+  "datum_publicatie": "2020-06-09",
+  "parketnummer": "21-005217-19",
+  "veroordeelde_achternaam": "Huijzing",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Emir",
+  "veroordeelde_voorletters": "E.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Frederiquehof",
+  "huisnummer": "3",
+  "postcode": "4202BG",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Emir",
+      "voorvoegsel": "",
+      "achternaam": "Huijzing"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Mirte",
+      "voorvoegsel": "van",
+      "achternaam": "Haspengouw Hesbaye",
+      "rol": "Slachtoffer en aangever van de mishandeling"
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": true,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "01",
+    "omschrijving": "Jeugdstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2020-06-03",
+      "soort_rechtsprekend_forum": "Meervoudige kamer voor strafzaken",
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden, zittingsplaats Leeuwarden",
+      "kanton": null,
+      "datum_zitting": "2020-05-20",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Taakstraf, bestaande uit een werkstraf",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [
+        {
+          "hoeveelheid": {
+            "aantal": 1,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "omschrijving": "De werkstraf wordt niet ten uitvoer gelegd, tenzij de rechter anders gelast omdat de verdachte zich voor het einde van de proeftijd van één jaar aan een strafbaar feit schuldig heeft gemaakt."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "03",
+            "omschrijving": "Voorwaardelijk"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Jeugddetentie",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 5,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2018-11-28",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "gemeente": {
+                "naam": "Linderveld"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Mishandeling",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "300 Sr",
+              "omschrijving": "Artikel 300 Wetboek van Strafrecht: mishandeling",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77a Sr",
+              "omschrijving": "Artikel 77a Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77g Sr",
+              "omschrijving": "Artikel 77g Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77h Sr",
+              "omschrijving": "Artikel 77h Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77m Sr",
+              "omschrijving": "Artikel 77m Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77n Sr",
+              "omschrijving": "Artikel 77n Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77x Sr",
+              "omschrijving": "Artikel 77x Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77y Sr",
+              "omschrijving": "Artikel 77y Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "77z Sr",
+              "omschrijving": "Artikel 77z Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in het originele document: de aangeleverde tekst vermeldt '09-09-1966 2006'. Geboortedatum en geboortejaar zijn wegens deze tegenstrijdigheid niet ingevuld. Minderjarigheid is afgeleid uit de behandeling door de kinderrechter, toepassing van jeugdstrafrecht en opgelegde vervangende jeugddetentie."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het adres: de tekst noemt zowel Dronten als Grevenbicht en vermeldt postcode 4202BG. Straat, huisnummer en postcode zijn letterlijk overgenomen; de woonplaats is wegens de tegenstrijdige vermeldingen leeg gelaten."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de naamopbouw van het slachtoffer. 'Mirte van Haspengouw Hesbaye' is verwerkt als voornaam Mirte, voorvoegsel van en achternaam Haspengouw Hesbaye."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de gemeentenaam Linderveld en de geografische codering. De gemeentenaam is letterlijk uit de bewezenverklaring overgenomen."
+    },
+    {
+      "id": "5",
+      "opmerking": "De strafmotivering noemt subsidiair vijf dagen hechtenis, terwijl de beslissing vijf dagen jeugddetentie oplegt. De beslissing is gevolgd."
+    },
+    {
+      "id": "6",
+      "opmerking": "Het vernietigde vonnis in eerste aanleg betreft rechtbank Overijssel, kinderrechter, 3 oktober 2019, parketnummer 08-147070-19. Dit is niet opgenomen onder gerelateerde_zaak omdat die groep volgens de instructie betrekking heeft op tenuitvoerlegging van eerdere voorwaardelijke straffen; daarvan is hier geen sprake."
+    },
+    {
+      "id": "7",
+      "opmerking": "De tabel bevat voor de incidentbeslissing Strafbaar uitsluitend de placeholdercode '?'. Vervang deze indien het doelsysteem een concrete code vereist."
+    }
+  ]
+}

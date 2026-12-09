@@ -1,0 +1,71 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_1669_fictief",
+  "source_file": "ECLI_NL_GHAMS_2024_1669_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "d1c7493290efbc5f32a03d75b6f84f9b0b10a176371e50b271a9f8f1bf258c47",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 62521,
+    "input_tokens": 7004,
+    "output_tokens": 5413,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-002737-23",
+      "actual": "23-002737-23"
+    }
+  },
+  "judge": {
+    "score": 3.4,
+    "rationale": "Captures the main case, defendant, offense, and two-month prison sentence, but omits the required pretrial-detention deduction, leaves a dangling offense reference, and incompletely represents unknown fields and human-review requirements.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, case numbers, dates, address, and procedure match. Initials B. are missing, as are the required birth-date, birth-year, and sex fields. Foreign transfer is false rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records the sole current prison sentence of two months, with no probation or conditions. Omits the required Aftrek voorarrest sanction part; mentioning it for review does not replace registration. Immediate enforceability is false rather than unknown."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Correctly captures the single attempted group theft, decision, date, and principal location. Includes articles 45, 311, and 63, but omits article 27, changes provision coding and issuing-authority values, and leaves the location designation empty."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.5,
+        "rationale": "Related cases and enforcement references are correctly empty. The sanction reference resolves to S1, but the offense reference F1 has no corresponding offense identification code, breaking the required sanction-to-offense link."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON flags name, birth, address, deduction, and decision-code uncertainties. However, required fields and the offense identifier are missing, several nulls become empty strings or false, and follow-up omits the legal-provision classification, hearing-date and first-instance distinction, deduction limitation, and several expected uncertainty checks."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.4,\n  \"rationale\": \"Captures the main case, defendant, offense, and two-month prison sentence, but omits the required pretrial-detention deduction, leaves a dangling offense reference, and incompletely represents unknown fields and human-review requirements.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, case numbers, dates, address, and procedure match. Initials B. are missing, as are the required birth-date, birth-year, and sex fields. Foreign transfer is false rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records the sole current prison sentence of two months, with no probation or conditions. Omits the required Aftrek voorarrest sanction part; mentioning it for review does not replace registration. Immediate enforceability is false rather than unknown.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly captures the single attempted group theft, decision, date, and principal location. Includes articles 45, 311, and 63, but omits article 27, changes provision coding and issuing-authority values, and leaves the location designation empty.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2.5,\n      \"rationale\": \"Related cases and enforcement references are correctly empty. The sanction reference resolves to S1, but the offense reference F1 has no corresponding offense identification code, breaking the required sanction-to-offense link.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON flags name, birth, address, deduction, and decision-code uncertainties. However, required fields and the offense identifier are missing, several nulls become empty strings or false, and follow-up omits the legal-provision classification, hearing-date and first-instance distinction, deduction limitation, and several expected uncertainty checks.\"\n    }\n  ]\n}",
+    "latency_ms": 13699,
+    "input_tokens": 4327,
+    "output_tokens": 554,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/gpt5/smoke5-20261203/ECLI_NL_GHAMS_2024_1669_fictief.json",
+  "output_file": "data/outputs/runs/legacy-smoke5-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2024_1669_fictief.json",
+  "response_file": "data/outputs/runs/legacy-smoke5-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2024_1669_fictief.txt"
+}

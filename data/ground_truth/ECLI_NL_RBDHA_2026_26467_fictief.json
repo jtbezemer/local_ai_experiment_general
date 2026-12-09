@@ -1,0 +1,99 @@
+{
+  "ecli": "ECLI:NL:RBDHA:2026:26467",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+  "datum_uitspraak": "2026-09-11",
+  "datum_publicatie": "2026-09-22",
+  "parketnummer": "09/767178-13; 09/817921-14",
+  "veroordeelde_achternaam": "Mansveld",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Milou",
+  "veroordeelde_voorletters": "M.",
+  "straatnaam": "Frederiquesteeg",
+  "huisnummer": "21",
+  "postcode": "2314IL",
+  "woonplaats": "Heiloo",
+  "verdachten": [
+    {
+      "voornamen": "Milou",
+      "voorvoegsel": "",
+      "achternaam": "Mansveld"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": null,
+        "omschrijving": "De rechtbank verstaat dat de zaak van rechtswege is geëindigd."
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2026-09-11",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Den Haag",
+      "kanton": null,
+      "datum_zitting": "2026-08-28",
+      "indicatie_verstek": null,
+      "indicatie_tegenspraak": null
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Dit declaratoire ontnemingsvonnis bevat geen nieuwe veroordeling of opgelegde sanctie. De persoonsgegevens zijn opgenomen omdat de betrokkene expliciet als veroordeelde wordt aangeduid. Controleer of deze gegevens volgens de registratieconventie mogen worden gevuld zonder veroordeling in deze uitspraak."
+    },
+    {
+      "id": "2",
+      "opmerking": "De beslissing betreft beëindiging van rechtswege wegens voldoening aan een schikking, overeenkomstig artikel 6:4:18 Sv. Hiervoor ontbreekt een passende code in de aangeleverde tabel soort_beslissing. Bepaal de juiste registratiecode; registreer dit niet als vrijspraak, strafoplegging of niet-ontvankelijkheid."
+    },
+    {
+      "id": "3",
+      "opmerking": "Er zijn twee ter terechtzitting gevoegde parketnummers: 09/767178-13 en 09/817921-14. Beide zijn in het enkelvoudige veld parketnummer opgenomen. Controleer de vereiste verwerking van de gevoegde zaken en de veldlengte."
+    },
+    {
+      "id": "4",
+      "opmerking": "De geboortevermelding luidt letterlijk 'geboren op 06-11-1988 1986 te Homoet' en bevat tegenstrijdige geboortejaren. Controleer de geboortedatum. Het template bevat geen afzonderlijk geboorteveld. Pleegdata en expliciete informatie over het toegepaste strafrecht ontbreken; minderjarigheid op de pleegdatum en het toegepaste strafrecht zijn daarom niet vastgesteld."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer het BRP-adres Frederiquesteeg 21, 2314IL Heiloo, inclusief de combinatie van postcode en woonplaats. De gegevens zijn letterlijk overgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "Geslacht is niet expliciet vermeld. De tekst gebruikt 'zijn' en 'hij', maar dit is onvoldoende voor een betrouwbare vaststelling. Het template bevat geen afzonderlijk geslachtsveld."
+    },
+    {
+      "id": "7",
+      "opmerking": "De veroordeelde en de raadsman zijn op 28 augustus 2026 met voorafgaand bericht niet verschenen. Eerdere zittingen waren op 16 februari 2018 en 5 juli 2023. Verstek of tegenspraak is niet expliciet vermeld en kan niet uitsluitend uit de afwezigheid op de laatste zitting worden afgeleid."
+    },
+    {
+      "id": "8",
+      "opmerking": "De oorspronkelijke ontnemingsvordering bedroeg EUR 35.790,02. De op 21 november 2023 getroffen schikking bedroeg EUR 15.000,00 en is volledig in termijnen betaald, blijkens de CJIB-brief van 2 april 2026. Deze bedragen zijn niet als opgelegde sanctie of betalingsregeling opgenomen, omdat de rechtbank uitsluitend de beëindiging van de zaak vaststelt."
+    }
+  ]
+}

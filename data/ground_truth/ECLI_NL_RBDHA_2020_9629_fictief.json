@@ -1,0 +1,559 @@
+{
+  "ecli": "ECLI:NL:RBDHA:2020:9629",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+  "datum_uitspraak": "2020-10-02",
+  "datum_publicatie": "2020-10-02",
+  "parketnummer": "09/857035-18",
+  "veroordeelde_achternaam": "Strigt",
+  "veroordeelde_voorvoegsel": "van der",
+  "veroordeelde_voornamen": "Keano",
+  "veroordeelde_voorletters": "K.",
+  "veroordeelde_geboortedatum": "",
+  "veroordeelde_geboortejaar": "",
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Kerkeplaat",
+  "huisnummer": "25",
+  "postcode": "3313 LC",
+  "woonplaats": "Dordrecht",
+  "verdachten": [
+    {
+      "voornamen": "Keano",
+      "voorvoegsel": "van der",
+      "achternaam": "Strigt"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Equens",
+      "rol": "Rechtspersoon naar buitenlands recht; benadeelde partij met een vordering van EUR 4.000.000 aan materiële schade, vermeerderd met wettelijke rente. Niet-ontvankelijk verklaard; oplichting en rechtstreeks geleden schade zijn niet vastgesteld."
+    },
+    {
+      "voornamen": "Michelle",
+      "voorvoegsel": "",
+      "achternaam": "Texier",
+      "rol": "In feit 7 genoemd als vermeend slachtoffer van oplichting bij de verhuur van een privéjet. Verdachte is van dit feit vrijgesproken."
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "van der Velden & Pierson",
+      "rol": "In feit 7 genoemde organisatie, naast Michelle Texier, als vermeend slachtoffer van oplichting. Verdachte is van dit feit vrijgesproken."
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Koninklijke Lankle",
+      "rol": "In Ierland gevestigde rechtspersoon die volgens de officier van justitie zou zijn opgelicht. De rechtbank acht deze oplichting niet vastgesteld."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": "",
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2020-10-02",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Rechtbank Den Haag",
+      "kanton": null,
+      "datum_zitting": "2020-09-18",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "tenuitvoerlegging_referentie": [],
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 30,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "Verbeurdverklaring",
+      "voorwerp": {
+        "beslaglijstnummer": 1,
+        "omschrijving": "Personenauto LANDROVER, wit, Range Rover Vel, kenteken MI-UG-26",
+        "waarde": "EUR 58000.00"
+      },
+      "voorwaarde": [],
+      "sanctiedeel": []
+    },
+    {
+      "identificatie_code": "S3",
+      "volgnummer": "3",
+      "soort_sanctie": "Verbeurdverklaring",
+      "voorwerp": {
+        "beslaglijstnummer": 2,
+        "omschrijving": "Vordering op GarantiBank: saldo van de rekening op naam van Suijker & Haack; rekeningnummer afgeschermd",
+        "waarde": "EUR 4105492.00"
+      },
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 410549200,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S4",
+      "volgnummer": "4",
+      "soort_sanctie": "Verbeurdverklaring",
+      "voorwerp": {
+        "beslaglijstnummer": 3,
+        "omschrijving": "Geld in beslag genomen op 29 januari 2018",
+        "waarde": "EUR 3409.00"
+      },
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 340900,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S5",
+      "volgnummer": "5",
+      "soort_sanctie": "Verbeurdverklaring",
+      "voorwerp": {
+        "beslaglijstnummer": 4,
+        "omschrijving": "Geld, beslaglijst vermeldt 26 februari 2018",
+        "waarde": "EUR 9376.85"
+      },
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 937685,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2018-01-29",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Alphen aan den Rijn",
+              "plaats": {
+                "naam": "Alphen aan den Rijn"
+              },
+              "gemeente": {
+                "naam": "Alphen aan den Rijn"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Een reisdocument of identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht, voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is, meermalen gepleegd.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "231 Sr",
+              "omschrijving": "Artikel 231 Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "1 WID",
+              "omschrijving": "Artikel 1 Wet op de identificatieplicht; verwijzing ter omschrijving van de documenten",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "F2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk gebruik maken van een vervalst reisdocument als bedoeld in artikel 1 van de Wet op de identificatieplicht.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        },
+        {
+          "identificatie_code": "F5",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Handelen in strijd met artikel 13, eerste lid, van de Wet wapens en munitie.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "13 lid 1 WWM",
+              "omschrijving": "Artikel 13, eerste lid, Wet wapens en munitie",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "55 WWM",
+              "omschrijving": "Artikel 55 Wet wapens en munitie",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2017-11-21",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Breda",
+              "plaats": {
+                "naam": "Breda"
+              },
+              "gemeente": {
+                "naam": "Breda"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F3",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk gebruik maken van een vervalst reisdocument als bedoeld in artikel 1 van de Wet op de identificatieplicht.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2017-11-22",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Alphen aan den Rijn, althans Nederland",
+              "plaats": {
+                "naam": "Alphen aan den Rijn"
+              },
+              "gemeente": {
+                "naam": "Alphen aan den Rijn"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F4",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Witwassen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "420bis Sr",
+              "omschrijving": "Artikel 420bis Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2018-02-14",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Dordrecht",
+              "plaats": {
+                "naam": "Dordrecht"
+              },
+              "gemeente": {
+                "naam": "Dordrecht"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F6",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Witwassen; feit 6 primair.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2017-07-07 tot en met 2017-07-20",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Maastricht, althans Nederland; ten laste gelegde locatie",
+              "plaats": {
+                "naam": "Maastricht"
+              },
+              "gemeente": {
+                "naam": "Maastricht"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Tsjechië; ten laste gelegde locatie",
+              "land": {
+                "naam": "Tsjechië"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F7",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd: oplichting, al dan niet tezamen en in vereniging, bij de verhuur van een privéjet voor EUR 3081.00. Niet bewezen verklaard.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "overige_toepasselijke_wetsartikelen": [
+    {
+      "code": "33 Sr",
+      "omschrijving": "Artikel 33 Wetboek van Strafrecht"
+    },
+    {
+      "code": "33a Sr",
+      "omschrijving": "Artikel 33a Wetboek van Strafrecht; de beslagoverweging noemt tevens lid 1 onder b"
+    },
+    {
+      "code": "57 Sr",
+      "omschrijving": "Artikel 57 Wetboek van Strafrecht"
+    },
+    {
+      "code": "359 lid 3 Sv",
+      "omschrijving": "Artikel 359, derde lid, Wetboek van Strafvordering; aangehaald voor de opgave van bewijsmiddelen"
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F1"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F2"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F3"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F4"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F5"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F6"
+    },
+    {
+      "referentie_sanctie": "S2",
+      "referentie_strafbaar_feit": "F6"
+    },
+    {
+      "referentie_sanctie": "S3",
+      "referentie_strafbaar_feit": "F6"
+    },
+    {
+      "referentie_sanctie": "S4",
+      "referentie_strafbaar_feit": "F6"
+    },
+    {
+      "referentie_sanctie": "S5",
+      "referentie_strafbaar_feit": "F6"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in de oorspronkelijke uitspraak of persoonsgegevensregistratie. De aangeleverde tekst vermeldt tegenstrijdig '29-03-1968 1988'. Geboortedatum en geboortejaar zijn daarom niet ingevuld. Beide genoemde jaren duiden op meerderjarigheid bij de feiten. Geslacht is afgeleid uit de mannelijke aanduidingen in het vonnis."
+    },
+    {
+      "id": "2",
+      "opmerking": "Het ingevulde verblijfsadres betreft de Penitentiaire Inrichting Dordrecht, waar verdachte uit anderen hoofde gedetineerd was. Gebruik dit niet zonder controle als woonadres. De elders genoemde huurwoning 'Vincentpad 075 3807YQ Assen' is inconsistent met de omschrijving als woning in de gemeente Alphen aan den Rijn."
+    },
+    {
+      "id": "3",
+      "opmerking": "Stel de juridische beslaggrond vast. Strafrechtelijk beslag en bevriezing door justitie in Tsjechië zijn vermeld, maar conservatoir beslag en een conservatoire beslaggrond zijn niet expliciet vastgesteld. De niet-nullable indicatie_conservatoir_beslag is daarom als lege string aangeleverd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Bereken de aftrek voorarrest. Het vonnis beveelt volledige aftrek van verzekering en voorlopige hechtenis, uitsluitend voor zover deze tijd niet al op een andere straf in mindering is gebracht. Het aantal dagen ontbreekt en verdachte is tevens uit anderen hoofde gedetineerd."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer het verbeurdverklaarde banksaldo. De bewezenverklaring noemt EUR 4.105.492,66, maar de beslaglijst en het dictum noemen EUR 4.105.492. Voor de verbeurdverklaring is het bedrag uit het dictum overgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de status van beslaglijstnummer 5, EUR 1.634,64. Het dictum bevat hierover geen beslissing. Dit bedrag is daarom niet als opgelegde sanctie geregistreerd."
+    },
+    {
+      "id": "7",
+      "opmerking": "Equens is niet-ontvankelijk verklaard in haar schadevordering. Er is geen schadevergoeding of schadevergoedingsmaatregel opgelegd. De overige opgenomen slachtoffers zijn uitsluitend vermeende slachtoffers; hun slachtofferschap is niet door de rechtbank vastgesteld. Controleer of het ontvangende systeem deze categorieën kan onderscheiden."
+    },
+    {
+      "id": "8",
+      "opmerking": "Marijn Waltrade Walderade is het door Keano van der Strigt gebruikte alias op valse documenten, geen afzonderlijke verdachte. Getuigen, aangevers namens organisaties en andere genoemde betrokkenen zijn niet als afzonderlijke verdachten opgenomen."
+    },
+    {
+      "id": "9",
+      "opmerking": "De aangeleverde tabel bevat geen bruikbare numerieke code voor 'Strafbaar', maar uitsluitend '?'. Deze tabelwaarde is gebruikt voor de bewezenverklaarde feiten. Voor sanctiesoorten ontbreekt een codetabel; daarvoor zijn beschrijvende namen gebruikt. Zet deze waarden om naar de juiste systeemcodes."
+    },
+    {
+      "id": "10",
+      "opmerking": "Om wetsartikelen niet dubbel te vermelden zijn artikel 231 Sr en artikel 1 WID alleen bij F1 opgenomen; zij hebben ook betrekking op F2 en F3. Artikel 420bis Sr is alleen bij F4 opgenomen en heeft ook betrekking op F6. Algemene strafopleggingsartikelen en het aangehaalde procesrechtelijke artikel staan in overige_toepasselijke_wetsartikelen. Controleer de vereiste koppeling per feit."
+    },
+    {
+      "id": "11",
+      "opmerking": "Het template bevat geen velden voor geboortedatum, geslacht, objectgegevens van verbeurdverklaringen of identificatiecodes van strafbare feiten. Hiervoor zijn aanvullende velden gebruikt. Controleer hun omzetting naar het ontvangende schema; voorwerpgegevens zijn niet in het beperkt toegestane sanctieveld omschrijving geplaatst."
+    },
+    {
+      "id": "12",
+      "opmerking": "Voor feit 4 vermeldt de bewezenverklaring 'op of omstreeks 22 november 2017'. De nominale datum 2017-11-22 is ingevuld. Bij feit 7 zijn periode en locaties uitsluitend afkomstig uit de tenlastelegging, aangezien vrijspraak is gevolgd."
+    }
+  ]
+}

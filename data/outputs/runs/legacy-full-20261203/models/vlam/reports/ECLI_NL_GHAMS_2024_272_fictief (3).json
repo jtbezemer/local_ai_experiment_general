@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief (3)",
+  "source_file": "ECLI_NL_GHAMS_2024_272_fictief (3).pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "620b9215c0fbc97396669b862522cc74071ada59226d4df6671d2603cb990658",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 33597,
+    "input_tokens": 10925,
+    "output_tokens": 1838,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001730-23",
+      "actual": "23-001730-23"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "The candidate correctly captures the main case metadata and monetary sanction, including 382 days of gijzeling. However, it misrepresents the relevant offense and decision, adds an unexpected related case, leaves a dangling offense reference, and omits most required uncertainty flags and several fields.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Court, case number, dates, name, and most address details match. Birth fields and gender are omitted, initials differ, the invalid postcode is retained rather than left blank, and Liander N.V. is omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Both sanction parts correctly record 1,912,512 eurocents, and the replacement sanction correctly records 382 days of gijzeling. However, immediate enforceability is false instead of null, and required sanction fields for training type, enforcement references, probation, and conditions are missing."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "The candidate incorrectly combines electricity theft and cannabis cultivation and assigns a guilty-without-punishment decision instead of recording sufficient indications for the earlier cultivation without a separate conviction. The incident date and period are wrong, article 36e lacks the required subsection, and article 1 Opiumwet is an unsupported addition."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The sanction reference resolves internally, but FEIT_001 has no corresponding offense identifier. The first-instance case is added despite the expected empty related-case array, and the distinction from the separate underlying criminal judgment is not flagged."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "The JSON body is parseable and retains most major sections, but several required fields are missing or use incorrect null/empty values. Follow-up notes largely concern calculations rather than the required birth-data contradiction, postcode, name and gender uncertainty, offense coding, related criminal case, location, and enforcement caveats."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"The candidate correctly captures the main case metadata and monetary sanction, including 382 days of gijzeling. However, it misrepresents the relevant offense and decision, adds an unexpected related case, leaves a dangling offense reference, and omits most required uncertainty flags and several fields.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Court, case number, dates, name, and most address details match. Birth fields and gender are omitted, initials differ, the invalid postcode is retained rather than left blank, and Liander N.V. is omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Both sanction parts correctly record 1,912,512 eurocents, and the replacement sanction correctly records 382 days of gijzeling. However, immediate enforceability is false instead of null, and required sanction fields for training type, enforcement references, probation, and conditions are missing.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"The candidate incorrectly combines electricity theft and cannabis cultivation and assigns a guilty-without-punishment decision instead of recording sufficient indications for the earlier cultivation without a separate conviction. The incident date and period are wrong, article 36e lacks the required subsection, and article 1 Opiumwet is an unsupported addition.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The sanction reference resolves internally, but FEIT_001 has no corresponding offense identifier. The first-instance case is added despite the expected empty related-case array, and the distinction from the separate underlying criminal judgment is not flagged.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"The JSON body is parseable and retains most major sections, but several required fields are missing or use incorrect null/empty values. Follow-up notes largely concern calculations rather than the required birth-data contradiction, postcode, name and gender uncertainty, offense coding, related criminal case, location, and enforcement caveats.\"\n    }\n  ]\n}",
+    "latency_ms": 14069,
+    "input_tokens": 4601,
+    "output_tokens": 595,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_GHAMS_2024_272_fictief (3).json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_GHAMS_2024_272_fictief (3).json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_GHAMS_2024_272_fictief (3).txt"
+}

@@ -1,0 +1,71 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2025_242_fictief",
+  "source_file": "ECLI_NL_GHAMS_2025_242_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "c1c8c0f9045e320da9185f51f89136e02add68b0d3eebbd669049a401a04efd2",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 90162,
+    "input_tokens": 8208,
+    "output_tokens": 8136,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-000482-24",
+      "actual": "23-000482-24"
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "Captures the core identity, case metadata, sanctions, offenses, and links, but omits executable sanction parts, merges separate incidents, changes several required representations, and incompletely flags uncertainties for review.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.5,
+        "rationale": "Identity, address, court, case number, and dates match. The judicial forum is incorrectly generalized to 'Gerechtshof', and kanton is an empty string rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Both community-service totals and replacement detention durations are substantively correct; 14 days equals two weeks. Both required 'Uit te voeren' parts are missing, and sanction-type and learning-sanction representations differ."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Both offenses, decisions, and relevant articles are captured, but two separate incidents are merged. Article codes, descriptions, issuing-authority values, and the null offense-period representation do not match the outline."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.5,
+        "rationale": "The related case, enforcement reference, and both sanction-to-offense links are correct and internally consistent. Identifier values differ from those prescribed by the expected JSON."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes the main sections and flags name, address, birth-date, qualification, and enforcement uncertainties. However, it speculates about a birth date, omits several required review topics and first-instance references, changes unknown foreign transfer to false, and uses incorrect null/object representations."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"Captures the core identity, case metadata, sanctions, offenses, and links, but omits executable sanction parts, merges separate incidents, changes several required representations, and incompletely flags uncertainties for review.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4.5,\n      \"rationale\": \"Identity, address, court, case number, and dates match. The judicial forum is incorrectly generalized to 'Gerechtshof', and kanton is an empty string rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Both community-service totals and replacement detention durations are substantively correct; 14 days equals two weeks. Both required 'Uit te voeren' parts are missing, and sanction-type and learning-sanction representations differ.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Both offenses, decisions, and relevant articles are captured, but two separate incidents are merged. Article codes, descriptions, issuing-authority values, and the null offense-period representation do not match the outline.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.5,\n      \"rationale\": \"The related case, enforcement reference, and both sanction-to-offense links are correct and internally consistent. Identifier values differ from those prescribed by the expected JSON.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes the main sections and flags name, address, birth-date, qualification, and enforcement uncertainties. However, it speculates about a birth date, omits several required review topics and first-instance references, changes unknown foreign transfer to false, and uses incorrect null/object representations.\"\n    }\n  ]\n}",
+    "latency_ms": 11829,
+    "input_tokens": 5646,
+    "output_tokens": 488,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/gpt5/smoke5-20261203/ECLI_NL_GHAMS_2025_242_fictief.json",
+  "output_file": "data/outputs/runs/legacy-smoke5-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2025_242_fictief.json",
+  "response_file": "data/outputs/runs/legacy-smoke5-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2025_242_fictief.txt"
+}

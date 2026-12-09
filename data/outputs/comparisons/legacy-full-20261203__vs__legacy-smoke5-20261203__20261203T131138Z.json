@@ -1,0 +1,1903 @@
+{
+  "comparison_id": "legacy-full-20261203__vs__legacy-smoke5-20261203__20261203T131138Z",
+  "created_at": "2026-12-03T13:11:38.840468+00:00",
+  "baseline_run_id": "legacy-full-20261203",
+  "candidate_run_id": "legacy-smoke5-20261203",
+  "baseline_created_at": "2026-12-03T13:07:24.803425+00:00",
+  "candidate_created_at": "2026-12-03T13:07:43.635582+00:00",
+  "warnings": [
+    "At least one imported legacy run has no verified original timestamp or configuration fingerprint",
+    "Selected case sets differ; score summaries use only cases present in both runs"
+  ],
+  "models": {
+    "foundry-gpt-5": {
+      "baseline_model": {
+        "label": "GPT 5 (Foundry)",
+        "provider": "azure_ai_foundry",
+        "model": "gpt-5"
+      },
+      "candidate_model": {
+        "label": "GPT 5 (Foundry)",
+        "provider": "azure_ai_foundry",
+        "model": "gpt-5"
+      },
+      "summary": {
+        "case_count": 17,
+        "common_scored_case_count": 4,
+        "mean_judge_score": {
+          "baseline": 2.725,
+          "candidate": 3.15,
+          "delta": 0.425
+        },
+        "deterministic_checks": {
+          "parketnummer-exact": {
+            "baseline": {
+              "passed": 16
+            },
+            "candidate": {
+              "missing": 12,
+              "passed": 4
+            },
+            "changed_cases": 0
+          },
+          "strict-json": {
+            "baseline": {
+              "passed": 16
+            },
+            "candidate": {
+              "missing": 12,
+              "passed": 4
+            },
+            "changed_cases": 0
+          }
+        }
+      },
+      "cases": {
+        "ECLI_NL_GHAMS_2020_169_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.8,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "a0094510068734168bec60481b22ad8913fc3d9efce03767cd8a786034d29380",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2020_169_fictief (1)": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "9d78e719922cdbbca042d10aa7ba096b35218e528da711f3f801d520c167dd53",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2020_3979_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.6,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 4.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "eb1765e2ca1134df77b4792aa1b7037ba869a19672fae46869e242f041834fe6",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2020_3979_fictief (2)": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 4.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 4.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 4.5,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "4c51e21d0aad5c3f5be33f437e6e81883d702be77d6f362bd1a1e40e1504b0ed",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2024_1669_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 3.2,
+            "candidate": 3.4,
+            "delta": 0.19999999999999973
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": 4.0,
+              "delta": 0.0
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 3.0,
+              "candidate": 3.0,
+              "delta": 0.0
+            },
+            "Offenses and legal provisions": {
+              "baseline": 4.0,
+              "candidate": 3.5,
+              "delta": -0.5
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": 2.5,
+              "delta": 0.5
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": 3.0,
+              "delta": 0.0
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "eef13b7dc876c1be351c023cea0073a110bd69fd58471430d32ad94c0505bf89",
+          "candidate_output_sha256": "ad055e3e56adfe7754629f7c1fcab6df46df33ce12ea5255fc6baa025a3c2adf"
+        },
+        "ECLI_NL_GHAMS_2024_2219_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "49b2bebd71d8d7bbcc5e627d4266d85f474feb27d07cf9765e8c84c286d474a3",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2024_272_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "cfcd4951b10da9c0c77a2671f1d021b1ae7213f46e9097240e7d16ef78b3267f",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2024_272_fictief (3)": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "1dee4ef932f59889119b836b11fedbe39b8f78e3e222746d3fb4c19bf319ceac",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2025_242_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": 4.0,
+            "delta": 1.0
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": 4.5,
+              "delta": 0.5
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 3.0,
+              "candidate": 3.0,
+              "delta": 0.0
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.0,
+              "candidate": 3.5,
+              "delta": 2.5
+            },
+            "Relationships and references": {
+              "baseline": 2.5,
+              "candidate": 4.5,
+              "delta": 2.0
+            },
+            "Sanctions": {
+              "baseline": 4.0,
+              "candidate": 4.0,
+              "delta": 0.0
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "dc7660372e6e29bc0819ac713e094db0320269167bdafe10324efb46d3efc1d3",
+          "candidate_output_sha256": "ebbbb12dbbb0ef8609d7408d0852d36725606b6371bd46ab910974008683b454"
+        },
+        "ECLI_NL_GHARL_2020_10688_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 2.1,
+            "candidate": 2.4,
+            "delta": 0.2999999999999998
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.8,
+              "candidate": 3.8,
+              "delta": 0.0
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.7,
+              "candidate": 2.5,
+              "delta": -0.20000000000000018
+            },
+            "Offenses and legal provisions": {
+              "baseline": 0.5,
+              "candidate": 0.5,
+              "delta": 0.0
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": 1.0,
+              "delta": 0.0
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": 3.0,
+              "delta": 0.5
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "29b78a0cacb3d4005a26e72cede6657a82b089d80399310a249f3c95489b5bae",
+          "candidate_output_sha256": "46037de850367052f9f8d2ff341e2a96ab355f7c1c8d350bcb93e635a79cd378"
+        },
+        "ECLI_NL_GHARL_2020_4225_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.7,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "ad63042c9f5c785f22f757da8b9931185736869b0e1dbfe597176e78b1c2171a",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHARL_2021_2224_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 4.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 5.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "b4594e25fd94da33500b8ee2506f01165952bcee5477aef87474d81713ecae87",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHDHA_2025_1564_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "eddd87b758687d6deafb782d2fedece3303f6d2a2a37faf449d8186bbd6eb154",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHSHE_2025_3800_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "a60dded1c4a3970d5da2532967becc3532b7f920d19850bb866825ab926b4d71",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_RBAMS_2024_5539_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 2.6,
+            "candidate": 2.8,
+            "delta": 0.19999999999999973
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": 3.8,
+              "delta": -0.20000000000000018
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": 2.7,
+              "delta": 0.20000000000000018
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": 2.5,
+              "delta": 0.5
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": 1.5,
+              "delta": 0.5
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": 3.0,
+              "delta": 0.5
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "f2da1c3dbc87d1ea53c0122a9f0a4c08d2807f0a90b98ff6d3a5ddf7a050b749",
+          "candidate_output_sha256": "a8aec4f19d5c8d5d7d8591a3dd7f5cdf95cc74d363899d49d923aba1b8bf84e9"
+        },
+        "ECLI_NL_RBAMS_2025_5609_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 3.2,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "5f3e38ad8131f8baa0c19096c2fadfbfcd32b22241d03d34ca623dbf8a121b4b",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_RBDHA_2020_245_fictief": {
+          "baseline_status": "failed",
+          "candidate_status": "failed",
+          "baseline_judge_status": "pending",
+          "candidate_judge_status": "pending",
+          "judge_score": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {},
+          "deterministic_checks": {},
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": null,
+          "candidate_output_sha256": null
+        }
+      }
+    },
+    "vlam": {
+      "baseline_model": {
+        "label": "VLAM Medium (prepaid)",
+        "provider": "openai_compatible",
+        "model": "vlam-llm-medium-prepaid"
+      },
+      "candidate_model": {
+        "label": "VLAM Medium (prepaid)",
+        "provider": "openai_compatible",
+        "model": "vlam-llm-medium-prepaid"
+      },
+      "summary": {
+        "case_count": 17,
+        "common_scored_case_count": 3,
+        "mean_judge_score": {
+          "baseline": 2.667,
+          "candidate": 2.367,
+          "delta": -0.3
+        },
+        "deterministic_checks": {
+          "parketnummer-exact": {
+            "baseline": {
+              "passed": 17
+            },
+            "candidate": {
+              "missing": 14,
+              "passed": 3
+            },
+            "changed_cases": 0
+          },
+          "strict-json": {
+            "baseline": {
+              "failed": 17
+            },
+            "candidate": {
+              "missing": 14,
+              "failed": 3
+            },
+            "changed_cases": 0
+          }
+        }
+      },
+      "cases": {
+        "ECLI_NL_GHAMS_2020_169_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.3,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "df6124c4acd11754d6d4443beeb929c4e4426f6949bf9b1fd512ab6e0e7e5e3a",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2020_169_fictief (1)": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.5,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "8d3030bc2fc84a99c447ccd737b5ab704f09ef5353e5d3452721c3ed220869d3",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2020_3979_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.9,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "1cfe5fe7aa17bf8f00435cdc17040bb6612173e85581b7aaea9eb33525a05ba2",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2020_3979_fictief (2)": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.5,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "2df73444e69be0642ba51835e6dd8a69e449bd12537768c66548d723f6d55cf0",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2024_1669_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": 2.6,
+            "delta": -0.3999999999999999
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": 4.0,
+              "delta": 0.0
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": 2.5,
+              "delta": 0.0
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.5,
+              "candidate": 1.8,
+              "delta": -0.7
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": 1.5,
+              "delta": -0.5
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": 2.8,
+              "delta": -0.20000000000000018
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "failed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "5a3fed6573e98ef7de16ea9b31b3b1c5a5e736582a0a5192eef436329e79e874",
+          "candidate_output_sha256": "de5c94a1427c3779bb83e3e58dc23f5b97d8fb6551d4b6c85beeb66cb828854b"
+        },
+        "ECLI_NL_GHAMS_2024_2219_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.4,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "8ca6ba0b4fe9d49387a10cd33b0a57c49a4cabe6ccd4b17b3dcfe3669eb60cdd",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2024_272_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.5,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "d03bad5de2639f42815ac633d71e8d493366cf3c1ba410ba37c32c5768854ad7",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2024_272_fictief (3)": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.6,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "24773998d092aa97ef1283ee17cc4af875800d9aef60a9deaca7b8b30a95057a",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHAMS_2025_242_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 3.0,
+            "candidate": 2.5,
+            "delta": -0.5
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": 3.0,
+              "delta": -1.0
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": 2.0,
+              "delta": -0.5
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.5,
+              "candidate": 1.5,
+              "delta": 0.0
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": 2.0,
+              "delta": 0.0
+            },
+            "Sanctions": {
+              "baseline": 3.5,
+              "candidate": 4.0,
+              "delta": 0.5
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "failed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "9abe54aa1894ef040d55eb532cb4d7adc8bf8a8ef59bbbd8449fcab780007ea8",
+          "candidate_output_sha256": "f1d614da89e1c497089ac3c489069242394b11427d4d9799da94726d7fedc95d"
+        },
+        "ECLI_NL_GHARL_2020_10688_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "completed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "completed",
+          "judge_score": {
+            "baseline": 2.0,
+            "candidate": 2.0,
+            "delta": 0.0
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.0,
+              "candidate": 3.0,
+              "delta": 0.0
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": 2.0,
+              "delta": 0.0
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.0,
+              "candidate": 1.0,
+              "delta": 0.0
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": 1.0,
+              "delta": 0.0
+            },
+            "Sanctions": {
+              "baseline": 2.5,
+              "candidate": 2.0,
+              "delta": -0.5
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "passed",
+              "changed": false
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "failed",
+              "changed": false
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "da9f013e208dc92558fb62f2e9fe66ae06fbd62a9fb1ae3863bab8d70bbf9303",
+          "candidate_output_sha256": "a390b99b81ef5986098855b4388fadfa86d13b82aa7b7f262406fcb9d4e7172c"
+        },
+        "ECLI_NL_GHARL_2020_4225_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.5,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "d7fafa7ee5eae4729617c9f54b6bde10751217e4621afdbc8861cebb6b3090d2",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHARL_2021_2224_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.0,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "b7362c0a08dad495afad77d78f246c083d6cb029016620a1a3112a30dbca8888",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHDHA_2025_1564_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.6,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "358f63cd412fbde8fc823cc0fb08cdac1200041fee9a31e720605fdf4bfc20ab",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_GHSHE_2025_3800_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.8,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "8dbdfb7aee67edf3e3db236f13d0882822b4916c13f3a93954bee80ca60c0e4a",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_RBAMS_2024_5539_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "failed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "pending",
+          "judge_score": {
+            "baseline": 2.6,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 4.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "a1a2081a647328fd7281f5cd6545c2bbed15f51942a5aa967d4231e933af4a20",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_RBAMS_2025_5609_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "missing",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "missing",
+          "judge_score": {
+            "baseline": 2.1,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 1.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "4a34e7d88ae6d45f1f56f2642757ddd9200a86cc8b85a3f91b56f807c0a6d6ae",
+          "candidate_output_sha256": null
+        },
+        "ECLI_NL_RBDHA_2020_245_fictief": {
+          "baseline_status": "completed",
+          "candidate_status": "failed",
+          "baseline_judge_status": "completed",
+          "candidate_judge_status": "pending",
+          "judge_score": {
+            "baseline": 2.4,
+            "candidate": null,
+            "delta": null
+          },
+          "judge_dimensions": {
+            "Case and personal details": {
+              "baseline": 3.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Human follow-up and structural completeness": {
+              "baseline": 2.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Offenses and legal provisions": {
+              "baseline": 2.5,
+              "candidate": null,
+              "delta": null
+            },
+            "Relationships and references": {
+              "baseline": 1.0,
+              "candidate": null,
+              "delta": null
+            },
+            "Sanctions": {
+              "baseline": 3.0,
+              "candidate": null,
+              "delta": null
+            }
+          },
+          "deterministic_checks": {
+            "parketnummer-exact": {
+              "baseline": "passed",
+              "candidate": "missing",
+              "changed": true
+            },
+            "strict-json": {
+              "baseline": "failed",
+              "candidate": "missing",
+              "changed": true
+            }
+          },
+          "baseline_parse_error": null,
+          "candidate_parse_error": null,
+          "baseline_output_sha256": "2482e9797b351fbfb4037422b72aab14271c243eb3c7cb2d0cca76089341d1f2",
+          "candidate_output_sha256": null
+        }
+      }
+    }
+  }
+}

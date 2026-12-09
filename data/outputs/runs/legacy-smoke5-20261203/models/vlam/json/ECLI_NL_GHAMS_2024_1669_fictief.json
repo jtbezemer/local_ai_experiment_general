@@ -1,0 +1,190 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:1669",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-06-03",
+  "datum_publicatie": "2024-06-21",
+  "parketnummer": "23-002737-23",
+  "veroordeelde_achternaam": "Reimes-van Salmen",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Bart",
+  "veroordeelde_voorletters": "B",
+  "straatnaam": "Muurlaan",
+  "huisnummer": "18",
+  "postcode": "",
+  "woonplaats": "Duinwarden",
+  "verdachten": [
+    {
+      "voornamen": "Bart",
+      "voorvoegsel": "",
+      "achternaam": "Reimes-van Salmen"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+      "parketnummer": "13-243462-23",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-06-03",
+      "soort_rechtsprekend_forum": "",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "SANCTIE_001",
+      "volgnummer": "01",
+      "soort_sanctie": "MGJ",
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "Gevangenisstraf voor de duur van 2 maanden met aftrek van voorarrest",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2023-09-24",
+      "pleegtijdstip": "",
+      "pleegperiode": "",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "46",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+          },
+          "kwalificatie": "poging tot diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "45 Sv",
+              "omschrijving": "Poging"
+            },
+            {
+              "code": "63 Sv",
+              "omschrijving": "Verenigde personen"
+            },
+            {
+              "code": "311 Sv",
+              "omschrijving": "Diefstal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "SANCTIE_001",
+      "referentie_strafbaar_feit": "INCIDENT_001"
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "menselijke_opvolging": [
+    {
+      "id": "001",
+      "opmerking": "Geboortedatum van de veroordeelde is onduidelijk in het vonnis (31-12-2003 1998). Controleer of de juiste geboortedatum 31-12-2003 of 1998 is."
+    },
+    {
+      "id": "002",
+      "opmerking": "Geboorteplaats van de veroordeelde (Dieverbrug, Falklandeilanden) is ongebruikelijk. Controleer of dit correct is."
+    },
+    {
+      "id": "003",
+      "opmerking": "Postcode ontbreekt in het adres van de veroordeelde (Muurlaan 18, Duinwarden). Controleer of deze beschikbaar is."
+    },
+    {
+      "id": "004",
+      "opmerking": "De sort_sanctie 'MGJ' is aangenomen voor gevangenisstraf. Controleer of dit de juiste code is."
+    }
+  ]
+}

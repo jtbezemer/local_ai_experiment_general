@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_1669_fictief",
+  "source_file": "ECLI_NL_GHAMS_2024_1669_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "d1c7493290efbc5f32a03d75b6f84f9b0b10a176371e50b271a9f8f1bf258c47",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 63258,
+    "input_tokens": 7004,
+    "output_tokens": 5546,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-002737-23",
+      "actual": "23-002737-23"
+    }
+  },
+  "judge": {
+    "score": 3.2,
+    "rationale": "The core case details, offense, and two-month prison sentence are correct, but the answer omits the pretrial-detention deduction, Article 27 Sr, and the required sanction-to-offense link. Several required fields and uncertainty-handling details also differ from the outline.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and address match. Initials B. are missing, as are the required birth-date, birth-year, and gender fields."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records one two-month prison sentence without probation or conditions, but omits the entire pretrial-detention deduction sanction part. Immediate enforceability and learning-sanction fields use false or empty strings instead of null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "The single offense, decision, qualification, date, and location are substantially correct. Articles 45, 311, and 63 Sr are included, but Article 27 Sr is missing and provision codes and issuing-authority values differ from the outline."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Related-case and enforcement-reference arrays correctly remain empty, but the offense has no identifier and the required sanction-to-offense coupling is absent. A follow-up suggestion does not replace that required link."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON flags name, birth-data, address, decision-code, and Article 63 uncertainties. However, it omits several required fields, substitutes empty strings or false for null, and misses follow-up on deduction scope, Article 27, hearing date, first-instance context, and unsupported default indicators. Its suggested probable birth date is not supported by the outline."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.2,\n  \"rationale\": \"The core case details, offense, and two-month prison sentence are correct, but the answer omits the pretrial-detention deduction, Article 27 Sr, and the required sanction-to-offense link. Several required fields and uncertainty-handling details also differ from the outline.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and address match. Initials B. are missing, as are the required birth-date, birth-year, and gender fields.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records one two-month prison sentence without probation or conditions, but omits the entire pretrial-detention deduction sanction part. Immediate enforceability and learning-sanction fields use false or empty strings instead of null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"The single offense, decision, qualification, date, and location are substantially correct. Articles 45, 311, and 63 Sr are included, but Article 27 Sr is missing and provision codes and issuing-authority values differ from the outline.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Related-case and enforcement-reference arrays correctly remain empty, but the offense has no identifier and the required sanction-to-offense coupling is absent. A follow-up suggestion does not replace that required link.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON flags name, birth-data, address, decision-code, and Article 63 uncertainties. However, it omits several required fields, substitutes empty strings or false for null, and misses follow-up on deduction scope, Article 27, hearing date, first-instance context, and unsupported default indicators. Its suggested probable birth date is not supported by the outline.\"\n    }\n  ]\n}",
+    "latency_ms": 12851,
+    "input_tokens": 4341,
+    "output_tokens": 562,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2024_1669_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2024_1669_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2024_1669_fictief.txt"
+}

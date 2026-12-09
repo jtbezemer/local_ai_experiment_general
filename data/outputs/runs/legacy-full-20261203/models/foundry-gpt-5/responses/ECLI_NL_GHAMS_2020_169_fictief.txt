@@ -1,0 +1,183 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2020:169",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2020-01-28",
+  "datum_publicatie": "2020-02-03",
+  "parketnummer": "23-001118-19",
+  "veroordeelde_achternaam": "Willigen-Zijlmans",
+  "veroordeelde_voorvoegsel": "Uit de",
+  "veroordeelde_voornamen": "Jesse",
+  "veroordeelde_voorletters": "J.",
+  "straatnaam": "Ibrahimsingel",
+  "huisnummer": "97",
+  "postcode": "1433 TL",
+  "woonplaats": "Overdinkel",
+  "verdachten": [
+    {
+      "voornamen": "Jesse",
+      "voorvoegsel": "Uit de",
+      "achternaam": "Willigen-Zijlmans"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Kick",
+      "voorvoegsel": "van",
+      "achternaam": "Landen",
+      "rol": "hoofdconductrice van de Nederlandse Spoorwegen; BOA"
+    }
+  ],
+  "type_procedure": { "code": "02", "omschrijving": "Hoger beroep" },
+  "type_zaak": { "code": "01", "omschrijving": "Strafzaak" },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": { "code": "02", "omschrijving": "Volwassenenstrafrecht" },
+  "overdracht_buitenland": false,
+  "stroomrichting": { "code": "", "omschrijving": "" },
+  "kader_buitenlandse_zaak": { "code": "", "omschrijving": "" },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": { "code": "SZOVS", "omschrijving": "Schuldigverklaring zonder oplegging van een straf" },
+      "type_uitspraak": { "code": "02", "omschrijving": "Arrest" },
+      "datum_uitspraak": "2020-01-28",
+      "soort_rechtsprekend_forum": "Gerechtshof, strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2020-01-14",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "SAN1",
+      "volgnummer": "1",
+      "soort_sanctie": "Schadevergoedingsmaatregel (art. 36f Sr)",
+      "type_erkende_leerstraf": { "code": "", "omschrijving": "" },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": { "code": "15", "omschrijving": "Uit te voeren" },
+          "hoeveelheid": {
+            "aantal": 10000,
+            "eenheid": { "code": "07", "omschrijving": "Eurocent" }
+          }
+        }
+      ],
+      "schadevergoedingsmaatregel": [
+        {
+          "immateriele_schade": [
+            {
+              "bedrag": "EUR 100.00",
+              "vorderingsdeel": {
+                "ingangsdatum_wettelijke_rente": "2018-01-02",
+                "bedrag": "EUR 0.00",
+                "omschrijving": "Wettelijke rente vanaf 2 januari 2018 tot aan de dag der voldoening"
+              }
+            }
+          ],
+          "materiele_schade": [
+            {
+              "bedrag": "EUR 0.00",
+              "vorderingsdeel": {
+                "ingangsdatum_wettelijke_rente": "",
+                "bedrag": "EUR 0.00",
+                "omschrijving": ""
+              }
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling bij gebreke van betaling",
+        "soort_sanctiedeel": { "code": "15", "omschrijving": "Uit te voeren" },
+        "hoeveelheid": {
+          "aantal": 2,
+          "eenheid": { "code": "02", "omschrijving": "Dagen" }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2018-01-02",
+      "pleegtijdstip": "",
+      "pleegperiode": "",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "",
+              "plaats": { "naam": "Amsterdam" },
+              "gemeente": { "naam": "Amsterdam" },
+              "land": { "naam": "Nederland" }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "FEIT1",
+          "soort_beslissing": { "code": "7", "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel" },
+          "kwalificatie": "Eenvoudige belediging, aangedaan aan een ambtenaar gedurende de rechtmatige uitoefening van haar bediening",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "art. 266 Sr",
+              "omschrijving": "Eenvoudige belediging",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            },
+            {
+              "code": "art. 267 Sr",
+              "omschrijving": "Belediging aangedaan aan een ambtenaar gedurende of ter zake van de rechtmatige uitoefening van zijn bediening",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "SAN1",
+      "referentie_strafbaar_feit": "FEIT1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "MO-1",
+      "opmerking": "Controleer geboortedatum: in brontekst staat 'geboren ... op 26-10-2003 1990'. Waarschijnlijk OCR-fout; vermoedelijk 26-10-1990. Bevestigen in BRP/bron."
+    },
+    {
+      "id": "MO-2",
+      "opmerking": "Controleer adres: combinatie 'Ibrahimsingel 97, 1433 TL Overdinkel' lijkt inconsistent (postcode 1433 TL hoort niet bij Overdinkel). Verifieer juiste woonplaats/postcode."
+    },
+    {
+      "id": "MO-3",
+      "opmerking": "Bevestig keuze soort_beslissing voor hoofdzaak: SZOVS gebruikt voor uitspraak; arrest vermeldt expliciet schuldigverklaring zonder straf of maatregel (9a Sr)."
+    },
+    {
+      "id": "MO-4",
+      "opmerking": "Verifieer of wettelijke rente-gegevens volstaan met ingangsdatum 2018-01-02; exacte rente-bedragen niet bepaald."
+    },
+    {
+      "id": "MO-5",
+      "opmerking": "Controleer naamsegmentatie veroordeelde: 'Uit de' als voorvoegsel en 'Willigen-Zijlmans' als achternaam."
+    }
+  ]
+}

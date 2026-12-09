@@ -1,0 +1,221 @@
+{
+  "ecli": "ECLI:NL:RBROT:2024:11107",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+  "datum_uitspraak": "2024-10-17",
+  "datum_publicatie": "2024-11-08",
+  "parketnummer": "83/165976-23",
+  "veroordeelde_achternaam": "Steen",
+  "veroordeelde_voorvoegsel": "van der",
+  "veroordeelde_voornamen": "Elise",
+  "veroordeelde_voorletters": "E.",
+  "veroordeelde_geboortedatum": "1955-10-05",
+  "veroordeelde_geslacht": "",
+  "straatnaam": "Michaelboulevard",
+  "huisnummer": "20",
+  "postcode": "3823TJ",
+  "woonplaats": "Middenmeer",
+  "verdachten": [
+    {
+      "voornamen": "Elise",
+      "voorvoegsel": "van der",
+      "achternaam": "Steen"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": "",
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2024-10-17",
+      "soort_rechtsprekend_forum": "Meervoudige kamer voor strafzaken",
+      "rechtsprekende_instantie": "Rechtbank Rotterdam",
+      "kanton": null,
+      "datum_zitting": "2024-10-03",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "wetsartikel": [
+        {
+          "code": "36e lid 2 Wetboek van Strafrecht",
+          "omschrijving": "Ontneming van wederrechtelijk verkregen voordeel",
+          "uitvaardigende_instantie": null
+        },
+        {
+          "code": "36e lid 11 Wetboek van Strafrecht",
+          "omschrijving": "Maximale duur van gijzeling bij de ontnemingsmaatregel",
+          "uitvaardigende_instantie": null
+        },
+        {
+          "code": "6:6:25 Wetboek van Strafvordering",
+          "omschrijving": "Gijzeling indien volledig verhaal van het ontnemingsbedrag niet mogelijk is",
+          "uitvaardigende_instantie": null
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 29831000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 29831000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 558,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "26 februari 2022 tot en met 19 juli 2023",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F1",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Medeplegen van het overtreden van de Sanctiewet 1977",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": null,
+              "omschrijving": "Sanctiewet 1977; specifieke artikelen niet vermeld",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "F2",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Medeplegen van valsheid in geschrift",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F1"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F2"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer het parketnummer. De kop noemt 83/165976-23 en 83.165976.23, die als schrijfwijzen van hetzelfde nummer zijn behandeld. Voetnoot 1 vermeldt afwijkend 63-165976-23."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het geslacht aan de hand van een betrouwbare persoonsregistratie. Het vonnis vermeldt geen expliciet geslacht en gebruikt mannelijke voornaamwoorden bij de naam Elise; het veld is daarom niet ingevuld."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de combinatie van postcode en woonplaats. Michaelboulevard 20, 3823TJ Middenmeer is letterlijk uit het vonnis overgenomen."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer aard en actuele status van het beslag. De verdediging noemt beslag op de gehele bedrijfsvoorraad, zodat strafrechtelijk beslag als aanwezig is geregistreerd. Het vonnis vermeldt niet of dit conservatoir beslag is, wat de beslaggrond is of dat het beslag nog voortduurt."
+    },
+    {
+      "id": "5",
+      "opmerking": "Deze uitspraak legt uitsluitend een ontnemingsmaatregel met maximaal 558 dagen gijzeling op. De gevangenisstraf van 450 dagen, waarvan 344 dagen voorwaardelijk met een proeftijd van 2 jaren, en de taakstraf van 240 uur zijn opgelegd in het afzonderlijke strafvonnis van 17 oktober 2024. Verwerk deze straffen vanuit dat strafvonnis; de genoemde bijlage is niet in de aangeleverde tekst opgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de beslissingscode voor de ontnemingsuitspraak. SOPL is als meest passende beschikbare code gebruikt, maar de beslissing betreft een maatregel en geen nieuwe bewezenverklaring. De incidentbeslissingen zijn daarom niet ingevuld."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer de onderliggende feiten, exacte kwalificaties, wetsartikelen en pleeglocaties in het strafvonnis. De twee feiten zijn hier slechts samengevat. De koppeling van de ontnemingsmaatregel aan beide feiten volgt de gezamenlijke verwijzing in deze uitspraak; een afzonderlijke voordeeltoerekening per feit ontbreekt."
+    },
+    {
+      "id": "8",
+      "opmerking": "Controleer de relevante pleegperiode. De voorafgaande veroordeling en de beoordeling noemen 26 februari 2022 tot en met 19 juli 2023. De opbrengstberekening in het standpunt van het OM noemt 26 februari 2022 tot en met 11 juli 2023."
+    },
+    {
+      "id": "9",
+      "opmerking": "De 558 dagen gijzeling zijn conform het template onder vervangende_sanctie geregistreerd. Dit is een dwangmaatregel bij onvoldoende verhaal, geen vervangende straf; toepassing heft de betalingsverplichting niet op."
+    },
+    {
+      "id": "10",
+      "opmerking": "Controleer de technische mapping. Voor soort_sanctie is een tekstuele omschrijving gebruikt omdat een codetabel ontbreekt. Geboortedatum en geslacht zijn aanvullend opgenomen volgens de persoonsinstructies; wetsartikelen bij de sanctie en identificatiecodes bij feiten zijn toegevoegd om de wettelijke grondslag en koppelingen expliciet vast te leggen."
+    }
+  ]
+}

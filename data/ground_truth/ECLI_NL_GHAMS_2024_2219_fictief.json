@@ -1,0 +1,183 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:2219",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-08-02",
+  "datum_publicatie": "2024-08-12",
+  "parketnummer": "23-003023-23",
+  "veroordeelde_achternaam": "Lamotte",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Jamie",
+  "veroordeelde_voorletters": "J.",
+  "geboortedatum": null,
+  "geboortejaar": null,
+  "geslacht": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Jamie",
+      "voorvoegsel": "",
+      "achternaam": "Lamotte"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": null,
+      "parketnummer": "13-201456-22",
+      "type_procedure": {
+        "code": null,
+        "omschrijving": null
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-08-02",
+      "soort_rechtsprekend_forum": "Enkelvoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": null,
+      "datum_zitting": null,
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 7,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": null
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Diefstal",
+          "indicatie_ad_informandum": null,
+          "wetsartikel": [
+            {
+              "code": "27 Sr",
+              "omschrijving": "Artikel 27 Wetboek van Strafrecht: aftrek van voorarrest.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63 Sr",
+              "omschrijving": "Artikel 63 Wetboek van Strafrecht: straftoemeting bij een eerdere strafoplegging.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Vraag het bevestigde vonnis van de politierechter in de rechtbank Amsterdam van 9 november 2023, parketnummer 13-293113-23, op. Het arrest bevat niet de bewezenverklaring of de volledige oorspronkelijke beslissing. De diefstal en gevangenisstraf van 7 dagen met aftrek zijn ontleend aan de inhoudsindicatie. Controleer alle feiten, sancties, voorwaarden, slachtoffers en eventuele beslagbeslissingen aan de hand van dat vonnis."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de persoonsgegevens. Zowel 'naam' als 'voornamen' vermeldt 'Jamie Lamotte'. De splitsing in voornaam Jamie en achternaam Lamotte en de afgeleide voorletter J. zijn voorlopig. De geboortevermelding 'op 21-12-1970 1991 te Heumen (Oostenrijk)' is tegenstrijdig; geboortedatum en geboortejaar zijn daarom niet ingevuld. Geslacht ontbreekt. Het adres is 'zonder bekende woon- of verblijfplaats'."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de beslissing over de TUL-zaak met parketnummer 13-201456-22. Het nummer staat alleen in de kop; niet blijkt of tenuitvoerlegging is gelast, afgewezen of anderszins beslist. Er is daarom geen afzonderlijke TUL-sanctie geregistreerd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Stel het aantal af te trekken dagen voorarrest vast. Artikel 27 Sr wordt genoemd, maar de duur van het voorarrest en het resterende uit te voeren strafdeel ontbreken."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer pleegdatum, pleegplaats, exacte kwalificatie en delictswetsartikelen in het oorspronkelijke vonnis. Alleen artikelen 27 en 63 Sr zijn expliciet vermeld; dit zijn algemene strafbepalingen en geen delictsomschrijving. Het aantal feiten en de koppeling aan de gevangenisstraf zijn voorlopig gebaseerd op de inhoudsindicatie."
+    },
+    {
+      "id": "6",
+      "opmerking": "Minderjarigheid op de pleegdatum kan niet worden vastgesteld zonder betrouwbare geboortedatum en pleegdatum. Volwassenenstrafrecht is voorlopig afgeleid uit de genoemde gevangenisstraf. De negatieve beslag- en militairindicaties betekenen uitsluitend dat deze aspecten niet in het aangeleverde arrest worden vermeld."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2024_5539_fictief",
+  "source_file": "ECLI_NL_RBAMS_2024_5539_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "edb37da44cc777068cdead8240eb8bf214ba81d8ab62c6ef39944eee8ac118aa",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 111869,
+    "input_tokens": 11858,
+    "output_tokens": 9466,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/178049-23",
+      "actual": "13/178049-23"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "Correctly captures most case metadata and the principal penalties, but omits the civil payment obligation, acquittal, payment schedules, most legal provisions, and all structured sanction links. Human-review notes address some ambiguities but do not cover the outline fully.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and address match. Birth-date/year null fields and sex are missing; victim roles lose important distinctions. Foreign transfer is incorrectly false rather than unknown, and incident timing and location detail are incomplete."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Both EUR 500 fines, their 10-day replacement detention, the conditional three-month driving ban with one-year probation, and EUR 500 compensation with 10-day gijzeling are captured. The civil payment obligation is absent, as are key enforcement conditions, total sanction parts, costs, and reciprocal discharge provisions. Replacement sanction-part codes and compensation structure differ from the outline."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "The article 5 and article 7(1)(b) convictions are correctly separated. The article 6 primary-charge acquittal is missing, along with all supporting sentencing provisions and articles 176, 177, and 179. Offense identifiers are also absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "The empty related-case list matches, but all sanction-to-offense and sanction-to-payment-schedule links are missing. A review note proposes links rather than registering them and incorrectly suggests linking the driving ban to both offenses."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON and useful review notes cover birth ambiguity, address, victim registration, installments, interest, and the article 107 typo. However, payment schedules remain empty, required fields and nested structures are missing or misplaced, and review flags omit the missing indictment appendix, civil/criminal double collection, excluded claims, code-table uncertainty, and other expected checks."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"Correctly captures most case metadata and the principal penalties, but omits the civil payment obligation, acquittal, payment schedules, most legal provisions, and all structured sanction links. Human-review notes address some ambiguities but do not cover the outline fully.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and address match. Birth-date/year null fields and sex are missing; victim roles lose important distinctions. Foreign transfer is incorrectly false rather than unknown, and incident timing and location detail are incomplete.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Both EUR 500 fines, their 10-day replacement detention, the conditional three-month driving ban with one-year probation, and EUR 500 compensation with 10-day gijzeling are captured. The civil payment obligation is absent, as are key enforcement conditions, total sanction parts, costs, and reciprocal discharge provisions. Replacement sanction-part codes and compensation structure differ from the outline.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"The article 5 and article 7(1)(b) convictions are correctly separated. The article 6 primary-charge acquittal is missing, along with all supporting sentencing provisions and articles 176, 177, and 179. Offense identifiers are also absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"The empty related-case list matches, but all sanction-to-offense and sanction-to-payment-schedule links are missing. A review note proposes links rather than registering them and incorrectly suggests linking the driving ban to both offenses.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON and useful review notes cover birth ambiguity, address, victim registration, installments, interest, and the article 107 typo. However, payment schedules remain empty, required fields and nested structures are missing or misplaced, and review flags omit the missing indictment appendix, civil/criminal double collection, excluded claims, code-table uncertainty, and other expected checks.\"\n    }\n  ]\n}",
+    "latency_ms": 14636,
+    "input_tokens": 9550,
+    "output_tokens": 641,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_RBAMS_2024_5539_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_RBAMS_2024_5539_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_RBAMS_2024_5539_fictief.txt"
+}

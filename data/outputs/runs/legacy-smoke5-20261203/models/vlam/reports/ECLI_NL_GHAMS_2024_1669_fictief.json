@@ -1,0 +1,71 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_1669_fictief",
+  "source_file": "ECLI_NL_GHAMS_2024_1669_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "d1c7493290efbc5f32a03d75b6f84f9b0b10a176371e50b271a9f8f1bf258c47",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 54641,
+    "input_tokens": 8143,
+    "output_tokens": 1691,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-002737-23",
+      "actual": "23-002737-23"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "The candidate captures the main case identity, address, offense, and two-month prison term, but contains substantial errors in the offense decision, legal provisions, pretrial-detention deduction, and references. Required fields and several important human-review flags are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, case number, dates, and address match. Birthdate, birth year, and sex fields are omitted; initials lack the expected period; the judicial chamber is missing; and foreign transfer is false rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.8,
+        "rationale": "Correctly records a two-month total prison term without probation or conditions. However, the sanction type is an unverified code rather than the expected value, and the unknown pretrial-detention deduction is incorrectly recorded as zero months instead of an unknown number of days. Required learning-sanction metadata is missing, and immediate enforceability is false rather than null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.8,
+        "rationale": "The single offense, date, location, and substantive qualification largely match. The decision incorrectly states conviction without punishment. All cited provisions use Sv instead of Sr, article 63 is misdescribed, and article 27 is omitted."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "Adds a related first-instance case where the outline requires an empty array. The sanction reference resolves internally, but the offense reference points to an undefined INCIDENT_001, and the offense lacks its required identifier. Empty enforcement and payment references match."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Provides a largely recognizable JSON structure and flags ambiguous birth details, birthplace, missing postcode, and sanction coding. It omits required fields and review flags concerning name division, sex, deduction extent, offense decision coding, legal-provision placement, hearing date, and the destroyed first-instance sentence. Several unknown values are replaced with empty strings or unsupported false values."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"The candidate captures the main case identity, address, offense, and two-month prison term, but contains substantial errors in the offense decision, legal provisions, pretrial-detention deduction, and references. Required fields and several important human-review flags are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, case number, dates, and address match. Birthdate, birth year, and sex fields are omitted; initials lack the expected period; the judicial chamber is missing; and foreign transfer is false rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.8,\n      \"rationale\": \"Correctly records a two-month total prison term without probation or conditions. However, the sanction type is an unverified code rather than the expected value, and the unknown pretrial-detention deduction is incorrectly recorded as zero months instead of an unknown number of days. Required learning-sanction metadata is missing, and immediate enforceability is false rather than null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.8,\n      \"rationale\": \"The single offense, date, location, and substantive qualification largely match. The decision incorrectly states conviction without punishment. All cited provisions use Sv instead of Sr, article 63 is misdescribed, and article 27 is omitted.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"Adds a related first-instance case where the outline requires an empty array. The sanction reference resolves internally, but the offense reference points to an undefined INCIDENT_001, and the offense lacks its required identifier. Empty enforcement and payment references match.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Provides a largely recognizable JSON structure and flags ambiguous birth details, birthplace, missing postcode, and sanction coding. It omits required fields and review flags concerning name division, sex, deduction extent, offense decision coding, legal-provision placement, hearing date, and the destroyed first-instance sentence. Several unknown values are replaced with empty strings or unsupported false values.\"\n    }\n  ]\n}",
+    "latency_ms": 14790,
+    "input_tokens": 4188,
+    "output_tokens": 583,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/vlam/smoke5-20261203/ECLI_NL_GHAMS_2024_1669_fictief.json",
+  "output_file": "data/outputs/runs/legacy-smoke5-20261203/models/vlam/json/ECLI_NL_GHAMS_2024_1669_fictief.json",
+  "response_file": "data/outputs/runs/legacy-smoke5-20261203/models/vlam/responses/ECLI_NL_GHAMS_2024_1669_fictief.txt"
+}

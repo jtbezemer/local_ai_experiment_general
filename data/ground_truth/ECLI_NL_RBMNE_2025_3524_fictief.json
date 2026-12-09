@@ -1,0 +1,54 @@
+{
+  "ecli": "ECLI:NL:RBMNE:2025:3524",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+  "datum_uitspraak": "2025-07-18",
+  "datum_publicatie": "2025-08-13",
+  "parketnummer": null,
+  "veroordeelde_achternaam": "",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": null,
+    "omschrijving": null
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [],
+  "sanctie": [],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Routeer deze uitspraak naar bestuursrechtelijke verwerking. Het betreft een bestuursrechtelijke zaak met zaaknummer UTR 24/6429, geen strafzaak of ontnemingszaak. Er is geen strafrechtelijk veroordeelde, verdachte of slachtoffer. Het zaaknummer is daarom niet als parketnummer ingevuld. De beschikbare tabellen voor type_zaak en soort_beslissing bieden geen passende classificatie."
+    },
+    {
+      "id": "2",
+      "opmerking": "Registreer zo nodig in een bestuursrechtelijk schema dat de enkelvoudige kamer, zittingsplaats Utrecht, het beroep ongegrond heeft verklaard na de zitting van 9 juli 2025. De Educatieve Maatregel Gedrag en verkeer (EMG) is door het CBR opgelegd bij besluit van 29 juli 2024 en gehandhaafd bij besluit op bezwaar van 12 oktober 2024. De rechtbank laat deze maatregel in stand, maar legt zelf geen strafrechtelijke sanctie op. De EMG en de genoemde boetes zijn daarom niet opgenomen als door de rechtbank opgelegde sancties."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer bij eventuele bestuursrechtelijke persoonsregistratie de identiteit en vertegenwoordiging. De aanhef noemt Tessa Janse uit Hendrik-Ido-Ambacht zowel als eiser als gemachtigde, terwijl de zittingsbeschrijving de vader van eiser als gemachtigde noemt. Geboortedatum, geboortejaar en volledig adres ontbreken; geslacht is niet betrouwbaar vast te stellen."
+    }
+  ]
+}

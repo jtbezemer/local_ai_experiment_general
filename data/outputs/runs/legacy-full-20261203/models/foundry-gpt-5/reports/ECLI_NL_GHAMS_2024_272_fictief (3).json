@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief (3)",
+  "source_file": "ECLI_NL_GHAMS_2024_272_fictief (3).pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "620b9215c0fbc97396669b862522cc74071ada59226d4df6671d2603cb990658",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 62778,
+    "input_tokens": 9274,
+    "output_tokens": 5540,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001730-23",
+      "actual": "23-001730-23"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the main case metadata and monetary sanction, but materially misrepresents the incident, omits the legal basis and several required personal fields, and contains a dangling offense reference. Human-review notes address some uncertainties but miss important distinctions in the outline.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Court, case number, dates, name, and most address details match. Initials are missing, birth fields and sex are omitted, and the questionable postcode is populated rather than left empty."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly includes the forfeiture measure, both monetary parts of 1912512 eurocents, and 382 days of detention. However, replacement detention is coded as 'Uit te voeren' instead of 'Totaal', quantities are strings, and unknown immediate enforceability is asserted false."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Identifies cannabis cultivation but supplies an incorrect incident date and period, assumes Lageland as the offense location, and labels the offense 'Strafbaar' rather than preserving the absence of a separate finding. Article 36e(2) Sr and the sufficient-indications qualification are missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.5,
+        "rationale": "Related-case and enforcement arrays correctly remain empty, and the sanction reference resolves. However, FEIT1 has no corresponding offense identifier, Liander is omitted, and the separate criminal judgment and first-instance case relationship are not explained."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON includes much of the expected structure and flags birth-data, name, and decision-coding uncertainty. It omits required fields and incident payment arrangements, substitutes false or empty values for several nulls, and misses specific review warnings about postcode validity, sex inference, offense location, separate proceedings, and the non-extinguishing nature of detention."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the main case metadata and monetary sanction, but materially misrepresents the incident, omits the legal basis and several required personal fields, and contains a dangling offense reference. Human-review notes address some uncertainties but miss important distinctions in the outline.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Court, case number, dates, name, and most address details match. Initials are missing, birth fields and sex are omitted, and the questionable postcode is populated rather than left empty.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly includes the forfeiture measure, both monetary parts of 1912512 eurocents, and 382 days of detention. However, replacement detention is coded as 'Uit te voeren' instead of 'Totaal', quantities are strings, and unknown immediate enforceability is asserted false.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Identifies cannabis cultivation but supplies an incorrect incident date and period, assumes Lageland as the offense location, and labels the offense 'Strafbaar' rather than preserving the absence of a separate finding. Article 36e(2) Sr and the sufficient-indications qualification are missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2.5,\n      \"rationale\": \"Related-case and enforcement arrays correctly remain empty, and the sanction reference resolves. However, FEIT1 has no corresponding offense identifier, Liander is omitted, and the separate criminal judgment and first-instance case relationship are not explained.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON includes much of the expected structure and flags birth-data, name, and decision-coding uncertainty. It omits required fields and incident payment arrangements, substitutes false or empty values for several nulls, and misses specific review warnings about postcode validity, sex inference, offense location, separate proceedings, and the non-extinguishing nature of detention.\"\n    }\n  ]\n}",
+    "latency_ms": 11739,
+    "input_tokens": 4777,
+    "output_tokens": 544,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2024_272_fictief (3).json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2024_272_fictief (3).json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2024_272_fictief (3).txt"
+}

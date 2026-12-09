@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "source_file": "ECLI_NL_GHARL_2021_2224_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "5f1e98e7c2036cf64bf76ee1d6f4c3bd4978d7cb0410c4b1542e1fd6f160639e",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 12527,
+    "input_tokens": 8411,
+    "output_tokens": 660,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001287-20",
+      "actual": "21-001287-20"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "Core case metadata and the defendant's name match, but the candidate incorrectly records dismissal from prosecution and proceedings in absentia instead of an interim judgment with no substantive decision. It also assigns unsupported adult criminal law, omits numerous required fields, and incompletely flags the required review issues.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, case number, dates, defendant, and procedure types match. Hearing date and chamber are omitted, attendance indicators are reversed, required empty personal/address fields are missing, and the follow-up introduces an unsupported residence."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "No sanctions are invented, consistent with the interim judgment. However, the required empty sanction, supervision, incident, and payment-link arrays are omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "The candidate incorrectly assigns OVAR where the decision code and description should be null. It also asserts adult criminal law despite the expected unknown status. No offenses or legal provisions are invented."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "No incorrect related case or enforcement link is created, but required empty relationship arrays and the explanation concerning the appealed judgment and case number 16-041455-20 are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The birth-data inconsistency is flagged, but the essential interim-judgment review, unknown minority status and applicable criminal law, and missing charge information are not adequately addressed. Numerous required fields are absent, and unsupported assertions replace unknown values."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"Core case metadata and the defendant's name match, but the candidate incorrectly records dismissal from prosecution and proceedings in absentia instead of an interim judgment with no substantive decision. It also assigns unsupported adult criminal law, omits numerous required fields, and incompletely flags the required review issues.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, case number, dates, defendant, and procedure types match. Hearing date and chamber are omitted, attendance indicators are reversed, required empty personal/address fields are missing, and the follow-up introduces an unsupported residence.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"No sanctions are invented, consistent with the interim judgment. However, the required empty sanction, supervision, incident, and payment-link arrays are omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"The candidate incorrectly assigns OVAR where the decision code and description should be null. It also asserts adult criminal law despite the expected unknown status. No offenses or legal provisions are invented.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"No incorrect related case or enforcement link is created, but required empty relationship arrays and the explanation concerning the appealed judgment and case number 16-041455-20 are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The birth-data inconsistency is flagged, but the essential interim-judgment review, unknown minority status and applicable criminal law, and missing charge information are not adequately addressed. Numerous required fields are absent, and unsupported assertions replace unknown values.\"\n    }\n  ]\n}",
+    "latency_ms": 12625,
+    "input_tokens": 1977,
+    "output_tokens": 502,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_GHARL_2021_2224_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_GHARL_2021_2224_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_GHARL_2021_2224_fictief.txt"
+}

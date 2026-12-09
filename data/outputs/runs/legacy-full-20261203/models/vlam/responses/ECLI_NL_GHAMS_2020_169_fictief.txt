@@ -1,0 +1,211 @@
+```json
+{
+    "ecli": "ECLI:NL:GHAMS:2020:169",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-01-28",
+    "datum_publicatie": "2020-02-03",
+    "parketnummer": "23-001118-19",
+
+    "veroordeelde_achternaam": "Uit de Willigen-Zijlmans",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jesse",
+    "veroordeelde_voorletters": "J",
+    "straatnaam": "Ibrahimsingel",
+    "huisnummer": "97",
+    "postcode": "1433 TL",
+    "woonplaats": "Overdinkel",
+
+    "verdachten": [
+        {
+            "voornamen": "Jesse",
+            "voorvoegsel": "",
+            "achternaam": "Uit de Willigen-Zijlmans"
+        }
+    ],
+
+    "slachtoffers": [
+        {
+            "voornamen": "Kick",
+            "voorvoegsel": "",
+            "achternaam": "van Landen",
+            "rol": "hoofdconductrice van de Nederlandse Spoorwegen"
+        }
+    ],
+
+    "type_procedure": {
+        "code": "02",
+        "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [
+
+    ],
+    "beslissing_rechtspraak": [{
+        "soort_beslissing": {
+            "code": "SZOVS",
+            "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+            "code": "02",
+            "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-01-28",
+        "soort_rechtsprekend_forum": "meervoudige strafkamer",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2020-01-14",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+    }],
+    "toezicht": [],
+    "sanctie": [
+        {
+            "identificatie_code": "Schadevergoedingsmaatregel_1",
+            "volgnummer": "1",
+            "soort_sanctie": "Schadevergoedingsmaatregel",
+            "type_erkende_leerstraf": null,
+            "indicatie_nachtdetentie": false,
+            "indicatie_elektronisch_toezicht": false,
+            "indicatie_tbs_gemaximeerd": false,
+            "tenuitvoerlegging_referentie": [],
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "proeftijd": [],
+            "omschrijving": "",
+            "voorwaarde": [],
+            "sanctiedeel": [{
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": "10000",
+                    "eenheid": {
+                        "code": "07",
+                        "omschrijving": "Eurocent"
+                    }
+                },
+                "schadevergoedingsmaatregel": [
+                    {
+                        "immateriele_schade": [
+                            {
+                                "bedrag": "EUR 100.00",
+                                "vorderingsdeel": []
+                            }
+                        ],
+                        "materiele_schade": []
+                    }
+                ]
+            },
+            {
+                "soort_sanctiedeel": {
+                    "code": "15",
+                    "omschrijving": "Uit te voeren"
+                },
+                "hoeveelheid": {
+                    "aantal": "10000",
+                    "eenheid": {
+                        "code": "07",
+                        "omschrijving": "Eurocent"
+                    }
+                }
+            }],
+            "vervangende_sanctie": {
+                "soort_sanctie": "Gijzeling",
+                "soort_sanctiedeel": {
+                    "code": "15",
+                    "omschrijving": "Uit te voeren"
+                },
+                "hoeveelheid": {
+                    "aantal": "2",
+                    "eenheid": {
+                        "code": "02",
+                        "omschrijving": "Dagen"
+                    }
+                }
+            }
+        }
+    ],
+    "incident": [
+        {
+            "pleegdatum": "2018-01-02",
+            "pleegtijdstip": "",
+            "pleegperiode": "",
+            "locatie": [
+                {
+                    "plaatsbepaling": [
+                        {
+                            "locatieaanduiding": "",
+                            "plaats": {
+                                "naam": "Amsterdam"
+                            },
+                            "gemeente": {
+                                "naam": "Amsterdam"
+                            },
+                            "land": {
+                                "naam": "Nederland"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "strafbaar_feit": [
+                {
+                    "soort_beslissing": {
+                        "code": "46",
+                        "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+                    },
+                    "kwalificatie": "eenvoudige belediging, terwijl de belediging wordt aangedaan aan een ambtenaar gedurende of ter zake van de rechtmatige uitoefening van zijn bediening",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "266 Sr",
+                            "omschrijving": "Eenvoudige belediging",
+                            "uitvaardigende_instantie": ""
+                        },
+                        {
+                            "code": "9a Sr",
+                            "omschrijving": "Bepalingen voor ambtenaren in functie",
+                            "uitvaardigende_instantie": ""
+                        }
+                    ]
+                }
+            ],
+            "betalingsregeling": [
+                {
+                    "datum_eerste_termijn": null,
+                    "betalingstermijn": []
+                }
+            ]
+        }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+        {
+            "referentie_sanctie": "Schadevergoedingsmaatregel_1",
+            "referentie_strafbaar_feit": "2018-01-02_Amsterdam"
+        }
+    ],
+    "menselijke_opvolging": [
+        {
+            "id": "1",
+            "opmerking": "Geboortedatum verdachte onduidelijk: 'geboren te Reek op 26-10-2003 1990'. Controleer of geboortedatum 26-10-1990 is."
+        },
+        {
+            "id": "2",
+            "opmerking": "Controleer of de woonplaats 'Overdinkel' correct is voor postcode '1433 TL'."
+        }
+    ]
+}
+```

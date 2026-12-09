@@ -1,0 +1,415 @@
+{
+  "ecli": "ECLI:NL:RBMNE:2024:6331",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+  "datum_uitspraak": "2024-10-30",
+  "datum_publicatie": "2024-11-22",
+  "parketnummer": "16.081893.24",
+  "veroordeelde_achternaam": "Verda-Willems",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Samuel",
+  "veroordeelde_voorletters": "S.",
+  "straatnaam": "Liamstraat",
+  "huisnummer": "15",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Samuel",
+      "voorvoegsel": "",
+      "achternaam": "Verda-Willems"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2024-10-30",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+      "kanton": null,
+      "datum_zitting": "2024-10-16",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 5,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": null
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Onttrekking aan het verkeer",
+      "voorwerpen": [
+        {
+          "omschrijving": "1 stuk hashish",
+          "goednummer": "G3311349"
+        },
+        {
+          "omschrijving": "12 STK Pillendoos",
+          "goednummer": "G3311299"
+        },
+        {
+          "omschrijving": "1 STK Rijbewijs",
+          "goednummer": "G3311552"
+        },
+        {
+          "omschrijving": "1 STK Legitimatiebewijs",
+          "goednummer": "G3311555"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311922"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311927"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311929"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311931"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311935"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311940"
+        },
+        {
+          "omschrijving": "20 STK Verdovende Middelen",
+          "goednummer": "G3311942"
+        },
+        {
+          "omschrijving": "1 STK Verdovende Middelen",
+          "goednummer": "PL1300-2024074972-G6483215"
+        },
+        {
+          "omschrijving": "1 STK Verdovende Middelen",
+          "goednummer": "PL1300-2024074972-G6483215"
+        }
+      ],
+      "sanctiedeel": [],
+      "vervangende_sanctie": null
+    },
+    {
+      "identificatie_code": "sanctie_3",
+      "volgnummer": "3",
+      "soort_sanctie": "Teruggave aan rechthebbende",
+      "voorwerpen": [
+        {
+          "omschrijving": "1 stuk bankpas",
+          "goednummer": "G3311346"
+        }
+      ],
+      "sanctiedeel": [],
+      "vervangende_sanctie": null
+    },
+    {
+      "identificatie_code": "sanctie_4",
+      "volgnummer": "4",
+      "soort_sanctie": "Teruggave aan verdachte",
+      "voorwerpen": [
+        {
+          "omschrijving": "1 STK GSM",
+          "goednummer": "G3311342"
+        },
+        {
+          "omschrijving": "1 STK GSM",
+          "goednummer": "G3311339"
+        }
+      ],
+      "sanctiedeel": [],
+      "vervangende_sanctie": null
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2024-03-08",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "A12 vanaf Woerden in de richting van Rotterdam/Den Haag",
+              "plaats": {
+                "naam": "Woerden"
+              },
+              "gemeente": {
+                "naam": "Woerden"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk handelen in strijd met het in artikel 2 onder B van de Opiumwet gegeven verbod.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Opiumwet 2 onder B",
+              "omschrijving": "Verbod op onder meer het vervoeren van middelen van lijst I.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Opiumwet 10",
+              "omschrijving": "Strafbaarstelling van handelen in strijd met artikel 2 van de Opiumwet.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Opiumwet 13",
+              "omschrijving": "Toepasselijk wettelijk voorschrift genoemd in het vonnis.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht 9",
+              "omschrijving": "Straffen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht 36b",
+              "omschrijving": "Onttrekking aan het verkeer.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht 36c",
+              "omschrijving": "Voorwerpen die vatbaar zijn voor onttrekking aan het verkeer.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht 57",
+              "omschrijving": "Meerdaadse samenloop.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2024-03-08",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Nederland; exacte plaats niet vermeld in de bewezenverklaring",
+              "plaats": {
+                "naam": null
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Een reisdocument afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Wetboek van Strafrecht 231 lid 2",
+              "omschrijving": "Afleveren en voorhanden hebben van een vals of vervalst reisdocument.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2024-03-08",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Nederland; exacte plaats niet vermeld in de bewezenverklaring",
+              "plaats": {
+                "naam": null
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_3",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Wetboek van Strafrecht 231 lid 2",
+              "omschrijving": "Afleveren en voorhanden hebben van een vals of vervalst identiteitsbewijs.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wet op de identificatieplicht 1",
+              "omschrijving": "Documenten waarmee de identiteit kan worden vastgesteld.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_3"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de persoonsgegevens aan de hand van het originele document. De kop vermeldt geboortejaar 1993 en 'te Ottoland in Turkije', een geografisch tegenstrijdige combinatie. Een volledige geboortedatum ontbreekt. Het template bevat geen velden voor geboortejaar en geslacht; verdachte wordt in het vonnis met mannelijke voornaamwoorden aangeduid."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het verblijfadres en het actuele detentieadres. De tekst bevat 'Liamstraat 15 7887QP Jouswier, 4837EA te Veen' en 'gedetineerd in Leutingewolde te Uithoorn'. Vanwege de tegenstrijdige postcode- en plaatsgegevens zijn postcode en woonplaats niet ingevuld; straat en huisnummer zijn overgenomen als opgegeven verblijfadres."
+    },
+    {
+      "id": "3",
+      "opmerking": "Bereken de aftrek van verzekering en voorlopige hechtenis uit de detentiegegevens. Het vonnis beveelt aftrek, maar noemt geen aantal dagen."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de beslaglijst: het goednummer PL1300-2024074972-G6483215 staat tweemaal identiek in de beslissing. Beide vermeldingen zijn overgenomen en niet samengevoegd."
+    },
+    {
+      "id": "5",
+      "opmerking": "Bevestig de systeemcodes voor de sanctiesoorten en voor de incidentbeslissing 'Strafbaar'. Voor sanctiesoorten is geen codetabel aangeleverd; daarom zijn omschrijvingen gebruikt. Voor 'Strafbaar' bevat de aangeleverde tabel uitsluitend de placeholder '?'."
+    },
+    {
+      "id": "6",
+      "opmerking": "Het template biedt geen aparte structuur voor beslagvoorwerpen of identificatiecodes van strafbare feiten. Daarom zijn 'voorwerpen' bij de beslagbeslissingen en 'identificatie_code' bij strafbare feiten toegevoegd om de beslissingen volledig vast te leggen en sanctiekoppelingen mogelijk te maken. Controleer de aansluiting op het doelschema."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer de exacte pleeglocaties en tijdstippen. Feit 1 is bewezen in Woerden op de A12; het proces-verbaal noemt omstreeks 21.10 uur en een staandehouding te Reeuwijk. Feiten 2 en 3 zijn uitsluitend in Nederland bewezen. Daarom zijn geen exacte tijdstippen en geen nadere plaatsen voor feiten 2 en 3 ingevuld."
+    },
+    {
+      "id": "8",
+      "opmerking": "Feit 3 is ten laste gelegd onder artikel 225 lid 2 Sr, maar door de rechtbank gekwalificeerd onder artikel 231 lid 2 Sr als lex specialis. Artikel 225 lid 2 Sr is daarom niet als veroordelingsgrond opgenomen. Artikel 231 lid 2 Sr is per afzonderlijk feit opgenomen, zonder duplicaten binnen een feit."
+    },
+    {
+      "id": "9",
+      "opmerking": "Controleer de plaatsing van algemene straf- en beslagartikelen. Artikelen 9, 36b, 36c en 57 Sr gelden voor de gezamenlijke beslissing en zijn wegens het ontbreken van een uitspraakbrede wetsartikelenstructuur eenmaal onder feit 1 opgenomen."
+    },
+    {
+      "id": "10",
+      "opmerking": "Owen Smith-van Haeften is de naam op de valse documenten en de door verdachte gebruikte identiteit, niet een afzonderlijk vastgestelde verdachte of slachtoffer. De vriend aangeduid als 'a' en diens vriend zijn niet als verdachten aangemerkt in dit vonnis."
+    },
+    {
+      "id": "11",
+      "opmerking": "Er is geen beslissing over buitenlandse strafexecutie. Het genoemde gedwongen vertrek naar Turkije betreft vreemdelingenrechtelijke terugkeer, geen vastgestelde WOTS- of WETS-overdracht. Overdracht_buitenland is daarom null."
+    },
+    {
+      "id": "12",
+      "opmerking": "Indicatie_strafrechtelijk_beslag is true op basis van de expliciete beslagbeslissingen. Controleer de velddefinitie: de aangeleverde hint verwijst naar een 'openstaand bedrag', terwijl het vonnis uitsluitend beslag op voorwerpen beschrijft."
+    }
+  ]
+}

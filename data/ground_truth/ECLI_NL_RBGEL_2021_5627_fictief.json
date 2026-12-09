@@ -1,0 +1,224 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2021:5627",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2021-10-18",
+  "datum_publicatie": "2021-10-21",
+  "parketnummer": "05/181170-20",
+  "veroordeelde_achternaam": "Klashorst",
+  "veroordeelde_voorvoegsel": "van de",
+  "veroordeelde_voornamen": "Daan",
+  "veroordeelde_voorletters": "D.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Adamstraat",
+  "huisnummer": "266",
+  "postcode": "8060ZX",
+  "woonplaats": "Giesbeek",
+  "verdachten": [
+    {
+      "voornamen": "Daan",
+      "voorvoegsel": "van de",
+      "achternaam": "Klashorst"
+    },
+    {
+      "voornamen": "Stef",
+      "voorvoegsel": "van 't",
+      "achternaam": "Wel-Hendricks"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": true,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2021-10-18",
+      "soort_rechtsprekend_forum": "Meervoudige militaire kamer",
+      "rechtsprekende_instantie": "Rechtbank Gelderland",
+      "kanton": null,
+      "datum_zitting": "2021-10-04",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Taakstraf",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 40,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 20,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2020-02-10",
+      "pleegtijdstip": "07:45",
+      "pleegperiode": "Gedurende enkele minuten op de ochtend van 10 februari 2020, rond 07:45 uur.",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Bij de meisjesingang van de Joodse school Laurens Blaak, aan de Hellenburg.",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1_primair",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegde opzetvariant: als militair opzettelijk een bijzondere verplichting betreffende de waakzaamheid of veiligheid niet vervullen, dan wel zich daaraan onttrekken of zich daarvoor ongeschikt maken of laten maken.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "107 Wetboek van Militair Strafrecht",
+              "omschrijving": "Opzetvariant van het niet vervullen van een bijzondere verplichting betreffende de waakzaamheid of veiligheid.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "feit_1_subsidiair",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Medeplegen van als militair aan zijn schuld te wijten zijn dat hij een bijzondere verplichting betreffende de waakzaamheid of veiligheid niet vervult, terwijl als rechtstreeks en onmiddellijk gevolg daarvan schade te duchten is voor de bestrijding van gemeen gevaar voor personen of goederen, dan wel de veiligheid.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "108 Wetboek van Militair Strafrecht",
+              "omschrijving": "Schuldvariant van het niet vervullen van een bijzondere verplichting betreffende de waakzaamheid of veiligheid.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "47 Wetboek van Strafrecht",
+              "omschrijving": "Daderschap en medeplegen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "9 Wetboek van Strafrecht",
+              "omschrijving": "Straffen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "22c Wetboek van Strafrecht",
+              "omschrijving": "Taakstraf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "22d Wetboek van Strafrecht",
+              "omschrijving": "Vervangende hechtenis bij het niet naar behoren verrichten van de taakstraf.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1_subsidiair"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortegegevens in het originele document of de persoonsregistratie. Pagina 2 vermeldt letterlijk 'geboren op 05-06-2013 2000', waardoor geboortedatum en geboortejaar niet betrouwbaar kunnen worden vastgesteld. Ook minderjarigheid op de pleegdatum kan hierdoor niet worden bepaald."
+    },
+    {
+      "id": "2",
+      "opmerking": "Volwassenenstrafrecht is afgeleid uit de opgelegde taakstraf met vervangende hechtenis en de toegepaste wettelijke bepalingen. Controleer dit in samenhang met de tegenstrijdige geboortegegevens."
+    },
+    {
+      "id": "3",
+      "opmerking": "Het tijdstip 07:45 is bij benadering: dit betreft het moment waarop de verbalisanten de Hellenburg inreden. Het exacte begin en einde van de nalatigheid zijn niet vastgesteld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Er worden geen individuele slachtoffers bij naam genoemd. Laurens Blaak wordt in de tekst als school aangeduid, niet als natuurlijk persoon. Leerlingen, leerkrachten en bezoekers worden uitsluitend als groepen genoemd."
+    },
+    {
+      "id": "5",
+      "opmerking": "De sanctie is uitsluitend aan Daan van de Klashorst toegerekend. Stef van 't Wel-Hendricks is medeverdachte; diens eigen beslissing en sanctie kunnen niet uit het dictum van dit vonnis worden geëxtraheerd."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de systeemmapping voor Taakstraf en Hechtenis: de benodigde sanctiecodetabel is niet meegeleverd. Voor de strafbaarheid is de in de aangeleverde incidenttabel opgenomen placeholdercode '?' gebruikt."
+    },
+    {
+      "id": "7",
+      "opmerking": "Voor de koppeling tussen sanctie en feit zijn lokale identificatiecodes toegevoegd aan de strafbare feiten, omdat het template daar geen identificatieveld bevat. Controleer of deze velden door het ontvangende systeem worden ondersteund."
+    }
+  ]
+}

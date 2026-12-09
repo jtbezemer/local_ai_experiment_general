@@ -1,0 +1,128 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:272",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-02-06",
+  "datum_publicatie": "2024-02-09",
+  "parketnummer": "23-001730-23",
+  "veroordeelde_achternaam": "Laffray-de Gratie",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Maud",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "Tychosteeg",
+  "huisnummer": "66",
+  "postcode": "3937 OE",
+  "woonplaats": "Lageland",
+  "verdachten": [
+    {
+      "voornamen": "Maud",
+      "voorvoegsel": "",
+      "achternaam": "Laffray-de Gratie"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": { "code": "02", "omschrijving": "Hoger beroep" },
+  "type_zaak": { "code": "02", "omschrijving": "Ontnemingszaak" },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": { "code": "02", "omschrijving": "Volwassenenstrafrecht" },
+  "overdracht_buitenland": false,
+  "stroomrichting": { "code": "", "omschrijving": "" },
+  "kader_buitenlandse_zaak": { "code": "", "omschrijving": "" },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": { "code": "SOPL", "omschrijving": "Strafoplegging" },
+      "type_uitspraak": { "code": "02", "omschrijving": "Arrest" },
+      "datum_uitspraak": "2024-02-06",
+      "soort_rechtsprekend_forum": "Gerechtshof – strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2024-01-23",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel (verplichting tot betaling aan de Staat)",
+      "type_erkende_leerstraf": { "code": "", "omschrijving": "" },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": { "code": "15", "omschrijving": "Uit te voeren" },
+          "hoeveelheid": {
+            "aantal": 1912512,
+            "eenheid": { "code": "07", "omschrijving": "Eurocent" }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling bij gebreke van betaling",
+        "soort_sanctiedeel": { "code": "15", "omschrijving": "Uit te voeren" },
+        "hoeveelheid": {
+          "aantal": 382,
+          "eenheid": { "code": "02", "omschrijving": "Dagen" }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2021-04-22",
+      "pleegtijdstip": "",
+      "pleegperiode": "12-11-2020 tot en met 22-04-2021",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Toentertijdse woning van betrokkene",
+              "plaats": { "naam": "Lageland" },
+              "gemeente": { "naam": "" },
+              "land": { "naam": "Nederland" }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": { "code": "?", "omschrijving": "Strafbaar" },
+          "kwalificatie": "Opzettelijk telen van hennepplanten",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "",
+              "omschrijving": "",
+              "uitvaardigende_instantie": ""
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    { "id": "1", "opmerking": "Controleer de geboortedatum: in de bron staat 'geboren te Eibergen op 19-02-1959 1976', wat duidt op een OCR-fout. Waarschijnlijk 19-02-1976, maar verifiëren in het originele PDF/vonnis." },
+    { "id": "2", "opmerking": "Controleer adres: 'Tychosteeg 66, 3937 OE Lageland' lijkt inconsistent (postcodes en plaatsnaam mogelijk OCR-fouten). Verifieer straat, postcode en woonplaats in bron." },
+    { "id": "3", "opmerking": "In tekst wordt betrokkene soms met 'hij' aangeduid terwijl de naam 'Maud' vrouwelijk is. Controleer geslacht/naamconsistentie in bronadministratie." },
+    { "id": "4", "opmerking": "Bevestig dat de sanctie-categorie 'Ontnemingsmaatregel' correct is geregistreerd en dat het bedrag exact EUR 19.125,12 is." },
+    { "id": "5", "opmerking": "Gijzeling is vastgesteld op 382 dagen; verifieer of dit maximum juist is overgenomen en in de juiste eenheid (dagen) is vastgelegd." },
+    { "id": "6", "opmerking": "Overweeg het koppelen van de sanctie aan het strafbare feit in het systeem; in dit JSON is geen expliciete koppeling opgenomen wegens ontbrekende feit-ID in het bronformat." },
+    { "id": "7", "opmerking": "Wetsartikelen voor het onderliggende feit (hennepteelt/diefstal stroom) ontbreken in de tekst. Indien beschikbaar, voeg de juiste artikelen (bijv. Opiumwet en Sr) toe." }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2022:738",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2022-02-15",
+  "datum_publicatie": "2022-02-15",
+  "parketnummer": "05/115642-21",
+  "veroordeelde_achternaam": "Schenk",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Merijn",
+  "veroordeelde_voorletters": "M.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Vrouw",
+  "straatnaam": "Joëllesingel",
+  "huisnummer": "39",
+  "postcode": "9514 JU",
+  "woonplaats": "Emmen",
+  "verdachten": [
+    {
+      "voornamen": "Merijn",
+      "voorvoegsel": "",
+      "achternaam": "Schenk"
+    },
+    {
+      "voornamen": "Mara",
+      "voorvoegsel": "",
+      "achternaam": "Veldrijn"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Mason",
+      "voorvoegsel": "",
+      "achternaam": "Spanhaak",
+      "rol": "Minderjarig kind; slachtoffer van mishandeling door het onthouden van noodzakelijke zorg."
+    },
+    {
+      "voornamen": "Adriana",
+      "voorvoegsel": "",
+      "achternaam": "Korstman",
+      "rol": "Minderjarig kind; slachtoffer van mishandeling door het onthouden van noodzakelijke zorg."
+    },
+    {
+      "voornamen": "Cornelia",
+      "voorvoegsel": "de",
+      "achternaam": "Strigter",
+      "rol": "Minderjarig kind; slachtoffer van mishandeling door het onthouden van noodzakelijke zorg."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SZOVS",
+        "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2022-02-15",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Gelderland",
+      "kanton": null,
+      "datum_zitting": "2022-02-01",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2019-07-01 tot en met 2019-11-27",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Gezinswoning in Doetinchem; adresvermelding in de bron is tegenstrijdig.",
+              "plaats": {
+                "naam": "Doetinchem"
+              },
+              "gemeente": {
+                "naam": "Doetinchem"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "7",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+          },
+          "kwalificatie": "mishandeling, begaan tegen zijn kind, meermalen gepleegd.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "300",
+              "omschrijving": "Wetboek van Strafrecht, artikel 300: mishandeling; het vierde lid betreft opzettelijke benadeling van de gezondheid.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "9a",
+              "omschrijving": "Wetboek van Strafrecht, artikel 9a: schuldigverklaring zonder oplegging van straf of maatregel.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de identiteit en onderlinge rollen van Merijn Schenk, Mara Veldrijn en Timo Veldrijn. De aanhef noemt Merijn Schenk als verdachte en de bewijsoverwegingen noemen Mara Veldrijn expliciet als medeverdachte, maar beschrijven vervolgens Mara en Timo Veldrijn als de ouders en plegers. Timo Veldrijn is niet opgenomen in verdachten omdat hij niet expliciet als verdachte wordt aangeduid."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de geboortedatum van de veroordeelde. De bron vermeldt '13-03-1996 1994', zodat zowel geboortedatum als geboortejaar onzeker zijn en als null zijn opgenomen. Onder beide vermelde geboortejaren was de verdachte meerderjarig tijdens de pleegperiode. Het geslacht is ontleend aan de aanduidingen 'zij', 'haar' en 'vrouw'."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de geboortedata van de slachtoffers. De bron combineert volledige datums met afwijkende geboortejaren: Mason '14-04-1959 2013', Adriana '31-08-1969 2014' en Cornelia '21-05-1967 2017'. De strafmotivering noemt leeftijden van respectievelijk zes, vijf en twee jaar tijdens de feiten."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer het adres van de veroordeelde en de incidentlocatie. Het woonadres is letterlijk uit de aanhef overgenomen. Voor de gezinswoning vermeldt de bron 'Marabaan 71 7088 MY Sint Philipsland in Doetinchem'. Vanwege deze tegenstrijdige plaatsvermelding is voor het incident Doetinchem aangehouden, overeenkomstig de tenlastelegging en bewezenverklaring."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de oorspronkelijke opmaak van de bewezenverklaring. De aangeleverde tekst bevat ook onderdelen waarvoor de bewijsoverwegingen uitdrukkelijk vrijspraak vermelden; mogelijk zijn doorhalingen bij tekstextractie verloren gegaan. Volgens de bewijsoverwegingen zijn het onthouden van gebitsverzorging, het onvoldoende behandelen van hoofdluis en de onhygiënische woonomgeving bewezen. De overige onderdelen zijn niet bewezen."
+    },
+    {
+      "id": "6",
+      "opmerking": "De rechtbank legt uitdrukkelijk geen straf of maatregel op op grond van artikel 9a Sr. De door de officier van justitie gevorderde gevangenisstraf, taakstraf, proeftijd en vervangende hechtenis zijn daarom niet als sancties opgenomen. De genoemde uithuisplaatsing en beëindiging van het gezag zijn reeds ingezette civielrechtelijke maatregelen, geen in dit vonnis opgelegde sancties."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer zo nodig de aanvullende wettelijke grondslag voor de kwalificatie 'begaan tegen zijn kind'. Artikel 304 Sr wordt niet expliciet genoemd in de aangeleverde tekst en is daarom niet geëxtraheerd. Artikel 9a Sr is opgenomen als expliciet toegepaste beslissingsgrondslag, niet als delictsbepaling."
+    },
+    {
+      "id": "8",
+      "opmerking": "De indicaties voor conservatoir beslag, strafrechtelijk beslag, militaire hoedanigheid en buitenlandse overdracht zijn false omdat de uitspraak daarvan geen melding maakt; dit zijn geen expliciete negatieve vaststellingen van de rechtbank."
+    }
+  ]
+}

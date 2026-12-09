@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "source_file": "ECLI_NL_GHARL_2020_10688_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "b8a62a4144fe4c7e760aaf44a4f88acf3d9b702a86a25b0d35f99e914c01b36f",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 39827,
+    "input_tokens": 12871,
+    "output_tokens": 2830,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001589-20",
+      "actual": "21-001589-20"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures the main case identifiers, confiscation amount, and 1080-day detention duration, but omits the joint-payment condition, merges eight offenses, invents offense decisions and provisions, and fails to provide valid offense links. Personal details, hearing status, and required follow-up are also incomplete or incorrect.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core case metadata and residence are correct. Name components and victim roles are incorrectly recorded; birth fields and sex are missing. Verstek and tegenspraak are reversed, and the chamber and Arnhem sitting location are omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "The confiscation amount and 1080-day duration match. The executable sanction part and EUR 2842.65 conditional joint-payment reduction are missing. Replacement-sanction codes differ, and the maximum-duration and continuing-payment qualifications are omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "All eight locations appear, but the eight distinct offenses are collapsed into one, losing identifiers and location-to-offense mapping. The known offense date and time window are omitted. A guilty-without-punishment decision, attempted theft, and statutory citations are added contrary to the outline."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "The eight sanction-to-offense links are replaced by one null offense reference. A first-instance case is inserted into gerelateerde_zaak despite the expected empty array, rather than being flagged for review with its full reference details."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The JSON body is parseable and flags birth-date, address, location, and detention uncertainty. However, required fields and arrays are missing, and follow-up omits decision mapping, legal-ground placement, partial joint liability, unsupported payment claims, demographic assumptions, and identifier/schema compatibility."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures the main case identifiers, confiscation amount, and 1080-day detention duration, but omits the joint-payment condition, merges eight offenses, invents offense decisions and provisions, and fails to provide valid offense links. Personal details, hearing status, and required follow-up are also incomplete or incorrect.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core case metadata and residence are correct. Name components and victim roles are incorrectly recorded; birth fields and sex are missing. Verstek and tegenspraak are reversed, and the chamber and Arnhem sitting location are omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"The confiscation amount and 1080-day duration match. The executable sanction part and EUR 2842.65 conditional joint-payment reduction are missing. Replacement-sanction codes differ, and the maximum-duration and continuing-payment qualifications are omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"All eight locations appear, but the eight distinct offenses are collapsed into one, losing identifiers and location-to-offense mapping. The known offense date and time window are omitted. A guilty-without-punishment decision, attempted theft, and statutory citations are added contrary to the outline.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"The eight sanction-to-offense links are replaced by one null offense reference. A first-instance case is inserted into gerelateerde_zaak despite the expected empty array, rather than being flagged for review with its full reference details.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The JSON body is parseable and flags birth-date, address, location, and detention uncertainty. However, required fields and arrays are missing, and follow-up omits decision mapping, legal-ground placement, partial joint liability, unsupported payment claims, demographic assumptions, and identifier/schema compatibility.\"\n    }\n  ]\n}",
+    "latency_ms": 13595,
+    "input_tokens": 8579,
+    "output_tokens": 559,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_GHARL_2020_10688_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_GHARL_2020_10688_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_GHARL_2020_10688_fictief.txt"
+}

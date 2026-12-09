@@ -1,0 +1,158 @@
+```json
+{
+    "ecli": "ECLI:NL:GHAMS:2020:3979",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-09-03",
+    "datum_publicatie": "2021-10-20",
+    "parketnummer": "23-004379-18",
+
+    "veroordeelde_achternaam": "Höning",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Alex",
+    "veroordeelde_voorletters": "A",
+    "straatnaam": "Guusjelaan",
+    "huisnummer": "645",
+    "postcode": "2908 OF",
+    "woonplaats": "Bladel",
+
+    "verdachten": [
+        {
+            "voornamen": "Alex",
+            "voorvoegsel": "",
+            "achternaam": "Höning"
+        }
+    ],
+
+    "slachtoffers": [],
+
+    "type_procedure": {
+        "code": "02",
+        "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+
+    "gerelateerde_zaak": [
+        {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+            "parketnummer": "96-147785-18",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        }
+    ],
+
+    "beslissing_rechtspraak": [{
+        "soort_beslissing": {
+            "code": "SOPL",
+            "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+            "code": "02",
+            "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-09-03",
+        "soort_rechtsprekend_forum": "Gerechtshof Amsterdam - strafkamer",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2020-08-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+    }],
+
+    "sanctie": [
+        {
+            "identificatie_code": "SANCTIE-23-004379-18-001",
+            "volgnummer": "001",
+            "soort_sanctie": "Strafoplegging bevestigd",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "sanctiedeel": [{
+                "soort_sanctiedeel": {
+                    "code": "02",
+                    "omschrijving": "Totaal"
+                },
+                "hoeveelheid": {
+                    "aantal": 0,
+                    "eenheid": {
+                        "code": "01",
+                        "omschrijving": "Uren"
+                    }
+                }
+            }]
+        }
+    ],
+
+    "incident": [{
+        "pleegdatum": "2018-04-06",
+        "pleegtijdstip": "20:35",
+        "pleegperiode": "",
+        "locatie": [{
+            "plaatsbepaling": [{
+                "locatieaanduiding": "Jan Boonplein, De Rijp",
+                "plaats": {
+                    "naam": "De Rijp"
+                },
+                "gemeente": {
+                    "naam": "Graft-De Rijp"
+                },
+                "land": {
+                    "naam": "Nederland"
+                }
+            }]
+        }],
+        "strafbaar_feit": [{
+            "soort_beslissing": {
+                "code": "46",
+                "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+            },
+            "kwalificatie": "Taxivervoer verrichten zonder taxameter",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [{
+                "code": "",
+                "omschrijving": "Artikel onbekend, betreft economisch strafrecht (taxivervoer)",
+                "uitvaardigende_instantie": ""
+            }]
+        }]
+    }],
+
+    "koppeling_sanctie_strafbaar_feit": [{
+        "referentie_sanctie": "SANCTIE-23-004379-18-001",
+        "referentie_strafbaar_feit": "FEIT-23-004379-18-001"
+    }],
+
+    "menselijke_opvolging": [
+        {
+            "id": "1",
+            "opmerking": "Geboortedatum van veroordeelde Alex Höning is onduidelijk: '05-03-2020 1950' lijkt een typfout. Waarschijnlijk bedoeld: 05-03-1950. Controleer bron."
+        },
+        {
+            "id": "2",
+            "opmerking": "Soort sanctie is niet expliciet vermeld in het vonnis.Het hof bevestigt het vonnis van de rechter in eerste aanleg, maar de exacte sanctie is niet herleidbaar. Onderzoek vonnis eerste aanleg (parketnummer 96-147785-18)."
+        },
+        {
+            "id": "3",
+            "opmerking": "Wetsartikel voor het strafbare feit (taxivervoer zonder taxameter) ontbreekt. Zoek op in economisch strafrecht of specifieke regelgeving voor taxivervoer."
+        },
+        {
+            "id": "4",
+            "opmerking": "Identificatiecode voor strafbaar feit (FEIT-23-004379-18-001) is aangenomen. Controleren of dit klopt met eventuele andere systemen."
+        }
+    ]
+}
+```

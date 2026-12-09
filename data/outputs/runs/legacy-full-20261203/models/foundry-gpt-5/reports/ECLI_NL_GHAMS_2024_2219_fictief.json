@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_2219_fictief",
+  "source_file": "ECLI_NL_GHAMS_2024_2219_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "4e6c4975cd2e44f211ba3c6c06e6d1a593054dc9f07423e1671fa1af0ebed768",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 82602,
+    "input_tokens": 6834,
+    "output_tokens": 6963,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-003023-23",
+      "actual": "23-003023-23"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case metadata, theft qualification, and seven-day prison sentence, but omits required relationships and the pretrial-detention deduction, substitutes an unsupported offense provision, and incompletely represents unknown values and required follow-up.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and address match. The expected initial J. is missing, as are the birth-date, birth-year, and gender fields; minority status is incorrectly recorded as false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records seven days of imprisonment without probation or conditions. Omits the required pretrial-detention deduction part, replaces unknown immediate enforceability with false, omits the learning-sanction type field, and uses an empty replacement-sanction object instead of null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly records one theft offense and its decision. Article 63 is retained, but required Article 27 is omitted and unsupported Article 310 is added. The offense identifier is missing, and some unknown values are replaced with false or empty strings."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Both the related case 13-201456-22 and the sanction-to-offense link are absent from structured data. Follow-up notes acknowledge these omissions but do not supply the required relationships."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes useful review notes on identity, inconsistent birth information, deduction duration, TUL, and missing links. However, required fields and null representations are incomplete, and follow-up omits obtaining the confirmed original judgment and adequately flagging uncertainty about offense details, minority status, and inferred indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case metadata, theft qualification, and seven-day prison sentence, but omits required relationships and the pretrial-detention deduction, substitutes an unsupported offense provision, and incompletely represents unknown values and required follow-up.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and address match. The expected initial J. is missing, as are the birth-date, birth-year, and gender fields; minority status is incorrectly recorded as false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records seven days of imprisonment without probation or conditions. Omits the required pretrial-detention deduction part, replaces unknown immediate enforceability with false, omits the learning-sanction type field, and uses an empty replacement-sanction object instead of null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records one theft offense and its decision. Article 63 is retained, but required Article 27 is omitted and unsupported Article 310 is added. The offense identifier is missing, and some unknown values are replaced with false or empty strings.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Both the related case 13-201456-22 and the sanction-to-offense link are absent from structured data. Follow-up notes acknowledge these omissions but do not supply the required relationships.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes useful review notes on identity, inconsistent birth information, deduction duration, TUL, and missing links. However, required fields and null representations are incomplete, and follow-up omits obtaining the confirmed original judgment and adequately flagging uncertainty about offense details, minority status, and inferred indicators.\"\n    }\n  ]\n}",
+    "latency_ms": 12470,
+    "input_tokens": 3987,
+    "output_tokens": 522,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2024_2219_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2024_2219_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2024_2219_fictief.txt"
+}

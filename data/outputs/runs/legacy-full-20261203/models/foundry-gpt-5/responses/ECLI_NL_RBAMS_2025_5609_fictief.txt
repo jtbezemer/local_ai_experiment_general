@@ -1,0 +1,244 @@
+{
+  "ecli": "ECLI:NL:RBAMS:2025:5609",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+  "datum_uitspraak": "2025-07-30",
+  "datum_publicatie": "2025-07-31",
+  "parketnummer": "13/121200-24",
+  "veroordeelde_achternaam": "Zeldenrust-Texier",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Amelia",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Amelia",
+      "voorvoegsel": "",
+      "achternaam": "Zeldenrust-Texier"
+    },
+    {
+      "voornamen": "Dani",
+      "voorvoegsel": "",
+      "achternaam": "Boddaugh"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Laurens",
+      "voorvoegsel": "de",
+      "achternaam": "Boer",
+      "rol": "slachtoffer/benadeelde partij; stiefvader van verdachte"
+    }
+  ],
+  "type_procedure": { "code": "01", "omschrijving": "Eerste aanleg" },
+  "type_zaak": { "code": "01", "omschrijving": "Strafzaak" },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": { "code": "02", "omschrijving": "Volwassenenstrafrecht" },
+  "overdracht_buitenland": false,
+  "stroomrichting": { "code": "", "omschrijving": "" },
+  "kader_buitenlandse_zaak": { "code": "", "omschrijving": "" },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": { "code": "SOPL", "omschrijving": "Strafoplegging" },
+      "type_uitspraak": { "code": "01", "omschrijving": "Vonnis" },
+      "datum_uitspraak": "2025-07-30",
+      "soort_rechtsprekend_forum": "meervoudige kamer, strafrecht",
+      "rechtsprekende_instantie": "Rechtbank Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2025-07-16",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "gevangenisstraf",
+      "type_erkende_leerstraf": { "code": "", "omschrijving": "" },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": { "code": "02", "omschrijving": "Totaal" },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": { "code": "05", "omschrijving": "Jaren" }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "",
+        "soort_sanctiedeel": { "code": "", "omschrijving": "" },
+        "hoeveelheid": {
+          "aantal": 0,
+          "eenheid": { "code": "", "omschrijving": "" }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking (art. 38z Sr)",
+      "type_erkende_leerstraf": { "code": "", "omschrijving": "" },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "Gedragsbeïnvloedende en vrijheidsbeperkende maatregel ex art. 38z Sr",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": { "code": "15", "omschrijving": "Uit te voeren" },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": { "code": "04", "omschrijving": "Maanden" }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "",
+        "soort_sanctiedeel": { "code": "", "omschrijving": "" },
+        "hoeveelheid": {
+          "aantal": 0,
+          "eenheid": { "code": "", "omschrijving": "" }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S3",
+      "volgnummer": "3",
+      "soort_sanctie": "schadevergoedingsmaatregel (art. 36f Sr)",
+      "type_erkende_leerstraf": { "code": "", "omschrijving": "" },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": { "code": "15", "omschrijving": "Uit te voeren" },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": { "code": "07", "omschrijving": "Eurocent" }
+          }
+        }
+      ],
+      "schadevergoedingsmaatregel": [
+        {
+          "immateriele_schade": [
+            {
+              "bedrag": 500.0,
+              "vorderingsdeel": {
+                "ingangsdatum_wettelijke_rente": "2022-10-04",
+                "bedrag": 0.0,
+                "omschrijving": "wettelijke rente"
+              }
+            }
+          ],
+          "materiele_schade": []
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "gijzeling bij gebreke van betaling",
+        "soort_sanctiedeel": { "code": "02", "omschrijving": "Totaal" },
+        "hoeveelheid": {
+          "aantal": 10,
+          "eenheid": { "code": "02", "omschrijving": "Dagen" }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2022-10-04",
+      "pleegtijdstip": "05:00",
+      "pleegperiode": "",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Amsterdam (exact adres niet vastgesteld in rubriek 4)",
+              "plaats": { "naam": "Amsterdam" },
+              "gemeente": { "naam": "Amsterdam" },
+              "land": { "naam": "Nederland" }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": { "code": "?", "omschrijving": "Strafbaar" },
+          "kwalificatie": "poging tot doodslag",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "art. 45 Sr",
+              "omschrijving": "Poging",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            },
+            {
+              "code": "art. 287 Sr",
+              "omschrijving": "Doodslag",
+              "uitvaardigende_instantie": "Wetboek van Strafrecht"
+            }
+          ],
+          "identificatie_code": "F1"
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    { "referentie_sanctie": "S1", "referentie_strafbaar_feit": "F1" },
+    { "referentie_sanctie": "S2", "referentie_strafbaar_feit": "F1" },
+    { "referentie_sanctie": "S3", "referentie_strafbaar_feit": "F1" }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Geboortegegevens onduidelijk in bron ('op 21-12-2000 2001'); verifieer juiste geboortedatum/jaar en geboorteplaats (vermelding 'Stiens (Kazachstan)' lijkt inconsistent)."
+    },
+    {
+      "id": "2",
+      "opmerking": "Locatie-informatie inconsistent: narratief noemt Ravenswaaij/Michapad/Matthijsring, bewezenverklaring vermeldt 'te Amsterdam'. Controleer juiste plaats/adres t.b.v. registratie."
+    },
+    {
+      "id": "3",
+      "opmerking": "Classificatie van sanctie art. 38z Sr in interne codetabel (bijv. GEBV/GEBG) verifiëren en aanvullen met juiste systeemcode."
+    },
+    {
+      "id": "4",
+      "opmerking": "Overweeg of de civiele toewijzing aan het slachtoffer (EUR 500) naast de schadevergoedingsmaatregel separaat vastgelegd moet worden in het systeem."
+    },
+    {
+      "id": "5",
+      "opmerking": "Wettelijke rente is toegewezen vanaf 2022-10-04; controleer of rentecomponent apart geregistreerd moet worden met parameters (rentepercentage, einddatum)."
+    },
+    {
+      "id": "6",
+      "opmerking": "Verdachtenlijst: moeder (Dani Boddaugh) is in eerste instantie als verdachte aangemerkt; bevestig of deze als verdachte in de zaakregistratie moet blijven staan."
+    }
+  ]
+}

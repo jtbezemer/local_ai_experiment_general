@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_4225_fictief",
+  "source_file": "ECLI_NL_GHARL_2020_4225_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "f738b7441d9504522d6240762606f9e6fa6a9dc8a9eea174c3fe0d1710a4321e",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 66520,
+    "input_tokens": 8799,
+    "output_tokens": 5919,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-005217-19",
+      "actual": "21-005217-19"
+    }
+  },
+  "judge": {
+    "score": 3.7,
+    "rationale": "The candidate captures the core case, offense, and conditional sentence, but differs on address handling, required personal fields, related-case classification, sanction completeness, and several human-review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, case identifiers, dates, and street details match. However, woonplaats is incorrectly populated as Dronten, birth-date/year and sex fields are missing, the court's Leeuwarden location is omitted, and the victim's reporting role is incomplete."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly captures ten hours entirely conditional, one-year probation, the no-new-offense condition, and five days of replacement juvenile detention. The explicit zero-hour 'Uit te voeren' sanction part is missing."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Correctly represents one punishable assault, its date and municipality, and all nine cited articles. Article-code formatting and descriptions differ, issuing-authority fields are populated rather than null, and the qualification adds 'eenvoudig'."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The sanction-to-offense link is internally correct despite renamed identifiers. However, the first-instance case is incorrectly included in gerelateerde_zaak, which the outline explicitly leaves empty because no prior conditional-sentence enforcement is involved."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.5,
+        "rationale": "Valid JSON with most required sections and review flags for birth data, address, victim name, and municipality. Missing required personal fields and several null values differ from the outline. Review notes omit the replacement-sanction discrepancy, related-case exclusion explanation, and placeholder decision-code warning; the disputed residence is nevertheless asserted."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.7,\n  \"rationale\": \"The candidate captures the core case, offense, and conditional sentence, but differs on address handling, required personal fields, related-case classification, sanction completeness, and several human-review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, case identifiers, dates, and street details match. However, woonplaats is incorrectly populated as Dronten, birth-date/year and sex fields are missing, the court's Leeuwarden location is omitted, and the victim's reporting role is incomplete.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly captures ten hours entirely conditional, one-year probation, the no-new-offense condition, and five days of replacement juvenile detention. The explicit zero-hour 'Uit te voeren' sanction part is missing.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly represents one punishable assault, its date and municipality, and all nine cited articles. Article-code formatting and descriptions differ, issuing-authority fields are populated rather than null, and the qualification adds 'eenvoudig'.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The sanction-to-offense link is internally correct despite renamed identifiers. However, the first-instance case is incorrectly included in gerelateerde_zaak, which the outline explicitly leaves empty because no prior conditional-sentence enforcement is involved.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3.5,\n      \"rationale\": \"Valid JSON with most required sections and review flags for birth data, address, victim name, and municipality. Missing required personal fields and several null values differ from the outline. Review notes omit the replacement-sanction discrepancy, related-case exclusion explanation, and placeholder decision-code warning; the disputed residence is nevertheless asserted.\"\n    }\n  ]\n}",
+    "latency_ms": 13471,
+    "input_tokens": 5247,
+    "output_tokens": 583,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHARL_2020_4225_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHARL_2020_4225_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHARL_2020_4225_fictief.txt"
+}

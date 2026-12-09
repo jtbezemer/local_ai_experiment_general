@@ -1,0 +1,418 @@
+{
+  "ecli": "ECLI:NL:RBDHA:2026:8219",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+  "datum_uitspraak": "2026-04-08",
+  "datum_publicatie": "2026-04-08",
+  "parketnummer": "09/185016-23",
+  "veroordeelde_achternaam": "Leeuw-Steenbakkers",
+  "veroordeelde_voorvoegsel": "de",
+  "veroordeelde_voornamen": "Merijn",
+  "veroordeelde_voorletters": "M.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Jillboulevard",
+  "huisnummer": "362",
+  "postcode": "2369 VZ",
+  "woonplaats": "Winsum",
+  "verdachten": [
+    {
+      "voornamen": "Merijn",
+      "voorvoegsel": "de",
+      "achternaam": "Leeuw-Steenbakkers"
+    },
+    {
+      "voornamen": "Elif",
+      "voorvoegsel": "van",
+      "achternaam": "Daal"
+    },
+    {
+      "voornamen": "Aimée",
+      "voorvoegsel": "",
+      "achternaam": "Arens"
+    },
+    {
+      "voornamen": "Julian",
+      "voorvoegsel": "",
+      "achternaam": "Momberg"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Julius",
+      "voorvoegsel": "de",
+      "achternaam": "Vroege",
+      "rol": "Eigenaar van de Toyota RAV4 met kenteken 55-SE-QA; slachtoffer en benadeelde partij bij feit 1."
+    },
+    {
+      "voornamen": "Isa",
+      "voorvoegsel": "",
+      "achternaam": "Boddaugh",
+      "rol": "Eigenaar van de Toyota RAV4 met kenteken 09-MH-SD; benadeelde partij bij feit 2, waarvan de verdachte is vrijgesproken. De vordering is niet-ontvankelijk verklaard."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2026-04-08",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Den Haag",
+      "kanton": null,
+      "datum_zitting": "2026-03-25",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Taakstraf",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 100,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 50,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Hoofdelijke verplichting tot betaling aan de Staat ten behoeve van Julius de Vroege van EUR 2697.05, vermeerderd met wettelijke rente vanaf 12 juli 2023 tot de dag van algehele voldoening."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan de benadeelde partij, waaronder betaling door mededaders, geldt tevens als betaling aan de Staat en omgekeerd. De civiele schadevergoeding en de schadevergoedingsmaatregel betreffen dezelfde schade en mogen niet worden opgeteld."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Bij niet-volledige betaling en/of onvoldoende verhaal wordt 26 dagen gijzeling toegepast. Gijzeling heft de betalingsverplichting aan de Staat niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 269705,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 269705,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [],
+              "materiele_schade": [
+                {
+                  "bedrag": "EUR 2697.05",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2023-07-12",
+                    "bedrag": "EUR 2697.05",
+                    "omschrijving": "Kosten voor het huren van vervangende auto's, de eigen bijdrage bij schadeherstel en de inbouw van het versnellingsbakslot."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 26,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "sanctie_3",
+      "volgnummer": "3",
+      "soort_sanctie": "Civiele schadevergoeding aan benadeelde partij",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Hoofdelijke betaling aan Julius de Vroege tegen behoorlijk bewijs van kwijting van EUR 2697.05 aan materiële schade, vermeerderd met wettelijke rente vanaf 12 juli 2023 tot de dag waarop de vordering is voldaan."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Bij gehele of gedeeltelijke betaling door mededaders is de verdachte bevrijd tot de hoogte van het betaalde bedrag. Betaling aan de Staat op grond van de schadevergoedingsmaatregel geldt tevens als betaling aan de benadeelde partij en omgekeerd."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "De verdachte is tevens veroordeeld in de proceskosten van de benadeelde partij, tot op heden begroot op nihil, en de nog te maken tenuitvoerleggingskosten. Volgens onderdeel 7.4.1 geldt ook voor de proceskosten hoofdelijkheid."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 269705,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": null,
+      "pleegperiode": "2023-07-12 tot en met 2023-07-13",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Ayoublaan",
+              "plaats": {
+                "naam": "'s-Gravenhage"
+              },
+              "gemeente": {
+                "naam": "Den Haag"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen, waarbij de schuldige het weg te nemen goed onder zijn bereik heeft gebracht door middel van valse sleutels.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "311 Sr",
+              "omschrijving": "Wetboek van Strafrecht, artikel 311; diefstal door twee of meer verenigde personen en diefstal waarbij het goed door middel van valse sleutels onder bereik wordt gebracht.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "9 Sr",
+              "omschrijving": "Wetboek van Strafrecht, artikel 9; straffen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "22c Sr",
+              "omschrijving": "Wetboek van Strafrecht, artikel 22c; taakstraf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "22d Sr",
+              "omschrijving": "Wetboek van Strafrecht, artikel 22d; vervangende hechtenis bij een taakstraf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "36f Sr",
+              "omschrijving": "Wetboek van Strafrecht, artikel 36f; schadevergoedingsmaatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63 Sr",
+              "omschrijving": "Wetboek van Strafrecht, artikel 63; straftoemeting bij een eerdere veroordeling voor een na het feit opgelegde straf.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2023-07-08",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "'s-Gravenhage",
+              "plaats": {
+                "naam": "'s-Gravenhage"
+              },
+              "gemeente": {
+                "naam": "Den Haag"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": null,
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_3",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in het originele document of de persoonsgegevensregistratie. Pagina 2 vermeldt letterlijk 'geboren op 20-09-1995 2003 te Ulestraten'. Hierdoor zijn geboortedatum en geboortejaar niet eenduidig en als null opgenomen. Zowel 1995 als 2003 betekent meerderjarigheid tijdens de pleegperiode."
+    },
+    {
+      "id": "2",
+      "opmerking": "Geboortedatum, geboortejaar en geslacht zijn als aanvullende velden opgenomen omdat de instructies deze gegevens vragen, maar het template hiervoor geen velden bevat. Het geslacht is afgeleid uit de mannelijke aanduidingen 'hij' en 'zijn'; een expliciet geslachtsgegeven ontbreekt."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de BRP-adresgegevens. Straat, huisnummer, postcode en woonplaats zijn letterlijk overgenomen; de combinatie is niet extern gevalideerd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Koppel de beschrijvende waarden voor soort_sanctie en de rechtsprekende instantie/het forum aan de interne codetabellen. Voor deze velden is geen volledige mapping aangeleverd. De code '?' voor de strafbaarheid van feit 1 is overeenkomstig de aangeleverde incidenttabel gebruikt en vereist zo nodig omzetting."
+    },
+    {
+      "id": "5",
+      "opmerking": "De civiele schadevergoeding en de schadevergoedingsmaatregel zijn afzonderlijk opgenomen om beide opgelegde betalingsverplichtingen te registreren. Zij betreffen dezelfde EUR 2697.05 en mogen niet als een dubbele betalingsschuld worden verwerkt. Proceskosten van nihil en nog onbepaalde executiekosten zijn bij de civiele verplichting beschreven; controleer of hiervoor afzonderlijke registraties nodig zijn."
+    },
+    {
+      "id": "6",
+      "opmerking": "Voor de sanctiekoppelingen zijn identificatie_code-velden aan de strafbare feiten toegevoegd; het template bevat deze referentievelden wel bij koppelingen, maar definieert geen identificatieveld bij strafbaar_feit."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer zo nodig de geldigheid en interne codering van de wetsartikelen. Alle zes expliciet genoemde artikelen zijn zonder dubbelen bij feit 1 opgenomen. Feit 2 heeft geen vastgestelde kwalificatie wegens vrijspraak; daarom is daarvoor geen afzonderlijk wetsartikel toegevoegd."
+    },
+    {
+      "id": "8",
+      "opmerking": "Artikel 63 Sr wordt toegepast, maar het vonnis noemt geen parketnummer of instantie van de eerdere veroordeling. Er is geen tenuitvoerlegging van een eerdere voorwaardelijke straf gelast; daarom is geen gerelateerde zaak opgenomen."
+    },
+    {
+      "id": "9",
+      "opmerking": "Beslag, militaire status en buitenlandse overdracht worden niet vermeld en zijn als false geregistreerd. Controleer deze indicaties indien de registratie positieve bevestiging van afwezigheid vereist."
+    }
+  ]
+}

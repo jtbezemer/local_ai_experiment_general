@@ -1,0 +1,400 @@
+{
+  "ecli": "ECLI:NL:RBMNE:2022:631",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+  "datum_uitspraak": "2022-02-21",
+  "datum_publicatie": "2023-01-06",
+  "parketnummer": "16/180716-21",
+  "veroordeelde_achternaam": "Breugelensis",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Sten",
+  "veroordeelde_voorletters": "S.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": 1997,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Nikkisteeg",
+  "huisnummer": "563",
+  "postcode": "5982 LY",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Sten",
+      "voorvoegsel": "",
+      "achternaam": "Breugelensis"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Dylan",
+      "voorvoegsel": "",
+      "achternaam": "Ridder-Visser",
+      "rol": "Aangeefster en benadeelde partij; vijftien jaar oud ten tijde van het bewezenverklaarde feit."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2022-02-21",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+      "kanton": null,
+      "datum_zitting": "2022-02-07",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "proeftijd": [
+        {
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Algemene voorwaarde: veroordeelde maakt zich voor het einde van de proeftijd niet schuldig aan een strafbaar feit."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "03",
+            "omschrijving": "Voorwaardelijk"
+          },
+          "hoeveelheid": {
+            "aantal": 4,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan de Staat ten behoeve van Dylan Ridder-Visser, vermeerderd met wettelijke rente vanaf 25 december 2020 tot de dag van volledige betaling. Betaling aan de benadeelde partij bevrijdt veroordeelde in zoverre van deze betalingsverplichting. Gijzeling heft de betalingsverplichting niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 114951,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 114951,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [
+                {
+                  "bedrag": "EUR 1000.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-12-25",
+                    "bedrag": "EUR 1000.00",
+                    "omschrijving": "Toegewezen immateriële schade wegens aantasting in de persoon."
+                  }
+                }
+              ],
+              "materiele_schade": [
+                {
+                  "bedrag": "EUR 149.51",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-12-25",
+                    "bedrag": "EUR 149.51",
+                    "omschrijving": "Toegewezen materiële schade aan kleding en uitgaven aan medicijnen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 31,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S3",
+      "volgnummer": "3",
+      "soort_sanctie": "Betaling toegewezen vordering benadeelde partij",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan Dylan Ridder-Visser, vermeerderd met wettelijke rente vanaf 25 december 2020 tot de dag van volledige betaling. Betaling aan de Staat krachtens de schadevergoedingsmaatregel bevrijdt veroordeelde in zoverre van deze betalingsverplichting."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 114951,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S4",
+      "volgnummer": "4",
+      "soort_sanctie": "Proceskostenveroordeling benadeelde partij",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Veroordeelde moet de door de benadeelde partij gemaakte kosten en de nog te maken kosten van tenuitvoerlegging betalen. De kosten zijn tot op heden begroot op nihil; toekomstige kosten zijn niet gekwantificeerd."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2020-12-25",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Toilet op station Breukelen en een parkje nabij het station",
+              "plaats": {
+                "naam": "Breukelen"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Met iemand die de leeftijd van twaalf jaren maar nog niet die van zestien jaren heeft bereikt, buiten echt, ontuchtige handelingen plegen die bestaan uit het seksueel binnendringen van het lichaam.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "245 Sr",
+              "omschrijving": "Artikel 245 Wetboek van Strafrecht, zoals geldend ten tijde van het bewezenverklaarde: ontucht met iemand van twaalf tot zestien jaar, bestaande uit seksueel binnendringen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "14a Sr",
+              "omschrijving": "Artikel 14a Wetboek van Strafrecht; voorwaardelijke strafoplegging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "14b Sr",
+              "omschrijving": "Artikel 14b Wetboek van Strafrecht; proeftijd.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "14c Sr",
+              "omschrijving": "Artikel 14c Wetboek van Strafrecht; voorwaarden bij een voorwaardelijke straf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "36f Sr",
+              "omschrijving": "Artikel 36f Wetboek van Strafrecht; schadevergoedingsmaatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63 Sr",
+              "omschrijving": "Artikel 63 Wetboek van Strafrecht; strafoplegging bij een eerdere veroordeling voor andere feiten.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "342 lid 2 Sv",
+              "omschrijving": "Artikel 342 lid 2 Wetboek van Strafvordering; bewijsminimumregel, besproken bij de bewijswaardering.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "6:106 lid 1 sub b BW",
+              "omschrijving": "Artikel 6:106 lid 1 sub b Burgerlijk Wetboek; vergoeding van immateriële schade wegens aantasting in de persoon.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "27 Sr",
+              "omschrijving": "Artikel 27 Wetboek van Strafrecht; aftrek van voorarrest, uitsluitend genoemd in de strafeis van de officier van justitie.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F1"
+    },
+    {
+      "referentie_sanctie": "S2",
+      "referentie_strafbaar_feit": "F1"
+    },
+    {
+      "referentie_sanctie": "S3",
+      "referentie_strafbaar_feit": "F1"
+    },
+    {
+      "referentie_sanctie": "S4",
+      "referentie_strafbaar_feit": "F1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer het adres. De bron vermeldt letterlijk 'Nikkisteeg 563 5982 LY Hank te Wieringerwerf'. De woonplaats is daardoor niet eenduidig en is leeg gelaten. Veroordeelde verblijft volgens het vonnis thans in detentie in 'de Waal'; een volledig detentieadres ontbreekt."
+    },
+    {
+      "id": "2",
+      "opmerking": "Alleen geboortejaar 1997 is vermeld; een volledige geboortedatum ontbreekt. Geslacht is afgeleid uit de mannelijke verwijzingen naar veroordeelde. Geboortejaar en geslacht zijn als aanvullende velden opgenomen omdat deze gegevens wel worden gevraagd, maar niet in het template staan."
+    },
+    {
+      "id": "3",
+      "opmerking": "Het onderzoek ter terechtzitting vond plaats op 20 december 2021 en 7 februari 2022. Het enkelvoudige veld datum_zitting bevat de laatste onderzoeksdatum."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer eventuele aftrek van voorarrest. Artikel 27 Sr wordt in de strafeis genoemd, maar het dictum bevat geen expliciet aftrekbevel. Daarom is geen sanctiedeel Aftrek voorarrest opgenomen. De opgelegde gevangenisstraf bestaat uit zes maanden totaal, waarvan vier maanden voorwaardelijk."
+    },
+    {
+      "id": "5",
+      "opmerking": "S2 en S3 betreffen dezelfde schade van EUR 1149.51 en mogen niet worden opgeteld tot een dubbele betalingsverplichting. Betaling aan de Staat of aan de benadeelde partij bevrijdt veroordeelde in zoverre van de andere verplichting. De wettelijke rente komt boven op de geregistreerde hoofdsom."
+    },
+    {
+      "id": "6",
+      "opmerking": "Voor soort_sanctie is geen volledige codetabel aangeleverd; beschrijvende waarden zijn gebruikt. Controleer de systeemmapping, met name voor de civiele betalingsveroordeling en de proceskostenveroordeling. S4 registreert uitsluitend de tot op heden op nihil begrote kosten; toekomstige kosten zijn onbekend."
+    },
+    {
+      "id": "7",
+      "opmerking": "De incidentbeslissing Strafbaar heeft in de aangeleverde tabel code '?'. Controleer de definitieve systeemcode. Identificatie_code F1 is toegevoegd aan het strafbare feit om de verplichte sanctiekoppelingen te kunnen vastleggen."
+    },
+    {
+      "id": "8",
+      "opmerking": "De artikelen 14a, 14b, 14c, 36f, 63 en 245 Sr vormen volgens rubriek 10 de grondslag van de beslissing. Daarnaast zijn de elders genoemde artikelen 342 lid 2 Sv, 6:106 lid 1 sub b BW en 27 Sr opgenomen. Controleer of het doelsysteem deze overige verwijzingen onder strafbaar_feit accepteert; artikel 27 Sr is uitsluitend onderdeel van de strafeis."
+    },
+    {
+      "id": "9",
+      "opmerking": "Een eerdere veroordeling uit 2017 en toepassing van artikel 63 Sr worden genoemd, maar er is geen tenuitvoerlegging van een eerdere voorwaardelijke straf bevolen en geen bijbehorend parketnummer vermeld. Daarom is geen gerelateerde zaak opgenomen."
+    }
+  ]
+}

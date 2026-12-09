@@ -1,0 +1,554 @@
+{
+  "ecli": "ECLI:NL:RBAMS:2024:5539",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+  "datum_uitspraak": "2024-09-05",
+  "datum_publicatie": "2024-09-06",
+  "parketnummer": "13/178049-23",
+  "veroordeelde_achternaam": "Cadefau",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Finn",
+  "veroordeelde_voorletters": "F.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Joëlhof",
+  "huisnummer": "215",
+  "postcode": "1508 SU",
+  "woonplaats": "Ee",
+  "verdachten": [
+    {
+      "voornamen": "Finn",
+      "voorvoegsel": "",
+      "achternaam": "Cadefau"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Hailey",
+      "voorvoegsel": "",
+      "achternaam": "Cant",
+      "rol": "Voetgangster die door het verkeersongeval bekneld raakte tussen twee auto's en lichamelijk letsel opliep."
+    },
+    {
+      "voornamen": "Daan",
+      "voorvoegsel": "",
+      "achternaam": "Schrik",
+      "rol": "Schadelijdende betrokkene bij het verkeersongeval en benadeelde partij; vertegenwoordigd door Mara Adelaar. In de motivering wordt deze benadeelde partij als bedrijf aangeduid."
+    },
+    {
+      "voornamen": "Mara",
+      "voorvoegsel": "",
+      "achternaam": "Adelaar",
+      "rol": "In de bewezenverklaring van feit 2 genoemd als mogelijk schadelijdende betrokkene; tevens vertegenwoordiger van benadeelde partij Daan Schrik."
+    },
+    {
+      "voornamen": "Joy",
+      "voorvoegsel": "",
+      "achternaam": "Mater-Kerkhof",
+      "rol": "In de bewezenverklaring van feit 2 genoemd als schadelijdende betrokkene bij het verkeersongeval."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2024-09-05",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Rechtbank Amsterdam",
+      "kanton": null,
+      "datum_zitting": "2024-08-22",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Geldboete",
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 10,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "Ontzegging van de bevoegdheid motorrijtuigen te besturen",
+      "proeftijd": [
+        {
+          "hoeveelheid": {
+            "aantal": 1,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "omschrijving": "De bijkomende straf wordt niet ten uitvoer gelegd, tenzij later anders wordt gelast. Tenuitvoerlegging kan worden gelast indien veroordeelde zich voor het einde van de proeftijd aan een strafbaar feit schuldig maakt."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "03",
+            "omschrijving": "Voorwaardelijk"
+          },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S3",
+      "volgnummer": "3",
+      "soort_sanctie": "Geldboete",
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 10,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S4",
+      "volgnummer": "4",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "omschrijving": "Betaling aan de Staat ten behoeve van Daan Schrik, vermeerderd met wettelijke rente vanaf 1 januari 2023 tot de dag van algehele voldoening. Gijzeling heft de betalingsverplichting niet op. Voor zover aan deze verplichting of de corresponderende civiele betalingsverplichting is voldaan, vervalt de andere verplichting."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [],
+              "materiele_schade": [
+                {
+                  "bedrag": "EUR 500.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2023-01-01",
+                    "bedrag": "EUR 500.00",
+                    "omschrijving": "Eigen risico wegens autoschade van benadeelde partij Daan Schrik."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 10,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S5",
+      "volgnummer": "5",
+      "soort_sanctie": "Civiele betalingsverplichting aan benadeelde partij",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "omschrijving": "Betaling van EUR 500.00 aan Daan Schrik ter vergoeding van materiële schade, vermeerderd met wettelijke rente vanaf 1 januari 2023 tot de dag van algehele voldoening. Verdachte is tevens veroordeeld in de gemaakte en toekomstige tenuitvoerleggingskosten, tot op heden begroot op nihil. Betaling op deze verplichting doet de corresponderende verplichting uit schadevergoedingsmaatregel S4 in zoverre vervallen, en omgekeerd."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 50000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2023-01-01",
+      "pleegtijdstip": null,
+      "pleegperiode": "1 januari 2023, vlak na middernacht",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Plantage Middenlaan en Plantage Parklaan; ongeval kort na de bocht, ter hoogte van huisnummers 12 en 13",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F1P",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd: door schuld een verkeersongeval veroorzaken waardoor aan Hailey Cant lichamelijk letsel werd toegebracht, als bedoeld in artikel 6 van de Wegenverkeerswet 1994.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "WVW 1994 artikel 6",
+              "omschrijving": "Verbod op het veroorzaken van een aan schuld te wijten verkeersongeval met dood of lichamelijk letsel tot gevolg.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "F1S",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Overtreding van artikel 5 van de Wegenverkeerswet 1994.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "WVW 1994 artikel 5",
+              "omschrijving": "Verbod op gedrag waardoor gevaar op de weg wordt veroorzaakt of kan worden veroorzaakt, of het verkeer wordt gehinderd of kan worden gehinderd.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "WVW 1994 artikel 177",
+              "omschrijving": "Strafbepaling voor onder meer overtreding van artikel 5.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "WVW 1994 artikel 179",
+              "omschrijving": "Ontzegging van de bevoegdheid motorrijtuigen te besturen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 14a",
+              "omschrijving": "Voorwaardelijke strafoplegging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 14b",
+              "omschrijving": "Proeftijd bij voorwaardelijke strafoplegging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 14c",
+              "omschrijving": "Voorwaarden bij voorwaardelijke strafoplegging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 23",
+              "omschrijving": "Geldboete.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 24a",
+              "omschrijving": "Betaling van een geldboete in termijnen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 24c",
+              "omschrijving": "Vervangende hechtenis bij geldboete.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 36f",
+              "omschrijving": "Schadevergoedingsmaatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr artikel 62",
+              "omschrijving": "Strafoplegging bij samenloop van overtredingen.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        },
+        {
+          "identificatie_code": "F2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Overtreding van artikel 7, eerste lid, onderdeel b van de Wegenverkeerswet 1994.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "WVW 1994 artikel 7 lid 1 onderdeel b",
+              "omschrijving": "Verlaten van de plaats van een verkeersongeval terwijl de betrokkene weet of redelijkerwijs moet vermoeden dat aan een ander schade is toegebracht.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "WVW 1994 artikel 176",
+              "omschrijving": "Strafbepaling voor onder meer overtreding van artikel 7.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": [
+        {
+          "identificatie_code": "B1",
+          "datum_eerste_termijn": null,
+          "betalingstermijn": [
+            {
+              "volgnummer": "1",
+              "aantal_termijnen": 2,
+              "termijn": 1,
+              "termijn_bedrag": "EUR 250.00"
+            },
+            {
+              "volgnummer": "2",
+              "aantal_termijnen": 2,
+              "termijn": 2,
+              "termijn_bedrag": "EUR 250.00"
+            }
+          ],
+          "periodiciteit": "Maandelijks"
+        },
+        {
+          "identificatie_code": "B2",
+          "datum_eerste_termijn": null,
+          "betalingstermijn": [
+            {
+              "volgnummer": "1",
+              "aantal_termijnen": 2,
+              "termijn": 1,
+              "termijn_bedrag": "EUR 250.00"
+            },
+            {
+              "volgnummer": "2",
+              "aantal_termijnen": 2,
+              "termijn": 2,
+              "termijn_bedrag": "EUR 250.00"
+            }
+          ],
+          "periodiciteit": "Maandelijks"
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_betalingsregeling": "B1"
+    },
+    {
+      "referentie_sanctie": "S3",
+      "referentie_betalingsregeling": "B2"
+    }
+  ],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S2",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S3",
+      "referentie_strafbaar_feit": "F2"
+    },
+    {
+      "referentie_sanctie": "S4",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S5",
+      "referentie_strafbaar_feit": "F1S"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in het oorspronkelijke document of de persoonsregistratie. De aangeleverde tekst vermeldt tegenstrijdig '18-06-1946 1986'. Geboortedatum en geboortejaar zijn daarom niet ingevuld. Beide genoemde jaren wijzen op meerderjarigheid ten tijde van het feit."
+    },
+    {
+      "id": "2",
+      "opmerking": "Verifieer het woonadres: 'Joëlhof 215 1508 SU Ee' is letterlijk overgenomen, maar de combinatie van postcode en woonplaats behoeft controle."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de identiteit en rechtsvorm van benadeelde partij Daan Schrik. De tekst noemt deze partij een bedrijf, maar presenteert een persoonsnaam. Verifieer tevens of Mara Adelaar zelfstandig schadelijdende is of uitsluitend vertegenwoordiger; de bewezenverklaring noemt haar met 'en/of'."
+    },
+    {
+      "id": "4",
+      "opmerking": "Op pagina 5 staat bij feit 2 'artikel 107 WVW'. De bewezenverklaring, wettelijke voorschriften en beslissing betreffen artikel 7, eerste lid, onderdeel b WVW. Voor de extractie is de beslissing gevolgd; controleer deze kennelijke tekstfout."
+    },
+    {
+      "id": "5",
+      "opmerking": "De volledige tenlastelegging in bijlage I is niet meegeleverd. Controleer de precieze omschrijving en eventuele nadere wetsverwijzingen van feit 1 primair. De vrijspraak daarvan is afzonderlijk geregistreerd."
+    },
+    {
+      "id": "6",
+      "opmerking": "Er is geen sanctiecodetabel beschikbaar. Soorten sancties zijn beschrijvend opgenomen. Vervang deze waar nodig door systeemcodes en bepaal de registratievorm van de civiele betalingsverplichting S5; deze is geen afzonderlijke strafrechtelijke sanctie."
+    },
+    {
+      "id": "7",
+      "opmerking": "Voorkom dubbele inning van S4 en S5: beide betreffen dezelfde EUR 500.00 aan materiële schade. Betaling op de ene verplichting doet de andere in zoverre vervallen. Wettelijke rente komt daar nog bij; de rentehoogte is niet in het vonnis vastgesteld."
+    },
+    {
+      "id": "8",
+      "opmerking": "De vordering is voor BTW-kosten van EUR 4683.03 en benzinekosten van EUR 413.97 niet-ontvankelijk verklaard. Deze bedragen zijn niet als opgelegde betalingsverplichtingen opgenomen."
+    },
+    {
+      "id": "9",
+      "opmerking": "De eerste betaaldatum van beide maandelijkse betalingsregelingen is niet vermeld. Vul deze alleen in op basis van aanvullende executiegegevens. Ook is niet vastgesteld of inmiddels betalingen op de schadevergoedingsmaatregel zijn gedaan."
+    },
+    {
+      "id": "10",
+      "opmerking": "Beslag en militaire status worden niet vermeld; de bijbehorende indicaties zijn op basis van afwezigheid van aanwijzingen op false gezet. Overdracht naar het buitenland is onbekend. Indien 'indicatie_strafrechtelijk_beslag' volgens de aangeleverde hint uitsluitend een openstaand bedrag aanduidt, moet de bedoelde veldsemantiek eerst worden bevestigd."
+    },
+    {
+      "id": "11",
+      "opmerking": "De incidentbeslissingscode voor 'Strafbaar' is in de aangeleverde tabel uitsluitend als '?' beschikbaar. Vervang deze door de geldige systeemcode. Algemene strafopleggingsartikelen zijn ter voorkoming van dubbele wetsartikelen eenmaal bij F1S opgenomen, hoewel sommige ook voor de geldboete bij F2 gelden."
+    },
+    {
+      "id": "12",
+      "opmerking": "Voor koppelbaarheid zijn identificatiecodes aan strafbare feiten en betalingsregelingen toegevoegd. Geboortegegevens, geslacht en de maandelijkse periodiciteit zijn eveneens als aanvullende velden opgenomen; controleer of het doelsysteem deze velden ondersteunt."
+    }
+  ]
+}

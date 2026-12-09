@@ -1,0 +1,145 @@
+```json
+{
+    "ecli": "ECLI:NL:GHAMS:2020:3979",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-09-03",
+    "datum_publicatie": "2021-10-20",
+    "parketnummer": "23-004379-18",
+
+    "veroordeelde_achternaam": "Höning",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Alex",
+    "veroordeelde_voorletters": "A",
+    "straatnaam": "Guusjelaan",
+    "huisnummer": "645",
+    "postcode": "2908 OF",
+    "woonplaats": "Bladel",
+
+    "verdachten": [
+        {
+            "voornamen": "Alex",
+            "voorvoegsel": "",
+            "achternaam": "Höning"
+        }
+    ],
+
+    "slachtoffers": [],
+
+    "type_procedure": {
+        "code": "02",
+        "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+
+    "gerelateerde_zaak": [
+        {
+            "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+            "parketnummer": "96-147785-18",
+            "type_procedure": {
+                "code": "01",
+                "omschrijving": "Eerste aanleg"
+            },
+            "type_zaak": {
+                "code": "01",
+                "omschrijving": "Strafzaak"
+            }
+        }
+    ],
+
+    "beslissing_rechtspraak": [{
+        "soort_beslissing": {
+            "code": "SOPL",
+            "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+            "code": "02",
+            "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-09-03",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2020-08-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+    }],
+
+    "sanctie": [],
+    "incident": [
+        {
+            "pleegdatum": "2018-04-06",
+            "pleegtijdstip": "20:35",
+            "pleegperiode": "",
+            "locatie": [
+                {
+                    "plaatsbepaling": [
+                        {
+                            "locatieaanduiding": "Jan Boonplein, De Rijp",
+                            "plaats": {
+                                "naam": "De Rijp"
+                            },
+                            "gemeente": {
+                                "naam": "Graft-De Rijp"
+                            },
+                            "land": {
+                                "naam": "Nederland"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "strafbaar_feit": [
+                {
+                    "soort_beslissing": {
+                        "code": "51",
+                        "omschrijving": "Vrijspraak"
+                    },
+                    "kwalificatie": "Taxivervoer verrichten zonder taxameter",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "Art. 5 Wet Personenvervoer 2000",
+                            "omschrijving": "Verrichten van taxivervoer zonder taxameter",
+                            "uitvaardigende_instantie": ""
+                        }
+                    ]
+                }
+            ],
+            "betalingsregeling": []
+        }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+
+    "menselijke_opvolging": [
+        {
+            "id": "1",
+            "opmerking": "Controleer of de geboortedatum 05-03-1950 correct is ingevuld (in de tekst Staat '05-03-2020 1950', maar dit lijkt een typefout). Aanname is 05-03-1950."
+        },
+        {
+            "id": "2",
+            "opmerking": "Sancties zijn niet expliciet vermeld in de BESLISSING sectie. Controleer of de sancties uit het vonnis van de rechtbank Noord-Holland (parketnummer 96-147785-18) van toepassing zijn en overgenomen moeten worden."
+        },
+        {
+            "id": "3",
+            "opmerking": "De beslissing van het hof is een bevestiging van het vonnis in eerste aanleg. Controleer of de soort_beslissing (VRIJSPRAAK) correct is, aangezien de verdachte schuldig leek according de beschrijving van het feit."
+        },
+        {
+            "id": "4",
+            "opmerking": "Controleer of de wetsartikel referentie (Art. 5 Wet Personenvervoer 2000) accuraat is voor het ten laste gelegde feit."
+        }
+    ]
+}
+```

@@ -1,0 +1,60 @@
+{
+  "ecli": "ECLI:NL:GHARL:2021:2224",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2021-03-09",
+  "datum_publicatie": "2021-03-09",
+  "parketnummer": "21-001287-20",
+  "verdachten": [
+    {
+      "voornamen": "Job",
+      "voorvoegsel": "",
+      "achternaam": "Jacobs"
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "OVAR",
+        "omschrijving": "Ontslag van rechtsvervolging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2021-03-09",
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+      "indicatie_verstek": true,
+      "indicatie_tegenspraak": false
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Geboortedatum van verdachte Job Jacobs is onduidelijk in document (09-09-1921 1948). Controleer of correcte datum 09-09-1948 is."
+    },
+    {
+      "id": "2",
+      "opmerking": "Adresgegevens van verdachte Job Jacobs (wonende te Ritthem) ontbreken (straatnaam, huisnummer, postcode).these moeten alsnog worden opgevraagd."
+    },
+    {
+      "id": "3",
+      "opmerking": "In dit vonnis is geen veroordeelde, maar wel een verdachte die in hoger beroep gaat. Controleer of verdachte in latere uitspraak als veroordeelde wordt bestempeld."
+    }
+  ]
+}

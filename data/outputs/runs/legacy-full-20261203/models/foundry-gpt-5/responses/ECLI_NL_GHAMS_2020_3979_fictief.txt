@@ -1,0 +1,103 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2020:3979",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2020-09-03",
+  "datum_publicatie": "2021-10-20",
+  "parketnummer": "23-004379-18",
+  "veroordeelde_achternaam": "Höning",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Alex",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "Guusjelaan",
+  "huisnummer": "645",
+  "postcode": "2908 OF",
+  "woonplaats": "Bladel",
+  "verdachten": [
+    {
+      "voornamen": "Alex",
+      "voorvoegsel": "",
+      "achternaam": "Höning"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": { "code": "02", "omschrijving": "Hoger beroep" },
+  "type_zaak": { "code": "01", "omschrijving": "Strafzaak" },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": { "code": "02", "omschrijving": "Volwassenenstrafrecht" },
+  "overdracht_buitenland": false,
+  "stroomrichting": { "code": "", "omschrijving": "" },
+  "kader_buitenlandse_zaak": { "code": "", "omschrijving": "" },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": { "code": "SOPL", "omschrijving": "Strafoplegging" },
+      "type_uitspraak": { "code": "02", "omschrijving": "Arrest" },
+      "datum_uitspraak": "2020-09-03",
+      "soort_rechtsprekend_forum": "Afdeling strafrecht, meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2020-08-20",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [],
+  "incident": [
+    {
+      "pleegdatum": "2018-04-06",
+      "pleegtijdstip": "20:35",
+      "pleegperiode": "",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Jan Boonplein en Julianalaan, De Rijp",
+              "plaats": { "naam": "De Rijp" },
+              "gemeente": { "naam": "" },
+              "land": { "naam": "Nederland" }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": { "code": "?", "omschrijving": "Strafbaar" },
+          "kwalificatie": "Taxivervoer verrichten zonder taxameter",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "FO-001",
+      "opmerking": "Controleer geboortedatum verdachte: in de tekst staat 'geboren te Bussum op 05-03-2020 1950'. Waarschijnlijk OCR-fout en bedoeld 05-03-1950. Bevestiging nodig."
+    },
+    {
+      "id": "FO-002",
+      "opmerking": "Controleer adres verdachte: 'Guusjelaan 645 2908 OF Bladel' lijkt inconsistent (postcode 2908 OF hoort bij Capelle aan den IJssel, niet bij Bladel). Verifieer juiste straatnaam, huisnummer, postcode en woonplaats."
+    },
+    {
+      "id": "FO-003",
+      "opmerking": "Sanctie(s) niet vermeld in dit arrest (alleen bevestiging vonnis). Raadpleeg vonnis rechtbank Noord-Holland d.d. 23-11-2018, parketnummer 96-147785-18, voor exacte sanctie (vermoedelijk geldboete) en registreer in 'sanctie'."
+    },
+    {
+      "id": "FO-004",
+      "opmerking": "Voeg, indien beschikbaar, toepasselijke wetsartikelen (bijv. Wet personenvervoer 2000 en aanverwante regelgeving) toe aan 'wetsartikel' bij het strafbaar feit."
+    },
+    {
+      "id": "FO-005",
+      "opmerking": "Gemeente bij locatie niet ingevuld. Indien vereist, verifieer of De Rijp onder gemeente Alkmaar valt en vul 'gemeente.naam' aan."
+    }
+  ]
+}

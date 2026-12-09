@@ -1,0 +1,235 @@
+{
+  "ecli": "ECLI:NL:GHDHA:2025:1564",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Den Haag",
+  "datum_uitspraak": "2025-07-30",
+  "datum_publicatie": "2025-08-13",
+  "parketnummer": "09-026739-24",
+  "veroordeelde_achternaam": "Verschuere",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Rosalie",
+  "veroordeelde_voorletters": "R.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "",
+  "straatnaam": "Elizabethlaan",
+  "huisnummer": "89",
+  "postcode": "2572SN",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Rosalie",
+      "voorvoegsel": "",
+      "achternaam": "Verschuere"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "James",
+      "voorvoegsel": "",
+      "achternaam": "Drysdale-Nedermeijer",
+      "rol": "Minderjarige zoon van de veroordeelde; slachtoffer van de bewezenverklaarde mishandeling."
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2025-07-30",
+      "soort_rechtsprekend_forum": "Meervoudige kamer voor strafzaken",
+      "rechtsprekende_instantie": "Gerechtshof Den Haag",
+      "kanton": null,
+      "datum_zitting": null,
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Geldboete",
+      "type_erkende_leerstraf": null,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 75000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "omschrijving": "Aftrek van EUR 50.00 per in voorarrest doorgebrachte dag, voor zover die tijd niet reeds op een andere straf in mindering is gebracht. Het aantal aftrekbare dagen is niet vermeld."
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 15,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2024-01-23",
+      "pleegtijdstip": null,
+      "pleegperiode": "Op of omstreeks 23 januari 2024",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Valkenburg, gemeente Katwijk",
+              "plaats": {
+                "naam": "Valkenburg"
+              },
+              "gemeente": {
+                "naam": "Katwijk"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Mishandeling",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "300 Sr",
+              "omschrijving": "Mishandeling",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "304 Sr",
+              "omschrijving": "Strafverzwaring bij mishandeling, hier gepleegd tegen het eigen kind",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "23 Sr",
+              "omschrijving": "Geldboete",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "24 Sr",
+              "omschrijving": "Draagkracht bij de vaststelling van de geldboete",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "24c Sr",
+              "omschrijving": "Vervangende hechtenis bij een geldboete",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "27 Sr",
+              "omschrijving": "Aftrek van voorarrest",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum en het geboortejaar in het oorspronkelijke document. De persoonsomschrijving luidt letterlijk: 'geboren te Saasveld op 28-01-1920 1969'. Hierdoor zijn beide velden niet betrouwbaar vast te stellen en als null opgenomen."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het geslacht en de persoonsgegevens. De verdachte wordt genoemd als Rosalie Verschuere, terwijl de tekst consequent spreekt over 'hij', 'zijn' en de vader van het slachtoffer. Het geslacht is daarom niet ingevuld."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer het adres. De bron vermeldt 'Elizabethlaan 89 2572SN Ven-Zelderheide, Borne'. Straat, huisnummer en postcode zijn letterlijk overgenomen; de woonplaats is wegens de twee genoemde plaatsnamen niet ingevuld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de zaak- en rolnummers: de publicatieheader vermeldt zaaknummer 22-003172-25, terwijl het arrest rolnummer 22-001372-24 vermeldt. Het afzonderlijk vermelde parketnummer 09-026739-24 is overgenomen."
+    },
+    {
+      "id": "5",
+      "opmerking": "Stel het aantal aftrekbare voorarrestdagen vast en bereken de resterende geldboete. Het hof beveelt aftrek tegen EUR 50.00 per dag, maar vermeldt geen aantal dagen. Daarom is de hoeveelheid van het sanctiedeel aftrek voorarrest null en is geen uit te voeren bedrag berekend."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de datum van de inhoudelijke zitting in hoger beroep. Alleen de datum van de openbare uitspraak, 30 juli 2025, wordt expliciet vermeld; deze is niet als datum van de inhoudelijke behandeling overgenomen."
+    },
+    {
+      "id": "7",
+      "opmerking": "Vervang de placeholder '?' voor de incidentbeslissing 'Strafbaar' en de beschrijvende sanctietypen door de geldige systeemcodes zodra de ontbrekende codemapping beschikbaar is."
+    },
+    {
+      "id": "8",
+      "opmerking": "De taakstraf van 40 uren, subsidiair 20 dagen hechtenis, uit eerste aanleg is niet als opgelegde sanctie opgenomen: het hof vernietigt dat vonnis en legt uitsluitend een onvoorwaardelijke geldboete met vervangende hechtenis op. De beschreven hulpverlening is evenmin opgenomen als sanctie, omdat het hof deze niet oplegt."
+    }
+  ]
+}

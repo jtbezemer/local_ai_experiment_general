@@ -1,0 +1,209 @@
+{
+  "ecli": "ECLI:NL:GHSHE:2025:3800",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof 's-Hertogenbosch",
+  "datum_uitspraak": "2025-11-14",
+  "datum_publicatie": "2026-02-18",
+  "parketnummer": "20-002636-21",
+  "veroordeelde_achternaam": "Neustrië",
+  "veroordeelde_voorvoegsel": "van",
+  "veroordeelde_voornamen": "Daniël Luitgardis",
+  "veroordeelde_voorletters": "D.L.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Diondreef",
+  "huisnummer": "2",
+  "postcode": "6662 EL",
+  "woonplaats": "Oudenhoorn",
+  "verdachten": [
+    {
+      "voornamen": "Daniël Luitgardis",
+      "voorvoegsel": "van",
+      "achternaam": "Neustrië"
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Sas BV"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2025-11-14",
+      "soort_rechtsprekend_forum": "Meervoudige economische kamer",
+      "rechtsprekende_instantie": "Gerechtshof 's-Hertogenbosch",
+      "kanton": null,
+      "datum_zitting": null,
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "De betalingsverplichting van EUR 66.676,00 is hoofdelijk. De verplichting vervalt indien en voor zover de mededader(s) hebben voldaan aan de verplichting tot betaling aan de Staat."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6667600,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 6667600,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 1080,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2015-01-01 tot en met 2016-12-31",
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Overtreding van een voorschrift gesteld bij artikel 20, eerste lid, van de Meststoffenwet, opzettelijk begaan door een rechtspersoon, terwijl verdachte feitelijk leiding heeft gegeven aan de verboden gedraging, meermalen gepleegd.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Meststoffenwet artikel 20 lid 1",
+              "omschrijving": "Verbod om gemiddeld in een kalenderjaar een groter aantal kippen en kalkoenen te houden dan het op het bedrijf rustende pluimveerecht.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortegegevens in de oorspronkelijke uitspraak of het dossier. De tekst vermeldt tegenstrijdig 'geboren te Wolvega op 03-10-2013 1969'. Geboortedatum, geboortejaar, minderjarigheid op pleegdatum en toegepast strafrecht zijn daarom niet vastgesteld. Het geslacht is afgeleid uit de mannelijke verwijzingen in de tekst."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de combinatie Diondreef 2, 6662 EL, Oudenhoorn. Deze adresgegevens zijn letterlijk overgenomen en niet extern gevalideerd."
+    },
+    {
+      "id": "3",
+      "opmerking": "Dit arrest betreft uitsluitend ontneming, niet een nieuwe veroordeling voor het onderliggende strafbare feit. De persoonsgegevens van de veroordeelde en het onderliggende feit zijn ontleend aan de uitdrukkelijk vermelde veroordeling van 17 december 2019 door Rechtbank Oost-Brabant, parketnummer 01-995004-19. Controleer of SOPL en de incidentbeslissing 'Strafbaar' binnen de registratie van een ontnemingszaak passend zijn."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de identiteit, rechtsvorm en procespositie van Sas BV. De tekst noemt deze onderneming zowel BV als v.o.f. en spreekt over vennoten. Sas BV is als betrokken rechtspersoon in de verdachtenlijst opgenomen, maar dit arrest is gewezen tegen Daniël Luitgardis van Neustrië."
+    },
+    {
+      "id": "5",
+      "opmerking": "Het geschatte voordeel bedraagt EUR 76.676,00 na afronding van EUR 76.676,87. De daadwerkelijk opgelegde betalingsverplichting bedraagt EUR 66.676,00 na EUR 10.000,00 matiging wegens termijnoverschrijding. Alleen de opgelegde verplichting is als sanctie geregistreerd; de bedragen uit eerste aanleg en de vordering van de advocaat-generaal zijn niet overgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "De gijzeling bedraagt maximaal 1080 dagen en is een dwangmiddel, geen vervangende straf die de betalingsverplichting opheft. Controleer voor executie tevens eventuele betalingen door mededaders; het uit te voeren bedrag is zonder informatie over reeds verrichte betalingen gelijkgesteld aan het opgelegde bedrag."
+    },
+    {
+      "id": "7",
+      "opmerking": "De gerelateerde zaken betreffen de onderliggende strafzaak 01-995004-19 en de ontnemingszaak in eerste aanleg 01-995004-19 (OWV), vonnis van 26 oktober 2021, beide bij Rechtbank Oost-Brabant. Ze zijn niet opgenomen in gerelateerde_zaak omdat het template die groep beschrijft voor tenuitvoerlegging van voorwaardelijke straffen. Controleer of deze relaties elders moeten worden geregistreerd."
+    },
+    {
+      "id": "8",
+      "opmerking": "Het arrest vermeldt als grondslag van de ontneming artikel 36e Wetboek van Strafrecht, waaronder het tweede en elfde lid, voor de gijzeling artikel 6:6:25 Wetboek van Strafvordering en voor de redelijke termijn artikel 6 lid 1 EVRM. Deze zijn geen afzonderlijke delictsomschrijvingen en zijn daarom niet toegevoegd aan de wetsartikelen van het onderliggende strafbare feit."
+    },
+    {
+      "id": "9",
+      "opmerking": "De inhoudelijke zittingsdatum en pleeglocatie ontbreken. De uitspraakdatum is niet als inhoudelijke zittingsdatum ingevuld. De beslag-, militaire en buitenlandindicaties zijn op false gezet bij gebrek aan vermeldingen; dit bevestigt niet dat dossierbreed geen beslag of buitenlandse executie speelt."
+    },
+    {
+      "id": "10",
+      "opmerking": "Controleer de technische mapping van de sanctienamen Ontnemingsmaatregel en Gijzeling. Voor de koppeling is identificatie_code aan strafbaar_feit toegevoegd, omdat het template wel een referentie naar een feitidentificatie vereist maar daarvoor geen veld definieert. De extra geboorte- en geslachtsvelden geven uitvoering aan de extractie-instructie maar ontbreken in het oorspronkelijke template."
+    }
+  ]
+}

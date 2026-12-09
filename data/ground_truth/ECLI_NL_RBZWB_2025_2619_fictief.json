@@ -1,0 +1,298 @@
+{
+  "ecli": "ECLI:NL:RBZWB:2025:2619",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+  "datum_uitspraak": "2025-05-01",
+  "datum_publicatie": "2025-05-01",
+  "parketnummer": "02-324100-24",
+  "veroordeelde_achternaam": "Boers-Jekel",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Joey",
+  "veroordeelde_voorletters": "J.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": 1969,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "Wildervank",
+  "verdachten": [
+    {
+      "voornamen": "Joey",
+      "voorvoegsel": "",
+      "achternaam": "Boers-Jekel"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+      },
+      "datum_uitspraak": "2025-05-01",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+      "kanton": null,
+      "datum_zitting": "2025-04-17",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 44,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Geldboete",
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2000000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Vervangende hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 135,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2024-10-10",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Garage grenzend aan de woning van verdachte te Wildervank",
+              "plaats": {
+                "naam": "Wildervank"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk handelen in strijd met het in artikel 2, onder C, van de Opiumwet gegeven verbod; opzettelijk aanwezig hebben van 596 kilogram materiaal bevattende MDMA.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Opiumwet artikel 2 onder C",
+              "omschrijving": "Verbod op het aanwezig hebben van middelen als bedoeld in lijst I.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Opiumwet artikel 10 lid 3",
+              "omschrijving": "Strafbaarstelling van opzettelijk handelen in strijd met artikel 2 onder C.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 23",
+              "omschrijving": "Geldboete; algemene wettelijke grondslag van de strafoplegging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 24c",
+              "omschrijving": "Vervangende hechtenis bij niet-betaling van een geldboete; algemene wettelijke grondslag van de strafoplegging.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 57",
+              "omschrijving": "Meerdaadse samenloop; algemene wettelijke grondslag van de gezamenlijke strafoplegging voor beide feiten.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2024-10-10",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Wildervank",
+              "plaats": {
+                "naam": "Wildervank"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Handelen in strijd met artikel 26, eerste lid, van de Wet wapens en munitie, terwijl het feit is begaan met betrekking tot een vuurwapen van categorie III; voorhanden hebben van een pistool van het merk Beretta M9 U.S. Marine Corps.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Wet wapens en munitie artikel 26 lid 1",
+              "omschrijving": "Verbod op het voorhanden hebben van een wapen of munitie van categorie II of III.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wet wapens en munitie artikel 55",
+              "omschrijving": "Strafbaarstelling van handelen in strijd met artikel 26, met betrekking tot een vuurwapen van categorie III.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_2"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in het oorspronkelijke document: pagina 1 vermeldt de tegenstrijdige tekst 'geboren op 13-07-2024 1969'. De volledige geboortedatum is daarom niet ingevuld; 1969 is als vermoedelijk geboortejaar opgenomen. Geslacht is afgeleid uit de mannelijke verwijzingen in het vonnis."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het actuele verblijfsadres. Wildervank is vermeld als woonplaats, maar verdachte is ten tijde van het vonnis gedetineerd in de Penitentiaire Inrichting te Hoogvliet. Straatnaam, huisnummer en postcode ontbreken."
+    },
+    {
+      "id": "3",
+      "opmerking": "Bepaal het aantal af te trekken dagen voorarrest uit de detentiegegevens. Het vonnis beveelt aftrek, maar vermeldt geen duur."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de beslagstatus. Strafrechtelijk beslag is als aanwezig geregistreerd wegens de vermelding van in beslag genomen goederen. Verdachte heeft daarvan volgens de procesafspraken schriftelijk afstand gedaan. Een beslagbeslissing ontbreekt in het dictum en de genoemde goederenlijst en overeenkomst zijn niet opgenomen in de aangeleverde tekst. Conservatoir beslag wordt niet vermeld."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de systeemmapping voor sanctiesoorten en de incidentbeslissing 'Strafbaar'. Voor sanctiesoorten zijn beschrijvende waarden gebruikt omdat geen codetabel is aangeleverd; voor 'Strafbaar' bevat de aangeleverde tabel uitsluitend de placeholder '?'."
+    },
+    {
+      "id": "6",
+      "opmerking": "De algemene strafbepalingen van het Wetboek van Strafrecht zijn uitsluitend bij feit 1 opgenomen om dubbele wetsartikelen te vermijden; zij betreffen de gezamenlijke strafoplegging. Artikel 47 Sr uit de tenlastelegging is niet als grondslag opgenomen omdat medeplegen niet bewezen is verklaard. Controleer desgewenst de wetsartikelregistratie en geldigheid op de pleegdatum."
+    },
+    {
+      "id": "7",
+      "opmerking": "De vrijspraak van het meer of anders ten laste gelegde omvat onder meer de 36 kilogram amfetamine en het ten laste gelegde medeplegen. Beide genummerde feiten zijn wel bewezen verklaard; de hoofd beslissing is daarom strafoplegging en niet vrijspraak."
+    },
+    {
+      "id": "8",
+      "opmerking": "Voor de gevraagde persoonsgegevens zijn aanvullende velden voor geboortedatum, geboortejaar en geslacht gebruikt. Voor de sanctiekoppelingen zijn identificatiecodes aan de strafbare feiten toegevoegd. Controleer of het ontvangende schema deze aanvullende velden ondersteunt."
+    }
+  ]
+}

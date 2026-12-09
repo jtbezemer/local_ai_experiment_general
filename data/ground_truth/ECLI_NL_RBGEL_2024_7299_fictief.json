@@ -1,0 +1,140 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2024:7299",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2024-09-25",
+  "datum_publicatie": "2024-10-23",
+  "parketnummer": "96/023120-20",
+  "veroordeelde_achternaam": "Haack",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Brian",
+  "veroordeelde_voorletters": "B.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": null,
+    "omschrijving": null
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Taakstraf",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [
+            {
+              "aantal": 9,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          ],
+          "omschrijving": "De resterende taakstraf moet binnen negen maanden na 25 september 2024 worden voltooid."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 42,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Vervangende hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 21,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Dit is een raadkamerbeschikking op een bezwaar tegen omzetting van een taakstraf, geen nieuwe veroordeling voor ten laste gelegde feiten. Brian Haack is opgenomen als veroordeelde omdat de beschikking hem zo aanduidt en verwijst naar zijn eerdere veroordeling. Controleer of deze executiebeslissing binnen het toepassingsbereik van de registratie valt."
+    },
+    {
+      "id": "2",
+      "opmerking": "De proceduretabel bevat geen passende categorie voor dit executiebezwaar. Het blok beslissing_rechtspraak staat bovendien geen beschikking toe. Daarom zijn type_procedure en beslissing_rechtspraak niet inhoudelijk ingevuld. Registreer zo nodig afzonderlijk: beschikking van de enkelvoudige strafkamer, zittingsplaats Arnhem, zitting en uitspraak op 25 september 2024, bezwaar gegrond, veroordeelde en raadsman ter zitting gehoord. Raadkamernummer: 24-023230."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de geboortedatum in het brondocument of de persoonsregistratie. De aangeleverde tekst luidt letterlijk 'geboren op 09-03-1965 1985 te Yerseke' en bevat tegenstrijdige geboortejaren. Geboortedatum en geboortejaar zijn daarom niet ingevuld. Het geslacht is afgeleid uit de mannelijke verwijzingen in de tekst."
+    },
+    {
+      "id": "4",
+      "opmerking": "Veroordeelde heeft volgens de beschikking geen vaste woon- of verblijfplaats en is ten tijde van de beschikking gedetineerd te Maasbracht. Maasbracht is daarom niet als woonplaats ingevuld. Een detentieadres ontbreekt."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de sanctieregistratie ten opzichte van het oorspronkelijke vonnis van de politierechter van 19 mei 2022, onherroepelijk op dezelfde datum. Dat vonnis legde 60 uren taakstraf met 30 dagen vervangende hechtenis op. Deze beschikking bepaalt het resterende aantal op 42 uren na verrekening van 9 reeds ondergane dagen hechtenis. De motivering vermeldt voor het restant 21 dagen vervangende hechtenis. Alleen de resterende taakstraf is als uit te voeren sanctiedeel opgenomen; registreer de oorspronkelijke omvang en de verrekening zonder dubbeltelling."
+    },
+    {
+      "id": "6",
+      "opmerking": "De strafbare feiten, pleegdata, pleegplaatsen en oorspronkelijke kwalificaties zijn niet vermeld. Daarom zijn geen incidenten of sanctie-feitkoppelingen aangemaakt. Raadpleeg het oorspronkelijke vonnis voor deze gegevens en voor het toegepaste strafrecht en de minderjarigheid op de pleegdatum."
+    },
+    {
+      "id": "7",
+      "opmerking": "De beschikking noemt verschillende data voor de omzettingsbeslissing: 19 juni 2024 in de feiten en 23 mei 2024 bij de weergave van het verweer. Controleer de oorspronkelijke omzettingsbeslissing indien deze datum wordt geregistreerd."
+    },
+    {
+      "id": "8",
+      "opmerking": "De genoemde artikelen 6:3:3 en 6:6:23 Sv, artikel 126 lid 3 Wet RO en artikel 3 lid 1 onder b van het genoemde mandateringsbesluit betreffen het executiebezwaar en de bevoegdheid tot vrijheidsbeneming. Zij zijn niet als wetsartikelen van een onderliggend strafbaar feit geregistreerd."
+    },
+    {
+      "id": "9",
+      "opmerking": "Voor soort_sanctie ontbreekt een codetabel in het template. Daarom zijn beschrijvende waarden gebruikt. Controleer de vereiste systeemcodes voor taakstraf en vervangende hechtenis."
+    }
+  ]
+}

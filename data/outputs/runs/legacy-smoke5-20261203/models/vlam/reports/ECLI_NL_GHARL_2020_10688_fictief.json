@@ -1,0 +1,71 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "source_file": "ECLI_NL_GHARL_2020_10688_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "b8a62a4144fe4c7e760aaf44a4f88acf3d9b702a86a25b0d35f99e914c01b36f",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 346230,
+    "input_tokens": 12871,
+    "output_tokens": 2824,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001589-20",
+      "actual": "21-001589-20"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "Correct core case metadata and the main monetary amount are outweighed by substantial errors in personal details, sanctions, offense separation, references, and required follow-up.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, case number, dates, and procedure type match. However, an incident address replaces the defendant's Heelsum residence, name prefixes are misallocated, personal fields and victim roles are missing, and default/contested-hearing indicators are reversed."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The EUR 28,978.93 amount and confiscation measure are captured. The executable sanction part and EUR 2,842.65 conditional joint-liability reduction are omitted. Gijzeling is incorrectly recorded as 1080 hours instead of days, its legal limitations are omitted, and immediate enforceability is unsupported."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "All eight locations appear, but eight distinct offenses are collapsed into one composite offense. The specific offense date and period are lost, an unsupported guilty-without-punishment decision and attempted theft are added, and statutory provisions replace the expected empty lists."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "An earlier-instance case is incorrectly included in gerelateerde_zaak. The eight required sanction-to-offense links are replaced by one link to an undefined offense identifier. Empty payment-arrangement links are correctly retained."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The answer contains a parseable JSON object and flags birth-date, address, and duration concerns. However, required fields and offense identifiers are missing, and most expected review topics are absent, including conditional liability, decision mapping, statutory-ground placement, payment claims, and schema compatibility."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"Correct core case metadata and the main monetary amount are outweighed by substantial errors in personal details, sanctions, offense separation, references, and required follow-up.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, case number, dates, and procedure type match. However, an incident address replaces the defendant's Heelsum residence, name prefixes are misallocated, personal fields and victim roles are missing, and default/contested-hearing indicators are reversed.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The EUR 28,978.93 amount and confiscation measure are captured. The executable sanction part and EUR 2,842.65 conditional joint-liability reduction are omitted. Gijzeling is incorrectly recorded as 1080 hours instead of days, its legal limitations are omitted, and immediate enforceability is unsupported.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"All eight locations appear, but eight distinct offenses are collapsed into one composite offense. The specific offense date and period are lost, an unsupported guilty-without-punishment decision and attempted theft are added, and statutory provisions replace the expected empty lists.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"An earlier-instance case is incorrectly included in gerelateerde_zaak. The eight required sanction-to-offense links are replaced by one link to an undefined offense identifier. Empty payment-arrangement links are correctly retained.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The answer contains a parseable JSON object and flags birth-date, address, and duration concerns. However, required fields and offense identifiers are missing, and most expected review topics are absent, including conditional liability, decision mapping, statutory-ground placement, payment claims, and schema compatibility.\"\n    }\n  ]\n}",
+    "latency_ms": 12819,
+    "input_tokens": 8586,
+    "output_tokens": 539,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/vlam/smoke5-20261203/ECLI_NL_GHARL_2020_10688_fictief.json",
+  "output_file": "data/outputs/runs/legacy-smoke5-20261203/models/vlam/json/ECLI_NL_GHARL_2020_10688_fictief.json",
+  "response_file": "data/outputs/runs/legacy-smoke5-20261203/models/vlam/responses/ECLI_NL_GHARL_2020_10688_fictief.txt"
+}

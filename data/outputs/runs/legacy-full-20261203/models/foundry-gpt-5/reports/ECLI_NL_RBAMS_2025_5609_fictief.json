@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "source_file": "ECLI_NL_RBAMS_2025_5609_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "244202e6684c33ab84df72e65603d4d47e50436fe1f9cd1f5392ca83610c3947",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 103307,
+    "input_tokens": 13858,
+    "output_tokens": 8374,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/121200-24",
+      "actual": "13/121200-24"
+    }
+  },
+  "judge": {
+    "score": 3.2,
+    "rationale": "Captures the core case, conviction, and principal sanctions, but omits the separate civil payment obligation and pretrial-detention deduction, asserts an unsupported offense time, and incompletely represents monetary conditions, legal provisions, and required follow-up.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Case identifiers, court, dates, defendant names, and empty address fields match. Missing A. initials, birth-date/year null fields, male sex, and Dani's victim entry; foreign transfer is false rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records three years' imprisonment, the article 38z measure, EUR 500 compensation, and ten days' gijzeling. Omits pretrial-detention deduction and the separate civil obligation, invents a zero-month measure duration, and omits payment conditions and the compensation total part. The claim-component amount is incorrectly zero."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Correctly represents one punishable attempted homicide with articles 45 and 287 Sr. Articles 36f and 38z are mentioned in sanctions but missing from the offense's legal-provision list. The asserted 05:00 offense time should be null."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "All three recorded sanctions link consistently to the sole offense, and related-case and enforcement references are appropriately empty. The fourth sanction link and reciprocal discharge relationship between the civil obligation and compensation measure are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON and several useful uncertainty flags are present, including birth details, location, and sanction mapping. Required personal fields and one sanction are absent; compensation details are nested differently. Follow-up omits offense-time uncertainty, detention deduction, address context, non-additive payment obligations, gijzeling effects, and several other expected checks."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.2,\n  \"rationale\": \"Captures the core case, conviction, and principal sanctions, but omits the separate civil payment obligation and pretrial-detention deduction, asserts an unsupported offense time, and incompletely represents monetary conditions, legal provisions, and required follow-up.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Case identifiers, court, dates, defendant names, and empty address fields match. Missing A. initials, birth-date/year null fields, male sex, and Dani's victim entry; foreign transfer is false rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records three years' imprisonment, the article 38z measure, EUR 500 compensation, and ten days' gijzeling. Omits pretrial-detention deduction and the separate civil obligation, invents a zero-month measure duration, and omits payment conditions and the compensation total part. The claim-component amount is incorrectly zero.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly represents one punishable attempted homicide with articles 45 and 287 Sr. Articles 36f and 38z are mentioned in sanctions but missing from the offense's legal-provision list. The asserted 05:00 offense time should be null.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"All three recorded sanctions link consistently to the sole offense, and related-case and enforcement references are appropriately empty. The fourth sanction link and reciprocal discharge relationship between the civil obligation and compensation measure are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON and several useful uncertainty flags are present, including birth details, location, and sanction mapping. Required personal fields and one sanction are absent; compensation details are nested differently. Follow-up omits offense-time uncertainty, detention deduction, address context, non-additive payment obligations, gijzeling effects, and several other expected checks.\"\n    }\n  ]\n}",
+    "latency_ms": 14914,
+    "input_tokens": 7333,
+    "output_tokens": 584,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_RBAMS_2025_5609_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_RBAMS_2025_5609_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_RBAMS_2025_5609_fictief.txt"
+}

@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief (1)",
+  "source_file": "ECLI_NL_GHAMS_2020_169_fictief (1).pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "0594627af1d8b638e5f22aecfcfd3c7156ad356aa2b7eb5b5e1520dd22a9242f",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 69626,
+    "input_tokens": 8985,
+    "output_tokens": 6128,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001118-19",
+      "actual": "23-001118-19"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the case identity and core offense, but omits an entire civil compensation obligation, important payment conditions, five legal provisions, and several required uncertainty reviews. Some decision codes and structured values also differ from the expected outline.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, case identifiers, dates, names, and address match. Birth-date, birth-year, and gender fields are missing, and the victim's injured-party role is omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Captures the EUR 100 compensation measure, interest start date, and two-day detention substitute. Omits the civil compensation obligation, total sanction parts, reciprocal discharge conditions, continued liability after detention, and costs/non-admissibility details. The claim component incorrectly states EUR 0.00, and compensation details are nested differently."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Correctly records one insult offense, its date, location, and qualification. The offense decision code is 46 rather than 7, and articles 9a, 36f, and 63 Sr, 6:106 BW, and 422 lid 2 Sv are missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The empty related-case and payment-link arrays match, and the recorded sanction-to-offense reference is internally consistent. The second sanction link is missing, as are the reciprocal payment references and review notes distinguishing excluded proceedings and earlier sanctions."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON flags birth-data and address inconsistencies, but nevertheless asserts adulthood and adult criminal law instead of preserving uncertainty. Required fields and a sanction are missing; several null values become empty strings or false. Reviews of decision coding, compensation mapping, legal provisions, and appeal scope are absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the case identity and core offense, but omits an entire civil compensation obligation, important payment conditions, five legal provisions, and several required uncertainty reviews. Some decision codes and structured values also differ from the expected outline.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, case identifiers, dates, names, and address match. Birth-date, birth-year, and gender fields are missing, and the victim's injured-party role is omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Captures the EUR 100 compensation measure, interest start date, and two-day detention substitute. Omits the civil compensation obligation, total sanction parts, reciprocal discharge conditions, continued liability after detention, and costs/non-admissibility details. The claim component incorrectly states EUR 0.00, and compensation details are nested differently.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records one insult offense, its date, location, and qualification. The offense decision code is 46 rather than 7, and articles 9a, 36f, and 63 Sr, 6:106 BW, and 422 lid 2 Sv are missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The empty related-case and payment-link arrays match, and the recorded sanction-to-offense reference is internally consistent. The second sanction link is missing, as are the reciprocal payment references and review notes distinguishing excluded proceedings and earlier sanctions.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON flags birth-data and address inconsistencies, but nevertheless asserts adulthood and adult criminal law instead of preserving uncertainty. Required fields and a sanction are missing; several null values become empty strings or false. Reviews of decision coding, compensation mapping, legal provisions, and appeal scope are absent.\"\n    }\n  ]\n}",
+    "latency_ms": 13596,
+    "input_tokens": 5638,
+    "output_tokens": 594,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHAMS_2020_169_fictief (1).json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHAMS_2020_169_fictief (1).json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHAMS_2020_169_fictief (1).txt"
+}

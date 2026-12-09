@@ -1,0 +1,46 @@
+{
+  "run_id": "legacy-smoke5-20261203",
+  "label": "Imported smoke run smoke5-20261203",
+  "suite_id": "pdf_extraction",
+  "suite_name": "PDF-vonnisextractie",
+  "status": "partial",
+  "created_at": "2026-12-03T13:07:43.635582+00:00",
+  "finished_at": "2026-12-03T13:07:46.149640+00:00",
+  "legacy_import": true,
+  "provenance": "Imported from combined legacy result files; original run timestamp and exact configuration fingerprint were not recorded.",
+  "case_ids": [
+    "ECLI_NL_GHAMS_2024_1669_fictief",
+    "ECLI_NL_GHAMS_2025_242_fictief",
+    "ECLI_NL_GHARL_2020_10688_fictief",
+    "ECLI_NL_RBAMS_2024_5539_fictief",
+    "ECLI_NL_RBDHA_2020_245_fictief"
+  ],
+  "suite_sha256": null,
+  "prompt_sha256": null,
+  "evaluations_sha256": null,
+  "configuration_fingerprint": null,
+  "models": {
+    "vlam": {
+      "label": "VLAM Medium (prepaid)",
+      "provider": "openai_compatible",
+      "model": "vlam-llm-medium-prepaid",
+      "artifact_directory": "vlam",
+      "status": "partial",
+      "completed": 3,
+      "failed": 2
+    },
+    "foundry-gpt-5": {
+      "label": "GPT 5 (Foundry)",
+      "provider": "azure_ai_foundry",
+      "model": "gpt-5",
+      "artifact_directory": "foundry-gpt-5",
+      "status": "partial",
+      "completed": 4,
+      "failed": 1
+    }
+  },
+  "judge": {
+    "model_id": "foundry-sol-6-1",
+    "provenance": "Original judge configuration may not be recoverable."
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "ecli": "ECLI:NL:GHARL:2020:10688",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2020-12-21",
+  "datum_publicatie": "2020-12-22",
+  "parketnummer": "21-001589-20",
+  "veroordeelde_achternaam": "de Wit",
+  "veroordeelde_voorvoegsel": null,
+  "veroordeelde_voornamen": "Dewi",
+  "veroordeelde_voorletters": "D.",
+  "straatnaam": null,
+  "huisnummer": null,
+  "postcode": null,
+  "woonplaats": "Heelsum",
+  "verdachten": [
+    {
+      "voornamen": "Dewi",
+      "voorvoegsel": null,
+      "achternaam": "de Wit"
+    },
+    {
+      "voornamen": "Tygo",
+      "voorvoegsel": null,
+      "achternaam": "Aalts"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Bastiaan Elbertse",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Jelte Moenen",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": "Kyan",
+      "voorvoegsel": "Romijn-van",
+      "achternaam": "Haspengouw Hesbaye",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Stijn Jansen",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Amy Hoes",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Timo de Boer",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Olivia van den Broek",
+      "rol": "Benadeelde partij"
+    },
+    {
+      "voornamen": null,
+      "voorvoegsel": null,
+      "achternaam": "Liam Kunen",
+      "rol": "Benadeelde partij"
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2020-12-21",
+      "soort_rechtsprekend_forum": null,
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+      "kanton": null,
+      "datum_zitting": "2020-12-07",
+      "indicatie_verstek": true,
+      "indicatie_tegenspraak": false
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "ONTN_21-001589-20_01",
+      "volgnummer": "01",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2897893,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "ontnemingsmaatregel": [
+            {
+              "bedrag": 28978.93
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "15",
+          "omschrijving": "Uit te voeren"
+        },
+        "hoeveelheid": {
+          "aantal": 1080,
+          "eenheid": {
+            "code": "01",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": null,
+      "pleegperiode": "2017",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Sennastraat 406, 4619 NL Oploo",
+              "plaats": {
+                "naam": "Oploo"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Sennlaan 42, 7197 SK Geertruidenberg",
+              "plaats": {
+                "naam": "Geertruidenberg"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Faybaan 556, 6867 XY Piershil",
+              "plaats": {
+                "naam": "Piershil"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Elizabethboulevard 4, 5011UP Wagenberg",
+              "plaats": {
+                "naam": "Wagenberg"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Sophieweg 38, 5332 PT Krommenie",
+              "plaats": {
+                "naam": "Krommenie"
+              },
+              "gemeente": null,
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Rafboulevard 4, 5049 JB Assen",
+              "plaats": {
+                "naam": "Assen"
+              },
+              "gemeente": null,
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Isabellaan 5, 6151 WE Groessen",
+              "plaats": {
+                "naam": "Groessen"
+              },
+              "gemeente": null,
+              "land": {
+                "naam": "Nederland"
+              }
+            },
+            {
+              "locatieaanduiding": "Felinestraat 80, 2479 EH Vlagtwedde",
+              "plaats": {
+                "naam": "Vlagtwedde"
+              },
+              "gemeente": null,
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "46",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+          },
+          "kwalificatie": "Diefstal, diefstal door twee of meer verenigde personen, poging tot diefstal door twee of meer verenigde personen, oplichting",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "310 Sr",
+              "omschrijving": "Diefstal",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "311 Sr",
+              "omschrijving": "Diefstal door twee of meer verenigde personen",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "312 Sr",
+              "omschrijving": "Poging tot diefstal door twee of meer verenigde personen",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "326 Sr",
+              "omschrijving": "Oplichting",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "36e Sr",
+              "omschrijving": "Ontneming van het wederrechtelijk verkregen voordeel",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "ONTN_21-001589-20_01",
+      "referentie_strafbaar_feit": null
+    }
+  ],
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+      "parketnummer": "05-880339-17",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Geboortedatum van Dewi de Wit is onduidelijk in het document: 'geboren te Vilsteren op 20-02-1931 1963'. Controleer of 1931 of 1963 correct is."
+    },
+    {
+      "id": "2",
+      "opmerking": "Adresgegevens van veroordeelde ontbreken. Controleer of deze gegevens beschikbaar zijn in zegoedelijk register of andere bronnen."
+    },
+    {
+      "id": "3",
+      "opmerking": "Er worden meerdere locaties genoemd in het vonnis. hoyf zijn dit alle pleeglocaties? Controleer of alle locaties relevant zijn als pleeglocatie (bv Sennastraat 406 is aangifte locatie, maar miss niet pleeglocatie)."
+    },
+    {
+      "id": "4",
+      "opmerking": "De vervangende sanctie is 1080 dagen gijzeling. Controleer of dit correct is verwerkt als 'dagen' en of 'gijzeling' de juiste soort_sanctie is."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer of de hoeveelheid van de ontnemingsmaatregel (2897893 Eurocent) correct is omgezet naar 28978.93 Euro."
+    }
+  ]
+}

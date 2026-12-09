@@ -1,0 +1,288 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2025:242",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2025-01-30",
+  "datum_publicatie": "2025-02-03",
+  "parketnummer": "23-000482-24",
+  "veroordeelde_achternaam": "Kuijc van Malsen",
+  "veroordeelde_voorvoegsel": "van",
+  "veroordeelde_voornamen": "Ali",
+  "veroordeelde_voorletters": "A.",
+  "straatnaam": "Lizzsingel",
+  "huisnummer": "5",
+  "postcode": "7489JI",
+  "woonplaats": "Voorst",
+  "verdachten": [
+    {
+      "voornamen": "Ali",
+      "voorvoegsel": "van",
+      "achternaam": "Kuijc van Malsen"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+      "parketnummer": "15-095737-22",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2025-01-30",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": null,
+      "datum_zitting": "2025-01-16",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Taakstraf",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 30,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 30,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 15,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Taakstraf",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "tenuitvoerlegging_referentie": [
+        {
+          "parketnummer": "15-095737-22"
+        }
+      ],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 60,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 60,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 2,
+          "eenheid": {
+            "code": "03",
+            "omschrijving": "Weken"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Diefstal (winkeldiefstal)",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "310",
+              "omschrijving": "Wetboek van Strafrecht, artikel 310: diefstal",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen van een tas met inhoud",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "311",
+              "omschrijving": "Wetboek van Strafrecht, artikel 311: gekwalificeerde diefstal",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de naamverdeling aan de hand van identificatiegegevens. De bron vermeldt 'Ali van Kuijc van Malsen'; voorlopig is 'van' als voorvoegsel en 'Kuijc van Malsen' als achternaam verwerkt."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de geboortedatum. De bron bevat de tegenstrijdige vermelding 'geboren te Bornerbroek op 12-03-1931 1970'. Een betrouwbare geboortedatum of geboortejaar kan hieruit niet worden vastgesteld. Het template bevat geen afzonderlijke velden voor geboortegegevens of geslacht; de verdachte wordt in de tekst met mannelijke voornaamwoorden aangeduid."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer het actuele adres en de combinatie van postcode en woonplaats. Als verblijfadres is het later in het arrest genoemde 'Lizzsingel 5 7489JI Voorst' overgenomen. De aanhef vermeldt daarnaast 'Justinweg 9 5034AH Limmen'."
+    },
+    {
+      "id": "4",
+      "opmerking": "Raadpleeg het bevestigde vonnis van de politierechter in de rechtbank Noord-Holland van 13 februari 2024, parketnummers 15-303749-23 en 15-314724-22. Dit arrest bevat geen volledige tenlastelegging, bewezenverklaring, pleegdata, pleegplaatsen, slachtoffernamen of exacte kwalificaties. De twee feiten en hun koppeling aan de taakstraf zijn afgeleid uit de strafmotivering; controleer ook de koppeling van ieder feit aan het juiste parketnummer."
+    },
+    {
+      "id": "5",
+      "opmerking": "Het arrest noemt naast de bij de feiten opgenomen artikelen 310 en 311 ook de artikelen 9, 22c, 22d, 57 en 63 van het Wetboek van Strafrecht als grondslag voor de straf. Deze algemene strafopleggingsbepalingen zijn niet aan een afzonderlijk incident toegewezen. Verwerk ze zo nodig in de daarvoor bestemde registratie en controleer eventuele leden en onderdelen in het vonnis van eerste aanleg."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de oorspronkelijke TUL-zaak 15-095737-22, vonnis van 8 november 2022, voor het onderliggende feit en de verjaringstermijn. De proeftijd wordt in dit arrest niet gespecificeerd. De voorwaardelijke gevangenisstraf van twee weken is vervangen door een onvoorwaardelijke taakstraf van 60 uren; zij is daarom niet nogmaals als afzonderlijke gevangenisstraf geregistreerd."
+    },
+    {
+      "id": "7",
+      "opmerking": "De twee weken gevangenisstraf uit het vernietigde strafdeel van het vonnis van 13 februari 2024 zijn niet als geldende sanctie opgenomen. Controleer in het bevestigde deel van dat vonnis of nog andere maatregelen of beslagbeslissingen zijn opgenomen die in dit arrest niet worden herhaald."
+    },
+    {
+      "id": "8",
+      "opmerking": "Conservatoir beslag, strafrechtelijk beslag, een militaire hoedanigheid en dadelijke uitvoerbaarheid worden niet vermeld; de betreffende indicaties zijn op false gezet wegens ontbreken van aanwijzingen. Buitenlandse overdracht is onbekend en daarom null. Controleer deze indicaties indien aanvullende dossiergegevens beschikbaar zijn."
+    },
+    {
+      "id": "9",
+      "opmerking": "De sanctiesoorten en het rechtsprekend forum zijn beschrijvend ingevuld omdat geen codetabellen zijn aangeleverd. Voor 'Strafbaar' is de in de aangeleverde tabel opgenomen placeholder '?' gebruikt. Identificatiecodes zijn toegevoegd aan de strafbare feiten om de verplichte sanctiekoppelingen mogelijk te maken; controleer de aansluiting op het doelsysteem."
+    }
+  ]
+}

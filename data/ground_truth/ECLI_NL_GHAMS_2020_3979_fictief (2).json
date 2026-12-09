@@ -1,0 +1,133 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2020:3979",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2020-09-03",
+  "datum_publicatie": "2021-10-20",
+  "parketnummer": "23-004379-18",
+  "veroordeelde_achternaam": "Höning",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Alex",
+  "veroordeelde_voorletters": "A.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": 1950,
+  "veroordeelde_geslacht": null,
+  "straatnaam": "Guusjelaan",
+  "huisnummer": "645",
+  "postcode": "",
+  "woonplaats": "Bladel",
+  "verdachten": [
+    {
+      "voornamen": "Alex",
+      "voorvoegsel": "",
+      "achternaam": "Höning"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2020-09-03",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": null,
+      "datum_zitting": "2020-08-20",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [],
+  "incident": [
+    {
+      "pleegdatum": "2018-04-06",
+      "pleegtijdstip": "20:35",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Jan Boonplein; vervolgens staandehouding op de Julianalaan",
+              "plaats": {
+                "naam": "De Rijp"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Taxivervoer verrichten zonder taxameter",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Vraag het bevestigde vonnis van de economische politierechter in de rechtbank Noord-Holland van 23 november 2018, parketnummer 96-147785-18, op. Het arrest bevestigt dit vonnis, maar vermeldt niet welke straf of maatregel is opgelegd. De lege sanctie-array betekent daarom niet dat er geen sancties zijn. Vul na controle alle sancties, bedragen of duur, eventuele vervangende sancties, voorwaarden, toezicht en koppelingen aan."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de bewezenverklaring, exacte juridische kwalificatie en toepasselijke strafbepalingen in het vonnis in eerste aanleg. De ingevulde kwalificatie is de omschrijving uit de inhoudsindicatie. Artikel 422, tweede lid, Wetboek van Strafvordering betreft de procedure en is niet als strafbepaling van het feit opgenomen. De code '?' voor Strafbaar is de placeholder uit de aangeleverde tabel; controleer de definitieve systeemcode."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de geboortedatum: de bron vermeldt tweemaal '05-03-2020 1950'. Deze vermelding is tegenstrijdig. Alleen het afzonderlijk genoemde geboortejaar 1950 is overgenomen; de volledige geboortedatum is niet ingevuld. Geslacht wordt niet expliciet vermeld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer het adres. De bron vermeldt 'Guusjelaan 645 2908 OF Bladel'. '2908 OF' voldoet niet aan het opgegeven postcodeformaat van vier cijfers en twee letters. De postcode is daarom leeg gelaten; corrigeer deze niet zonder verificatie en controleer tevens de samenhang van postcode en woonplaats."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de classificatie SOPL aan de hand van het vonnis in eerste aanleg. Deze is afgeleid uit de bevestiging van dat vonnis en de vermelding dat de advocaat-generaal dezelfde straf vorderde als in eerste aanleg was opgelegd; de concrete strafbeslissing is niet weergegeven."
+    },
+    {
+      "id": "6",
+      "opmerking": "Het tijdstip 20:35 is bij benadering: de verbalisant vermeldt 'omstreeks 20.35 uur'. De incidentlocatie is gebaseerd op de waarneming op het Jan Boonplein en de daaropvolgende staandehouding op de Julianalaan. Controleer de precieze bewezenverklaarde locatie in het vonnis in eerste aanleg."
+    },
+    {
+      "id": "7",
+      "opmerking": "Beslag en een militaire hoedanigheid worden niet vermeld; de bijbehorende indicaties zijn op false gezet wegens het ontbreken van aanwijzingen, niet op basis van een expliciete ontkenning. Buitenlandse overdracht is onbekend. Controleer deze gegevens zo nodig in het dossier."
+    }
+  ]
+}

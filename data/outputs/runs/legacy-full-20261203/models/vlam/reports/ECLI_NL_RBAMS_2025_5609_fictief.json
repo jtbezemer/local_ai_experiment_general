@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "source_file": "ECLI_NL_RBAMS_2025_5609_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "244202e6684c33ab84df72e65603d4d47e50436fe1f9cd1f5392ca83610c3947",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 47743,
+    "input_tokens": 16355,
+    "output_tokens": 2381,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/121200-24",
+      "actual": "13/121200-24"
+    }
+  },
+  "judge": {
+    "score": 2.1,
+    "rationale": "The answer captures the main case metadata, prison term, and compensation amount, but contains substantial errors in the offense decision, sanctions, incident details, and reference structure. Several required fields and human-review warnings are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, case number, dates, and convicted person's name are correct. Birth fields and gender are missing, Dani Boddaugh is omitted from both role lists, and Laurens de Boer's name components and roles are incomplete. Incident location and time contradict the outline."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly includes three years' imprisonment, EUR 500 compensation, interest commencement, and ten days' gijzeling. However, it records unknown remand credit as zero years, invents a one-hour immediately enforceable article 38z measure, omits the civil payment obligation, and omits payment conditions and mutual discharge safeguards."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Identifies attempted manslaughter as the single offense, but incorrectly records guilt without punishment. Only article 287 Sr is included and is inaccurately described; articles 45, 36f, and 38z Sr are missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Correctly leaves related cases and payment-plan links empty. The three sanction links reference an undefined offense identifier, the fourth sanction link is absent, and enforcement-reference arrays and mutual payment relationships are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The JSON is syntactically valid and flags birth ambiguity, address uncertainty, location concerns, and the undefined reference. However, required fields and sanction structures are missing or misplaced, several nulls become unsupported values, and most required review warnings—including uncertain offense time, remand credit, sanction mapping, and article 38z limitations—are absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.1,\n  \"rationale\": \"The answer captures the main case metadata, prison term, and compensation amount, but contains substantial errors in the offense decision, sanctions, incident details, and reference structure. Several required fields and human-review warnings are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, case number, dates, and convicted person's name are correct. Birth fields and gender are missing, Dani Boddaugh is omitted from both role lists, and Laurens de Boer's name components and roles are incomplete. Incident location and time contradict the outline.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly includes three years' imprisonment, EUR 500 compensation, interest commencement, and ten days' gijzeling. However, it records unknown remand credit as zero years, invents a one-hour immediately enforceable article 38z measure, omits the civil payment obligation, and omits payment conditions and mutual discharge safeguards.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Identifies attempted manslaughter as the single offense, but incorrectly records guilt without punishment. Only article 287 Sr is included and is inaccurately described; articles 45, 36f, and 38z Sr are missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Correctly leaves related cases and payment-plan links empty. The three sanction links reference an undefined offense identifier, the fourth sanction link is absent, and enforcement-reference arrays and mutual payment relationships are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The JSON is syntactically valid and flags birth ambiguity, address uncertainty, location concerns, and the undefined reference. However, required fields and sanction structures are missing or misplaced, several nulls become unsupported values, and most required review warnings—including uncertain offense time, remand credit, sanction mapping, and article 38z limitations—are absent.\"\n    }\n  ]\n}",
+    "latency_ms": 15787,
+    "input_tokens": 6907,
+    "output_tokens": 619,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_RBAMS_2025_5609_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_RBAMS_2025_5609_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_RBAMS_2025_5609_fictief.txt"
+}

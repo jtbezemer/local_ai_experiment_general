@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHSHE_2025_3800_fictief",
+  "source_file": "ECLI_NL_GHSHE_2025_3800_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "input_fingerprint": "48e69b2105f1706af9fc22121375ad2b6f48746bcb32e80138e8216bd6f5f7ed",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 30697,
+    "input_tokens": 11848,
+    "output_tokens": 2109,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "20-002636-21",
+      "actual": "20-002636-21"
+    }
+  },
+  "judge": {
+    "score": 2.8,
+    "rationale": "The answer captures the main case metadata, offense qualification, forfeiture amount, and detention duration, but departs materially from the outline on conditions, offense decisions, references, and treatment of uncertain data.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Court, case number, dates, address, and given names match. The surname prefix is not separated, Sas BV and birth/sex fields are omitted, adulthood is asserted despite uncertainty, and the hearing date is incorrectly set to the judgment date."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records forfeiture of 6,667,600 eurocents in both sanction parts and 1,080 days of gijzeling. Omits the joint-and-several payment condition, adds an unsupported damages measure, changes the replacement sanction part from total to executable, and substitutes false for unknown immediate enforceability."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "The single underlying offense, qualification, period, and statutory article substantially match. However, the decision is incorrectly classified as guilt without punishment rather than 'Strafbaar', the statutory explanation is incomplete, and a location is supplied where the outline leaves it unknown."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "The sanction reference resolves internally, but the offense reference is null and the offense identifier is missing. A related case is populated contrary to the expected empty group, and the explanation of both underlying and first-instance forfeiture cases is absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "Provides a largely recognizable JSON structure and some review flags, including the contradictory birth information. However, it asserts an interpretation rather than preserving uncertainty, omits required fields and many review points, and fails to flag address validation, joint payments, gijzeling limitations, procedural classification, and missing hearing/location data."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.8,\n  \"rationale\": \"The answer captures the main case metadata, offense qualification, forfeiture amount, and detention duration, but departs materially from the outline on conditions, offense decisions, references, and treatment of uncertain data.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Court, case number, dates, address, and given names match. The surname prefix is not separated, Sas BV and birth/sex fields are omitted, adulthood is asserted despite uncertainty, and the hearing date is incorrectly set to the judgment date.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records forfeiture of 6,667,600 eurocents in both sanction parts and 1,080 days of gijzeling. Omits the joint-and-several payment condition, adds an unsupported damages measure, changes the replacement sanction part from total to executable, and substitutes false for unknown immediate enforceability.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"The single underlying offense, qualification, period, and statutory article substantially match. However, the decision is incorrectly classified as guilt without punishment rather than 'Strafbaar', the statutory explanation is incomplete, and a location is supplied where the outline leaves it unknown.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"The sanction reference resolves internally, but the offense reference is null and the offense identifier is missing. A related case is populated contrary to the expected empty group, and the explanation of both underlying and first-instance forfeiture cases is absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"Provides a largely recognizable JSON structure and some review flags, including the contradictory birth information. However, it asserts an interpretation rather than preserving uncertainty, omits required fields and many review points, and fails to flag address validation, joint payments, gijzeling limitations, procedural classification, and missing hearing/location data.\"\n    }\n  ]\n}",
+    "latency_ms": 13412,
+    "input_tokens": 5051,
+    "output_tokens": 543,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/vlam/ECLI_NL_GHSHE_2025_3800_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/vlam/json/ECLI_NL_GHSHE_2025_3800_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/vlam/responses/ECLI_NL_GHSHE_2025_3800_fictief.txt"
+}

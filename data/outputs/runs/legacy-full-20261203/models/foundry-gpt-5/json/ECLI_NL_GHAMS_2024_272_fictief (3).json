@@ -1,0 +1,216 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2024:272",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2024-02-06",
+  "datum_publicatie": "2024-02-09",
+  "parketnummer": "23-001730-23",
+  "veroordeelde_achternaam": "Laffray-de Gratie",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Maud",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "Tychosteeg",
+  "huisnummer": "66",
+  "postcode": "3937 OE",
+  "woonplaats": "Lageland",
+  "verdachten": [
+    {
+      "voornamen": "Maud",
+      "voorvoegsel": "",
+      "achternaam": "Laffray-de Gratie"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "stroomrichting": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "kader_buitenlandse_zaak": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2024-02-06",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": "",
+      "datum_zitting": "2024-01-23",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "SAN1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel (art. 36e Sr) - Verplichting tot betaling aan de Staat",
+      "type_erkende_leerstraf": {
+        "code": "",
+        "omschrijving": ""
+      },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": "1912512",
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": "1912512",
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "schadevergoedingsmaatregel": [],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling bij gebreke van betaling",
+        "soort_sanctiedeel": {
+          "code": "15",
+          "omschrijving": "Uit te voeren"
+        },
+        "hoeveelheid": {
+          "aantal": "382",
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2021-04-22",
+      "pleegtijdstip": "",
+      "pleegperiode": "12-11-2020 t/m 22-04-2021",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Woning van betrokkene (hennepkwekerij)",
+              "plaats": {
+                "naam": "Lageland"
+              },
+              "gemeente": {
+                "naam": ""
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk telen van hennepplanten",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "",
+              "omschrijving": "",
+              "uitvaardigende_instantie": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "SAN1",
+      "referentie_strafbaar_feit": "FEIT1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "FO-001",
+      "opmerking": "Controleer geboortedatum: in de tekst staat 'geboren te Eibergen op 19-02-1959 1976', wat inconsistent is. Verifieer juiste geboortedatum/jaar."
+    },
+    {
+      "id": "FO-002",
+      "opmerking": "Bevestig schrijfwijze van de achternaam en eventuele voorvoegsel: 'Laffray-de Gratie'. Is 'de' een voorvoegsel of onderdeel van de samengestelde achternaam?"
+    },
+    {
+      "id": "FO-003",
+      "opmerking": "Bevestig dat het adres (Tychosteeg 66, 3937 OE Lageland) correct is overgenomen en dat 'Lageland' de juiste woonplaats is."
+    },
+    {
+      "id": "FO-004",
+      "opmerking": "Verifieer of 'SOPL; Strafoplegging' de juiste codering is voor deze ontnemingsbeslissing in hoger beroep."
+    },
+    {
+      "id": "FO-005",
+      "opmerking": "Controleer of het nodig is zowel 'Totaal' als 'Uit te voeren' sanctiedelen voor de ontnemingsmaatregel vast te leggen en of de eenheid 'Eurocent' correct is."
+    },
+    {
+      "id": "FO-006",
+      "opmerking": "Bevestig de maximale gijzeling van 382 dagen; dit lijkt zeer hoog in verhouding tot het bedrag."
+    },
+    {
+      "id": "FO-007",
+      "opmerking": "Overweeg aanvullen van wetsartikelen voor het strafbaar feit (Opiumwet art. 3 en 11; diefstal elektriciteit art. 310/311 Sr) op basis van het strafdossier; in dit arrest niet expliciet genoemd."
+    },
+    {
+      "id": "FO-008",
+      "opmerking": "Controleer of koppeling van de ontnemingsmaatregel aan een expliciet strafbaar feit nodig is binnen dit registratiesysteem; indien niet, verwijder incident/koppeling."
+    }
+  ]
+}

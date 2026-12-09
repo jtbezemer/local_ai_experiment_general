@@ -1,0 +1,498 @@
+{
+  "ecli": "ECLI:NL:RBLIM:2020:2140",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Limburg",
+  "datum_uitspraak": "2020-03-13",
+  "datum_publicatie": "2020-03-13",
+  "parketnummer": "03/659193-18",
+  "veroordeelde_achternaam": "Swart",
+  "veroordeelde_voorvoegsel": "de",
+  "veroordeelde_voornamen": "Jenna",
+  "veroordeelde_voorletters": "J.",
+  "veroordeelde_geboortedatum": "1987-03-14",
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Marijnpad",
+  "huisnummer": "654",
+  "postcode": "3201TT",
+  "woonplaats": "Hengstdijk",
+  "verdachten": [
+    {
+      "voornamen": "Jenna",
+      "voorvoegsel": "de",
+      "achternaam": "Swart"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Luke",
+      "voorvoegsel": "",
+      "achternaam": "Everde",
+      "rol": "Slachtoffer van wederrechtelijke vrijheidsberoving en benadeelde partij; in de bewijsvoering aangeduid als een zesjarig meisje."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2020-03-13",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Rechtbank Limburg",
+      "kanton": null,
+      "datum_zitting": "2020-02-28",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [
+    {
+      "indicatie_buitenland": false,
+      "toezichthoudende_instantie": {
+        "instantie_code": null,
+        "naam": "Reclassering Nederland"
+      }
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [
+        {
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "De veroordeelde mag zich voor het einde van de proeftijd van drie jaren niet aan een strafbaar feit schuldig maken."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [
+            {
+              "aantal": 3,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          ],
+          "termijn_afronding": [],
+          "omschrijving": "Meldplicht: binnen drie dagen na het onherroepelijk worden van het vonnis melden bij Reclassering Nederland, Slachthuisstraat 31, 6041 CB Roermond. Daarna gedurende de proeftijd blijven melden op door de reclassering te bepalen tijdstippen, zo frequent en zo lang als de reclassering noodzakelijk acht."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "De veroordeelde dient zich gedurende de proeftijd te houden aan de aanwijzingen van de reclassering."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Ambulante behandeling gedurende de proeftijd door FFP de Horst of een soortgelijke zorgverlener, te bepalen door de reclassering. De behandeling duurt zoveel korter als de reclassering in overleg met de behandelaars nodig acht. De veroordeelde moet zich houden aan de huisregels en aanwijzingen van de zorgverlener voor de behandeling."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Drugsverbod: de veroordeelde gebruikt geen drugs en werkt mee aan controle door urineonderzoek. De reclassering bepaalt de frequentie van de controles."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Contactverbod: gedurende de proeftijd op geen enkele wijze direct of indirect contact opnemen, zoeken of hebben met Luke Everde, zolang het Openbaar Ministerie dit verbod nodig vindt."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Locatieverbod: gedurende de proeftijd niet aanwezig zijn in de straten Teundreef en Simonweg te Leeuwarden, zolang het Openbaar Ministerie dit noodzakelijk vindt."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Gedurende de proeftijd medewerking verlenen aan identiteitsvaststelling door het nemen van een of meer vingerafdrukken of het ter inzage aanbieden van een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Gedurende de proeftijd medewerking verlenen aan het reclasseringstoezicht als bedoeld in artikel 14c, zesde lid, Wetboek van Strafrecht, met inbegrip van huisbezoeken en het zich melden bij de reclassering zo vaak en zo lang als de reclassering noodzakelijk acht."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 365,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "03",
+            "omschrijving": "Voorwaardelijk"
+          },
+          "hoeveelheid": {
+            "aantal": 182,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "Taakstraf",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 60,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 60,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Uren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Hechtenis",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 30,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "sanctie_3",
+      "volgnummer": "3",
+      "soort_sanctie": "Betaling toegewezen vordering benadeelde partij",
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan Luke Everde van EUR 1000.00 aan immateriële schade, te vermeerderen met wettelijke rente vanaf 6 juni 2018 tot de dag van volledige voldoening. De proceskosten zijn begroot op nihil. Betaling aan de Staat op grond van de schadevergoedingsmaatregel doet deze betalingsverplichting in zoverre vervallen en omgekeerd."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 100000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "sanctie_4",
+      "volgnummer": "4",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Hoofdelijke verplichting tot betaling aan de Staat ten behoeve van Luke Everde van EUR 1000.00, vermeerderd met wettelijke rente vanaf 6 juni 2018 tot volledige voldoening. Betaling aan de benadeelde partij doet deze verplichting in zoverre vervallen en omgekeerd. Gijzeling heft de betalingsverplichting niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 100000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 100000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [
+                {
+                  "bedrag": "EUR 1000.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2018-06-06",
+                    "bedrag": "EUR 1000.00",
+                    "omschrijving": "Immateriële schade door wederrechtelijke vrijheidsberoving van Luke Everde."
+                  }
+                }
+              ],
+              "materiele_schade": []
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 20,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2018-06-06",
+      "pleegtijdstip": null,
+      "pleegperiode": "Op 6 juni 2018 omstreeks 18:00 uur; de vrijheidsberoving duurde enkele minuten.",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Gangpad/brandgang bij de kruising van Teundreef en Simonweg; vervolgens in een auto.",
+              "plaats": {
+                "naam": "Leeuwarden"
+              },
+              "gemeente": {
+                "naam": "Leeuwarden"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk iemand wederrechtelijk van de vrijheid beroven en beroofd houden.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "282",
+              "omschrijving": "Wetboek van Strafrecht, artikel 282: opzettelijke wederrechtelijke vrijheidsberoving.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "14a",
+              "omschrijving": "Wetboek van Strafrecht, artikel 14a: voorwaardelijke veroordeling.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "14b",
+              "omschrijving": "Wetboek van Strafrecht, artikel 14b: proeftijd.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "14c",
+              "omschrijving": "Wetboek van Strafrecht, artikel 14c: voorwaarden en reclasseringstoezicht; het vonnis verwijst tevens naar het zesde lid.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "22c",
+              "omschrijving": "Wetboek van Strafrecht, artikel 22c: taakstraf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "22d",
+              "omschrijving": "Wetboek van Strafrecht, artikel 22d: vervangende hechtenis bij taakstraf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "36f",
+              "omschrijving": "Wetboek van Strafrecht, artikel 36f: schadevergoedingsmaatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "1 Wet op de identificatieplicht",
+              "omschrijving": "Wet op de identificatieplicht, artikel 1: identiteitsbewijzen; genoemd bij de voorwaarde inzake identiteitsvaststelling.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_3",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_4",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de identiteit en geboortedatum van het slachtoffer. Luke Everde wordt herhaaldelijk als zesjarig meisje aangeduid, maar het contactverbod vermeldt geboorte op 22 augustus 1991 te Veenhorst. Deze gegevens zijn onderling onverenigbaar."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de persoonsgegevens van de veroordeelde aan de hand van de oorspronkelijke bron. De geboortedatum is afgeleid uit de onregelmatig geformuleerde regel 'geboren te 14 maart 1987 te Lindedam'. Het geslacht is als man opgenomen op basis van de herhaalde mannelijke aanduidingen in de uitspraak."
+    },
+    {
+      "id": "3",
+      "opmerking": "Stel de exacte aftrek van voorarrest vast. De rechtbank beveelt aftrek, maar noemt geen aantal dagen. Het onvoorwaardelijke strafdeel bedraagt 183 dagen vóór aftrek; de resterende executieduur kan niet uit de aangeleverde tekst worden vastgesteld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Vul de systeemcodes voor sanctiesoorten, de toezichthoudende instantie en de incidentbeslissing 'Strafbaar' aan. De benodigde mapping ontbreekt; sanctiesoorten zijn daarom tekstueel weergegeven en voor 'Strafbaar' is de tabelwaarde '?' overgenomen."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de registratie van de civiele betalingsveroordeling naast de schadevergoedingsmaatregel. Beide zijn opgenomen om alle opgelegde verplichtingen vast te leggen, maar betreffen dezelfde hoofdsom van EUR 1000.00 en mogen niet als twee cumulatieve schulden worden geëxecuteerd."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer het woord 'hoofdelijk' bij de schadevergoedingsmaatregel: de uitspraak noemt slechts één verdachte en geen medeveroordeelde. De formulering is letterlijk overgenomen."
+    },
+    {
+      "id": "7",
+      "opmerking": "De beslissing noemt 20 dagen gijzeling, maar spreekt aansluitend over 'vervangende hechtenis'. De geregistreerde dwangmaatregel is gijzeling; de betalingsverplichting blijft bestaan."
+    },
+    {
+      "id": "8",
+      "opmerking": "De indicatoren voor beslag, militaire status en buitenlandse overdracht zijn op false gezet omdat de uitspraak daarvan geen melding maakt. Controleer deze desgewenst in de zaakadministratie."
+    },
+    {
+      "id": "9",
+      "opmerking": "Controleer voor de definitieve artikelregistratie de historische versies van de genoemde wetsartikelen op 6 juni 2018. De uitspraak verklaart de destijds geldende versies toe te passen; een externe versiecontrole is niet uitgevoerd."
+    }
+  ]
+}

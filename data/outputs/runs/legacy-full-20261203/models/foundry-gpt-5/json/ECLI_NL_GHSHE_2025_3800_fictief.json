@@ -1,0 +1,226 @@
+{
+  "ecli": "ECLI:NL:GHSHE:2025:3800",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof 's-Hertogenbosch",
+  "datum_uitspraak": "2025-11-14",
+  "datum_publicatie": "2026-02-18",
+  "parketnummer": "20-002636-21",
+  "veroordeelde_achternaam": "Neustrië",
+  "veroordeelde_voorvoegsel": "van",
+  "veroordeelde_voornamen": "Daniël Luitgardis",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "Diondreef",
+  "huisnummer": "2",
+  "postcode": "6662 EL",
+  "woonplaats": "Oudenhoorn",
+  "verdachten": [
+    {
+      "voornamen": "Daniël Luitgardis",
+      "voorvoegsel": "van",
+      "achternaam": "Neustrië"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "stroomrichting": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "kader_buitenlandse_zaak": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "land": "",
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Oost-Brabant",
+      "parketnummer": "01-995004-19",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2025-11-14",
+      "soort_rechtsprekend_forum": "Economische kamer",
+      "rechtsprekende_instantie": "Gerechtshof 's-Hertogenbosch",
+      "kanton": "",
+      "datum_zitting": null,
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel (art. 36e Sr)",
+      "type_erkende_leerstraf": {
+        "code": "",
+        "omschrijving": ""
+      },
+      "indicatie_nachtdetentie": false,
+      "indicatie_elektronisch_toezicht": false,
+      "indicatie_tbs_gemaximeerd": false,
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "Ontneming van wederrechtelijk verkregen voordeel",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6667600,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 6667600,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "schadevergoedingsmaatregel": [],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling (art. 6:6:25 Sv; max. 1080 dagen bepaald)",
+        "soort_sanctiedeel": {
+          "code": "15",
+          "omschrijving": "Uit te voeren"
+        },
+        "hoeveelheid": {
+          "aantal": 1080,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "",
+      "pleegtijdstip": "",
+      "pleegperiode": "01-01-2015 tot en met 31-12-2016",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Onbekend in Nederland",
+              "plaats": {
+                "naam": ""
+              },
+              "gemeente": {
+                "naam": ""
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Overtreding van een voorschrift gesteld bij artikel 20, eerste lid, Meststoffenwet, opzettelijk begaan door een rechtspersoon; feitelijk leiding gegeven aan de verboden gedraging; meermalen gepleegd",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Meststoffenwet art. 20 lid 1",
+              "omschrijving": "Overtreding voorschrift inzake pluimvee/pluimveerechten",
+              "uitvaardigende_instantie": "Wetgever NL"
+            },
+            {
+              "code": "Wetboek van Strafrecht art. 51",
+              "omschrijving": "Strafbaarheid rechtspersoon en feitelijke leiding",
+              "uitvaardigende_instantie": "Wetgever NL"
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "HF-001",
+      "opmerking": "Controleer geboortedatum: in tekst staat 'geboren ... op 03-10-2013 1969'; vermoedelijk OCR-fout en bedoeld 03-10-1969. Bevestigen aan bronbestand."
+    },
+    {
+      "id": "HF-002",
+      "opmerking": "Controleer adresgegevens: 'Diondreef 2, 6662 EL Oudenhoorn' lijkt inconsistent (postcode 6662 EL past niet bij Oudenhoorn). Verifieer juiste postcode/woonplaats."
+    },
+    {
+      "id": "HF-003",
+      "opmerking": "Bevestig spelling van naam met diacritics: 'Daniël Luitgardis van Neustrië'."
+    },
+    {
+      "id": "HF-004",
+      "opmerking": "Bevestig kwalificatie en opgenomen wetsartikelen (Meststoffenwet art. 20 lid 1; Sr art. 51) m.b.t. de onderliggende strafzaak (01-995004-19)."
+    },
+    {
+      "id": "HF-005",
+      "opmerking": "Valideer of het opnemen van 'gijzeling 1080 dagen' als vervangende sanctie in de ontnemingsmaatregel conform registratieregels is (NB: analoog aan schadevergoedingsmaatregel)."
+    },
+    {
+      "id": "HF-006",
+      "opmerking": "Overweeg koppeling van sanctie aan strafbaar feit (koppeling_sanctie_strafbaar_feit). Het template vereist dit doorgaans; identificatie van het feit ontbreekt in het schema."
+    },
+    {
+      "id": "HF-007",
+      "opmerking": "Controleer 'gerelateerde_zaak' gegevens: parketnummer en instantie (01-995004-19; Rechtbank Oost-Brabant) en of dit correct als Strafzaak EA is vastgelegd."
+    }
+  ]
+}

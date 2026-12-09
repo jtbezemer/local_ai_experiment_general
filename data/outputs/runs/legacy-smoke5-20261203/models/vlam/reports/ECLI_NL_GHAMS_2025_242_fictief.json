@@ -1,0 +1,71 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2025_242_fictief",
+  "source_file": "ECLI_NL_GHAMS_2025_242_fictief.pdf",
+  "model_id": "vlam",
+  "model_name": "VLAM Medium (prepaid)",
+  "run_label": "smoke5-20261203",
+  "input_fingerprint": "c1c8c0f9045e320da9185f51f89136e02add68b0d3eebbd669049a401a04efd2",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 76502,
+    "input_tokens": 9637,
+    "output_tokens": 2203,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-000482-24",
+      "actual": "23-000482-24"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "The candidate preserves core case metadata and sanction quantities, but misrecords personal details, merges distinct offenses, assigns an incorrect offense decision, and creates invalid sanction-to-offense references. Required fields and most human-review issues are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, case number, dates, and procedure match. Name segmentation and all address fields differ; initials omit the period. The forum is incorrect, kanton is empty rather than null, and foreign transfer is false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Both task sanctions, their total hours, conditions, and replacement detention durations are substantively correct; 14 days equals two weeks. Both sanctions omit the required 'Uit te voeren' parts and type_erkende_leerstraf fields."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Both theft descriptions and articles 310 and 311 appear, but two separate offenses are merged into one. The decision incorrectly states guilt without punishment instead of 'Strafbaar'; offense identifiers and issuing-authority fields are absent, and legal provision codes differ."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The original TUL case and its enforcement reference are correct. Two additional cases are structurally registered beyond the expected related-case list. Both offense links target an undefined identifier, and the TUL sanction is incorrectly linked to the current offenses."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The JSON body is parseable and flags birth-date and address uncertainty, but chooses an unsupported birth date and omits most required review issues. Missing fields include toezicht, koppeling_sanctie_betalingsregeling, and offense identifiers; several required null values and nested structures differ."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"The candidate preserves core case metadata and sanction quantities, but misrecords personal details, merges distinct offenses, assigns an incorrect offense decision, and creates invalid sanction-to-offense references. Required fields and most human-review issues are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, case number, dates, and procedure match. Name segmentation and all address fields differ; initials omit the period. The forum is incorrect, kanton is empty rather than null, and foreign transfer is false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Both task sanctions, their total hours, conditions, and replacement detention durations are substantively correct; 14 days equals two weeks. Both sanctions omit the required 'Uit te voeren' parts and type_erkende_leerstraf fields.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Both theft descriptions and articles 310 and 311 appear, but two separate offenses are merged into one. The decision incorrectly states guilt without punishment instead of 'Strafbaar'; offense identifiers and issuing-authority fields are absent, and legal provision codes differ.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The original TUL case and its enforcement reference are correct. Two additional cases are structurally registered beyond the expected related-case list. Both offense links target an undefined identifier, and the TUL sanction is incorrectly linked to the current offenses.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The JSON body is parseable and flags birth-date and address uncertainty, but chooses an unsupported birth date and omits most required review issues. Missing fields include toezicht, koppeling_sanctie_betalingsregeling, and offense identifiers; several required null values and nested structures differ.\"\n    }\n  ]\n}",
+    "latency_ms": 13737,
+    "input_tokens": 5486,
+    "output_tokens": 577,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-smoke5-20261203",
+  "legacy_source_file": "data/outputs/vlam/smoke5-20261203/ECLI_NL_GHAMS_2025_242_fictief.json",
+  "output_file": "data/outputs/runs/legacy-smoke5-20261203/models/vlam/json/ECLI_NL_GHAMS_2025_242_fictief.json",
+  "response_file": "data/outputs/runs/legacy-smoke5-20261203/models/vlam/responses/ECLI_NL_GHAMS_2025_242_fictief.txt"
+}

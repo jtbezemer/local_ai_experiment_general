@@ -1,0 +1,151 @@
+```json
+{
+    "ecli": "ECLI:NL:GHAMS:2024:2219",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-08-02",
+    "datum_publicatie": "2024-08-12",
+    "parketnummer": "23-003023-23",
+
+    "veroordeelde_achternaam": "Lamotte",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jamie Lamotte",
+    "veroordeelde_voorletters": "",
+
+    "verdachten": [
+        {
+            "voornamen": "Jamie Lamotte",
+            "voorvoegsel": "",
+            "achternaam": "Lamotte"
+        }
+    ],
+
+    "slachtoffers": [],
+
+    "type_procedure": {
+        "code": "02",
+        "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+        "code": "02",
+        "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+
+    "beslissing_rechtspraak": [
+        {
+            "soort_beslissing": {
+                "code": "SOPL",
+                "omschrijving": "Strafoplegging"
+            },
+            "type_uitspraak": {
+                "code": "02",
+                "omschrijving": "Arrest"
+            },
+            "datum_uitspraak": "2024-08-02",
+            "soort_rechtsprekend_forum": "strafkamer",
+            "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+            "indicatie_verstek": false,
+            "indicatie_tegenspraak": true
+        }
+    ],
+
+    "sanctie": [
+        {
+            "identificatie_code": "SANCTIE_001",
+            "volgnummer": "01",
+            "soort_sanctie": "Gevangenisstraf",
+            "indicatie_dadelijk_uitvoerbaar": false,
+            "sanctiedeel": [
+                {
+                    "soort_sanctiedeel": {
+                        "code": "02",
+                        "omschrijving": "Totaal"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 7,
+                        "eenheid": {
+                            "code": "02",
+                            "omschrijving": "Dagen"
+                        }
+                    }
+                },
+                {
+                    "soort_sanctiedeel": {
+                        "code": "04",
+                        "omschrijving": "Aftrek voorarrest"
+                    },
+                    "hoeveelheid": {
+                        "aantal": 0,
+                        "eenheid": {
+                            "code": "02",
+                            "omschrijving": "Dagen"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+
+    "incident": [
+        {
+            "strafbaar_feit": [
+                {
+                    "soort_beslissing": {
+                        "code": "46",
+                        "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+                    },
+                    "kwalificatie": "Diefstal",
+                    "indicatie_ad_informandum": false,
+                    "wetsartikel": [
+                        {
+                            "code": "Art. 310 Sr",
+                            "omschrijving": "Diefstal",
+                            "uitvaardigende_instantie": ""
+                        },
+                        {
+                            "code": "Art. 27 Sr",
+                            "omschrijving": "Aftrek voorarrest",
+                            "uitvaardigende_instantie": ""
+                        },
+                        {
+                            "code": "Art. 63 Sr",
+                            "omschrijving": "Toevoeging toepasselijke wettelijke voorschriften",
+                            "uitvaardigende_instantie": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+
+    "koppeling_sanctie_strafbaar_feit": [
+        {
+            "referentie_sanctie": "SANCTIE_001",
+            "referentie_strafbaar_feit": "FEIT_001"
+        }
+    ],
+
+    "menselijke_opvolging": [
+        {
+            "id": 1,
+            "opmerking": "Controleer of de geboortedatum (1991 of 1970) en geboorteplaats (Heumen, Oostenrijk) correct zijn ingescand. Origineel document vermeldt 'geboren: op 21-12-1970 1991 te Heumen (Oostenrijk)'"
+        },
+        {
+            "id": 2,
+            "opmerking": "Controleer of de woonplaats 'zonder bekende woon- of verblijfplaats' correct is uitgesloten uit de velocity económica."
+        },
+        {
+            "id": 3,
+            "opmerking": "Controleer of de sanctie (gevangenisstraf van 7 dagen met aftrek) en de koppeling met de strafbare feiten correct zijn weergegeven."
+        }
+    ]
+}
+```

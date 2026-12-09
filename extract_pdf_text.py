@@ -10,8 +10,8 @@ PDF_DIR = ROOT / "data" / "pdfs"
 TEXT_DIR = ROOT / "data" / "extracted_text"
 
 
-def extract_all_pdf_text() -> list[tuple[str, str]]:
-    pdf_files = sorted(PDF_DIR.glob("*.pdf"))
+def extract_all_pdf_text(stems: set[str] | None = None) -> list[tuple[str, str]]:
+    pdf_files = [path for path in sorted(PDF_DIR.glob("*.pdf")) if stems is None or path.stem in stems]
     if not pdf_files:
         raise FileNotFoundError(f"Geen PDF-bestanden gevonden in {PDF_DIR}")
     TEXT_DIR.mkdir(parents=True, exist_ok=True)

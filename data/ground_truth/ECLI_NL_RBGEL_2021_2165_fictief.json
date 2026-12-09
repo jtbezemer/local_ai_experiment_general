@@ -1,0 +1,293 @@
+{
+  "ecli": "ECLI:NL:RBGEL:2021:2165",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+  "datum_uitspraak": "2021-04-15",
+  "datum_publicatie": "2021-05-21",
+  "parketnummer": "05/720347-17",
+  "veroordeelde_achternaam": "Dennenberg-van den Nieuwenhuijsen",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Jari",
+  "veroordeelde_voorletters": "J.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Fayring",
+  "huisnummer": "280",
+  "postcode": "5583 JF",
+  "woonplaats": "Noordscheschut",
+  "verdachten": [
+    {
+      "voornamen": "Jari",
+      "voorvoegsel": "",
+      "achternaam": "Dennenberg-van den Nieuwenhuijsen"
+    },
+    {
+      "voornamen": "Twan",
+      "voorvoegsel": "",
+      "achternaam": "Carnotte"
+    },
+    {
+      "voornamen": "Bilal",
+      "voorvoegsel": "",
+      "achternaam": "Krabbe-Heyne"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Enexis",
+      "rol": "Rechtspersoon aan wie de volgens feit 2 weggenomen elektriciteit toebehoorde; verdachte is van dit feit vrijgesproken."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2021-04-15",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Gelderland",
+      "kanton": null,
+      "datum_zitting": "2021-04-15",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 21,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": null
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": null,
+      "pleegperiode": "2017-10-02 tot en met 2017-10-31",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Perceel Davidbaan 9, 8210 PU Zaltbommel; woonboerderij en grote schuur",
+              "plaats": {
+                "naam": "Zuidwolde"
+              },
+              "gemeente": {
+                "naam": "De Wolden"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1_voorbereiding",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Medeplegen van: om een feit, bedoeld in het vierde lid van artikel 10 van de Opiumwet, voor te bereiden of te bevorderen, voorwerpen en stoffen voorhanden hebben, waarvan hij weet of ernstige reden heeft om te vermoeden dat zij bestemd zijn tot het plegen van dat feit.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "47 Sr",
+              "omschrijving": "Artikel 47 van het Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63 Sr",
+              "omschrijving": "Artikel 63 van het Wetboek van Strafrecht",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "10a Opiumwet",
+              "omschrijving": "Artikel 10a van de Opiumwet",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "13 Opiumwet",
+              "omschrijving": "Artikel 13 van de Opiumwet",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": null,
+      "pleegperiode": "2017-06-01 tot en met 2017-10-31",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Perceel Davidbaan 9, 8210 PU Zaltbommel",
+              "plaats": {
+                "naam": "Zuidwolde"
+              },
+              "gemeente": {
+                "naam": "De Wolden"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1_productie",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegde productie van MDMA en amfetamine, tezamen en in vereniging met anderen; niet bewezen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": null,
+      "pleegperiode": "2017-06-01 tot en met 2017-10-31",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Drugslab op het perceel Davidbaan 9, 8210 PU Zaltbommel",
+              "plaats": {
+                "naam": "Zuidwolde"
+              },
+              "gemeente": {
+                "naam": "De Wolden"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegde diefstal van elektriciteit toebehorende aan Enexis, tezamen en in vereniging met anderen, door middel van braak en/of verbreking; niet bewezen.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1_voorbereiding"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortegegevens in de oorspronkelijke uitspraak of het persoonsdossier. De aangeleverde tekst vermeldt tegenstrijdig: 'geboren op 24-07-1993 1988 in Radewijk'. Geboortedatum en geboortejaar zijn daarom niet ingevuld. Beide genoemde jaren wijzen op meerderjarigheid tijdens de pleegperiode."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het woonadres: Fayring 280, 5583 JF Noordscheschut is letterlijk overgenomen. Controleer tevens de registratie van de samengestelde achternaam Dennenberg-van den Nieuwenhuijsen. Geslacht is afgeleid uit de mannelijke verwijzingen in de uitspraak, niet uit een expliciet persoonsgegeven."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de pleeglocatie. De tenlastelegging en bewezenverklaring noemen Zuidwolde, gemeente De Wolden, maar het vermelde perceeladres luidt Davidbaan 9, 8210 PU Zaltbommel. Deze tegenstrijdigheid is niet zelfstandig gecorrigeerd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer de opmaak van de bewezenverklaring in de oorspronkelijke PDF. In de aangeleverde tekst lijken doorhalingen niet behouden. De afzonderlijke vrijspraak van productie onder feit 1 en de bewezen voorbereidingshandelingen zijn gebaseerd op de bewijsoverwegingen en de kwalificatie."
+    },
+    {
+      "id": "5",
+      "opmerking": "Bepaal het aantal af te trekken dagen verzekering en voorlopige hechtenis uit de detentiegegevens. De rechtbank beveelt aftrek, maar noemt geen aantal; het sanctiedeel Aftrek voorarrest heeft daarom een onbekende hoeveelheid."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de technische codering van Gevangenisstraf en de incidentbeslissing Strafbaar. Voor de sanctie ontbreekt een mapping in het template; voor Strafbaar bevat de aangeleverde tabel uitsluitend de placeholder '?'. De toegevoegde identificatiecodes bij strafbare feiten dienen om de sanctiekoppeling eenduidig te maken."
+    },
+    {
+      "id": "7",
+      "opmerking": "De uitspraak vermeldt geen conservatoir beslag, openstaand beslagbedrag of buitenlandse overdracht. De bijbehorende indicaties zijn als false geregistreerd op basis van het ontbreken van een vermelding; controleer zo nodig het zaakdossier."
+    },
+    {
+      "id": "8",
+      "opmerking": "Het onderzoek vond plaats op 6 februari 2018, 30 augustus 2018, 26 maart 2020, 25 maart 2021 en 15 april 2021. Het enkelvoudige veld datum_zitting bevat de laatstgenoemde datum. Amin Schipper wordt genoemd als herkende betrokkene, maar niet expliciet als medeverdachte en is daarom niet in de verdachtenlijst opgenomen."
+    },
+    {
+      "id": "9",
+      "opmerking": "Enexis is bij gebrek aan een apart veld voor rechtspersonen onder achternaam geregistreerd als de gestelde benadeelde van feit 2. Er is geen schadevergoeding opgelegd. De geëiste geldboete van EUR 40000 en 235 dagen vervangende hechtenis zijn niet opgelegd en zijn daarom niet als sancties opgenomen."
+    }
+  ]
+}

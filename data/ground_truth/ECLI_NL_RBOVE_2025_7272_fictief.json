@@ -1,0 +1,214 @@
+{
+  "ecli": "ECLI:NL:RBOVE:2025:7272",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Overijssel",
+  "datum_uitspraak": "2025-12-11",
+  "datum_publicatie": "2025-12-11",
+  "parketnummer": "84.267243.24",
+  "veroordeelde_achternaam": "Floor Stoffelsz B.V.",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Floor Stoffelsz B.V."
+    },
+    {
+      "voornamen": "Imran",
+      "voorvoegsel": "",
+      "achternaam": "Beernink"
+    },
+    {
+      "voornamen": "Thijmen",
+      "voorvoegsel": "van",
+      "achternaam": "Rheineck"
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Lindervonk B.V."
+    },
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Veenkompas B.V."
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Staat der Nederlanden",
+      "rol": "Benadeelde overheid door gemiste belastinginkomsten; het vonnis noemt een fiscaal nadeel van EUR 92829.00. Geen benadeelde-partijvordering vermeld."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2025-12-11",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Overijssel",
+      "kanton": null,
+      "datum_zitting": "2025-11-27",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Geldboete",
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 4600000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": null
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2021-01-01 tot en met 2022-04-22",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Rieterveld en/of Korenlind, in elk geval in Nederland",
+              "plaats": {
+                "naam": null
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Opzettelijk een bij de belastingwet voorziene aangifte onjuist of onvolledig doen, terwijl het feit ertoe strekt dat te weinig belasting wordt geheven, gepleegd door een rechtspersoon, meermalen gepleegd.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "AWR 69 lid 2",
+              "omschrijving": "Algemene wet inzake rijksbelastingen, artikel 69 lid 2: opzettelijk onjuist of onvolledig doen van een bij de belastingwet voorziene aangifte, terwijl het feit ertoe strekt dat te weinig belasting wordt geheven.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 23",
+              "omschrijving": "Wetboek van Strafrecht, artikel 23: geldboete.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 51",
+              "omschrijving": "Wetboek van Strafrecht, artikel 51: strafbare feiten begaan door rechtspersonen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 57",
+              "omschrijving": "Wetboek van Strafrecht, artikel 57: meerdaadse samenloop.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ],
+      "betalingsregeling": []
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "De veroordeelde is een rechtspersoon. De volledige statutaire naam is bij gebrek aan een rechtspersoonsnaamveld opgenomen in veroordeelde_achternaam. Geboortedatum en geslacht zijn niet van toepassing. Controleer de gewenste registratie van rechtspersonen en de toepasselijkheid van de code Volwassenenstrafrecht."
+    },
+    {
+      "id": "2",
+      "opmerking": "Het adres is onvolledig en ambigu: de vennootschap is 'gevestigd aan de Korenlind' en heeft 'als postadres de Rieterveld'. Huisnummer, postcode en eenduidige woonplaats ontbreken. Dezelfde aanduidingen komen als pleeglocaties voor. Verifieer het vestigingsadres en de geografische betekenis van deze aanduidingen."
+    },
+    {
+      "id": "3",
+      "opmerking": "Het vonnis noemt terechtzittingen op 17 maart 2025 en 27 november 2025. Omdat het template één datum_zitting toestaat, is de laatste zittingsdatum opgenomen."
+    },
+    {
+      "id": "4",
+      "opmerking": "Onder 4.4.6 wordt verdachte uitdrukkelijk vrijgesproken van medeplegen. In de aangeleverde tekst van de bewezenverklaring staan nog alternatieven zoals 'tezamen en in vereniging' en 'alleen', mogelijk doordat doorhalingen niet zijn overgenomen. Controleer de oorspronkelijke opmaak; de kwalificatie en registratie zijn gebaseerd op zelfstandig daderschap van de rechtspersoon."
+    },
+    {
+      "id": "5",
+      "opmerking": "De bewezenverklaring noemt de periode 1 januari 2021 tot en met 22 april 2022. Onder 4.4.1 staat dat de aangiften daadwerkelijk binnenkwamen tussen 30 april 2021 en 22 april 2022. De pleegperiode is overgenomen uit de bewezenverklaring; afzonderlijke indieningsdatums ontbreken."
+    },
+    {
+      "id": "6",
+      "opmerking": "Voor Geldboete ontbreekt een sanctiecodetabel; daarom is de sanctiesoort beschrijvend opgenomen. De aangeleverde tabel gebruikt '?' voor Strafbaar. Verifieer beide waarden tegen de toepasselijke systeemtabellen. Aan het strafbare feit is identificatie_code toegevoegd om de verplichte sanctiekoppeling te kunnen vastleggen."
+    },
+    {
+      "id": "7",
+      "opmerking": "Lindervonk B.V. en Veenkompas B.V. zijn als medeverdachte ondernemingen opgenomen op basis van paragraaf 7.3. De tekst bevat elders dubbele rechtsvormaanduidingen ('B.V. B.V.') en onduidelijkheden in de vennootschapsstructuur. Verifieer de exacte statutaire namen. De afzonderlijke zaken zijn niet opgenomen als gerelateerde tenuitvoerleggingszaken, omdat geen tenuitvoerlegging van eerdere voorwaardelijke straffen is vermeld."
+    },
+    {
+      "id": "8",
+      "opmerking": "De Staat der Nederlanden is opgenomen als inhoudelijk benadeelde, niet als formeel gevoegde benadeelde partij. Het fiscale nadeel van EUR 92829.00 is geen opgelegde financiële sanctie. Alleen de geldboete van EUR 46000.00 is opgelegd; geen schadevergoedingsmaatregel, ontnemingsmaatregel of vervangende sanctie is vermeld."
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "ecli": "ECLI:NL:RBZWB:2025:6820",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+  "datum_uitspraak": "2025-10-09",
+  "datum_publicatie": "2025-10-09",
+  "parketnummer": "02/054079-25",
+  "veroordeelde_achternaam": "Ommeren",
+  "veroordeelde_voorvoegsel": "van",
+  "veroordeelde_voornamen": "Kyra",
+  "veroordeelde_voorletters": "K.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "Ulvenhout",
+  "verdachten": [
+    {
+      "voornamen": "Kyra",
+      "voorvoegsel": "van",
+      "achternaam": "Ommeren"
+    },
+    {
+      "voornamen": "Felix",
+      "voorvoegsel": "van",
+      "achternaam": "Baalen"
+    },
+    {
+      "voornamen": "Liz",
+      "voorvoegsel": "",
+      "achternaam": "Kok"
+    },
+    {
+      "voornamen": "Tobias",
+      "voorvoegsel": "van der",
+      "achternaam": "Plas"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "Molegraaf Groep",
+      "rol": "Bedrijf op wiens besloten haventerrein verdachte en een mededader wederrechtelijk verbleven na inklimming; geen natuurlijke persoon."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2025-10-09",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+      "kanton": null,
+      "datum_zitting": "2025-09-25",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [
+    {
+      "indicatie_buitenland": false,
+      "toezichthoudende_instantie": {
+        "instantie_code": null
+      }
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [
+        {
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Algemene voorwaarde: verdachte maakt zich voor het einde van de proeftijd niet schuldig aan een strafbaar feit."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Bijzondere voorwaarde: verdachte heeft of zoekt op geen enkele wijze, direct of indirect, contact met de medeverdachten Felix van Baalen, Liz Kok en Tobias van der Plas, zolang het openbaar ministerie dit verbod nodig vindt."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Van rechtswege geldende voorwaarde: verdachte verleent ten behoeve van het vaststellen van zijn identiteit medewerking aan het nemen van een of meer vingerafdrukken of biedt een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aan."
+        },
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Van rechtswege geldende voorwaarde: verdachte verleent medewerking aan het reclasseringstoezicht, waaronder huisbezoeken en het zich melden bij de reclassering zo vaak en zolang als de jeugdreclassering dit noodzakelijk acht. De reclassering krijgt opdracht toezicht te houden op de naleving van de bijzondere voorwaarden en verdachte daarbij te begeleiden."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 12,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "03",
+            "omschrijving": "Voorwaardelijk"
+          },
+          "hoeveelheid": {
+            "aantal": 6,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "sanctie_2",
+      "volgnummer": "2",
+      "soort_sanctie": "GEBV",
+      "indicatie_dadelijk_uitvoerbaar": false,
+      "proeftijd": [],
+      "omschrijving": "Vrijheidsbeperkende maatregel op grond van artikel 38v Wetboek van Strafrecht: verdachte mag zich gedurende 2 jaar niet ophouden in de containerhavens in Vlissingen en Rotterdam. Bij iedere overtreding geldt 2 weken vervangende hechtenis, met een totale duur van ten hoogste 6 maanden. Toepassing van de vervangende hechtenis heft de verplichtingen van de maatregel niet op. De maatregel is niet dadelijk uitvoerbaar.",
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "05",
+              "omschrijving": "Jaren"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Vervangende hechtenis per overtreding",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 2,
+          "eenheid": {
+            "code": "03",
+            "omschrijving": "Weken"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2025-02-20",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Westerlee, gemeente Vlissingen, zoals vermeld in de bewezenverklaring",
+              "plaats": {
+                "naam": "Westerlee"
+              },
+              "gemeente": {
+                "naam": "Vlissingen"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1_primair",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Medeplegen van opzettelijk handelen in strijd met het in artikel 2 onder A van de Opiumwet gegeven verbod; verlengde invoer van ongeveer 20 kilogram materiaal bevattende cocaïne. Eendaadse samenloop met feit 2.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Opiumwet artikel 1 lid 4",
+              "omschrijving": "Uitgebreide betekenis van binnen het grondgebied van Nederland brengen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Opiumwet artikel 2 onder A",
+              "omschrijving": "Verbod op het binnen of buiten het grondgebied van Nederland brengen van middelen van lijst I.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Opiumwet artikel 10 lid 5",
+              "omschrijving": "Strafbepaling voor opzettelijk handelen in strijd met artikel 2 onder A.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 47 lid 1 onder 1",
+              "omschrijving": "Medeplegen.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 55 lid 1",
+              "omschrijving": "Eendaadse samenloop met feit 2.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 14a",
+              "omschrijving": "Wettelijke grondslag voor de voorwaardelijke straf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 14b",
+              "omschrijving": "Proeftijd.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 14c",
+              "omschrijving": "Voorwaarden bij de voorwaardelijke straf.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 38v",
+              "omschrijving": "Vrijheidsbeperkende maatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 38w",
+              "omschrijving": "Vervangende hechtenis bij niet-naleving van de vrijheidsbeperkende maatregel.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2025-02-20",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Besloten haventerrein van Molegraaf Groep; bronadres: Suzesingel 0 3124 SO Uithoorn te Westerlee",
+              "plaats": {
+                "naam": "Westerlee"
+              },
+              "gemeente": {
+                "naam": "Vlissingen"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Medeplegen van het zich de toegang verschaffen tot een in een haven gelegen besloten plaats voor distributie/opslag/overslag van goederen door middel van inklimming. Eendaadse samenloop met feit 1 primair.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Wetboek van Strafrecht artikel 138aa lid 1",
+              "omschrijving": "Wederrechtelijk verblijf op een besloten plaats voor distributie, opslag of overslag van goederen in een haven.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 138aa lid 2",
+              "omschrijving": "Toegang verschaffen tot die besloten plaats door middel van braak of inklimming; bewezen is inklimming.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Wetboek van Strafrecht artikel 138aa lid 3 onder b",
+              "omschrijving": "Strafverzwaring wegens het plegen door twee of meer verenigde personen.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1_primair"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_1_primair"
+    },
+    {
+      "referentie_sanctie": "sanctie_2",
+      "referentie_strafbaar_feit": "feit_2"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum en het geboortejaar van de veroordeelde. De bron vermeldt letterlijk '31-08-2022 2004'; deze gegevens zijn tegenstrijdig. Daarom zijn beide velden null en is de indicatie minderjarig leeg. Het volwassenenstrafrecht is wel expliciet toegepast."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de persoonsgegevens aan de hand van de oorspronkelijke uitspraak. Ook de geboortedata van de medeverdachten bevatten tegenstrijdige jaartallen en de geboorteplaats van de veroordeelde wordt vermeld als 'Zuidwolde (Nigeria)'. Geslacht is afgeleid uit de consequent gebruikte mannelijke verwijzingen, niet uit een expliciete persoonsregistratie."
+    },
+    {
+      "id": "3",
+      "opmerking": "Verifieer de pleeglocatie. De bron combineert Westerlee, gemeente Vlissingen, met het adres 'Suzesingel 0 3124 SO Uithoorn'. Deze geografische gegevens zijn onderling inconsistent en zijn niet gecorrigeerd."
+    },
+    {
+      "id": "4",
+      "opmerking": "Vul het exacte aantal dagen aftrek voorarrest in vanuit de detentiegegevens. Het vonnis beveelt aftrek, maar noemt geen duur. Het onvoorwaardelijke strafdeel bedraagt 6 maanden vóór aftrek; de resterende uitvoeringsduur is niet vastgesteld."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer welke reclasseringsorganisatie het toezicht uitvoert en vul de instantiecode in. Het dictum noemt zowel reclassering als jeugdreclassering, terwijl volwassenenstrafrecht wordt toegepast."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de sanctiecodering in de doeltabellen. Voor gevangenisstraf en vervangende hechtenis zijn omschrijvingen gebruikt omdat de betreffende codetabel niet is aangeleverd. De gebiedsmaatregel is geregistreerd als GEBV."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer de registratie van de vervangende hechtenis bij de gebiedsmaatregel: 2 weken per overtreding, cumulatief maximaal 6 maanden. Het template biedt geen afzonderlijk veld voor dit cumulatieve maximum; dit is daarom in de omschrijving behouden. De hechtenis heft de maatregel niet op."
+    },
+    {
+      "id": "8",
+      "opmerking": "Controleer of Molegraaf Groep volgens de doelregistratie als slachtoffer moet worden opgenomen. Het bedrijf is de rechtstreeks getroffen terreinexploitant, maar wordt niet expliciet als slachtoffer of benadeelde partij aangeduid. Er zijn geen natuurlijke personen als slachtoffer genoemd."
+    },
+    {
+      "id": "9",
+      "opmerking": "De identificatievelden voor strafbare feiten zijn toegevoegd om de vereiste sanctiekoppelingen mogelijk te maken. Geboortedatum, geboortejaar en geslacht zijn eveneens toegevoegd op grond van de extractie-instructies, hoewel daarvoor geen velden in het template staan. Controleer de aansluiting op het doelschema."
+    },
+    {
+      "id": "10",
+      "opmerking": "De algemene wettelijke grondslagen voor strafoplegging en medeplegen zijn ter voorkoming van dubbele wetsartikelen eenmaal onder feit 1 opgenomen, maar gelden voor de gezamenlijke beslissing. Artikel 55 lid 2 is uitdrukkelijk niet toegepast; artikel 10a Opiumwet betreft uitsluitend het niet-beoordeelde subsidiaire alternatief en is daarom niet als bewezen feit geregistreerd."
+    },
+    {
+      "id": "11",
+      "opmerking": "Het contactverbod en het reclasseringstoezicht zijn verbonden aan de voorwaardelijke gevangenisstraf en niet als zelfstandige 38v-maatregelen opgelegd. Alleen het gebiedsverbod is een afzonderlijke 38v-maatregel. De door het OM gevorderde straf van 30 maanden en dadelijke uitvoerbaarheid zijn niet overgenomen."
+    }
+  ]
+}

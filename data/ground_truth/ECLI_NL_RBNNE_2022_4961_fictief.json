@@ -1,0 +1,138 @@
+{
+  "ecli": "ECLI:NL:RBNNE:2022:4961",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+  "datum_uitspraak": "2022-12-06",
+  "datum_publicatie": "2022-12-30",
+  "parketnummer": "17/880426-11",
+  "veroordeelde_achternaam": "Kramer",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Helena",
+  "veroordeelde_voorletters": "H.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": null,
+  "straatnaam": "Elizabethring",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "Zuidveen",
+  "verdachten": [
+    {
+      "voornamen": "Helena",
+      "voorvoegsel": "",
+      "achternaam": "Kramer"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "",
+      "voorvoegsel": "",
+      "achternaam": "",
+      "rol": "Partner van veroordeelde; genoemd als slachtoffer van huiselijk geweld in andere strafzaken, niet van een in deze beslissing berecht feit."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": null,
+        "omschrijving": null
+      },
+      "type_uitspraak": {
+        "code": null,
+        "omschrijving": null
+      },
+      "datum_uitspraak": "2022-12-06",
+      "soort_rechtsprekend_forum": "Meervoudige kamer",
+      "rechtsprekende_instantie": "Rechtbank Noord-Nederland, locatie Leeuwarden",
+      "kanton": null,
+      "datum_zitting": "2022-12-06",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gedeeltelijke herroeping van de voorwaardelijke invrijheidstelling",
+      "tenuitvoerlegging_referentie": [
+        {
+          "parketnummer": "17/880426-11"
+        }
+      ],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 100,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Deze uitspraak bevat geen nieuwe veroordeling voor ten laste gelegde feiten, maar een beslissing tot gedeeltelijke herroeping van de voorwaardelijke invrijheidstelling. De persoonsgegevens zijn opgenomen omdat de betrokkene uitdrukkelijk als veroordeelde wordt aangeduid en de eerdere veroordeling wordt vermeld. Controleer of deze uitvoeringsbeslissing binnen het digitaliseringsproces valt."
+    },
+    {
+      "id": "2",
+      "opmerking": "De geboortevermelding luidt letterlijk 'geboren op 02-01-1951 1992 te Drogteropslagen' en is tegenstrijdig. Controleer geboortedatum en geboortejaar in het oorspronkelijke document of de persoonsregistratie. Het geslacht is niet expliciet vermeld; de tekst gebruikt mannelijke voornaamwoorden. De minderjarigheid op de oorspronkelijke pleegdatum kan niet worden vastgesteld doordat die pleegdatum ontbreekt."
+    },
+    {
+      "id": "3",
+      "opmerking": "Het woonadres is vermeld als 'Elizabethring, Zuidveen', zonder huisnummer of postcode. Daarnaast staat dat veroordeelde thans gedetineerd is in Stichting Rechtshulp Veldraven. Controleer het actuele verblijfsadres en de juistheid van deze detentievermelding."
+    },
+    {
+      "id": "4",
+      "opmerking": "De tabellen en het template bieden geen passende soort_beslissing voor herroeping van voorwaardelijke invrijheidstelling. Ook sluit het beslissingsblok een beschikking expliciet uit. Daarom zijn soort_beslissing en type_uitspraak niet gecodeerd. Bepaal de juiste registratie van deze als 'beslissing' aangeduide uitspraak; registreer haar niet zonder meer als een nieuw strafopleggend vonnis."
+    },
+    {
+      "id": "5",
+      "opmerking": "De rechtbank beveelt uitsluitend gedeeltelijke herroeping van de v.i. voor 100 dagen. Controleer de systeemcode voor deze executiebeslissing. De oorspronkelijke gevangenisstraf van acht jaren, eerdere herroepingen van 76, 180, 365 en 150 dagen en de eerdere proeftijdverlenging van 365 dagen zijn niet opnieuw opgelegd en daarom niet als afzonderlijke sancties opgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "De genoemde meldplicht, het contactverbod, het drugs- en alcoholverbod, de ambulante behandeling, begeleid wonen of maatschappelijke opvang, inspanningen voor woonruimte en dagbesteding en medewerking aan schuldhulpverlening en financieel inzicht zijn bestaande v.i.-voorwaarden uit het wijzigingsbesluit van 17 oktober 2021. Deze beslissing legt ze niet opnieuw op. De bestaande proeftijd eindigt volgens de uitspraak op 18 februari 2023. Controleer zo nodig deze gegevens in het bestaande executiedossier."
+    },
+    {
+      "id": "7",
+      "opmerking": "De andere strafzaak met parketnummer 18/255164-22 betreft een verdenking van huiselijk geweld en voorlopige hechtenis vanaf 5 oktober 2022. Deze zaak is niet opgenomen in gerelateerde_zaak omdat die groep volgens het template ziet op tenuitvoerlegging van voorwaardelijke straffen. Controleer of een afzonderlijke dossierkoppeling nodig is. Het v.i.-zaaknummer van deze beslissing is 99-000187-34."
+    },
+    {
+      "id": "8",
+      "opmerking": "De partner wordt zonder naam genoemd als slachtoffer in andere strafzaken. Controleer de identiteit en of de eerdere en nieuwe huiselijkgeweldzaak dezelfde partner betreffen. Er zijn geen in deze beslissing berechte strafbare feiten opgenomen. Artikel 6:2:13a Wetboek van Strafvordering is uitsluitend genoemd als grondslag voor herroeping van de v.i., niet als strafbaarstelling."
+    }
+  ]
+}

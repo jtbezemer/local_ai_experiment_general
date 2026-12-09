@@ -1,0 +1,558 @@
+{
+  "ecli": "ECLI:NL:GHARL:2020:10688",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2020-12-21",
+  "datum_publicatie": "2020-12-22",
+  "parketnummer": "21-001589-20",
+  "veroordeelde_achternaam": "Wit",
+  "veroordeelde_voorvoegsel": "de",
+  "veroordeelde_voornamen": "Dewi",
+  "veroordeelde_voorletters": "D.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "Heelsum",
+  "verdachten": [
+    {
+      "voornamen": "Dewi",
+      "voorvoegsel": "de",
+      "achternaam": "Wit"
+    },
+    {
+      "voornamen": "Tygo",
+      "voorvoegsel": "",
+      "achternaam": "Aalts"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Jelte",
+      "voorvoegsel": "",
+      "achternaam": "Moenen",
+      "rol": "Slachtoffer van diefstal, feit 1, zaak 1."
+    },
+    {
+      "voornamen": "Kyan",
+      "voorvoegsel": "",
+      "achternaam": "Romijn-van Haspengouw Hesbaye",
+      "rol": "Slachtoffer van diefstal door twee of meer verenigde personen, feit 2, zaak 4."
+    },
+    {
+      "voornamen": "Bastiaan",
+      "voorvoegsel": "",
+      "achternaam": "Elbertse",
+      "rol": "Slachtoffer en benadeelde partij bij diefstal door twee of meer verenigde personen, feit 4, zaak 8."
+    },
+    {
+      "voornamen": "Amy",
+      "voorvoegsel": "",
+      "achternaam": "Hoes",
+      "rol": "Slachtoffer van diefstal door twee of meer verenigde personen, feit 7, zaak 11."
+    },
+    {
+      "voornamen": "Stijn",
+      "voorvoegsel": "",
+      "achternaam": "Jansen",
+      "rol": "Slachtoffer van diefstal door twee of meer verenigde personen, feit 8, zaak 22."
+    },
+    {
+      "voornamen": "Timo",
+      "voorvoegsel": "de",
+      "achternaam": "Boer",
+      "rol": "Slachtoffer van oplichting, feit 12, zaak 26."
+    },
+    {
+      "voornamen": "Olivia",
+      "voorvoegsel": "van den",
+      "achternaam": "Broek",
+      "rol": "Slachtoffer van diefstal door twee of meer verenigde personen, feit 19, zaak 33."
+    },
+    {
+      "voornamen": "Liam",
+      "voorvoegsel": "",
+      "achternaam": "Kunen",
+      "rol": "Slachtoffer van diefstal door twee of meer verenigde personen, feit 20, zaak 34."
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "02",
+    "omschrijving": "Ontnemingszaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2020-12-21",
+      "soort_rechtsprekend_forum": "Meervoudige kamer voor strafzaken",
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden, zittingsplaats Arnhem",
+      "kanton": null,
+      "datum_zitting": "2020-12-07",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [
+    {
+      "identificatie_code": "sanctie_1",
+      "volgnummer": "1",
+      "soort_sanctie": "Ontnemingsmaatregel",
+      "type_erkende_leerstraf": {
+        "code": null,
+        "omschrijving": null
+      },
+      "tenuitvoerlegging_referentie": [],
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "proeftijd": [],
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [
+            {
+              "aantal": 284265,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          ],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Van de betalingsverplichting vervalt maximaal EUR 2842.65 indien en voor zover de mededader(s) hebben voldaan aan de verplichting tot betaling aan de Staat. Dit betreft het hoofdelijk verschuldigde voordeel uit feiten 2 en 8."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2897893,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2897893,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling; maximaal te vorderen duur, zonder opheffing van de betalingsverplichting",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 1080,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Sennlaan 42, 7197 SK Geertruidenberg",
+              "plaats": {
+                "naam": "Geertruidenberg"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_1",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Faybaan 556, 6867 XY Piershil",
+              "plaats": {
+                "naam": "Piershil"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_2",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": "2017-04-11",
+      "pleegtijdstip": null,
+      "pleegperiode": "2017-04-11 tussen 12:45 en 13:00",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Sennastraat 406, 4619NL Oploo",
+              "plaats": {
+                "naam": "Oploo"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_4",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Sophieweg 38, 5332 PT Krommenie",
+              "plaats": {
+                "naam": "Krommenie"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_7",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Elizabethboulevard 4, 5011UP Wagenberg",
+              "plaats": {
+                "naam": "Wagenberg"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_8",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Rafboulevard 4, 5049 JB Assen",
+              "plaats": {
+                "naam": "Assen"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_12",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Oplichting",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Isabellaan 5, 6151WE Groessen",
+              "plaats": {
+                "naam": "Groessen"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_19",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Felinestraat 80, 2479EH Vlagtwedde",
+              "plaats": {
+                "naam": "Vlagtwedde"
+              },
+              "gemeente": {
+                "naam": null
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "feit_20",
+          "soort_beslissing": {
+            "code": null,
+            "omschrijving": null
+          },
+          "kwalificatie": "Diefstal door twee of meer verenigde personen",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_1"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_2"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_4"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_7"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_8"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_12"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_19"
+    },
+    {
+      "referentie_sanctie": "sanctie_1",
+      "referentie_strafbaar_feit": "feit_20"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum in de oorspronkelijke PDF of persoonsregistratie. De aangeleverde tekst vermeldt tegenstrijdig 'geboren te Vilsteren op 20-02-1931 1963'. Geboortedatum en geboortejaar zijn daarom niet ingevuld. Geslacht is afgeleid uit 'hij' en 'zijn', niet uit een expliciete geslachtsregistratie."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het verblijfadres. Alleen woonplaats Heelsum is vermeld. 'Thans uit anderen hoofde verblijvende in 30 dagen hechtenis' bevat geen bruikbaar adres en betreft geen in dit arrest opgelegde hechtenis."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de beslissingsmapping: dit arrest legt een ontnemingsmaatregel op en bevat geen nieuwe bewezenverklaring. SOPL is gebruikt als best passende beschikbare code. De veroordelingen voor de onderliggende feiten dateren van 19 maart 2020; daarom zijn de incidentbeslissingen in dit arrest niet ingevuld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Registreer artikel 36e Wetboek van Strafrecht als wettelijke grondslag van de ontnemingsmaatregel, toegepast zoals geldend ten tijde van de procedure. Het template biedt hiervoor geen afzonderlijk sanctieveld. De strafbepalingen van de onderliggende delicten zijn niet expliciet vermeld en moeten uit het strafvonnis worden aangevuld. Artikel 36f Sr en artikel 422 Sv worden alleen in de overwegingen genoemd."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer de koppeling met de eerste aanleg: Rechtbank Gelderland, uitspraak 19 maart 2020, parketnummer 05-880339-17, ECLI:NL:RBGEL:2020:1934. Deze relatie is niet opgenomen in gerelateerde_zaak omdat die groep volgens de instructie ziet op tenuitvoerlegging van eerdere voorwaardelijke straffen."
+    },
+    {
+      "id": "6",
+      "opmerking": "Controleer de persoonsnaam 'Kyan Romijn-van Haspengouw Hesbaye' en de adresgegevens van alle incidenten aan de hand van de oorspronkelijke bron. De tekstuele naam en adrescombinaties zijn zonder correctie overgenomen."
+    },
+    {
+      "id": "7",
+      "opmerking": "De acht opgenomen incidenten zijn de feiten waarop de voordeelberekening berust. Andere in de samenvatting van het strafvonnis genoemde diefstallen en pogingen zijn niet afzonderlijk opgenomen omdat ze niet in deze voordeelberekening voorkomen. Vul ontbrekende pleegdata en eventuele andere feitgegevens aan uit het strafdossier."
+    },
+    {
+      "id": "8",
+      "opmerking": "Controleer de registratie van maximaal 1080 dagen gijzeling als vervangende_sanctie. Het hof bepaalt uitsluitend de maximaal te vorderen duur; gijzeling heft de betalingsverplichting niet op."
+    },
+    {
+      "id": "9",
+      "opmerking": "Verwerk de gedeeltelijke hoofdelijkheid van EUR 2842.65 in de executieregistratie. Het bedrag vervalt uitsluitend indien en voor zover mededader(s) betalen. Er is geen reeds betaalde vermindering vastgesteld."
+    },
+    {
+      "id": "10",
+      "opmerking": "Neem de gestelde CJIB-betalingsregeling van EUR 150.00 per maand niet over als vastgestelde regeling voor deze ontneming. Zij betreft benadeelde partijen en is volgens het hof niet onderbouwd; ook de gestelde twee betalingen zijn niet in mindering gebracht. Eerder toegewezen schadevergoedingen zijn geen nieuwe sancties in dit arrest."
+    },
+    {
+      "id": "11",
+      "opmerking": "Beslag en een militaire hoedanigheid worden niet vermeld; de betreffende indicaties zijn als false geregistreerd op basis van het ontbreken van een vermelding. Volwassenenstrafrecht en niet-minderjarig zijn afgeleid uit de persoonsgegevens en procedure; controleer deze zo nodig in het strafvonnis."
+    },
+    {
+      "id": "12",
+      "opmerking": "De identificatie_code bij ieder strafbaar_feit is toegevoegd om de verplichte sanctie-feitkoppelingen eenduidig te maken; het aangeleverde template bevat daarvoor geen expliciet identificatieveld. Controleer aansluiting op het ontvangende schema."
+    }
+  ]
+}

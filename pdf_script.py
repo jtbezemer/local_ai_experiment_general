@@ -14,13 +14,13 @@ PROMPT_PATH = ROOT / "prompt.txt"
 MODEL_ID = "foundry-sol-6-1"
 
 
-async def generate_ground_truth() -> list[tuple[str, str]]:
+async def generate_ground_truth(stems: set[str] | None = None) -> list[tuple[str, str]]:
     if not PROMPT_PATH.is_file():
         raise FileNotFoundError(f"Prompt niet gevonden: {PROMPT_PATH}")
     if not INPUT_DIR.is_dir():
         raise FileNotFoundError(f"Map met geëxtraheerde tekst niet gevonden: {INPUT_DIR}")
 
-    text_files = sorted(INPUT_DIR.glob("*.txt"))
+    text_files = [path for path in sorted(INPUT_DIR.glob("*.txt")) if stems is None or path.stem in stems]
     if not text_files:
         raise FileNotFoundError(f"Geen tekstbestanden gevonden in {INPUT_DIR}")
 

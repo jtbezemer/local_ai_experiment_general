@@ -1,0 +1,83 @@
+{
+  "ecli": "ECLI:NL:GHARL:2021:2224",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2021-03-09",
+  "datum_publicatie": "2021-03-09",
+  "parketnummer": "21-001287-20",
+  "veroordeelde_achternaam": "",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Job",
+      "voorvoegsel": "",
+      "achternaam": "Jacobs"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": null,
+        "omschrijving": null
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2021-03-09",
+      "soort_rechtsprekend_forum": "Enkelvoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+      "kanton": null,
+      "datum_zitting": "2021-02-23",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Dit is een tussenarrest: het hof heropent het onderzoek en verwijst de zaak naar de meervoudige strafkamer van hetzelfde hof. Er is geen beslissing over schuld, vrijspraak of strafoplegging. Daarom zijn geen veroordeelde, sancties of incidentbeslissingen ingevuld. Controleer de verwerking van deze tussenbeslissing, waarvoor de tabel soort_beslissing geen passende code bevat."
+    },
+    {
+      "id": "2",
+      "opmerking": "De geboortegegevens zijn inconsistent weergegeven: 'geboren te Bovenkarspel op 09-09-1921 1948'. De inhoudsindicatie noemt een 72-jarige verdachte. Controleer de oorspronkelijke geboortegegevens. De pleegdatum ontbreekt, zodat minderjarigheid op de pleegdatum niet kan worden vastgesteld; het toegepaste strafrecht is evenmin expliciet vermeld."
+    },
+    {
+      "id": "3",
+      "opmerking": "Het aangevallen vonnis is gewezen door de politierechter in de rechtbank Midden-Nederland, zittingsplaats Utrecht, op 10 maart 2020, met parketnummer 16-041455-20. Dit nummer is niet als gerelateerde zaak voor tenuitvoerlegging opgenomen, omdat geen tenuitvoerlegging van een voorwaardelijke straf wordt vermeld."
+    },
+    {
+      "id": "4",
+      "opmerking": "Beslag, militaire hoedanigheid en overdracht naar het buitenland worden niet vermeld; de betreffende indicaties zijn op false gezet op basis van het ontbreken van aanwijzingen. De tenlastelegging, pleeggegevens en eventuele eerdere veroordeling of sancties ontbreken in dit tussenarrest."
+    }
+  ]
+}

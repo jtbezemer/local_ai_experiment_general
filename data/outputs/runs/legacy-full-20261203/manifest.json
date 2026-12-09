@@ -1,0 +1,58 @@
+{
+  "run_id": "legacy-full-20261203",
+  "label": "Imported full benchmark results",
+  "suite_id": "pdf_extraction",
+  "suite_name": "PDF-vonnisextractie",
+  "status": "partial",
+  "created_at": "2026-12-03T13:07:24.803425+00:00",
+  "finished_at": "2026-12-03T13:07:34.186623+00:00",
+  "legacy_import": true,
+  "provenance": "Imported from combined legacy result files; original run timestamp and exact configuration fingerprint were not recorded.",
+  "case_ids": [
+    "ECLI_NL_GHAMS_2020_169_fictief",
+    "ECLI_NL_GHAMS_2020_169_fictief (1)",
+    "ECLI_NL_GHAMS_2020_3979_fictief",
+    "ECLI_NL_GHAMS_2020_3979_fictief (2)",
+    "ECLI_NL_GHAMS_2024_1669_fictief",
+    "ECLI_NL_GHAMS_2024_2219_fictief",
+    "ECLI_NL_GHAMS_2024_272_fictief",
+    "ECLI_NL_GHAMS_2024_272_fictief (3)",
+    "ECLI_NL_GHAMS_2025_242_fictief",
+    "ECLI_NL_GHARL_2020_10688_fictief",
+    "ECLI_NL_GHARL_2020_4225_fictief",
+    "ECLI_NL_GHARL_2021_2224_fictief",
+    "ECLI_NL_GHDHA_2025_1564_fictief",
+    "ECLI_NL_GHSHE_2025_3800_fictief",
+    "ECLI_NL_RBAMS_2024_5539_fictief",
+    "ECLI_NL_RBAMS_2025_5609_fictief",
+    "ECLI_NL_RBDHA_2020_245_fictief"
+  ],
+  "suite_sha256": null,
+  "prompt_sha256": null,
+  "evaluations_sha256": null,
+  "configuration_fingerprint": null,
+  "models": {
+    "vlam": {
+      "label": "VLAM Medium (prepaid)",
+      "provider": "openai_compatible",
+      "model": "vlam-llm-medium-prepaid",
+      "artifact_directory": "vlam",
+      "status": "imported",
+      "completed": 17,
+      "failed": 0
+    },
+    "foundry-gpt-5": {
+      "label": "GPT 5 (Foundry)",
+      "provider": "azure_ai_foundry",
+      "model": "gpt-5",
+      "artifact_directory": "foundry-gpt-5",
+      "status": "partial",
+      "completed": 16,
+      "failed": 1
+    }
+  },
+  "judge": {
+    "model_id": "foundry-sol-6-1",
+    "provenance": "Original judge configuration may not be recoverable."
+  }
+}

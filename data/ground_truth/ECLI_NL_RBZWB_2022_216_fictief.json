@@ -1,0 +1,623 @@
+{
+  "ecli": "ECLI:NL:RBZWB:2022:216",
+  "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+  "datum_uitspraak": "2022-01-21",
+  "datum_publicatie": "2022-01-21",
+  "parketnummer": "02/216585-20",
+  "veroordeelde_achternaam": "Vegt",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "Lily",
+  "veroordeelde_voorletters": "L.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "",
+  "straatnaam": "Daniëlhof",
+  "huisnummer": "2",
+  "postcode": "7389VK",
+  "woonplaats": "Schore",
+  "verdachten": [
+    {
+      "voornamen": "Lily",
+      "voorvoegsel": "",
+      "achternaam": "Vegt"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Nick",
+      "voorvoegsel": "van der",
+      "achternaam": "Schuijt-Poncelet",
+      "rol": "Direct slachtoffer van het schietincident en benadeelde partij; eerder genaamd Nikki Brandt."
+    },
+    {
+      "voornamen": "Nadia",
+      "voorvoegsel": "",
+      "achternaam": "Kolster",
+      "rol": "Moeder van het directe slachtoffer en benadeelde partij."
+    },
+    {
+      "voornamen": "Jens",
+      "voorvoegsel": "",
+      "achternaam": "Reijers",
+      "rol": "Volgens het vonnis zus van het directe slachtoffer; benadeelde partij, niet-ontvankelijk verklaard in de vordering."
+    }
+  ],
+  "type_procedure": {
+    "code": "01",
+    "omschrijving": "Eerste aanleg"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": true,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "gerelateerde_zaak": [
+    {
+      "registratieve_relatie_rechterlijke_organisatie": null,
+      "parketnummer": "02/700227-17",
+      "type_procedure": {
+        "code": "01",
+        "omschrijving": "Eerste aanleg"
+      },
+      "type_zaak": {
+        "code": "01",
+        "omschrijving": "Strafzaak"
+      }
+    }
+  ],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SOPL",
+        "omschrijving": "Strafoplegging"
+      },
+      "type_uitspraak": {
+        "code": "01",
+        "omschrijving": "Vonnis"
+      },
+      "datum_uitspraak": "2022-01-21",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+      "kanton": null,
+      "datum_zitting": "2022-01-07",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Gevangenisstraf",
+      "proeftijd": [],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 30,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "04",
+            "omschrijving": "Aftrek voorarrest"
+          },
+          "hoeveelheid": {
+            "aantal": null,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan de Staat ten behoeve van Nick van der Schuijt-Poncelet, vermeerderd met wettelijke rente vanaf 26 augustus 2020 tot de dag der voldoening. Betaling aan de benadeelde partij vermindert deze verplichting en omgekeerd. Gijzeling heft de betalingsverplichting niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 24692011,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 24692011,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [
+                {
+                  "bedrag": "EUR 200000.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-08-26",
+                    "bedrag": "EUR 200000.00",
+                    "omschrijving": "Immateriële schade van Nick van der Schuijt-Poncelet."
+                  }
+                }
+              ],
+              "materiele_schade": [
+                {
+                  "bedrag": "EUR 46920.11",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-08-26",
+                    "bedrag": "EUR 46920.11",
+                    "omschrijving": "Toegewezen materiële schade van Nick van der Schuijt-Poncelet; inkomensverlies van EUR 621430.00 is niet toegewezen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 330,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S3",
+      "volgnummer": "3",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan de Staat ten behoeve van Nadia Kolster, vermeerderd met wettelijke rente vanaf 26 augustus 2020 tot de dag der voldoening. Betaling aan de benadeelde partij vermindert deze verplichting en omgekeerd. Gijzeling heft de betalingsverplichting niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2538581,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2538581,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [
+                {
+                  "bedrag": "EUR 15000.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-08-26",
+                    "bedrag": "EUR 15000.00",
+                    "omschrijving": "Affectieschade van Nadia Kolster; de gevorderde shockschade is niet toegewezen."
+                  }
+                }
+              ],
+              "materiele_schade": [
+                {
+                  "bedrag": "EUR 6844.81",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-08-26",
+                    "bedrag": "EUR 6844.81",
+                    "omschrijving": "Reiskosten van Nadia Kolster."
+                  }
+                },
+                {
+                  "bedrag": "EUR 3541.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2020-08-26",
+                    "bedrag": "EUR 3541.00",
+                    "omschrijving": "Verblijfskosten van Nadia Kolster."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 35,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S4",
+      "volgnummer": "4",
+      "soort_sanctie": "Tenuitvoerlegging voorwaardelijke gevangenisstraf",
+      "tenuitvoerlegging_referentie": [
+        {
+          "parketnummer": "02/700227-17"
+        }
+      ],
+      "voorwaarde": [],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S5",
+      "volgnummer": "5",
+      "soort_sanctie": "Bewaring als stukken ter overtuiging",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Bewaring tot het onherroepelijk worden van het vonnis van: munitie G225336 (Kogelpatroon 3, Sellier & Bellot Lug), wapen G2235331 (zwart, CZ 75 b), patroonhouder G2235332 (CZ), munitie G2235334 (kogelpatroon, Speer Luger) en munitie G2235335 (Kogelpatroon 2, Sellier & Bellot Lug)."
+        }
+      ],
+      "sanctiedeel": []
+    },
+    {
+      "identificatie_code": "S6",
+      "volgnummer": "6",
+      "soort_sanctie": "Onttrekking aan het verkeer",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Onttrekking aan het verkeer zodra het vonnis onherroepelijk wordt van de vijf bij S5 vermelde inbeslaggenomen voorwerpen."
+        }
+      ],
+      "sanctiedeel": []
+    },
+    {
+      "identificatie_code": "S7",
+      "volgnummer": "7",
+      "soort_sanctie": "Betaling toegewezen vordering benadeelde partij",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan Nick van der Schuijt-Poncelet van EUR 246920.11, waarvan EUR 46920.11 materiële en EUR 200000.00 immateriële schade, vermeerderd met wettelijke rente vanaf 26 augustus 2020 tot de dag der voldoening. Dit betreft dezelfde schade als S2, geen extra betalingsverplichting. Tevens veroordeling in gemaakte en nog te maken kosten, tot nu toe begroot op nihil."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 24692011,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identificatie_code": "S8",
+      "volgnummer": "8",
+      "soort_sanctie": "Betaling toegewezen vordering benadeelde partij",
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "hoeveelheid": [],
+          "termijn_aanvang": [],
+          "termijn_afronding": [],
+          "omschrijving": "Betaling aan Nadia Kolster van EUR 25385.81, waarvan EUR 10385.81 materiële schade en EUR 15000.00 affectieschade, vermeerderd met wettelijke rente vanaf 26 augustus 2020 tot de dag der voldoening. Dit betreft dezelfde schade als S3, geen extra betalingsverplichting. Tevens veroordeling in gemaakte en nog te maken kosten, tot nu toe begroot op nihil."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2538581,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2020-08-26",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Woning; in de brontekst aangeduid als Boring 6 9552 YT Anna Paulowna in Middelburg.",
+              "plaats": {
+                "naam": "Middelburg"
+              },
+              "gemeente": {
+                "naam": "Middelburg"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F1P",
+          "soort_beslissing": {
+            "code": "51",
+            "omschrijving": "Vrijspraak"
+          },
+          "kwalificatie": "Ten laste gelegd: poging tot doodslag (feit 1 primair).",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": []
+        },
+        {
+          "identificatie_code": "F1S",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Aan zijn schuld te wijten zijn dat een ander zwaar lichamelijk letsel bekomt (feit 1 subsidiair); zeer onvoorzichtig, onachtzaam, nalatig en onoplettend handelen. Eendaadse samenloop met feit 2.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "Sr 308",
+              "omschrijving": "Wetboek van Strafrecht, artikel 308: zwaar lichamelijk letsel door schuld.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 55",
+              "omschrijving": "Wetboek van Strafrecht, artikel 55: eendaadse samenloop.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 36f",
+              "omschrijving": "Wetboek van Strafrecht, artikel 36f: schadevergoedingsmaatregel.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pleegdatum": null,
+      "pleegtijdstip": "",
+      "pleegperiode": "2020-04-01 tot en met 2020-08-26",
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Middelburg",
+              "plaats": {
+                "naam": "Middelburg"
+              },
+              "gemeente": {
+                "naam": "Middelburg"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F2",
+          "soort_beslissing": {
+            "code": "?",
+            "omschrijving": "Strafbaar"
+          },
+          "kwalificatie": "Handelen in strijd met artikel 26, eerste lid, van de Wet wapens en munitie, met betrekking tot een vuurwapen van categorie III, terwijl nog geen vijf jaren zijn verlopen sinds een eerdere onherroepelijke veroordeling tot gevangenisstraf wegens een soortgelijk misdrijf. Eendaadse samenloop met feit 1 subsidiair.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "WWM 26 lid 1",
+              "omschrijving": "Wet wapens en munitie, artikel 26, eerste lid: verboden voorhanden hebben van een wapen van categorie III.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "WWM 55",
+              "omschrijving": "Wet wapens en munitie, artikel 55: strafbepaling.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 36b",
+              "omschrijving": "Wetboek van Strafrecht, artikel 36b: onttrekking aan het verkeer.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "Sr 36c",
+              "omschrijving": "Wetboek van Strafrecht, artikel 36c: voorwerpen vatbaar voor onttrekking aan het verkeer; de maatregel betreft beide bewezenverklaarde feiten.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F2"
+    },
+    {
+      "referentie_sanctie": "S2",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S3",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S7",
+      "referentie_strafbaar_feit": "F1S"
+    },
+    {
+      "referentie_sanctie": "S8",
+      "referentie_strafbaar_feit": "F1S"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortedatum: de brontekst vermeldt 'geboren op 19-12-2013 1993'. Geboortedatum, geboortejaar en minderjarigheid op de pleegdatum zijn daardoor niet betrouwbaar vast te stellen. De opgelegde straf is gevangenisstraf volgens volwassenenstrafrecht. Geboortegegevens en geslacht zijn als extra velden opgenomen omdat deze in de instructies, maar niet in het template, worden gevraagd."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer het geslacht aan de hand van betrouwbare identificatiegegevens; de tekst gebruikt overwegend mannelijke verwijzingen, maar bevat ook inconsistenties. Er is geen expliciete geslachtsvermelding."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer het woonadres en actuele verblijfadres. Het vonnis noemt Daniëlhof 2, 7389VK Schore als woonadres en vermeldt tevens detentie in de Penitentiaire Inrichting te Grave; het volledige detentieadres ontbreekt."
+    },
+    {
+      "id": "4",
+      "opmerking": "Controleer het adres van de pleeglocatie: 'Boring 6 9552 YT Anna Paulowna in Middelburg' is intern inconsistent. Middelburg is overgenomen uit de bewezenverklaring; het afwijkende adres is uitsluitend als bronvermelding opgenomen."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer het parketnummer van de tenuitvoerleggingszaak. Header en beslissing vermelden 02/700227-17, terwijl paragraaf 9 eenmaal 02/700227-27 noemt. De beslissing is gevolgd. De instantie van het oorspronkelijke vonnis van de politierechter van 29 mei 2019 wordt niet expliciet genoemd; registreer ook zo nodig de verjaringstermijn van die zaak."
+    },
+    {
+      "id": "6",
+      "opmerking": "Bereken de aftrek van voorarrest aan de hand van detentiegegevens; het vonnis beveelt aftrek maar noemt geen aantal dagen."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer naamvarianten van het directe slachtoffer: Nikki Brandt en Nick van der Schuijt-Poncelet worden expliciet als dezelfde persoon aangeduid. Controleer ook de als zus vermelde benadeelde partij Jens Reijers; de relatie is letterlijk uit het vonnis overgenomen."
+    },
+    {
+      "id": "8",
+      "opmerking": "Map de beschrijvende sanctiesoorten en wetsartikelcodes naar de productiecodetabellen. Voor de incidentbeslissing 'Strafbaar' biedt de aangeleverde tabel uitsluitend de voorlopige code '?'. Identificatiecodes zijn toegevoegd aan strafbare feiten om de vereiste sanctiekoppelingen mogelijk te maken."
+    },
+    {
+      "id": "9",
+      "opmerking": "Voorkom dubbeltelling van financiële verplichtingen: S7 en S2 betreffen dezelfde schade van Nick van der Schuijt-Poncelet; S8 en S3 betreffen dezelfde schade van Nadia Kolster. De civiele veroordelingen zijn afzonderlijk weergegeven om alle opgelegde betalingsverplichtingen te behouden."
+    },
+    {
+      "id": "10",
+      "opmerking": "Controleer eventuele betalingen en bereken wettelijke rente vanaf 26 augustus 2020. De bedragen bij 'Uit te voeren' zijn de opgelegde hoofdsommen; de tekst bevat geen uitvoerings- of betalingsgegevens."
+    },
+    {
+      "id": "11",
+      "opmerking": "Het precieze schiettijdstip staat niet vast. Verdachte noemt ongeveer één minuut vóór de eerste 112-oproep van 15:58 uur; 18:17 en circa 18:20 uur zijn latere meldmomenten. Daarom is geen pleegtijdstip ingevuld."
+    },
+    {
+      "id": "12",
+      "opmerking": "Bijlage I met de volledige tenlastelegging en bijlage II met bewijsmiddelen ontbreken. Voor feit 1 primair zijn daarom geen niet-expliciet genoemde wetsartikelen aangevuld. Controleer de toepasselijke wetsversies op de pleegdatum en de registratie van algemene maatregel- en samenloopartikelen; Sr 36b en 36c betreffen beslag bij beide bewezenverklaarde feiten en zijn eenmaal opgenomen om doublures te voorkomen."
+    }
+  ]
+}

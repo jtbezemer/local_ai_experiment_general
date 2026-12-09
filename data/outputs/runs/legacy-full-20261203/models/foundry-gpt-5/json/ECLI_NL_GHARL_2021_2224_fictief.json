@@ -1,0 +1,101 @@
+{
+  "ecli": "ECLI:NL:GHARL:2021:2224",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+  "datum_uitspraak": "2021-03-09",
+  "datum_publicatie": "2021-03-09",
+  "parketnummer": "21-001287-20",
+  "veroordeelde_achternaam": "",
+  "veroordeelde_voorvoegsel": "",
+  "veroordeelde_voornamen": "",
+  "veroordeelde_voorletters": "",
+  "straatnaam": "",
+  "huisnummer": "",
+  "postcode": "",
+  "woonplaats": "",
+  "verdachten": [
+    {
+      "voornamen": "Job",
+      "voorvoegsel": "",
+      "achternaam": "Jacobs"
+    }
+  ],
+  "slachtoffers": [],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "grond_conservatoir_beslag": [],
+  "indicatie_militair": false,
+  "indicatie_minderjarig": false,
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": "02",
+    "omschrijving": "Volwassenenstrafrecht"
+  },
+  "overdracht_buitenland": false,
+  "stroomrichting": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "kader_buitenlandse_zaak": {
+    "code": "",
+    "omschrijving": ""
+  },
+  "land": "",
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "",
+        "omschrijving": "Tussenarrest: verwijzing naar meervoudige strafkamer (procedurele beslissing)"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2021-03-09",
+      "soort_rechtsprekend_forum": "Enkelvoudige kamer",
+      "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+      "kanton": "",
+      "datum_zitting": "2021-02-23",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "toezicht": [],
+  "sanctie": [],
+  "incident": [],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Verifieer geboortedatum verdachte: in de tekst staat 'geboren te Bovenkarspel op 09-09-1921 1948'; dit is inconsistent/ambigu. Inhoudsindicatie noemt een 72-jarige (2021 -> geboortejaar ~1948/1949). Bevestig exacte geboortedatum."
+    },
+    {
+      "id": "2",
+      "opmerking": "Bepaal juiste codering voor 'soort_beslissing' bij een tussenarrest dat de zaak verwijst naar de meervoudige kamer. De beschikbare tabel bevat geen passende code; momenteel omschrijving ingevuld zonder code."
+    },
+    {
+      "id": "3",
+      "opmerking": "Er zijn geen sancties of inhoudelijke beslissingen over schuld/vrijspraak opgenomen; bevestig dat er inderdaad geen straffen/schadevergoedingen moeten worden geregistreerd voor deze tussenuitspraak."
+    },
+    {
+      "id": "4",
+      "opmerking": "Adresgegevens verdachte zijn beperkt tot woonplaats 'Ritthem'; straatnaam/huisnummer/postcode ontbreken. Indien later beschikbaar, aanvullen."
+    },
+    {
+      "id": "5",
+      "opmerking": "Controleer dat het parketnummer voor deze uitspraak 21-001287-20 correct is gebruikt en dat het eerstelijns parketnummer 16-041455-20 niet in dit veld moet worden opgenomen."
+    },
+    {
+      "id": "6",
+      "opmerking": "In de uitspraak staat 'TEGENSPRAAK' maar proces-verbaal vermeldt dat verdachte niet aanwezig was; vermoedelijk wel tegenspraak wegens aanwezigheid raadsman. Bevestig juiste indicaties (tegenspraak/verstek)."
+    }
+  ]
+}

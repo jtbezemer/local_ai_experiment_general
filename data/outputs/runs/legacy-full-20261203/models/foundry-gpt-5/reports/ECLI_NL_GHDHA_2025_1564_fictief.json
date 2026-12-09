@@ -1,0 +1,70 @@
+{
+  "case_id": "ECLI_NL_GHDHA_2025_1564_fictief",
+  "source_file": "ECLI_NL_GHDHA_2025_1564_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "input_fingerprint": "557efb9ac2c793fceffdcde61749c7c2337f6edd5d69284baf38208389cbfc55",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 94718,
+    "input_tokens": 8577,
+    "output_tokens": 8024,
+    "estimated_cost": null
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09-026739-24",
+      "actual": "09-026739-24"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case, conviction, fine, and replacement detention, but omits the required pretrial-detention deduction, several legal provisions, and required personal fields. It also leaves a broken offense reference and only partially addresses the expected human-review issues.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, case identifiers, dates, names, and street details match. Initials are missing, birth and gender fields are omitted, and the ambiguous residence is populated instead of left empty. The victim description omits minority status."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records the €750 fine and 15-day replacement detention, without adding the overturned community service. However, both are labeled 'Uit te voeren' rather than 'Totaal', and the required deduction component with unknown quantity and €50-per-day rate is absent. Several nullable sanction fields are also incorrectly populated."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly records one punishable assault, its date and location, and articles 300 and 304 Sr. Articles 23, 24, 24c, and 27 Sr are missing, and issuing-authority values differ from the expected nulls."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.5,
+        "rationale": "Related-case and enforcement-reference arrays match, and the sanction reference resolves internally. However, the offense has no identification code, so the FEIT1 link is unresolved. Flagging it for review does not supply the required working relationship."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "The JSON is valid and flags personal, birth-date, address, and deduction concerns. Required fields and null representations are nevertheless missing or incorrect. Review notes omit the conflicting case numbers, hearing-date uncertainty, system-code mapping, and explanation excluding overturned sanctions and voluntary assistance; the deduction note also understates a required component as optional."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case, conviction, fine, and replacement detention, but omits the required pretrial-detention deduction, several legal provisions, and required personal fields. It also leaves a broken offense reference and only partially addresses the expected human-review issues.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, case identifiers, dates, names, and street details match. Initials are missing, birth and gender fields are omitted, and the ambiguous residence is populated instead of left empty. The victim description omits minority status.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records the €750 fine and 15-day replacement detention, without adding the overturned community service. However, both are labeled 'Uit te voeren' rather than 'Totaal', and the required deduction component with unknown quantity and €50-per-day rate is absent. Several nullable sanction fields are also incorrectly populated.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records one punishable assault, its date and location, and articles 300 and 304 Sr. Articles 23, 24, 24c, and 27 Sr are missing, and issuing-authority values differ from the expected nulls.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2.5,\n      \"rationale\": \"Related-case and enforcement-reference arrays match, and the sanction reference resolves internally. However, the offense has no identification code, so the FEIT1 link is unresolved. Flagging it for review does not supply the required working relationship.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"The JSON is valid and flags personal, birth-date, address, and deduction concerns. Required fields and null representations are nevertheless missing or incorrect. Review notes omit the conflicting case numbers, hearing-date uncertainty, system-code mapping, and explanation excluding overturned sanctions and voluntary assistance; the deduction note also understates a required component as optional.\"\n    }\n  ]\n}",
+    "latency_ms": 14360,
+    "input_tokens": 4635,
+    "output_tokens": 589,
+    "estimated_cost": null
+  },
+  "run_id": "legacy-full-20261203",
+  "legacy_source_file": "data/outputs/gpt5/ECLI_NL_GHDHA_2025_1564_fictief.json",
+  "output_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/json/ECLI_NL_GHDHA_2025_1564_fictief.json",
+  "response_file": "data/outputs/runs/legacy-full-20261203/models/foundry-gpt-5/responses/ECLI_NL_GHDHA_2025_1564_fictief.txt"
+}

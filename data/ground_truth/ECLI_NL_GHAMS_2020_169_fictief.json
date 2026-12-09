@@ -1,0 +1,285 @@
+{
+  "ecli": "ECLI:NL:GHAMS:2020:169",
+  "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+  "datum_uitspraak": "2020-01-28",
+  "datum_publicatie": "2020-02-03",
+  "parketnummer": "23-001118-19",
+  "veroordeelde_achternaam": "Willigen-Zijlmans",
+  "veroordeelde_voorvoegsel": "Uit de",
+  "veroordeelde_voornamen": "Jesse",
+  "veroordeelde_voorletters": "J.",
+  "veroordeelde_geboortedatum": null,
+  "veroordeelde_geboortejaar": null,
+  "veroordeelde_geslacht": "Man",
+  "straatnaam": "Ibrahimsingel",
+  "huisnummer": "97",
+  "postcode": "1433 TL",
+  "woonplaats": "Overdinkel",
+  "verdachten": [
+    {
+      "voornamen": "Jesse",
+      "voorvoegsel": "Uit de",
+      "achternaam": "Willigen-Zijlmans"
+    }
+  ],
+  "slachtoffers": [
+    {
+      "voornamen": "Kick",
+      "voorvoegsel": "van",
+      "achternaam": "Landen",
+      "rol": "Benadeelde partij; hoofdconductrice van de Nederlandse Spoorwegen en buitengewoon opsporingsambtenaar, beledigd tijdens de rechtmatige uitoefening van haar bediening."
+    }
+  ],
+  "type_procedure": {
+    "code": "02",
+    "omschrijving": "Hoger beroep"
+  },
+  "type_zaak": {
+    "code": "01",
+    "omschrijving": "Strafzaak"
+  },
+  "indicatie_conservatoir_beslag": false,
+  "indicatie_militair": false,
+  "indicatie_minderjarig": "",
+  "indicatie_strafrechtelijk_beslag": false,
+  "toegepast_strafrecht": {
+    "code": null,
+    "omschrijving": null
+  },
+  "overdracht_buitenland": null,
+  "gerelateerde_zaak": [],
+  "beslissing_rechtspraak": [
+    {
+      "soort_beslissing": {
+        "code": "SZOVS",
+        "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+      },
+      "type_uitspraak": {
+        "code": "02",
+        "omschrijving": "Arrest"
+      },
+      "datum_uitspraak": "2020-01-28",
+      "soort_rechtsprekend_forum": "Meervoudige strafkamer",
+      "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+      "kanton": null,
+      "datum_zitting": "2020-01-14",
+      "indicatie_verstek": false,
+      "indicatie_tegenspraak": true
+    }
+  ],
+  "sanctie": [
+    {
+      "identificatie_code": "S1",
+      "volgnummer": "1",
+      "soort_sanctie": "Schadevergoedingsmaatregel",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "omschrijving": "Betaling aan de Staat ten behoeve van Kick van Landen, vermeerderd met wettelijke rente vanaf 2018-01-02 tot de dag van voldoening. Indien en voor zover aan de civiele betalingsverplichting is voldaan, vervalt deze betalingsverplichting. Toepassing van gijzeling heft de betalingsverplichting niet op."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 10000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          },
+          "schadevergoedingsmaatregel": [
+            {
+              "immateriele_schade": [
+                {
+                  "bedrag": "EUR 100.00",
+                  "vorderingsdeel": {
+                    "ingangsdatum_wettelijke_rente": "2018-01-02",
+                    "bedrag": "EUR 100.00",
+                    "omschrijving": "Immateriële schade van Kick van Landen als gevolg van de belediging."
+                  }
+                }
+              ],
+              "materiele_schade": []
+            }
+          ]
+        }
+      ],
+      "vervangende_sanctie": {
+        "soort_sanctie": "Gijzeling",
+        "soort_sanctiedeel": {
+          "code": "02",
+          "omschrijving": "Totaal"
+        },
+        "hoeveelheid": {
+          "aantal": 2,
+          "eenheid": {
+            "code": "02",
+            "omschrijving": "Dagen"
+          }
+        }
+      }
+    },
+    {
+      "identificatie_code": "S2",
+      "volgnummer": "2",
+      "soort_sanctie": "Toewijzing vordering benadeelde partij",
+      "indicatie_dadelijk_uitvoerbaar": null,
+      "voorwaarde": [
+        {
+          "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+          "omschrijving": "Betaling aan Kick van Landen van EUR 100.00 aan immateriële schade, vermeerderd met wettelijke rente vanaf 2018-01-02 tot de dag van voldoening. Indien en voor zover aan de betalingsverplichting aan de Staat is voldaan, vervalt deze betalingsverplichting. Het meerdere van de gevorderde EUR 200.00 is niet-ontvankelijk verklaard. De verdachte is tevens verwezen in de gemaakte en nog te maken proces- en tenuitvoerleggingskosten, tot de uitspraak begroot op nihil."
+        }
+      ],
+      "sanctiedeel": [
+        {
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 10000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        },
+        {
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10000,
+            "eenheid": {
+              "code": "07",
+              "omschrijving": "Eurocent"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "incident": [
+    {
+      "pleegdatum": "2018-01-02",
+      "pleegtijdstip": null,
+      "pleegperiode": null,
+      "locatie": [
+        {
+          "plaatsbepaling": [
+            {
+              "locatieaanduiding": "Amsterdam",
+              "plaats": {
+                "naam": "Amsterdam"
+              },
+              "gemeente": {
+                "naam": "Amsterdam"
+              },
+              "land": {
+                "naam": "Nederland"
+              }
+            }
+          ]
+        }
+      ],
+      "strafbaar_feit": [
+        {
+          "identificatie_code": "F1",
+          "soort_beslissing": {
+            "code": "7",
+            "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+          },
+          "kwalificatie": "Eenvoudige belediging, terwijl de belediging wordt aangedaan aan een ambtenaar gedurende of ter zake van de rechtmatige uitoefening van zijn bediening.",
+          "indicatie_ad_informandum": false,
+          "wetsartikel": [
+            {
+              "code": "9a Sr",
+              "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "63 Sr",
+              "omschrijving": "Samenloop met een eerdere veroordeling voor een feit dat vóór die veroordeling is gepleegd.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "36f Sr",
+              "omschrijving": "Schadevergoedingsmaatregel.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "6:106 BW",
+              "omschrijving": "Vergoeding van immateriële schade.",
+              "uitvaardigende_instantie": null
+            },
+            {
+              "code": "422 lid 2 Sv",
+              "omschrijving": "Onderzoek in hoger beroep mede naar aanleiding van het onderzoek ter terechtzitting in eerste aanleg.",
+              "uitvaardigende_instantie": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "koppeling_sanctie_betalingsregeling": [],
+  "koppeling_sanctie_strafbaar_feit": [
+    {
+      "referentie_sanctie": "S1",
+      "referentie_strafbaar_feit": "F1"
+    },
+    {
+      "referentie_sanctie": "S2",
+      "referentie_strafbaar_feit": "F1"
+    }
+  ],
+  "menselijke_opvolging": [
+    {
+      "id": "1",
+      "opmerking": "Controleer de geboortegegevens in het oorspronkelijke document of de persoonsregistratie. De aangeleverde tekst vermeldt 'geboren te Reek op 26-10-2003 1990'. Daardoor zijn geboortedatum, geboortejaar, minderjarigheid op 2018-01-02 en toegepast strafrecht niet betrouwbaar vast te stellen."
+    },
+    {
+      "id": "2",
+      "opmerking": "Controleer de adresgegevens: de combinatie Ibrahimsingel 97, 1433 TL en Overdinkel is letterlijk overgenomen. Het arrest vermeldt daarnaast feitelijk verblijf in een kliniek in Oostrum, zonder volledig adres."
+    },
+    {
+      "id": "3",
+      "opmerking": "Controleer de beslissingscodering. Het hof past artikel 9a Sr toe en bepaalt dat geen straf of maatregel wordt opgelegd, maar legt vervolgens uitdrukkelijk wel een schadevergoedingsmaatregel op. SZOVS en incidentcode 7 volgen de expliciete schuldigverklaring zonder straf of maatregel; de financiële maatregel is afzonderlijk geregistreerd."
+    },
+    {
+      "id": "4",
+      "opmerking": "S1 en S2 betreffen dezelfde schade van EUR 100.00 en mogen niet worden opgeteld tot EUR 200.00. Het arrest bepaalt dat voldoening aan de ene betalingsverplichting de andere naar evenredigheid doet vervallen. Controleer tevens de systeemcodering voor de civiele toewijzing en de registratie van kosten die tot de uitspraak op nihil zijn begroot."
+    },
+    {
+      "id": "5",
+      "opmerking": "De geldboete van EUR 200.00 met vier dagen vervangende hechtenis uit eerste aanleg is vernietigd en daarom niet als actuele sanctie opgenomen. De gevangenisstraf van twaalf maanden, waarvan zes voorwaardelijk, en de klinische behandeling horen bij een ander vonnis van 2019-06-28; in dit arrest wordt daarvan geen tenuitvoerlegging gelast."
+    },
+    {
+      "id": "6",
+      "opmerking": "Het hoger beroep betreft uitsluitend zaak A, parketnummer eerste aanleg 13-035979-18. De vrijspraak in zaak B, parketnummer 13-248060-18, valt buiten het hoger beroep en is niet als incident opgenomen. Deze zaken zijn niet opgenomen in gerelateerde_zaak omdat die groep volgens het template betrekking heeft op tenuitvoerlegging van eerdere voorwaardelijke straffen."
+    },
+    {
+      "id": "7",
+      "opmerking": "Controleer de wetsartikelkoppeling. De lijst bevat de expliciet genoemde artikelen; artikelen 266 en 267 Sr, die bij de kwalificatie van belediging van een ambtenaar passen, worden niet uitdrukkelijk genoemd en zijn niet toegevoegd. Artikel 422 lid 2 Sv is procedureel en artikel 6:106 BW is civielrechtelijk; controleer of deze binnen de feitkoppeling van het doelsysteem thuishoren."
+    }
+  ]
+}
