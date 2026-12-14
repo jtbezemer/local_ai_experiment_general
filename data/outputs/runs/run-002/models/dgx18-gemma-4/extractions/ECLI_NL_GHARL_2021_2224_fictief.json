@@ -1,0 +1,82 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:36:20.521748+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHARL:2021:2224\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n    \"datum_uitspraak\": \"2021-03-09\",\n    \"datum_publicatie\": \"2021-03-09\",\n    \"parketnummer\": \"21-001287-20\",\n    \"veroordeelde_achternaam\": \"Jacobs\",\n    \"veroordeelde_voorsel\": null,\n    \"veroordeelde_voornamen\": \"Job\",\n    \"veroordeelde_voorletters\": null,\n    \"straatnaam\": null,\n    \"huisnummer\": null,\n    \"postcode\": null,\n    \"woonplaats\": \"Ritthem\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Job\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Jacobs\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Hoger beroep\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"VFAESA\",\n                \"omschrijving\": \"Vrijspraak feiten 2e aanleg en executie sancties 1e aanleg\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"02\",\n                \"omschrijving\": \"Arrest\"\n            },\n            \"datum_uitspraak\": \"2021-03-09\",\n            \"soort_rechtsprekend_forum\": null,\n            \"rechtsprekende_instantie\": \"Gerechtshof Arnhem-Leeuwarden\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2021-02-23\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Dit is een tussenarrest/tussenuitspraak waarbij de zaak wordt verwezen naar de meervoudige kamer. Er is op dit moment geen inhoudelijk oordeel over de strafbaarheid of de sanctie vastgesteld.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer of de verdachte in de vervolgzitting alsnog veroordeeld wordt; deze data is voor de huidige tussenuitspraak niet beschikbaar.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2021:2224",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2021-03-09",
+    "datum_publicatie": "2021-03-09",
+    "parketnummer": "21-001287-20",
+    "veroordeelde_achternaam": "Jacobs",
+    "veroordeelde_voorsel": null,
+    "veroordeelde_voornamen": "Job",
+    "veroordeelde_voorletters": null,
+    "straatnaam": null,
+    "huisnummer": null,
+    "postcode": null,
+    "woonplaats": "Ritthem",
+    "verdachten": [
+      {
+        "voornamen": "Job",
+        "voorvoegsel": null,
+        "achternaam": "Jacobs"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "VFAESA",
+          "omschrijving": "Vrijspraak feiten 2e aanleg en executie sancties 1e aanleg"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2021-03-09",
+        "soort_rechtsprekend_forum": null,
+        "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+        "kanton": null,
+        "datum_zitting": "2021-02-23",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [],
+    "incident": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Dit is een tussenarrest/tussenuitspraak waarbij de zaak wordt verwezen naar de meervoudige kamer. Er is op dit moment geen inhoudelijk oordeel over de strafbaarheid of de sanctie vastgesteld."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer of de verdachte in de vervolgzitting alsnog veroordeeld wordt; deze data is voor de huidige tussenuitspraak niet beschikbaar."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 27075,
+    "output_tokens": 237
+  },
+  "error": null
+}

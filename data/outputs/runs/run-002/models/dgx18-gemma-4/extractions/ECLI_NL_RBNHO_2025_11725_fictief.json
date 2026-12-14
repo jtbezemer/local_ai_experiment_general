@@ -1,0 +1,344 @@
+{
+  "case_id": "ECLI_NL_RBNHO_2025_11725_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:02:34.046977+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBNHO:2025:11725\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Holland\",\n  \"datum_uitspraak\": \"2025-09-24\",\n  \"datum_publicatie\": \"2025-10-14\",\n  \"parketnummer\": \"15/332793-23 en 13/065922-24\",\n  \"veroordeelde_achternaam\": \"Walsteijn-Janse\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Roos\",\n  \"veroordeelde_voorletters\": \"R\",\n  \"straatnaam\": \"Ivanstraat\",\n  \"huisnummer\": \"254\",\n  \"postcode\": \"6682ZD\",\n  \"woonplaats\": \"Kockengen\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Roos\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Walsteijn-Janse\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Victoria\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van Kasteelen\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Lily\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Friehus\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Sarah\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van der Avoirt\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Mirthe\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Honing\",\n      \"rol\": \"slachtoffer\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": true,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Jeugdstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2025-09-24\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank Noord-Holland\",\n      \"rechtsprekende_instantie\": \"Rechtbank Noord-Holland\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"jeugddetentie\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"10\",\n            \"omschrijving\": \"Uitgevoerd\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 29,\n            \"eenheid\": {\n              \"code\": \"02\",\n              \"omschrijving\": \"Dagen\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 860,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 860,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 800.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-14\",\n                \"bedrag\": \"EUR 800.00\",\n                \"omschrijving\": \"immateriële schade\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 60.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-14\",\n                \"bedrag\": \"EUR 60.00\",\n                \"omschrijving\": \"jas\"\n              }\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 320,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 320,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 300.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-27\",\n                \"bedrag\": \"EUR 300.00\",\n                \"omschrijving\": \"immateriële schade\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 20.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-27\",\n                \"bedrag\": \"EUR 20.00\",\n                \"omschrijving\": \"gestolen pinbedrag\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Nieuwe Noord\",\n              \"plaats\": {\n                \"naam\": \"Hoorn\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Hoorn\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            },\n            {\n              \"locatieaanduiding\": \"Stationsplein\",\n              \"plaats\": {\n                \"naam\": \"Hoorn\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Hoorn\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Afpersing\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"317\",\n              \"omschrijving\": \"Afpersing\"\n            }\n          ]\n        },\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Diefstal\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"310\",\n              \"omschrijving\": \"Diefstal\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2023-11-27\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Amsterdam\",\n              \"plaats\": {\n                \"naam\": \"Amsterdam\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Amsterdam\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Afpersing\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"317\",\n              \"omschrijving\": \"Afpersing\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Verifieer of de woonplaats Kockengen correct is (mogelijk Kokscheid of vergelijkbaar, tekst zegt Kockengen).\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Controleer de koppeling tussen sanctie 2/3 en de incidenten voor volledige dekking.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBNHO:2025:11725",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+    "datum_uitspraak": "2025-09-24",
+    "datum_publicatie": "2025-10-14",
+    "parketnummer": "15/332793-23 en 13/065922-24",
+    "veroordeelde_achternaam": "Walsteijn-Janse",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Roos",
+    "veroordeelde_voorletters": "R",
+    "straatnaam": "Ivanstraat",
+    "huisnummer": "254",
+    "postcode": "6682ZD",
+    "woonplaats": "Kockengen",
+    "verdachten": [
+      {
+        "voornamen": "Roos",
+        "voorvoegsel": "",
+        "achternaam": "Walsteijn-Janse"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Victoria",
+        "voorvoegsel": "",
+        "achternaam": "van Kasteelen",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Lily",
+        "voorvoegsel": "",
+        "achternaam": "Friehus",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Sarah",
+        "voorvoegsel": "",
+        "achternaam": "van der Avoirt",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Mirthe",
+        "voorvoegsel": "",
+        "achternaam": "Honing",
+        "rol": "slachtoffer"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "01",
+      "omschrijving": "Jeugdstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2025-09-24",
+        "soort_rechtsprekend_forum": "Rechtbank Noord-Holland",
+        "rechtsprekende_instantie": "Rechtbank Noord-Holland",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "jeugddetentie",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 29,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 860,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 860,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 800.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-14",
+                  "bedrag": "EUR 800.00",
+                  "omschrijving": "immateriële schade"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 60.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-14",
+                  "bedrag": "EUR 60.00",
+                  "omschrijving": "jas"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "identificatie_code": "3",
+        "volgnummer": "3",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 320,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 320,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 300.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-27",
+                  "bedrag": "EUR 300.00",
+                  "omschrijving": "immateriële schade"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 20.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-27",
+                  "bedrag": "EUR 20.00",
+                  "omschrijving": "gestolen pinbedrag"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-12-14",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Nieuwe Noord",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Stationsplein",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing",
+            "wetsartikel": [
+              {
+                "code": "317",
+                "omschrijving": "Afpersing"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal",
+            "wetsartikel": [
+              {
+                "code": "310",
+                "omschrijving": "Diefstal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2023-11-27",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Amsterdam",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing",
+            "wetsartikel": [
+              {
+                "code": "317",
+                "omschrijving": "Afpersing"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verifieer of de woonplaats Kockengen correct is (mogelijk Kokscheid of vergelijkbaar, tekst zegt Kockengen)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer de koppeling tussen sanctie 2/3 en de incidenten voor volledige dekking."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 96207,
+    "output_tokens": 774
+  },
+  "error": null
+}

@@ -1,0 +1,254 @@
+{
+  "case_id": "ECLI_NL_RBROT_2024_11107_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T15:59:08.743815+00:00",
+  "raw": "{\n    \"ecli\" : \"ECLI:NL:RBROT:2024:11107\",\n    \"registratieve_relatie_rechterlijke_organisatie\" : \"Rechtbank Rotterdam\",\n    \"datum_uitspraak\" : \"2024-10-17\",\n    \"datum_publicatie\" : \"2024-11-08\",\n    \"parketnummer\" : \"8316597623\",\n\n    \"veroordeelde_achternaam\" : \"Steen\",\n    \"veroordeelde_voorvoegsel\" : \"van der\",\n    \"veroordeelde_voornamen\" : \"Elise\",\n    \"veroordeelde_voorletters\" : \"\",\n    \"veroordeelde_geboortedatum\" : \"1955-10-05\",\n    \"veroordeelde_geboorteplaats\" : \"Lijnden\",\n    \"veroordeelde_geslacht\" : null,\n    \"straatnaam\" : \"Michaelboulevard\",\n    \"huisnummer\" : \"20\",\n    \"postcode\" : \"3823TJ\",\n    \"woonplaats\" : \"Middenmeer\",\n\n    \"verdachten\" : [\n        {\n            \"voornamen\" : \"Elise\",\n            \"voorvoegsel\" : \"van der\",\n            \"achternaam\" : \"Steen\"\n        }\n    ],\n\n    \"slachtoffers\" : [],\n\n    \"type_procedure\" : { \"code\" : \"01\", \"omschrijving\" : \"Eerste aanleg\" },\n    \"type_zaak\" : { \"code\" : \"02\", \"omschrijving\" : \"Ontnemingszaak\" },\n    \"indicatie_conservatoir_beslag\" : false,\n    \"indicatie_militair\" : false,\n    \"indicatie_minderjarig\" : false,\n    \"indicatie_strafrechtelijk_beslag\" : true,\n    \"toegepast_strafrecht\" : { \"code\" : \"02\", \"omschrijving\" : \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\" : false,\n    \"gerelateerde_zaak\" : [],\n    \"beslissing_rechtspraak\" : [\n        {\n            \"soort_beslissing\" : { \"code\" : \"SOPL\", \"omschrijving\" : \"Strafoplegging\" },\n            \"type_uitspraak\" : { \"code\" : \"01\", \"omschrijving\" : \"Vonnis\" },\n            \"datum_uitspraak\" : \"2024-10-17\",\n            \"soort_rechtsprekend_forum\" : \"Rechtbank\",\n            \"rechtsprekende_instantie\" : \"Rechtbank Rotterdam\",\n            \"kanton\" : \"\",\n            \"datum_zitting\" : \"2024-10-03\",\n            \"indicatie_verstek\" : false,\n            \"indicatie_tegenspraak\" : true\n        }\n    ],\n    \"toezicht\" : [],\n    \"sanctie\" : [\n        {\n            \"identificatie_code\" : \"S1\",\n            \"volgnummer\" : \"1\",\n            \"soort_sanctie\" : \"ONTNEMINGSMAATREGEL\",\n            \"type_erkende_leerstraf\" : null,\n            \"indicatie_nachtdetentie\" : null,\n            \"indicatie_elektronisch_toezicht\" : null,\n            \"indicatie_tbs_gemaximeerd\" : null,\n            \"tenuitvoerlegging_referentie\" : [],\n            \"indicatie_dadelijk_uitvoerbaar\" : true,\n            \"proeftijd\" : [],\n            \"omschrijving\" : \"\",\n            \"voorwaarde\" : [],\n            \"sanctiedeel\" : [\n                {\n                    \"soort_sanctiedeel\" : { \"code\" : \"02\", \"omschrijving\" : \"Totaal\" },\n                    \"hoeveelheid\" : { \"aantal\" : 29831000, \"eenheid\" : { \"code\" : \"07\", \"omschrijving\" : \"Eurocent\" } }\n                },\n                {\n                    \"soort_sanctiedeel\" : { \"code\" : \"15\", \"omschrijving\" : \"Uit te voeren\" },\n                    \"hoeveelheid\" : { \"aantal\" : 29831000, \"eenheid\" : { \"code\" : \"07\", \"omschrijving\" : \"Eurocent\" } }\n                }\n            ],\n            \"vervangende_sanctie\" : {\n                \"soort_sanctie\" : \"GIJZELING\",\n                \"soort_sanctiedeel\" : { \"code\" : \"02\", \"omschrijving\" : \"Totaal\" },\n                \"hoeveelheid\" : { \"aantal\" : 558, \"eenheid\" : { \"code\" : \"02\", \"omschrijving\" : \"Dagen\" } }\n            }\n        }\n    ],\n    \"incident\" : [\n        {\n            \"identificatie_code\" : \"F1\",\n            \"pleegdatum\" : null,\n            \"pleegtijdstip\" : \"\",\n            \"pleegperiode\" : \"26 februari 2022 tot en met 19 juli 2023\",\n            \"locatie\" : [],\n            \"strafbaar_feit\" : [\n                {\n                    \"soort_beslissing\" : { \"code\" : \"?\", \"omschrijving\" : \"Strafbaar\" },\n                    \"kwalificatie\" : \"medeplegen overtreding van de Sanctiewet 1977\",\n                    \"indicatie_ad_informandum\" : false,\n                    \"wetsartikel\" : [\n                        { \"code\" : null, \"omschrijving\" : \"Sanctiewet 1977\", \"uitvaardigende_instantie\" : null }\n                    ]\n                }\n            ],\n            \"betalingsregeling\" : []\n        },\n        {\n            \"identificatie_code\" : \"F2\",\n            \"pleegdatum\" : null,\n            \"pleegtijdstip\" : \"\",\n            \"pleegperiode\" : \"26 februari 2022 tot en met 19 juli 2023\",\n            \"locatie\" : [],\n            \"strafbaar_feit\" : [\n                {\n                    \"soort_beslissing\" : { \"code\" : \"?\", \"omschrijving\" : \"Strafbaar\" },\n                    \"kwalificatie\" : \"medeplegen valsheid in geschrift\",\n                    \"indicatie_ad_informandum\" : false,\n                    \"wetsartikel\" : [\n                        { \"code\" : null, \"omschrijving\" : \"Valsheid in geschrift (Wetboek van Strafrecht)\", \"uitvaardigende_instantie\" : null }\n                    ]\n                }\n            ],\n            \"betalingsregeling\" : []\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\" : [],\n    \"koppeling_sanctie_strafbaar_feit\" : [\n        { \"referentie_sanctie\" : \"S1\", \"referentie_strafbaar_feit\" : \"F1\" },\n        { \"referentie_sanctie\" : \"S1\", \"referentie_strafbaar_feit\" : \"F2\" }\n    ],\n    \"menselijke_opvolging\" : [\n        {\n            \"id\" : \"1\",\n            \"opmerking\" : \"Dit is het ontnemingsvonnis (art. 36e Sr). Het gelijktijdige strafvonnis van 17-10-2024 (gevangenisstraf 450 dagen, waarvan 344 voorwaardelijk met proeftijd van 2 jaren; taakstraf 240 uur) is hier alleen als 'voorafgaande veroordeling' genoemd, is als bijlage gehecht en is 'niet onherroepelijk'. Deze straffen zijn bewust NIET als sanctie in dit record opgenomen. Operator: bevestigen dat het strafvonnis separaat (strafzaak) wordt verwerkt en dat de koppeling strafzaak/ontnemingszaak wordt gelegd.\"\n        },\n        {\n            \"id\" : \"2\",\n            \"opmerking\" : \"Parketnummer: kop noemt '83/165976-23 (ontneming)' en '83.165976.23 (ontneming)'; voetnoot 1 noemt '63-165976-23' (mogelijk zetfout). Veldlengte is AN10/N10, daarom genormaliseerd naar '8316597623'. Operator: definitieve notatie en de 63/83-discrepantie bevestigen.\"\n        },\n        {\n            \"id\" : \"3\",\n            \"opmerking\" : \"Voorletters van de veroordeelde worden in het vonnis niet vermeld; veld leeg gelaten. Operator: aanvullen (mogelijk 'E.').\"\n        },\n        {\n            \"id\" : \"4\",\n            \"opmerking\" : \"Geslacht onduidelijk: voornaam 'Elise' wijst op vrouw, maar de tekst gebruikt mannelijke vorm ('door zijn vrijheidsbeneming'). Daarom 'veroordeelde_geslacht' niet ingevuld. Geboortedatum (05-10-1955) en geboorteplaats (Lijnden) zijn als extra velden toegevoegd omdat de instructie deze gegevens vraagt maar het template deze velden niet bevat.\"\n        },\n        {\n            \"id\" : \"5\",\n            \"opmerking\" : \"Wetsartikelen zijn in het vonnis niet expliciet genoemd (codes daarom null). Vermoedelijk art. 3 lid 1 Sanctiewet 1977 (jo. geldende EU-sanctieverordening) en art. 225 Sr (jo. art. 47 Sr). Operator: wetsartikelen verifiëren aan strafvonnis/tenlastelegging en geldigheid op pleegdatum controleren.\"\n        },\n        {\n            \"id\" : \"6\",\n            \"opmerking\" : \"soort_beslissing per strafbaar feit: tabel incident_beslissing bevat geen code voor 'schuldigverklaring met strafoplegging'; voorlopig code '?' (Strafbaar) gebruikt. Operator: juiste TSRTBESLRI-code bevestigen.\"\n        },\n        {\n            \"id\" : \"7\",\n            \"opmerking\" : \"beslissing_rechtspraak.soort_beslissing: 'SOPL' (Strafoplegging) gebruikt voor de oplegging van de ontnemingsbetalingsverplichting; geen specifiekere code in de tabel. Operator: bevestigen.\"\n        },\n        {\n            \"id\" : \"8\",\n            \"opmerking\" : \"Beslag: het vonnis noemt in het standpunt van de verdediging 'beslag op de gehele bedrijfsvoorraad', niet expliciet gekwalificeerd als conservatoir beslag in de ontnemingszaak. indicatie_conservatoir_beslag=false en indicatie_strafrechtelijk_beslag=true gezet (hint 'openstaand bedrag' is dubbelzinnig). Operator: beslagstatus en evt. grond (02 Voordeel) controleren.\"\n        },\n        {\n            \"id\" : \"9\",\n            \"opmerking\" : \"Gijzeling: maximumduur 558 dagen vastgesteld. De vonnistekst bevat zetfouten ('artikel 6:6:25 Sv' en '248.31,-/450.000'), maar het totaal (360 + 198 = 558) is consistent. Geregistreerd als vervangende_sanctie; soort_sanctie 'GIJZELING' en soort_sanctiedeel 'Totaal' zijn beschrijvende waarden. Operator: TSRTBESLRI-codes bevestigen.\"\n        },\n        {\n            \"id\" : \"10\",\n            \"opmerking\" : \"indicatie_dadelijk_uitvoerbaar: niet expliciet in het vonnis vermeld; als 'true' gezet (onvoorwaardelijke betalingsverplichting aan de staat). Operator: bevestigen.\"\n        },\n        {\n            \"id\" : \"11\",\n            \"opmerking\" : \"soort_rechtsprekend_forum ('Rechtbank'), rechtsprekende_instantie ('Rechtbank Rotterdam'; kop vermeldt 'Team straf 2', meervoudige kamer) en kanton ('' - geen kantonzaak) beschrijvend ingevuld; SYSDA-tabellen TFORUM/TINSTANTIE niet beschikbaar. Operator: codes aanvullen.\"\n        },\n        {\n            \"id\" : \"12\",\n            \"opmerking\" : \"Feiten zijn alleen 'kort samengevat' (via strafvonnis, §2) beschikbaar; beide feiten in de periode 26-02-2022 t/m 19-07-2023. Locatie ('uitwijklanden') niet nader gespecificeerd, locatie-groep leeg gelaten. Genoemde bedrijven (Dijkveer B.V., Veldvonk B.V., Duinweef B.V., Kadebloem B.V., Polderglans B.V., Rietkompas B.V., Havenmos B.V.) zijn niet als verdachte of slachtoffer geregistreerd; operator: beoordelen of rechtspersoonrelevantie speelt.\"\n        },\n        {\n            \"id\" : \"13\",\n            \"opmerking\" : \"gerelateerde_zaak leeg gelaten: de strafzaak achter het strafvonnis (zelfde rechtbank/datum, parketnummer 83/165976-23 straf) is inhoudelijk gerelateerd, maar volgt niet uit de definitie in het template (voorwaardelijke straf ten uitvoer wegens voorwaardenovertreding). Operator: beslissen over registratie van de koppeling.\"\n        },\n        {\n            \"id\" : \"14\",\n            \"opmerking\" : \"Geen betalingsregeling/termijnen opgelegd (koppeling_sanctie_betalingsregeling leeg). Bedrag 298.310,- euro is conform template in eurocent geregistreerd (29.831.000); de ontnemingsvordering was eerder verminderd van 500.391,-. Identificatiecodes 'S1' (sanctie) en 'F1'/'F2' (feiten) zijn zelf toegekend om de koppelingen te kunnen leggen (template voorzag geen id-veld op incidentniveau).\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBROT:2024:11107",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+    "datum_uitspraak": "2024-10-17",
+    "datum_publicatie": "2024-11-08",
+    "parketnummer": "8316597623",
+    "veroordeelde_achternaam": "Steen",
+    "veroordeelde_voorvoegsel": "van der",
+    "veroordeelde_voornamen": "Elise",
+    "veroordeelde_voorletters": "",
+    "veroordeelde_geboortedatum": "1955-10-05",
+    "veroordeelde_geboorteplaats": "Lijnden",
+    "veroordeelde_geslacht": null,
+    "straatnaam": "Michaelboulevard",
+    "huisnummer": "20",
+    "postcode": "3823TJ",
+    "woonplaats": "Middenmeer",
+    "verdachten": [
+      {
+        "voornamen": "Elise",
+        "voorvoegsel": "van der",
+        "achternaam": "Steen"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-10-17",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Rotterdam",
+        "kanton": "",
+        "datum_zitting": "2024-10-03",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "ONTNEMINGSMAATREGEL",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 29831000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 29831000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "GIJZELING",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 558,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "identificatie_code": "F1",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "26 februari 2022 tot en met 19 juli 2023",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen overtreding van de Sanctiewet 1977",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": null,
+                "omschrijving": "Sanctiewet 1977",
+                "uitvaardigende_instantie": null
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "F2",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "26 februari 2022 tot en met 19 juli 2023",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen valsheid in geschrift",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": null,
+                "omschrijving": "Valsheid in geschrift (Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": null
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Dit is het ontnemingsvonnis (art. 36e Sr). Het gelijktijdige strafvonnis van 17-10-2024 (gevangenisstraf 450 dagen, waarvan 344 voorwaardelijk met proeftijd van 2 jaren; taakstraf 240 uur) is hier alleen als 'voorafgaande veroordeling' genoemd, is als bijlage gehecht en is 'niet onherroepelijk'. Deze straffen zijn bewust NIET als sanctie in dit record opgenomen. Operator: bevestigen dat het strafvonnis separaat (strafzaak) wordt verwerkt en dat de koppeling strafzaak/ontnemingszaak wordt gelegd."
+      },
+      {
+        "id": "2",
+        "opmerking": "Parketnummer: kop noemt '83/165976-23 (ontneming)' en '83.165976.23 (ontneming)'; voetnoot 1 noemt '63-165976-23' (mogelijk zetfout). Veldlengte is AN10/N10, daarom genormaliseerd naar '8316597623'. Operator: definitieve notatie en de 63/83-discrepantie bevestigen."
+      },
+      {
+        "id": "3",
+        "opmerking": "Voorletters van de veroordeelde worden in het vonnis niet vermeld; veld leeg gelaten. Operator: aanvullen (mogelijk 'E.')."
+      },
+      {
+        "id": "4",
+        "opmerking": "Geslacht onduidelijk: voornaam 'Elise' wijst op vrouw, maar de tekst gebruikt mannelijke vorm ('door zijn vrijheidsbeneming'). Daarom 'veroordeelde_geslacht' niet ingevuld. Geboortedatum (05-10-1955) en geboorteplaats (Lijnden) zijn als extra velden toegevoegd omdat de instructie deze gegevens vraagt maar het template deze velden niet bevat."
+      },
+      {
+        "id": "5",
+        "opmerking": "Wetsartikelen zijn in het vonnis niet expliciet genoemd (codes daarom null). Vermoedelijk art. 3 lid 1 Sanctiewet 1977 (jo. geldende EU-sanctieverordening) en art. 225 Sr (jo. art. 47 Sr). Operator: wetsartikelen verifiëren aan strafvonnis/tenlastelegging en geldigheid op pleegdatum controleren."
+      },
+      {
+        "id": "6",
+        "opmerking": "soort_beslissing per strafbaar feit: tabel incident_beslissing bevat geen code voor 'schuldigverklaring met strafoplegging'; voorlopig code '?' (Strafbaar) gebruikt. Operator: juiste TSRTBESLRI-code bevestigen."
+      },
+      {
+        "id": "7",
+        "opmerking": "beslissing_rechtspraak.soort_beslissing: 'SOPL' (Strafoplegging) gebruikt voor de oplegging van de ontnemingsbetalingsverplichting; geen specifiekere code in de tabel. Operator: bevestigen."
+      },
+      {
+        "id": "8",
+        "opmerking": "Beslag: het vonnis noemt in het standpunt van de verdediging 'beslag op de gehele bedrijfsvoorraad', niet expliciet gekwalificeerd als conservatoir beslag in de ontnemingszaak. indicatie_conservatoir_beslag=false en indicatie_strafrechtelijk_beslag=true gezet (hint 'openstaand bedrag' is dubbelzinnig). Operator: beslagstatus en evt. grond (02 Voordeel) controleren."
+      },
+      {
+        "id": "9",
+        "opmerking": "Gijzeling: maximumduur 558 dagen vastgesteld. De vonnistekst bevat zetfouten ('artikel 6:6:25 Sv' en '248.31,-/450.000'), maar het totaal (360 + 198 = 558) is consistent. Geregistreerd als vervangende_sanctie; soort_sanctie 'GIJZELING' en soort_sanctiedeel 'Totaal' zijn beschrijvende waarden. Operator: TSRTBESLRI-codes bevestigen."
+      },
+      {
+        "id": "10",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar: niet expliciet in het vonnis vermeld; als 'true' gezet (onvoorwaardelijke betalingsverplichting aan de staat). Operator: bevestigen."
+      },
+      {
+        "id": "11",
+        "opmerking": "soort_rechtsprekend_forum ('Rechtbank'), rechtsprekende_instantie ('Rechtbank Rotterdam'; kop vermeldt 'Team straf 2', meervoudige kamer) en kanton ('' - geen kantonzaak) beschrijvend ingevuld; SYSDA-tabellen TFORUM/TINSTANTIE niet beschikbaar. Operator: codes aanvullen."
+      },
+      {
+        "id": "12",
+        "opmerking": "Feiten zijn alleen 'kort samengevat' (via strafvonnis, §2) beschikbaar; beide feiten in de periode 26-02-2022 t/m 19-07-2023. Locatie ('uitwijklanden') niet nader gespecificeerd, locatie-groep leeg gelaten. Genoemde bedrijven (Dijkveer B.V., Veldvonk B.V., Duinweef B.V., Kadebloem B.V., Polderglans B.V., Rietkompas B.V., Havenmos B.V.) zijn niet als verdachte of slachtoffer geregistreerd; operator: beoordelen of rechtspersoonrelevantie speelt."
+      },
+      {
+        "id": "13",
+        "opmerking": "gerelateerde_zaak leeg gelaten: de strafzaak achter het strafvonnis (zelfde rechtbank/datum, parketnummer 83/165976-23 straf) is inhoudelijk gerelateerd, maar volgt niet uit de definitie in het template (voorwaardelijke straf ten uitvoer wegens voorwaardenovertreding). Operator: beslissen over registratie van de koppeling."
+      },
+      {
+        "id": "14",
+        "opmerking": "Geen betalingsregeling/termijnen opgelegd (koppeling_sanctie_betalingsregeling leeg). Bedrag 298.310,- euro is conform template in eurocent geregistreerd (29.831.000); de ontnemingsvordering was eerder verminderd van 500.391,-. Identificatiecodes 'S1' (sanctie) en 'F1'/'F2' (feiten) zijn zelf toegekend om de koppelingen te kunnen leggen (template voorzag geen id-veld op incidentniveau)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 5733139,
+    "output_tokens": 1399
+  },
+  "error": null
+}

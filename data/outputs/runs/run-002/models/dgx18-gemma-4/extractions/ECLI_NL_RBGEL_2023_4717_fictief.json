@@ -1,0 +1,87 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_4717_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:53:58.599389+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBGEL:2023:4717\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2023-08-02\",\n    \"datum_publicatie\": \"2023-08-17\",\n    \"parketnummer\": \"0514270322\",\n    \"veroordeelde_achternaam\": \"Rijntjes-Coreth\",\n    \"veroordeelde_voorsel\": \"van en te\",\n    \"veroordeelde_voornamen\": \"Luca\",\n    \"veroordeelde_voorletters\": \"L\",\n    \"straatnaam\": \"Jillring\",\n    \"huisnummer\": \"15\",\n    \"postcode\": \"4231EU\",\n    \"woonplaats\": \"Schiphol\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Luca\",\n            \"voorvoegsel\": \"van en te\",\n            \"achternaam\": \"Rijntjes-Coreth\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Terry\",\n            \"rol\": \"levensgezel\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"OVAR\",\n                \"omschrijving\": \"Ontslag van rechtsvervolging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"03\",\n                \"omschrijving\": \"Beschikking\"\n            },\n            \"datum_uitspraak\": \"2023-08-02\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": false\n        }\n    ],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"De verzoeker wordt in de tekst 'niet-ontvankelijk' verklaard in zijn verzoek om opheffing, maar de historische veroordeling (van 15-08-2022) waar dit verzoek op gebaseerd is, wordt in deze beschikking niet opnieuw als actuele sanctie opgelegd. Controleer of de historische sancties (contactverbod/locatieverbod) alleen als context dienen of dat er een fout is in de type_soort_beslissing wegens de specifieke aard van de niet-ontvankelijkheid.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer de spelling van de voornaam/voorvoegsels bij 'Luca Rijntjes-Coreth von und zu Coredo und Starkenberg' om te zien of de afkorting conform de richtlijn is verwerkt.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2023:4717",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2023-08-02",
+    "datum_publicatie": "2023-08-17",
+    "parketnummer": "0514270322",
+    "veroordeelde_achternaam": "Rijntjes-Coreth",
+    "veroordeelde_voorsel": "van en te",
+    "veroordeelde_voornamen": "Luca",
+    "veroordeelde_voorletters": "L",
+    "straatnaam": "Jillring",
+    "huisnummer": "15",
+    "postcode": "4231EU",
+    "woonplaats": "Schiphol",
+    "verdachten": [
+      {
+        "voornamen": "Luca",
+        "voorvoegsel": "van en te",
+        "achternaam": "Rijntjes-Coreth"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Terry",
+        "rol": "levensgezel"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "OVAR",
+          "omschrijving": "Ontslag van rechtsvervolging"
+        },
+        "type_uitspraak": {
+          "code": "03",
+          "omschrijving": "Beschikking"
+        },
+        "datum_uitspraak": "2023-08-02",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": false
+      }
+    ],
+    "sanctie": [],
+    "incident": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De verzoeker wordt in de tekst 'niet-ontvankelijk' verklaard in zijn verzoek om opheffing, maar de historische veroordeling (van 15-08-2022) waar dit verzoek op gebaseerd is, wordt in deze beschikking niet opnieuw als actuele sanctie opgelegd. Controleer of de historische sancties (contactverbod/locatieverbod) alleen als context dienen of dat er een fout is in de type_soort_beslissing wegens de specifieke aard van de niet-ontvankelijkheid."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer de spelling van de voornaam/voorvoegsels bij 'Luca Rijntjes-Coreth von und zu Coredo und Starkenberg' om te zien of de afkorting conform de richtlijn is verwerkt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 31368,
+    "output_tokens": 295
+  },
+  "error": null
+}

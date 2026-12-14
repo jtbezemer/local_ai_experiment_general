@@ -1,0 +1,190 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2025_242_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:33:48.514685+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHAMS:2025:242\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2025-01-30\",\n    \"datum_publicatie\": \"2025-02-03\",\n    \"parketnummer\": \"23-000482-24\",\n    \"veroordeelde_achternaam\": \"van Kuijc van Malsen\",\n    \"veroordeelde_voorvoegsel\": \"Ali\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Justinweg\",\n    \"huisnummer\": \"9\",\n    \"postcode\": \"5034AH\",\n    \"woonplaats\": \"Limmen\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Ali\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"van Kuijc van Malsen\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Hoger beroep\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"02\",\n                \"omschrijving\": \"Arrest\"\n            },\n            \"datum_uitspraak\": \"2025-01-30\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Taakstraf\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 30,\n                        \"eenheid\": {\n                            \"code\": \"01\",\n                            \"omschrijving\": \"Uren\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 15,\n                    \"eenheid\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Dagen\"\n                    }\n                }\n            }\n        },\n        {\n            \"identificatie_code\": \"2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Taakstraf\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 60,\n                        \"eenheid\": {\n                            \"code\": \"01\",\n                            \"omschrijving\": \"Uren\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 2,\n                    \"eenheid\": {\n                        \"code\": \"04\",\n                        \"omschrijving\": \"Weken\"\n                    }\n                }\n            },\n            \"tenuitvoerlegging_referentie\": [\n                {\n                    \"parketnummer\": \"15-095737-22\"\n                }\n            ]\n        }\n    ],\n    \"incident\": [\n        {\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"winkeldiefstal en het in vereniging stelen van een tas\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"310\",\n                            \"omschrijving\": \"Diefstal\"\n                        },\n                        {\n                            \"code\": \"311\",\n                            \"omschrijving\": \"Diefstal met vereniging\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"1\",\n            \"referentie_strafbaar_feit\": \"1\"\n        },\n        {\n            \"referentie_sanctie\": \"2\",\n            \"referentie_strafbaar_feit\": \"1\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Verifieer de exacte splitsing van de voornaam/achternaam bij 'Ali van Kuijc van Malsen' conform de basisregistratie.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"De tweede sanctie (60 uur taakstraf) is een omzetting van een eerdere voorwaardelijke straf (vordering tenuitvoerlegging). Controleer of de koppeling met parketnummer 15-095737-22 correct is verwerkt als historische sanctie.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2025:242",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2025-01-30",
+    "datum_publicatie": "2025-02-03",
+    "parketnummer": "23-000482-24",
+    "veroordeelde_achternaam": "van Kuijc van Malsen",
+    "veroordeelde_voorvoegsel": "Ali",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Justinweg",
+    "huisnummer": "9",
+    "postcode": "5034AH",
+    "woonplaats": "Limmen",
+    "verdachten": [
+      {
+        "voornamen": "Ali",
+        "voorvoegsel": "",
+        "achternaam": "van Kuijc van Malsen"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-01-30",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 30,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 15,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 60,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Weken"
+            }
+          }
+        },
+        "tenuitvoerlegging_referentie": [
+          {
+            "parketnummer": "15-095737-22"
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "winkeldiefstal en het in vereniging stelen van een tas",
+            "wetsartikel": [
+              {
+                "code": "310",
+                "omschrijving": "Diefstal"
+              },
+              {
+                "code": "311",
+                "omschrijving": "Diefstal met vereniging"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verifieer de exacte splitsing van de voornaam/achternaam bij 'Ali van Kuijc van Malsen' conform de basisregistratie."
+      },
+      {
+        "id": "2",
+        "opmerking": "De tweede sanctie (60 uur taakstraf) is een omzetting van een eerdere voorwaardelijke straf (vordering tenuitvoerlegging). Controleer of de koppeling met parketnummer 15-095737-22 correct is verwerkt als historische sanctie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 56237,
+    "output_tokens": 477
+  },
+  "error": null
+}

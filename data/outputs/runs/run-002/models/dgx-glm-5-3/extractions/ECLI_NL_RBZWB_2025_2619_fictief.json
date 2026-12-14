@@ -1,0 +1,345 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_2619_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T16:40:12.736439+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBZWB:2025:2619\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n    \"datum_uitspraak\": \"2025-05-01\",\n    \"datum_publicatie\": \"2025-05-01\",\n    \"parketnummer\": \"02-324100-24\",\n\n    \"veroordeelde_achternaam\": \"Boers-Jekel\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Joey\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Wildervank\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Joey\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Boers-Jekel\"\n        }\n    ],\n\n    \"slachtoffers\": [],\n\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": true,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2025-05-01\",\n            \"soort_rechtsprekend_forum\": \"\",\n            \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2025-04-17\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": null,\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 44,\n                        \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"04\", \"omschrijving\": \"Aftrek voorarrest\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": null,\n                        \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": null\n        },\n        {\n            \"identificatie_code\": \"S2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": null,\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": {\n                        \"aantal\": 2000000,\n                        \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": {\n                    \"aantal\": 135,\n                    \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n                }\n            }\n        }\n    ],\n\n    \"incident\": [\n        {\n            \"identificatie_strafbaar_feit\": \"SF1\",\n            \"pleegdatum\": \"2024-10-10\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Wildervank\",\n                            \"plaats\": { \"naam\": \"Wildervank\" },\n                            \"gemeente\": { \"naam\": null },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Opzettelijk handelen in strijd met het in artikel 2, onder C, van de Opiumwet gegeven verbod\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Opiumwet 10 lid 3\",\n                            \"omschrijving\": \"Opiumwet, artikel 10, derde lid\",\n                            \"uitvaardigende_instantie\": null\n                        },\n                        {\n                            \"code\": \"Opiumwet 2 ahf ond C\",\n                            \"omschrijving\": \"Opiumwet, artikel 2, aanhef en onder C\",\n                            \"uitvaardigende_instantie\": null\n                        },\n                        {\n                            \"code\": \"Sr 47 lid 1 ahf sub 1\",\n                            \"omschrijving\": \"Wetboek van Strafrecht, artikel 47, eerste lid, aanhef en sub 1 (gelijkstelling aan dader)\",\n                            \"uitvaardigende_instantie\": null\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        },\n        {\n            \"identificatie_strafbaar_feit\": \"SF2\",\n            \"pleegdatum\": \"2024-10-10\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Wildervank\",\n                            \"plaats\": { \"naam\": \"Wildervank\" },\n                            \"gemeente\": { \"naam\": null },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Handelen in strijd met artikel 26, eerste lid, van de Wet wapens en munitie, terwijl het feit is begaan met betrekking tot een vuurwapen van categorie III\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Wwm 26 lid 1\",\n                            \"omschrijving\": \"Wet wapens en munitie, artikel 26, eerste lid\",\n                            \"uitvaardigende_instantie\": null\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n\n    \"koppeling_sanctie_strafbaar_feit\": [\n        { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"SF1\" },\n        { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"SF2\" },\n        { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"SF1\" },\n        { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"SF2\" }\n    ],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Geboortedatum veroordeelde: vonnis vermeldt 'geboren op 13-07-2024 1969 te Eesergroen' - tegenstrijdig; vermoedelijk 13-07-1969 (het jaartal 2024 lijkt een fout). Controleer in brondossier/BRP. Het template bevat geen veld voor geboortedatum.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Geslacht veroordeelde: man (impliciet in vonnis: 'hij/zijn'). Template bevat geen veld voor geslacht; opnemen in doelmodel indien beschikbaar.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Adres veroordeelde onvolledig: alleen 'wonende te Wildervank' vermeld; straatnaam, huisnummer en postcode ontbreken. Verdachte is gedetineerd in de PI te Hoogvliet - vaststellen of het woonadres (Wildervank) of het verblijfadres (detentie) geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Voorletters van de veroordeelde komen niet in het vonnis voor; veld leeg gelaten - eventueel aanvullen.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Parketnummer '02-324100-24' telt 12 tekens; veldspecificatie is AN10. Controleer de gewenste notatie (bijv. zonder scheidingstekens: '0232410024').\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"soort_sanctie: SYSDA-tabel TSRTBESLRI was niet beschikbaar; beschrijvende waarden gebruikt ('Gevangenisstraf', 'Geldboete', 'Hechtenis' voor de vervangende hechtenis). Map naar de juiste systeemcodes; let op dat de vervangende hechtenis mogelijk een eigen code heeft.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Aftrek voorarrest: de rechtbank beveelt mindering van de tijd in voorarrest, maar het aantal dagen staat niet in het vonnis. Sanctiedeel '04 Aftrek voorarrest' is met aantal null opgenomen; operator moet het aantal dagen vaststellen, waarna '15 Uit te voeren' (44 maanden minus voorarrest) berekend/toegevoegd kan worden.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"Partiele vrijspraak: het amfetamine-onderdeel van feit 1 en het 'meer of anders' van beide tenlasteleggingen zijn niet bewezen geacht (vrijspraak). Nu alleen de bewezen (delen van de) feiten als incident met soort_beslissing '?'/'Strafbaar' opgenomen; overweeg aparte incidenten met code 51 (Vrijspraak) te registreren.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Koppelingen sanctie-strafbaar feit: gevangenisstraf en geldboete worden gezamenlijk over beide feiten opgelegd (conform procesafspraken); beide sancties zijn daarom aan beide feiten gekoppeld. De identificaties SF1 (feit 1) en SF2 (feit 2) zijn door het model toegekend; bevestig de verdeling/codering.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"indicatie_strafrechtelijk_beslag op 'true' gezet: er zijn in beslag genomen goederen (verdachte doet schriftelijk afstand conform procesafspraken, bijlage 1) en er is een (nog) openstaande geldboete van EUR 20.000,-. De hint '(openstaand bedrag)' is ambigu - controleer de beoogde definitie.\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"Pleeglocatie: de gemeente van Wildervank staat niet in het vonnis (vermoedelijk gemeente Veendam). Gemeente leeg gelaten; locatieaanduiding 'Wildervank' gevuld zodat aan de verplichting (gemeente leeg + land NL) wordt voldaan. Controleer en vul de gemeente aan.\"\n        },\n        {\n            \"id\": \"12\",\n            \"opmerking\": \"datum_zitting: inhoudelijke behandeling was op 17-04-2025; de uitspraak vond plaats ter openbare zitting op 01-05-2025. Nu 17-04-2025 ingevuld als datum_zitting - bevestig welke zittingsdatum het systeem verwacht.\"\n        },\n        {\n            \"id\": \"13\",\n            \"opmerking\": \"soort_rechtsprekend_forum kon niet worden bepaald (TABEL TFORUM niet beschikbaar) en is leeg gelaten. rechtsprekende_instantie is beschrijvend gevuld ('Rechtbank Zeeland-West-Brabant'); mapping TINSTANTIE en eventuele opname van zittingsplaats Breda controleren.\"\n        },\n        {\n            \"id\": \"14\",\n            \"opmerking\": \"Betalingsregeling: geen betalingstermijnen in het vonnis, groep leeg gelaten. Voor de geldboete is vervangende hechtenis van 135 dagen bepaald; het soort_sanctiedeel van de vervangende sanctie is als '02 Totaal' gezet - bevestig.\"\n        },\n        {\n            \"id\": \"15\",\n            \"opmerking\": \"Slachtoffers: worden in het vonnis niet bij naam genoemd; array leeg gelaten. Bevestig dat dit juist is.\"\n        },\n        {\n            \"id\": \"16\",\n            \"opmerking\": \"Wetsartikelen: beschrijvend overgenomen uit de tenlastelegging (bijlage I) en de beslissing, inclusief 'aanhef/onder C'- en 'aanhef/sub 1'-constructies. Exacte codes en uitvaardigende instantie conform interne coderingslijst controleren; geen dubbele wetsartikelen opgenomen.\"\n        },\n        {\n            \"id\": \"17\",\n            \"opmerking\": \"indicatie_dadelijk_uitvoerbaar: voor zowel de gevangenisstraf (onvoorwaardelijk, tenuitvoerlegging in PI) als de geldboete 'true' aangenomen - controleer of dit de beoogde invulling is.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2025:2619",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2025-05-01",
+    "datum_publicatie": "2025-05-01",
+    "parketnummer": "02-324100-24",
+    "veroordeelde_achternaam": "Boers-Jekel",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Joey",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Wildervank",
+    "verdachten": [
+      {
+        "voornamen": "Joey",
+        "voorvoegsel": "",
+        "achternaam": "Boers-Jekel"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-05-01",
+        "soort_rechtsprekend_forum": "",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": null,
+        "datum_zitting": "2025-04-17",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 44,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": null,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "Geldboete",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2000000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 135,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "identificatie_strafbaar_feit": "SF1",
+        "pleegdatum": "2024-10-10",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Wildervank",
+                "plaats": {
+                  "naam": "Wildervank"
+                },
+                "gemeente": {
+                  "naam": null
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk handelen in strijd met het in artikel 2, onder C, van de Opiumwet gegeven verbod",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Opiumwet 10 lid 3",
+                "omschrijving": "Opiumwet, artikel 10, derde lid",
+                "uitvaardigende_instantie": null
+              },
+              {
+                "code": "Opiumwet 2 ahf ond C",
+                "omschrijving": "Opiumwet, artikel 2, aanhef en onder C",
+                "uitvaardigende_instantie": null
+              },
+              {
+                "code": "Sr 47 lid 1 ahf sub 1",
+                "omschrijving": "Wetboek van Strafrecht, artikel 47, eerste lid, aanhef en sub 1 (gelijkstelling aan dader)",
+                "uitvaardigende_instantie": null
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_strafbaar_feit": "SF2",
+        "pleegdatum": "2024-10-10",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Wildervank",
+                "plaats": {
+                  "naam": "Wildervank"
+                },
+                "gemeente": {
+                  "naam": null
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Handelen in strijd met artikel 26, eerste lid, van de Wet wapens en munitie, terwijl het feit is begaan met betrekking tot een vuurwapen van categorie III",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Wwm 26 lid 1",
+                "omschrijving": "Wet wapens en munitie, artikel 26, eerste lid",
+                "uitvaardigende_instantie": null
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "SF1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "SF2"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "SF1"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "SF2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum veroordeelde: vonnis vermeldt 'geboren op 13-07-2024 1969 te Eesergroen' - tegenstrijdig; vermoedelijk 13-07-1969 (het jaartal 2024 lijkt een fout). Controleer in brondossier/BRP. Het template bevat geen veld voor geboortedatum."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht veroordeelde: man (impliciet in vonnis: 'hij/zijn'). Template bevat geen veld voor geslacht; opnemen in doelmodel indien beschikbaar."
+      },
+      {
+        "id": "3",
+        "opmerking": "Adres veroordeelde onvolledig: alleen 'wonende te Wildervank' vermeld; straatnaam, huisnummer en postcode ontbreken. Verdachte is gedetineerd in de PI te Hoogvliet - vaststellen of het woonadres (Wildervank) of het verblijfadres (detentie) geregistreerd moet worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "Voorletters van de veroordeelde komen niet in het vonnis voor; veld leeg gelaten - eventueel aanvullen."
+      },
+      {
+        "id": "5",
+        "opmerking": "Parketnummer '02-324100-24' telt 12 tekens; veldspecificatie is AN10. Controleer de gewenste notatie (bijv. zonder scheidingstekens: '0232410024')."
+      },
+      {
+        "id": "6",
+        "opmerking": "soort_sanctie: SYSDA-tabel TSRTBESLRI was niet beschikbaar; beschrijvende waarden gebruikt ('Gevangenisstraf', 'Geldboete', 'Hechtenis' voor de vervangende hechtenis). Map naar de juiste systeemcodes; let op dat de vervangende hechtenis mogelijk een eigen code heeft."
+      },
+      {
+        "id": "7",
+        "opmerking": "Aftrek voorarrest: de rechtbank beveelt mindering van de tijd in voorarrest, maar het aantal dagen staat niet in het vonnis. Sanctiedeel '04 Aftrek voorarrest' is met aantal null opgenomen; operator moet het aantal dagen vaststellen, waarna '15 Uit te voeren' (44 maanden minus voorarrest) berekend/toegevoegd kan worden."
+      },
+      {
+        "id": "8",
+        "opmerking": "Partiele vrijspraak: het amfetamine-onderdeel van feit 1 en het 'meer of anders' van beide tenlasteleggingen zijn niet bewezen geacht (vrijspraak). Nu alleen de bewezen (delen van de) feiten als incident met soort_beslissing '?'/'Strafbaar' opgenomen; overweeg aparte incidenten met code 51 (Vrijspraak) te registreren."
+      },
+      {
+        "id": "9",
+        "opmerking": "Koppelingen sanctie-strafbaar feit: gevangenisstraf en geldboete worden gezamenlijk over beide feiten opgelegd (conform procesafspraken); beide sancties zijn daarom aan beide feiten gekoppeld. De identificaties SF1 (feit 1) en SF2 (feit 2) zijn door het model toegekend; bevestig de verdeling/codering."
+      },
+      {
+        "id": "10",
+        "opmerking": "indicatie_strafrechtelijk_beslag op 'true' gezet: er zijn in beslag genomen goederen (verdachte doet schriftelijk afstand conform procesafspraken, bijlage 1) en er is een (nog) openstaande geldboete van EUR 20.000,-. De hint '(openstaand bedrag)' is ambigu - controleer de beoogde definitie."
+      },
+      {
+        "id": "11",
+        "opmerking": "Pleeglocatie: de gemeente van Wildervank staat niet in het vonnis (vermoedelijk gemeente Veendam). Gemeente leeg gelaten; locatieaanduiding 'Wildervank' gevuld zodat aan de verplichting (gemeente leeg + land NL) wordt voldaan. Controleer en vul de gemeente aan."
+      },
+      {
+        "id": "12",
+        "opmerking": "datum_zitting: inhoudelijke behandeling was op 17-04-2025; de uitspraak vond plaats ter openbare zitting op 01-05-2025. Nu 17-04-2025 ingevuld als datum_zitting - bevestig welke zittingsdatum het systeem verwacht."
+      },
+      {
+        "id": "13",
+        "opmerking": "soort_rechtsprekend_forum kon niet worden bepaald (TABEL TFORUM niet beschikbaar) en is leeg gelaten. rechtsprekende_instantie is beschrijvend gevuld ('Rechtbank Zeeland-West-Brabant'); mapping TINSTANTIE en eventuele opname van zittingsplaats Breda controleren."
+      },
+      {
+        "id": "14",
+        "opmerking": "Betalingsregeling: geen betalingstermijnen in het vonnis, groep leeg gelaten. Voor de geldboete is vervangende hechtenis van 135 dagen bepaald; het soort_sanctiedeel van de vervangende sanctie is als '02 Totaal' gezet - bevestig."
+      },
+      {
+        "id": "15",
+        "opmerking": "Slachtoffers: worden in het vonnis niet bij naam genoemd; array leeg gelaten. Bevestig dat dit juist is."
+      },
+      {
+        "id": "16",
+        "opmerking": "Wetsartikelen: beschrijvend overgenomen uit de tenlastelegging (bijlage I) en de beslissing, inclusief 'aanhef/onder C'- en 'aanhef/sub 1'-constructies. Exacte codes en uitvaardigende instantie conform interne coderingslijst controleren; geen dubbele wetsartikelen opgenomen."
+      },
+      {
+        "id": "17",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar: voor zowel de gevangenisstraf (onvoorwaardelijk, tenuitvoerlegging in PI) als de geldboete 'true' aangenomen - controleer of dit de beoogde invulling is."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 3886775,
+    "output_tokens": 1461
+  },
+  "error": null
+}

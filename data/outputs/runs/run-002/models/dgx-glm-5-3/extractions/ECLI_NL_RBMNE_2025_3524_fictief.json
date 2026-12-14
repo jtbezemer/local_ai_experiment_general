@@ -1,0 +1,116 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2025_3524_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T14:51:43.657474+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBMNE:2025:3524\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n  \"datum_uitspraak\": \"2025-07-18\",\n  \"datum_publicatie\": \"2025-08-13\",\n  \"parketnummer\": null,\n  \"veroordeelde_achternaam\": \"\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": null,\n    \"omschrijving\": null\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": null,\n    \"omschrijving\": null\n  },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": null,\n        \"omschrijving\": null\n      },\n      \"type_uitspraak\": {\n        \"code\": null,\n        \"omschrijving\": null\n      },\n      \"datum_uitspraak\": \"2025-07-18\",\n      \"soort_rechtsprekend_forum\": \"\",\n      \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2025-07-09\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [],\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Dit is een bestuursrechtelijke uitspraak (beroep tegen een door het CBR opgelegde EMG), geen strafzaak en geen ontnemingszaak. Tabel type_zaak biedt geen passende code; veld is null gelaten. Controleer of deze zaak binnen de scope van het crisisproject valt en hoe bestuursrechtelijke uitspraken geregistreerd moeten worden.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Geen parketnummer aanwezig in het document; alleen het rechtbank-zaaknummer 'UTR 24/6429' (24/6429) komt voor. Parketnummer is null gelaten; controleer of een parketnummer elders bekend is en of het zaaknummer apart geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Geen veroordeelde: de beslissing luidt 'De rechtbank verklaart het beroep ongegrond'; de rechtbank legt geen straf of maatregel op. Alle veroordeelde- en adresvelden zijn daarom leeg gelaten. Eiser (Tessa Janse, woonplaats Hendrik-Ido-Ambacht) is de persoon aan wie het CBR de EMG heeft opgelegd.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Twijfel over persoonsgegevens eiser: naam 'Tessa Janse' (doorgaans een vrouwelijke voornaam), maar in de tekst wordt consequent 'hij/zijn' gebruikt. Geboortedatum en volledig adres ontbreken; de vader van eiser trad op als gemachtigde. Controleer naam, geslacht en leeftijd (indicatie_minderjarig is op basis van werk en autorijden als false ingevuld).\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"soort_beslissing: de bestuursrechtelijke beslissing 'beroep ongegrond' komt niet overeen met een code uit tabel soort_beslissing (uitsluitend strafrechtelijke beslissingen zoals VRIJSP/SOPL/OVAR). Veld is null gelaten; operator moet bepalen of en welke code van toepassing is.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"type_uitspraak: het betreft een uitspraak in bestuursrechtelijk beroep; per definitie geen 'Vonnis' (zaak begint met een beroepschrift, geen dagvaarding), geen 'Arrest', en 'Beschikking' is in deze context uitgesloten. Geen geldige code kunnen toegekend worden; controle nodig.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"De EMG (Educatieve Maatregel Gedrag en verkeer) is een bestuursrechtelijke maatregel, opgelegd door het CBR en door de rechter in stand gelaten; de uitspraak stelt expliciet dat het geen strafrechtelijke sanctie is. Niet als sanctie opgenomen omdat zij niet door de rechter is opgelegd. Beoordeel of aparte registratie gewenst is.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"Mogelijk gerelateerde strafrechtelijke procedure: er wordt verwezen naar een brief van het Openbaar Ministerie over een (vernietigde) beschikking/boete, maar zonder parketnummer of zaaknummer. gerelateerde_zaak is daarom leeg gelaten; controleer of een gerelateerde zaak bekend is.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"Verzenddatum ontbreekt: de zin 'Een afschrift van deze uitspraak is verzonden aan partijen op:' wordt in de aangeleverde PDF niet gevolgd door een datum. Relevant voor de hogerberoepstermijn van zes weken; controleer de verzenddatum.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"soort_rechtsprekend_forum en kanton: onvoldoende informatie/codering beschikbaar om te vullen; leeg gelaten. rechtsprekende_instantie gevuld met 'Rechtbank Midden-Nederland' (uitspraak door de enkelvoudige kamer, mr. L. van 't Hof, rechter).\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Geen verdachten, slachtoffers, door de rechter opgelegde sancties of strafbare feiten in dit document; de bijbehorende groepen zijn daarom leeg. Ook conservatoir beslag, strafrechtelijk beslag en overdracht aan het buitenland zijn niet aan de orde (bijbehorende blokken conform instructie niet geleverd).\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2025:3524",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2025-07-18",
+    "datum_publicatie": "2025-08-13",
+    "parketnummer": null,
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": null,
+      "omschrijving": null
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": null,
+      "omschrijving": null
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": null,
+          "omschrijving": null
+        },
+        "type_uitspraak": {
+          "code": null,
+          "omschrijving": null
+        },
+        "datum_uitspraak": "2025-07-18",
+        "soort_rechtsprekend_forum": "",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "kanton": null,
+        "datum_zitting": "2025-07-09",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Dit is een bestuursrechtelijke uitspraak (beroep tegen een door het CBR opgelegde EMG), geen strafzaak en geen ontnemingszaak. Tabel type_zaak biedt geen passende code; veld is null gelaten. Controleer of deze zaak binnen de scope van het crisisproject valt en hoe bestuursrechtelijke uitspraken geregistreerd moeten worden."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geen parketnummer aanwezig in het document; alleen het rechtbank-zaaknummer 'UTR 24/6429' (24/6429) komt voor. Parketnummer is null gelaten; controleer of een parketnummer elders bekend is en of het zaaknummer apart geregistreerd moet worden."
+      },
+      {
+        "id": "3",
+        "opmerking": "Geen veroordeelde: de beslissing luidt 'De rechtbank verklaart het beroep ongegrond'; de rechtbank legt geen straf of maatregel op. Alle veroordeelde- en adresvelden zijn daarom leeg gelaten. Eiser (Tessa Janse, woonplaats Hendrik-Ido-Ambacht) is de persoon aan wie het CBR de EMG heeft opgelegd."
+      },
+      {
+        "id": "4",
+        "opmerking": "Twijfel over persoonsgegevens eiser: naam 'Tessa Janse' (doorgaans een vrouwelijke voornaam), maar in de tekst wordt consequent 'hij/zijn' gebruikt. Geboortedatum en volledig adres ontbreken; de vader van eiser trad op als gemachtigde. Controleer naam, geslacht en leeftijd (indicatie_minderjarig is op basis van werk en autorijden als false ingevuld)."
+      },
+      {
+        "id": "5",
+        "opmerking": "soort_beslissing: de bestuursrechtelijke beslissing 'beroep ongegrond' komt niet overeen met een code uit tabel soort_beslissing (uitsluitend strafrechtelijke beslissingen zoals VRIJSP/SOPL/OVAR). Veld is null gelaten; operator moet bepalen of en welke code van toepassing is."
+      },
+      {
+        "id": "6",
+        "opmerking": "type_uitspraak: het betreft een uitspraak in bestuursrechtelijk beroep; per definitie geen 'Vonnis' (zaak begint met een beroepschrift, geen dagvaarding), geen 'Arrest', en 'Beschikking' is in deze context uitgesloten. Geen geldige code kunnen toegekend worden; controle nodig."
+      },
+      {
+        "id": "7",
+        "opmerking": "De EMG (Educatieve Maatregel Gedrag en verkeer) is een bestuursrechtelijke maatregel, opgelegd door het CBR en door de rechter in stand gelaten; de uitspraak stelt expliciet dat het geen strafrechtelijke sanctie is. Niet als sanctie opgenomen omdat zij niet door de rechter is opgelegd. Beoordeel of aparte registratie gewenst is."
+      },
+      {
+        "id": "8",
+        "opmerking": "Mogelijk gerelateerde strafrechtelijke procedure: er wordt verwezen naar een brief van het Openbaar Ministerie over een (vernietigde) beschikking/boete, maar zonder parketnummer of zaaknummer. gerelateerde_zaak is daarom leeg gelaten; controleer of een gerelateerde zaak bekend is."
+      },
+      {
+        "id": "9",
+        "opmerking": "Verzenddatum ontbreekt: de zin 'Een afschrift van deze uitspraak is verzonden aan partijen op:' wordt in de aangeleverde PDF niet gevolgd door een datum. Relevant voor de hogerberoepstermijn van zes weken; controleer de verzenddatum."
+      },
+      {
+        "id": "10",
+        "opmerking": "soort_rechtsprekend_forum en kanton: onvoldoende informatie/codering beschikbaar om te vullen; leeg gelaten. rechtsprekende_instantie gevuld met 'Rechtbank Midden-Nederland' (uitspraak door de enkelvoudige kamer, mr. L. van 't Hof, rechter)."
+      },
+      {
+        "id": "11",
+        "opmerking": "Geen verdachten, slachtoffers, door de rechter opgelegde sancties of strafbare feiten in dit document; de bijbehorende groepen zijn daarom leeg. Ook conservatoir beslag, strafrechtelijk beslag en overdracht aan het buitenland zijn niet aan de orde (bijbehorende blokken conform instructie niet geleverd)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 3436767,
+    "output_tokens": 775
+  },
+  "error": null
+}

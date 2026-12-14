@@ -1,0 +1,262 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_4225_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T11:59:02.747727+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:GHARL:2020:4225\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n  \"datum_uitspraak\": \"2020-06-03\",\n  \"datum_publicatie\": \"2020-06-09\",\n  \"parketnummer\": \"21-005217-19\",\n\n  \"veroordeelde_achternaam\": \"Huijzing\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Emir\",\n  \"veroordeelde_voorletters\": \"E.\",\n  \"veroordeelde_geboortedatum\": \"2006-09-09\",\n  \"veroordeelde_geslacht\": \"Man\",\n  \"straatnaam\": \"Frederiquehof\",\n  \"huisnummer\": \"3\",\n  \"postcode\": \"4202BG\",\n  \"woonplaats\": \"Grevenbicht\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Emir\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Huijzing\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Mirte\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Haspengouw Hesbaye\",\n      \"rol\": \"Aangever/slachtoffer van de mishandeling; gaf bij aangifte aan de dader (de jongen) niet te kennen\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": true,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"01\", \"omschrijving\": \"Jeugdstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2020-06-03\",\n      \"soort_rechtsprekend_forum\": \"Hof\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Arnhem-Leeuwarden\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-05-20\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Taakstraf (werkstraf)\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 1,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Algemene voorwaarde: de werkstraf wordt niet ten uitvoer gelegd, tenzij de rechter anders mocht gelasten omdat de verdachte zich voor het einde van de proeftijd van 1 jaar aan een strafbaar feit heeft schuldig gemaakt.\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 10,\n            \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": {\n            \"aantal\": 10,\n            \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Jeugddetentie\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": {\n          \"aantal\": 5,\n          \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" }\n        }\n      }\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2018-11-28\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"gemeente Linderveld\",\n              \"plaats\": { \"naam\": \"\" },\n              \"gemeente\": { \"naam\": \"Linderveld\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"mishandeling\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"300\",\n              \"omschrijving\": \"Mishandeling (Wetboek van Strafrecht)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"F1\"\n    }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum: bron toont 'geboren te Hantumeruitburen op 09-09-1966 2006' (vermoedelijk anonimiseringsartefact). 2006-09-09 aangehouden omdat sprake is van jeugdstrafrecht (verdachte was minderjarig ten tijde van het feit in 2018). Controleer de juiste geboortedatum.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Adres: bron toont 'wonende te Dronten, Frederiquehof 3 4202BG Grevenbicht'. Tegenstrijdige woonplaats (Dronten vs Grevenbicht); postcode 4202BG past mogelijk niet bij de genoemde plaatsen. Geregistreerd: Frederiquehof 3, 4202BG, Grevenbicht. Controleer de juiste adrescombinatie.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Voorletters 'E.' en geslacht 'Man' zijn afgeleid uit de tekst (voornaam Emir; 'hij'/'jongen') en niet expliciet als zodanig vermeld. De velden veroordeelde_geboortedatum en veroordeelde_geslacht zijn als extra velden toegevoegd omdat de instructie deze gegevens vraagt maar het template hier geen veld voor bevat.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Naamsplitsing slachtoffer 'Mirte van Haspengouw Hesbaye' geregistreerd als voorvoegsel 'van' en achternaam 'Haspengouw Hesbaye'; controleer de juiste splitsing.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"soort_sanctie: SYSDA-tabel TSRTBESLRI is niet beschikbaar; beschrijvende waarden 'Taakstraf (werkstraf)' en 'Jeugddetentie' (voor de vervangende sanctie) gebruikt. Controleer de juiste systeemcodes.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"soort_rechtsprekend_forum en rechtsprekende_instantie: TFORUM/TINSTANTIE-codes niet beschikbaar; voorlopige waarden 'Hof' en 'Gerechtshof Arnhem-Leeuwarden' opgenomen. Controleer de officiële codes.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"De algemene voorwaarde (geen strafbaar feit tijdens de proeftijd) is opgenomen als voorwaarde bij de sanctie met lege termijn-/bedragvelden; de proeftijd is apart geregistreerd. Controleer of registratie van de algemene voorwaarde uitsluitend via het proeftijd-element gewenst is.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"Partiële vrijspraak: het 'meer of anders ten laste gelegde' (meermalen slaan en/of tegen het hoofd, stompen) is niet als apart strafbaar_feit met soort_beslissing '51 Vrijspraak' geregistreerd; overweeg aparte registratie.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"Feitniveau-beslissing: tabel incident_beslissing kent geen expliciete code voor een veroordeling; code '?' met omschrijving 'Strafbaar' is aangehouden conform de tabel. Bevestig de definitieve code.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"Eerste aanleg: vonnis van de kinderrechter in de rechtbank Overijssel van 03-10-2019 met parketnummer 08-147070-19 is vernietigd. Niet opgenomen als gerelateerde_zaak (valt buiten de omschrijving van die groep) en niet als aparte beslissing_rechtspraak; controleer of registratie noodzakelijk is.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Toezichtgroep niet geleverd: alleen de algemene voorwaarde geldt, er zijn geen bijzondere voorwaarden. Controleer of toezicht (reclassering) op de voorwaardelijke werkstraf alsnog geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"Wetsartikel: uitsluitend artikel 300 Sr is als kwalificerend feitartikel opgenomen; de overige toegepaste voorschriften (77a, 77g, 77h, 77m, 77n, 77x, 77y en 77z Sr) zijn niet als wetsartikel bij het strafbare feit geregistreerd. Controleer of deze gewenst zijn.\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"Identificatiecodes 'S1' (sanctie) en 'F1' (strafbaar feit) zijn door mij toegekende werkcodes voor de koppeling_sanctie_strafbaar_feit; het strafbaar_feit-object heeft in het template geen eigen identificatieveld. Vervang door systeemcodes.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2020:4225",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2020-06-03",
+    "datum_publicatie": "2020-06-09",
+    "parketnummer": "21-005217-19",
+    "veroordeelde_achternaam": "Huijzing",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Emir",
+    "veroordeelde_voorletters": "E.",
+    "veroordeelde_geboortedatum": "2006-09-09",
+    "veroordeelde_geslacht": "Man",
+    "straatnaam": "Frederiquehof",
+    "huisnummer": "3",
+    "postcode": "4202BG",
+    "woonplaats": "Grevenbicht",
+    "verdachten": [
+      {
+        "voornamen": "Emir",
+        "voorvoegsel": "",
+        "achternaam": "Huijzing"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mirte",
+        "voorvoegsel": "van",
+        "achternaam": "Haspengouw Hesbaye",
+        "rol": "Aangever/slachtoffer van de mishandeling; gaf bij aangifte aan de dader (de jongen) niet te kennen"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "01",
+      "omschrijving": "Jeugdstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-06-03",
+        "soort_rechtsprekend_forum": "Hof",
+        "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+        "kanton": "",
+        "datum_zitting": "2020-05-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf (werkstraf)",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Algemene voorwaarde: de werkstraf wordt niet ten uitvoer gelegd, tenzij de rechter anders mocht gelasten omdat de verdachte zich voor het einde van de proeftijd van 1 jaar aan een strafbaar feit heeft schuldig gemaakt."
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 10,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 10,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Jeugddetentie",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 5,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-11-28",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "gemeente Linderveld",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": "Linderveld"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "mishandeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "300",
+                "omschrijving": "Mishandeling (Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum: bron toont 'geboren te Hantumeruitburen op 09-09-1966 2006' (vermoedelijk anonimiseringsartefact). 2006-09-09 aangehouden omdat sprake is van jeugdstrafrecht (verdachte was minderjarig ten tijde van het feit in 2018). Controleer de juiste geboortedatum."
+      },
+      {
+        "id": "2",
+        "opmerking": "Adres: bron toont 'wonende te Dronten, Frederiquehof 3 4202BG Grevenbicht'. Tegenstrijdige woonplaats (Dronten vs Grevenbicht); postcode 4202BG past mogelijk niet bij de genoemde plaatsen. Geregistreerd: Frederiquehof 3, 4202BG, Grevenbicht. Controleer de juiste adrescombinatie."
+      },
+      {
+        "id": "3",
+        "opmerking": "Voorletters 'E.' en geslacht 'Man' zijn afgeleid uit de tekst (voornaam Emir; 'hij'/'jongen') en niet expliciet als zodanig vermeld. De velden veroordeelde_geboortedatum en veroordeelde_geslacht zijn als extra velden toegevoegd omdat de instructie deze gegevens vraagt maar het template hier geen veld voor bevat."
+      },
+      {
+        "id": "4",
+        "opmerking": "Naamsplitsing slachtoffer 'Mirte van Haspengouw Hesbaye' geregistreerd als voorvoegsel 'van' en achternaam 'Haspengouw Hesbaye'; controleer de juiste splitsing."
+      },
+      {
+        "id": "5",
+        "opmerking": "soort_sanctie: SYSDA-tabel TSRTBESLRI is niet beschikbaar; beschrijvende waarden 'Taakstraf (werkstraf)' en 'Jeugddetentie' (voor de vervangende sanctie) gebruikt. Controleer de juiste systeemcodes."
+      },
+      {
+        "id": "6",
+        "opmerking": "soort_rechtsprekend_forum en rechtsprekende_instantie: TFORUM/TINSTANTIE-codes niet beschikbaar; voorlopige waarden 'Hof' en 'Gerechtshof Arnhem-Leeuwarden' opgenomen. Controleer de officiële codes."
+      },
+      {
+        "id": "7",
+        "opmerking": "De algemene voorwaarde (geen strafbaar feit tijdens de proeftijd) is opgenomen als voorwaarde bij de sanctie met lege termijn-/bedragvelden; de proeftijd is apart geregistreerd. Controleer of registratie van de algemene voorwaarde uitsluitend via het proeftijd-element gewenst is."
+      },
+      {
+        "id": "8",
+        "opmerking": "Partiële vrijspraak: het 'meer of anders ten laste gelegde' (meermalen slaan en/of tegen het hoofd, stompen) is niet als apart strafbaar_feit met soort_beslissing '51 Vrijspraak' geregistreerd; overweeg aparte registratie."
+      },
+      {
+        "id": "9",
+        "opmerking": "Feitniveau-beslissing: tabel incident_beslissing kent geen expliciete code voor een veroordeling; code '?' met omschrijving 'Strafbaar' is aangehouden conform de tabel. Bevestig de definitieve code."
+      },
+      {
+        "id": "10",
+        "opmerking": "Eerste aanleg: vonnis van de kinderrechter in de rechtbank Overijssel van 03-10-2019 met parketnummer 08-147070-19 is vernietigd. Niet opgenomen als gerelateerde_zaak (valt buiten de omschrijving van die groep) en niet als aparte beslissing_rechtspraak; controleer of registratie noodzakelijk is."
+      },
+      {
+        "id": "11",
+        "opmerking": "Toezichtgroep niet geleverd: alleen de algemene voorwaarde geldt, er zijn geen bijzondere voorwaarden. Controleer of toezicht (reclassering) op de voorwaardelijke werkstraf alsnog geregistreerd moet worden."
+      },
+      {
+        "id": "12",
+        "opmerking": "Wetsartikel: uitsluitend artikel 300 Sr is als kwalificerend feitartikel opgenomen; de overige toegepaste voorschriften (77a, 77g, 77h, 77m, 77n, 77x, 77y en 77z Sr) zijn niet als wetsartikel bij het strafbare feit geregistreerd. Controleer of deze gewenst zijn."
+      },
+      {
+        "id": "13",
+        "opmerking": "Identificatiecodes 'S1' (sanctie) en 'F1' (strafbaar feit) zijn door mij toegekende werkcodes voor de koppeling_sanctie_strafbaar_feit; het strafbaar_feit-object heeft in het template geen eigen identificatieveld. Vervang door systeemcodes."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 3460733,
+    "output_tokens": 1091
+  },
+  "error": null
+}

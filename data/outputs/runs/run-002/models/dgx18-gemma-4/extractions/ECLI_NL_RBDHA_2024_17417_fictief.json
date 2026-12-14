@@ -1,0 +1,364 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2024_17417_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:45:39.040488+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBDHA:2024:17417\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n    \"datum_uitspraak\": \"2024-10-25\",\n    \"datum_publicatie\": \"2024-10-25\",\n    \"parketnummer\": \"09/276240-23\",\n    \"veroordeelde_achternaam\": \"Hellevoort\",\n    \"veroordeelde_voorgroepsel\": \"\",\n    \"veroordeelde_voornamen\": \"Jaylinn\",\n    \"veroordeelde_voorletters\": \"J.\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Jaylinn\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Hellevoort\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Joost\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Genefaas-Aalts\",\n            \"rol\": \"slachtoffer\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2024-10-25\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"10\",\n                        \"omschrijving\": \"Uitgevoerd\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 12,\n                        \"eenheid\": {\n                            \"code\": \"05\",\n                            \"omschrijving\": \"Jaren\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Totaal\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 17500.0,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [\n                {\n                    \"immateriele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 17500.00\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                                \"bedrag\": \"EUR 17500.00\",\n                                \"omschrijving\": \"affectieschade\"\n                            }\n                        }\n                    ]\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"3\",\n            \"volgnummer\": \"3\",\n            \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Totaal\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 18608.7,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [\n                {\n                    \"immateriele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 17500.00\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                                \"bedrag\": \"EUR 17500.00\",\n                                \"omschrijving\": \"affectieschade\"\n                            }\n                        }\n                    ],\n                    \"materiele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 1108.70\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-11-30\",\n                                \"bedrag\": \"EUR 1108.70\",\n                                \"omschrijving\": \"diverse kosten\"\n                            }\n                        }\n                    ]\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"4\",\n            \"volgnummer\": \"4\",\n            \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Totaal\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 33124.0,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"schadevergoedingsmaatregel\": [\n                {\n                    \"immateriele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 20000.00\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                                \"bedrag\": \"EUR 20000.00\",\n                                \"omschrijving\": \"affectieschade\"\n                            }\n                        }\n                    ],\n                    \"materiele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 13124.00\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2023-10-18\",\n                                \"bedrag\": \"EUR 13124.00\",\n                                \"omschrijving\": \"materiële schade\"\n                            }\n                        }\n                    ]\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"5\",\n            \"volgnummer\": \"5\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel\",\n            \"omschrijving\": \"Gijzeling bij niet-betaling van de schadevergoedingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 122,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"6\",\n            \"volgnummer\": \"6\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel\",\n            \"omschrijving\": \"Gijzeling bij niet-betaling van de schadevergoedingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 128,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"7\",\n            \"volgnummer\": \"7\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel\",\n            \"omschrijving\": \"Gijzeling bij niet-betaling van de schadevergoedingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 200,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2023-10-13\",\n            \"pleegperiode\": \"13 tot en met 18 oktober 2023\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Sanderhof 94\",\n                            \"plaats\": {\n                                \"naam\": \"De Lier\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Westland\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Doodslag\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"289\",\n                            \"omschrijving\": \"Doodslag\"\n                        }\n                    ]\n                },\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Beïnvloeding getuigen\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"285a\",\n                            \"omschrijving\": \"Beïnvloeding getuigen\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"1\",\n            \"referentie_strafbaar_feit\": \"1\"\n        },\n        {\n            \"referentie_sanctie\": \"2\",\n            \"referentie_strafbaar_feit\": \"1\"\n        },\n        {\n            \"referentie_sanctie\": \"3\",\n            \"referentie_strafbaar_feit\": \"1\"\n        },\n        {\n            \"referentie_sanctie\": \"4\",\n            \"referentie_strafbaar_feit\": \"1\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Verifieer de exacte splitsing van de schadevergoedingsmaatregel bij de gijzelingsduur (verschillende dagen voor verschillende benadeelden).\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer of de woonplaats van de verdachte volledig is te extraheren (nu leeg).\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2024:17417",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2024-10-25",
+    "datum_publicatie": "2024-10-25",
+    "parketnummer": "09/276240-23",
+    "veroordeelde_achternaam": "Hellevoort",
+    "veroordeelde_voorgroepsel": "",
+    "veroordeelde_voornamen": "Jaylinn",
+    "veroordeelde_voorletters": "J.",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Jaylinn",
+        "voorvoegsel": "",
+        "achternaam": "Hellevoort"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Joost",
+        "voorvoegsel": "",
+        "achternaam": "Genefaas-Aalts",
+        "rol": "slachtoffer"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2024-10-25",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 12,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 17500.0,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 17500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 17500.00",
+                  "omschrijving": "affectieschade"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "identificatie_code": "3",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 18608.7,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 17500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 17500.00",
+                  "omschrijving": "affectieschade"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 1108.70",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-30",
+                  "bedrag": "EUR 1108.70",
+                  "omschrijving": "diverse kosten"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "identificatie_code": "4",
+        "volgnummer": "4",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 33124.0,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 20000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 20000.00",
+                  "omschrijving": "affectieschade"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 13124.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-10-18",
+                  "bedrag": "EUR 13124.00",
+                  "omschrijving": "materiële schade"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "identificatie_code": "5",
+        "volgnummer": "5",
+        "soort_sanctie": "Ontnemingsmaatregel",
+        "omschrijving": "Gijzeling bij niet-betaling van de schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 122,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "6",
+        "volgnummer": "6",
+        "soort_sanctie": "Ontnemingsmaatregel",
+        "omschrijving": "Gijzeling bij niet-betaling van de schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 128,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "7",
+        "volgnummer": "7",
+        "soort_sanctie": "Ontnemingsmaatregel",
+        "omschrijving": "Gijzeling bij niet-betaling van de schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 200,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-10-13",
+        "pleegperiode": "13 tot en met 18 oktober 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Sanderhof 94",
+                "plaats": {
+                  "naam": "De Lier"
+                },
+                "gemeente": {
+                  "naam": "Westland"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Doodslag",
+            "wetsartikel": [
+              {
+                "code": "289",
+                "omschrijving": "Doodslag"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Beïnvloeding getuigen",
+            "wetsartikel": [
+              {
+                "code": "285a",
+                "omschrijving": "Beïnvloeding getuigen"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "3",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "4",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verifieer de exacte splitsing van de schadevergoedingsmaatregel bij de gijzelingsduur (verschillende dagen voor verschillende benadeelden)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer of de woonplaats van de verdachte volledig is te extraheren (nu leeg)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 113101,
+    "output_tokens": 846
+  },
+  "error": null
+}

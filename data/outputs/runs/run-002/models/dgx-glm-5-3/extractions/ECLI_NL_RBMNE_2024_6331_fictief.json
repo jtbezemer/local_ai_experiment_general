@@ -1,0 +1,365 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2024_6331_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T14:44:49.041692+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBMNE:2024:6331\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n  \"datum_uitspraak\": \"2024-10-30\",\n  \"datum_publicatie\": \"2024-11-22\",\n  \"parketnummer\": \"1608189324\",\n  \"veroordeelde_achternaam\": \"Verda-Willems\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Samuel\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Liamstraat\",\n  \"huisnummer\": \"15\",\n  \"postcode\": \"7887QP\",\n  \"woonplaats\": \"Jouswier\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Samuel\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Verda-Willems\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2024-10-30\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2024-10-30\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 5, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"04\", \"omschrijving\": \"Aftrek voorarrest\" },\n          \"hoeveelheid\": { \"aantal\": \"\", \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Onttrekking aan het verkeer\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": \"\", \"eenheid\": { \"code\": \"\", \"omschrijving\": \"\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2024-03-08\",\n      \"pleegtijdstip\": \"21:10\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Rijksweg A12 vanaf Woerden in de richting van Rotterdam/Den Haag (staandehouding ter hoogte van hectometer 40,6, nabij Reeuwijk)\",\n              \"plaats\": { \"naam\": \"Woerden\" },\n              \"gemeente\": { \"naam\": \"Woerden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"opzettelijk handelen in strijd met het in artikel 2 onder B van de Opiumwet gegeven verbod\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"2\", \"omschrijving\": \"Opiumwet, artikel 2, onder B (middel lijst I: MDMA)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2024-03-08\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Woerden\" },\n              \"gemeente\": { \"naam\": \"Woerden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"een reisdocument afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"231 lid 1\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 231, eerste lid\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2024-03-08\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Woerden\" },\n              \"gemeente\": { \"naam\": \"Woerden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F3\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"231 lid 2\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 231, tweede lid\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F3\" }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortegegevens onduidelijk: vonnis vermeldt 'geboren op 1993 te Ottoland in Turkije'. Ottoland is een Nederlandse plaats; bovendien is alleen het geboortejaar bekend. Volledige geboortedatum, geboorteplaats en geboorteland controleren.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Verblijfplaats onzeker: als opgegeven verblijfplaats staan twee adressen (Liamstraat 15 7887QP Jouswier én postcode 4837EA te Veen); verdachte is daarnaast gedetineerd te Uithoorn (PI Leutingewolde). Voor deze registratie is Liamstraat 15, 7887QP Jouswier gebruikt; correct adres laten bevestigen.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Voorletters van de veroordeelde staan niet in het vonnis; veld leeg gelaten. Eventueel afleiden (S.) vanuit 'Samuel' en controleren.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"SYSDA-codelijsten (TSRTBESLRI, TFORUM, TINSTANTIE) zijn niet aangeleverd; voor soort_sanctie (Gevangenisstraf, Onttrekking aan het verkeer), soort_rechtsprekend_forum en rechtsprekende_instantie zijn beschrijvende waarden gebruikt. Correcte codes toevoegen.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"Aftrek van voorarrest is bevolen, maar de duur van het voorarrest staat niet in het vonnis. Aantal dagen (sanctiedeel 'Aftrek voorarrest') en daarmee het 'Uit te voeren' deel moet handmatig worden bepaald en ingevoerd.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Feit 1: pleegtijdstip 21:10 is het (benaderde) moment van de staandehouding ('omstreeks 21.10 uur', PV 09-03-2024), niet een exact vastgesteld pleegtijdstip; locatie is bewezenverklaard als 'te Woerden (op de A12 richting Rotterdam/Den Haag)' terwijl de staandehouding nabij Reeuwijk (gemeente Bodegraven-Reeuwijk) was. Tijdstip en plaats/gemeente laten checken.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Feiten 2 en 3: bewezenverklaard 'in Nederland'; de tenlastelegging noemt 'te Woerden'. Locatie Woerden is aannemelijk gemaakt (afleveren aan politie bij de staandehouding), maar niet expliciet in de bewezenverklaring.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"Per strafbaar feit is geen code beschikbaar in de aangeleverde subset incident_beslissing voor 'bewezen verklaard en strafbaar (veroordeling)'; voorlopig is '?'-'Strafbaar' gebruikt. Juiste TSRTBESLRI-code bepalen.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"Onttrekking aan het verkeer (S2) omvat 13 beslagstukken (in totaal 157 stuks, waaronder drugs, pillendozen, het valse rijbewijs en het valse legitimatiebewijs). In de eenhedentabel bestaat geen eenheid 'stuks'; sanctiedeel 'Totaal' is daarom met lege hoeveelheid opgenomen. Registratie/invoer van de onttrokken voorwerpen vergt handmatige actie.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"Indicatie 'dadelijk uitvoerbaar' is voor beide sancties als true aangenomen (onvoorwaardelijke gevangenisstraf; onttrokken voorwerpen bevinden zich in beslag). Het vonnis bevat geen uitdrukkelijke bepaling; controleer.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Koppeling van de onttrekkingsmaatregel (S2) aan feiten 2 en 3: het vonnis spreekt over 'de bewezen verklaarde feiten (kort gezegd: drugs)', maar er zijn ook valse documenten onttrokken; koppelingen S2-F2 en S2-F3 laten bevestigen.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"Wetsartikelen: feit 3 is door de rechtbank gekwalificeerd onder art. 231 lid 2 Sr (ten laste gelegd was art. 225 lid 2 Sr) en feit 2 onder art. 231 lid 1 Sr. De tenlastelegging bij feit 1 noemt tevens 'aangewezen krachtens het vijfde lid van artikel 3a Opiumwet' (niet als apart wetsartikel opgenomen). Veld 'uitvaardigende_instantie' is leeg gelaten (niet afleidbaar); registratie controleren.\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"Vrijspraak van het 'meer of anders ten laste gelegde' is niet als apart incident opgenomen; controleer of hiervoor aparte registratie nodig is (bijv. incident_beslissing code 51 Vrijspraak).\"\n    },\n    {\n      \"id\": \"14\",\n      \"opmerking\": \"Owen Smith-van Haeften is de naam op de valse documenten en de valse identiteit die verdachte gebruikte (o.a. bij de staandehouding en tijdens detentie); hij is niet als verdachte of slachtoffer opgenomen. Controleer of deze persoon/pseudoniem apart geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"15\",\n      \"opmerking\": \"datum_zitting is gevuld met 30-10-2024 (zitting waarop het vonnis is uitgesproken); de inhoudelijke behandeling vond plaats op 16-10-2024 (daarvoor pro forma-zittingen 17-06-2024 en 19-08-2024, laatste ging niet door). Controleer welke datum de zaakregistratie vereist.\"\n    },\n    {\n      \"id\": \"16\",\n      \"opmerking\": \"Identificatiecodes S1/S2 (sancties) en F1/F2/F3 (feiten) zijn door het model toegekend voor de koppelingen (koppeling_sanctie_strafbaar_feit); valideren/doorvertalen in het bronsysteem.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2024:6331",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2024-10-30",
+    "datum_publicatie": "2024-11-22",
+    "parketnummer": "1608189324",
+    "veroordeelde_achternaam": "Verda-Willems",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Samuel",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Liamstraat",
+    "huisnummer": "15",
+    "postcode": "7887QP",
+    "woonplaats": "Jouswier",
+    "verdachten": [
+      {
+        "voornamen": "Samuel",
+        "voorvoegsel": "",
+        "achternaam": "Verda-Willems"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-10-30",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "kanton": "",
+        "datum_zitting": "2024-10-30",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 5,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": "",
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "Onttrekking aan het verkeer",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": "",
+              "eenheid": {
+                "code": "",
+                "omschrijving": ""
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-03-08",
+        "pleegtijdstip": "21:10",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Rijksweg A12 vanaf Woerden in de richting van Rotterdam/Den Haag (staandehouding ter hoogte van hectometer 40,6, nabij Reeuwijk)",
+                "plaats": {
+                  "naam": "Woerden"
+                },
+                "gemeente": {
+                  "naam": "Woerden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "opzettelijk handelen in strijd met het in artikel 2 onder B van de Opiumwet gegeven verbod",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "2",
+                "omschrijving": "Opiumwet, artikel 2, onder B (middel lijst I: MDMA)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2024-03-08",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Woerden"
+                },
+                "gemeente": {
+                  "naam": "Woerden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "een reisdocument afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "231 lid 1",
+                "omschrijving": "Wetboek van Strafrecht, artikel 231, eerste lid",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2024-03-08",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Woerden"
+                },
+                "gemeente": {
+                  "naam": "Woerden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F3",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht afleveren en voorhanden hebben, waarvan hij weet of redelijkerwijs moet vermoeden, dat het vals of vervalst is",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "231 lid 2",
+                "omschrijving": "Wetboek van Strafrecht, artikel 231, tweede lid",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F3"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortegegevens onduidelijk: vonnis vermeldt 'geboren op 1993 te Ottoland in Turkije'. Ottoland is een Nederlandse plaats; bovendien is alleen het geboortejaar bekend. Volledige geboortedatum, geboorteplaats en geboorteland controleren."
+      },
+      {
+        "id": "2",
+        "opmerking": "Verblijfplaats onzeker: als opgegeven verblijfplaats staan twee adressen (Liamstraat 15 7887QP Jouswier én postcode 4837EA te Veen); verdachte is daarnaast gedetineerd te Uithoorn (PI Leutingewolde). Voor deze registratie is Liamstraat 15, 7887QP Jouswier gebruikt; correct adres laten bevestigen."
+      },
+      {
+        "id": "3",
+        "opmerking": "Voorletters van de veroordeelde staan niet in het vonnis; veld leeg gelaten. Eventueel afleiden (S.) vanuit 'Samuel' en controleren."
+      },
+      {
+        "id": "4",
+        "opmerking": "SYSDA-codelijsten (TSRTBESLRI, TFORUM, TINSTANTIE) zijn niet aangeleverd; voor soort_sanctie (Gevangenisstraf, Onttrekking aan het verkeer), soort_rechtsprekend_forum en rechtsprekende_instantie zijn beschrijvende waarden gebruikt. Correcte codes toevoegen."
+      },
+      {
+        "id": "5",
+        "opmerking": "Aftrek van voorarrest is bevolen, maar de duur van het voorarrest staat niet in het vonnis. Aantal dagen (sanctiedeel 'Aftrek voorarrest') en daarmee het 'Uit te voeren' deel moet handmatig worden bepaald en ingevoerd."
+      },
+      {
+        "id": "6",
+        "opmerking": "Feit 1: pleegtijdstip 21:10 is het (benaderde) moment van de staandehouding ('omstreeks 21.10 uur', PV 09-03-2024), niet een exact vastgesteld pleegtijdstip; locatie is bewezenverklaard als 'te Woerden (op de A12 richting Rotterdam/Den Haag)' terwijl de staandehouding nabij Reeuwijk (gemeente Bodegraven-Reeuwijk) was. Tijdstip en plaats/gemeente laten checken."
+      },
+      {
+        "id": "7",
+        "opmerking": "Feiten 2 en 3: bewezenverklaard 'in Nederland'; de tenlastelegging noemt 'te Woerden'. Locatie Woerden is aannemelijk gemaakt (afleveren aan politie bij de staandehouding), maar niet expliciet in de bewezenverklaring."
+      },
+      {
+        "id": "8",
+        "opmerking": "Per strafbaar feit is geen code beschikbaar in de aangeleverde subset incident_beslissing voor 'bewezen verklaard en strafbaar (veroordeling)'; voorlopig is '?'-'Strafbaar' gebruikt. Juiste TSRTBESLRI-code bepalen."
+      },
+      {
+        "id": "9",
+        "opmerking": "Onttrekking aan het verkeer (S2) omvat 13 beslagstukken (in totaal 157 stuks, waaronder drugs, pillendozen, het valse rijbewijs en het valse legitimatiebewijs). In de eenhedentabel bestaat geen eenheid 'stuks'; sanctiedeel 'Totaal' is daarom met lege hoeveelheid opgenomen. Registratie/invoer van de onttrokken voorwerpen vergt handmatige actie."
+      },
+      {
+        "id": "10",
+        "opmerking": "Indicatie 'dadelijk uitvoerbaar' is voor beide sancties als true aangenomen (onvoorwaardelijke gevangenisstraf; onttrokken voorwerpen bevinden zich in beslag). Het vonnis bevat geen uitdrukkelijke bepaling; controleer."
+      },
+      {
+        "id": "11",
+        "opmerking": "Koppeling van de onttrekkingsmaatregel (S2) aan feiten 2 en 3: het vonnis spreekt over 'de bewezen verklaarde feiten (kort gezegd: drugs)', maar er zijn ook valse documenten onttrokken; koppelingen S2-F2 en S2-F3 laten bevestigen."
+      },
+      {
+        "id": "12",
+        "opmerking": "Wetsartikelen: feit 3 is door de rechtbank gekwalificeerd onder art. 231 lid 2 Sr (ten laste gelegd was art. 225 lid 2 Sr) en feit 2 onder art. 231 lid 1 Sr. De tenlastelegging bij feit 1 noemt tevens 'aangewezen krachtens het vijfde lid van artikel 3a Opiumwet' (niet als apart wetsartikel opgenomen). Veld 'uitvaardigende_instantie' is leeg gelaten (niet afleidbaar); registratie controleren."
+      },
+      {
+        "id": "13",
+        "opmerking": "Vrijspraak van het 'meer of anders ten laste gelegde' is niet als apart incident opgenomen; controleer of hiervoor aparte registratie nodig is (bijv. incident_beslissing code 51 Vrijspraak)."
+      },
+      {
+        "id": "14",
+        "opmerking": "Owen Smith-van Haeften is de naam op de valse documenten en de valse identiteit die verdachte gebruikte (o.a. bij de staandehouding en tijdens detentie); hij is niet als verdachte of slachtoffer opgenomen. Controleer of deze persoon/pseudoniem apart geregistreerd moet worden."
+      },
+      {
+        "id": "15",
+        "opmerking": "datum_zitting is gevuld met 30-10-2024 (zitting waarop het vonnis is uitgesproken); de inhoudelijke behandeling vond plaats op 16-10-2024 (daarvoor pro forma-zittingen 17-06-2024 en 19-08-2024, laatste ging niet door). Controleer welke datum de zaakregistratie vereist."
+      },
+      {
+        "id": "16",
+        "opmerking": "Identificatiecodes S1/S2 (sancties) en F1/F2/F3 (feiten) zijn door het model toegekend voor de koppelingen (koppeling_sanctie_strafbaar_feit); valideren/doorvertalen in het bronsysteem."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 5495020,
+    "output_tokens": 1554
+  },
+  "error": null
+}

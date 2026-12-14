@@ -96,6 +96,30 @@ def make_client(provider: str, endpoint: str | None = None, deployment: str | No
         )
         return client, deployment
 
+    if provider == 'dgx18':
+        endpoint = os.getenv('OPENAI_BASE_URL', 'http://100.118.203.36:8001/v1')
+        api_key = os.getenv('OPENAI_API_KEY', 'EMPTY')
+        deployment = os.getenv('MODEL_NAME', 'gemma-4-26B-A4B-NVFP4')
+        if not endpoint:
+            raise ValueError('OPENAI_BASE_URL is empty for vLLM benchmarking.')
+        client = OpenAI(
+            base_url=endpoint,
+            api_key=api_key,
+        )
+        return client, deployment
+
+    if provider == 'dgx_glm':
+        endpoint = os.getenv('DGX_GLM_BASE_URL', 'http://100.84.88.105:8000/v1')
+        api_key = os.getenv('DGX_GLM_API_KEY', 'EMPTY')
+        deployment = os.getenv('DGX_GLM_MODEL_NAME', 'GLM-5.3-Flash-NVFP4')
+        if not endpoint:
+            raise ValueError('DGX_GLM_BASE_URL is empty for vLLM benchmarking.')
+        client = OpenAI(
+            base_url=endpoint,
+            api_key=api_key,
+        )
+        return client, deployment
+
     if provider == 'sglang':
         endpoint = os.getenv('SGLANG_BASE_URL', 'http://localhost:30000/v1')
         api_key = os.getenv('SGLANG_API_KEY', 'EMPTY')
@@ -157,7 +181,7 @@ def make_client(provider: str, endpoint: str | None = None, deployment: str | No
         )
         return client, deployment
 
-    raise ValueError(f'Unknown provider: {provider}. Supported values are: vllm, sglang, azure_openai, foundry, vlam.')
+    raise ValueError(f'Unknown provider: {provider}. Supported values are: vllm, dgx18, dgx_glm, sglang, azure_openai, foundry, vlam.')
 
 def call_provider(
     client, 

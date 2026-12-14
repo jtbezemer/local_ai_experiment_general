@@ -1,0 +1,349 @@
+{
+  "case_id": "ECLI_NL_RBROT_2021_11447_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T15:48:57.696482+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBROT:2021:11447\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Rotterdam\",\n  \"datum_uitspraak\": \"2021-11-23\",\n  \"datum_publicatie\": \"2021-11-24\",\n  \"parketnummer\": \"10/996727-20\",\n\n  \"veroordeelde_achternaam\": \"Royal Beourgeois\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Saarweg\",\n  \"huisnummer\": \"31\",\n  \"postcode\": \"1499 OM\",\n  \"woonplaats\": \"Hekelingen\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Royal Beourgeois\"\n    },\n    {\n      \"voornamen\": \"Jolie\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Postma-van Tours\"\n    }\n  ],\n\n  \"slachtoffers\": [],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2021-11-23\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Rotterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2021-11-09\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANC-1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"GELDBOETE\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"De veroordeelde zal zich voor het einde van de proeftijd niet aan een strafbaar feit schuldig maken (algemene voorwaarde)\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": {\n            \"aantal\": 7500000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": {\n            \"aantal\": 7500000,\n            \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"21 en 22 april 2020\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Gerkesklooster\",\n              \"plaats\": { \"naam\": \"Gerkesklooster\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        },\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Baarle-Nassau\",\n              \"plaats\": { \"naam\": \"Baarle-Nassau\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        },\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Lioessens\",\n              \"plaats\": { \"naam\": \"Lioessens\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"medeplegen van het opzettelijk overtreden van een in artikel 5 van de Wet op de accijns opgenomen verbod, begaan door een rechtspersoon, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"5 Wa\",\n              \"omschrijving\": \"Wet op de accijns, artikel 5\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"21 en 22 april 2020\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Gerkesklooster\",\n              \"plaats\": { \"naam\": \"Gerkesklooster\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        },\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Baarle-Nassau\",\n              \"plaats\": { \"naam\": \"Baarle-Nassau\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        },\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Lioessens\",\n              \"plaats\": { \"naam\": \"Lioessens\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"medeplegen van het opzettelijk in voorraad hebben van waren, die zelf of op hun verpakking valselijk zijn voorzien van de handelsnaam van een ander of van het merk waarop een ander recht heeft, begaan door een rechtspersoon, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"337 Sr\",\n              \"omschrijving\": \"Wetboek van Strafrecht, artikel 337 (merkvervalsing)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"SANC-1\",\n      \"referentie_strafbaar_feit\": \"FEIT-1\"\n    },\n    {\n      \"referentie_sanctie\": \"SANC-1\",\n      \"referentie_strafbaar_feit\": \"FEIT-2\"\n    }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"De veroordeelde is een rechtspersoon (Royal Beourgeois). De naamvelden voornaam/voorvoegsel/achternaam passen niet op een bedrijfsnaam; de volledige naam is daarom in 'achternaam' geplaatst. Controleer de gewenste wijze van registratie.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Jolie Postma-van Tours (bestuurder en enig aandeelhouder) wordt in het vonnis 'medeverdachte' genoemd en is als zodanig bij verdachten opgenomen. In dit vonnis wordt uitsluitend de rechtspersoon veroordeeld; de tekst suggereert dat Postma-van Tours in een (parallelle) zaak een gevangenisstraf krijgt. Controleer of deze persoon in deze zaak of in een aparte zaak geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Het geslacht van Jolie Postma-van Tours is inconsistent in de tekst (onder meer 'haar bestuurder' versus 'hij' en 'zijn echtgenote'). Controleer de persoonsgegevens.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Locatie-inconsistentie: de bewezenverklaarde plaatsen zijn Gerkesklooster, Baarle-Nassau en Lioessens, terwijl het narratief adressen noemt als Noabaan 264 1281OY Longerhouw en Chloésingel 4 2182 XR Harkema. Controleer de juiste locaties en gemeenten voor de incidenten.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"De feiten zijn gepleegd op 21 en 22 april 2020 (twee dagen). Het veld pleegdatum (enkele datum) is leeg gelaten en de periode is vastgelegd in pleegperiode. Controleer of een specifieke pleegdatum gewenst is.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Voor soort_sanctie is geen mapping (SYSDA tabel TSRTBESLRI) beschikbaar; voorlopig is 'GELDBOETE' gebruikt. Controleer de juiste code.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Geldboete: gevorderd EUR 150.000, opgelegd EUR 75.000, geheel voorwaardelijk met proeftijd van 2 jaar en algemene voorwaarde. Geregistreerd als 7.500.000 eurocent met sanctiedelen 'Totaal' en 'Voorwaardelijk'. Controleer bedrag, delen en proeftijd.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"In de toepasselijke wettelijke voorschriften worden naast art. 5 Wa en art. 337 Sr ook art. 14a, 14b, 14c, 23, 24a, 47, 57 Sr en art. 97 Wa genoemd. Controleer of art. 97 Wa eveneens als wetsartikel bij een feit geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"De identificatiecodes SANC-1, FEIT-1 en FEIT-2 zijn door mij toegekend (komen niet letterlijk in het vonnis voor). Controleer de koppelingen tussen sanctie en strafbare feiten (de boete is opgelegd voor beide bewezenverklaarde feiten).\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"Parketnummer '10/996727-20' bevat scheidingstekens en wijkt qua formaat af van de specificatie AN10. Controleer de normalisatie van dit veld.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"In beslag genomen administratieve bescheiden (KVI-009-01): teruggave aan de rechtspersoon gelast. indicatie_strafrechtelijk_beslag is op false gezet (geen openstaand betalingsbedrag; boete geheel voorwaardelijk). Controleer of het beslag separaat in het beslagregister verwerkt moet worden.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"Geen benoemde slachtoffers in het vonnis; de benadeelde merkhouders (Marlboro, Prince, L&M) worden niet bij naam genoemd. Controleer of de merkhouder als benadeelde geregistreerd moet worden.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBROT:2021:11447",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+    "datum_uitspraak": "2021-11-23",
+    "datum_publicatie": "2021-11-24",
+    "parketnummer": "10/996727-20",
+    "veroordeelde_achternaam": "Royal Beourgeois",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Saarweg",
+    "huisnummer": "31",
+    "postcode": "1499 OM",
+    "woonplaats": "Hekelingen",
+    "verdachten": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Royal Beourgeois"
+      },
+      {
+        "voornamen": "Jolie",
+        "voorvoegsel": "",
+        "achternaam": "Postma-van Tours"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2021-11-23",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Rotterdam",
+        "kanton": "",
+        "datum_zitting": "2021-11-09",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-1",
+        "volgnummer": "1",
+        "soort_sanctie": "GELDBOETE",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "De veroordeelde zal zich voor het einde van de proeftijd niet aan een strafbaar feit schuldig maken (algemene voorwaarde)"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 7500000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 7500000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "21 en 22 april 2020",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Gerkesklooster",
+                "plaats": {
+                  "naam": "Gerkesklooster"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          },
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Baarle-Nassau",
+                "plaats": {
+                  "naam": "Baarle-Nassau"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          },
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Lioessens",
+                "plaats": {
+                  "naam": "Lioessens"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van het opzettelijk overtreden van een in artikel 5 van de Wet op de accijns opgenomen verbod, begaan door een rechtspersoon, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "5 Wa",
+                "omschrijving": "Wet op de accijns, artikel 5",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "21 en 22 april 2020",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Gerkesklooster",
+                "plaats": {
+                  "naam": "Gerkesklooster"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          },
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Baarle-Nassau",
+                "plaats": {
+                  "naam": "Baarle-Nassau"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          },
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Lioessens",
+                "plaats": {
+                  "naam": "Lioessens"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van het opzettelijk in voorraad hebben van waren, die zelf of op hun verpakking valselijk zijn voorzien van de handelsnaam van een ander of van het merk waarop een ander recht heeft, begaan door een rechtspersoon, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "337 Sr",
+                "omschrijving": "Wetboek van Strafrecht, artikel 337 (merkvervalsing)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De veroordeelde is een rechtspersoon (Royal Beourgeois). De naamvelden voornaam/voorvoegsel/achternaam passen niet op een bedrijfsnaam; de volledige naam is daarom in 'achternaam' geplaatst. Controleer de gewenste wijze van registratie."
+      },
+      {
+        "id": "2",
+        "opmerking": "Jolie Postma-van Tours (bestuurder en enig aandeelhouder) wordt in het vonnis 'medeverdachte' genoemd en is als zodanig bij verdachten opgenomen. In dit vonnis wordt uitsluitend de rechtspersoon veroordeeld; de tekst suggereert dat Postma-van Tours in een (parallelle) zaak een gevangenisstraf krijgt. Controleer of deze persoon in deze zaak of in een aparte zaak geregistreerd moet worden."
+      },
+      {
+        "id": "3",
+        "opmerking": "Het geslacht van Jolie Postma-van Tours is inconsistent in de tekst (onder meer 'haar bestuurder' versus 'hij' en 'zijn echtgenote'). Controleer de persoonsgegevens."
+      },
+      {
+        "id": "4",
+        "opmerking": "Locatie-inconsistentie: de bewezenverklaarde plaatsen zijn Gerkesklooster, Baarle-Nassau en Lioessens, terwijl het narratief adressen noemt als Noabaan 264 1281OY Longerhouw en Chloésingel 4 2182 XR Harkema. Controleer de juiste locaties en gemeenten voor de incidenten."
+      },
+      {
+        "id": "5",
+        "opmerking": "De feiten zijn gepleegd op 21 en 22 april 2020 (twee dagen). Het veld pleegdatum (enkele datum) is leeg gelaten en de periode is vastgelegd in pleegperiode. Controleer of een specifieke pleegdatum gewenst is."
+      },
+      {
+        "id": "6",
+        "opmerking": "Voor soort_sanctie is geen mapping (SYSDA tabel TSRTBESLRI) beschikbaar; voorlopig is 'GELDBOETE' gebruikt. Controleer de juiste code."
+      },
+      {
+        "id": "7",
+        "opmerking": "Geldboete: gevorderd EUR 150.000, opgelegd EUR 75.000, geheel voorwaardelijk met proeftijd van 2 jaar en algemene voorwaarde. Geregistreerd als 7.500.000 eurocent met sanctiedelen 'Totaal' en 'Voorwaardelijk'. Controleer bedrag, delen en proeftijd."
+      },
+      {
+        "id": "8",
+        "opmerking": "In de toepasselijke wettelijke voorschriften worden naast art. 5 Wa en art. 337 Sr ook art. 14a, 14b, 14c, 23, 24a, 47, 57 Sr en art. 97 Wa genoemd. Controleer of art. 97 Wa eveneens als wetsartikel bij een feit geregistreerd moet worden."
+      },
+      {
+        "id": "9",
+        "opmerking": "De identificatiecodes SANC-1, FEIT-1 en FEIT-2 zijn door mij toegekend (komen niet letterlijk in het vonnis voor). Controleer de koppelingen tussen sanctie en strafbare feiten (de boete is opgelegd voor beide bewezenverklaarde feiten)."
+      },
+      {
+        "id": "10",
+        "opmerking": "Parketnummer '10/996727-20' bevat scheidingstekens en wijkt qua formaat af van de specificatie AN10. Controleer de normalisatie van dit veld."
+      },
+      {
+        "id": "11",
+        "opmerking": "In beslag genomen administratieve bescheiden (KVI-009-01): teruggave aan de rechtspersoon gelast. indicatie_strafrechtelijk_beslag is op false gezet (geen openstaand betalingsbedrag; boete geheel voorwaardelijk). Controleer of het beslag separaat in het beslagregister verwerkt moet worden."
+      },
+      {
+        "id": "12",
+        "opmerking": "Geen benoemde slachtoffers in het vonnis; de benadeelde merkhouders (Marlboro, Prince, L&M) worden niet bij naam genoemd. Controleer of de merkhouder als benadeelde geregistreerd moet worden."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 3127258,
+    "output_tokens": 1318
+  },
+  "error": null
+}

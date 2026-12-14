@@ -1,0 +1,154 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_3979_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T11:37:01.767739+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHAMS:2020:3979\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2020-09-03\",\n    \"datum_publicatie\": \"2021-10-20\",\n    \"parketnummer\": \"2300437918\",\n\n    \"veroordeelde_achternaam\": \"Höning\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Alex\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Guusjelaan\",\n    \"huisnummer\": \"645\",\n    \"postcode\": \"2908 OF\",\n    \"woonplaats\": \"Bladel\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Alex\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Höning\"\n        }\n    ],\n\n    \"slachtoffers\": [],\n\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n            \"datum_uitspraak\": \"2020-09-03\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2020-08-20\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n\n    \"sanctie\": [],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2018-04-06\",\n            \"pleegtijdstip\": \"20:35\",\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Jan Boonplein (Restaurant Maanwilg)\",\n                            \"plaats\": { \"naam\": \"De Rijp\" },\n                            \"gemeente\": { \"naam\": null },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Taxivervoer verrichten zonder taxameter\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Geboortedatum: document toont 'geboren te Bussum op 05-03-2020 1950'; dit is een (OCR-)artefact, bedoeld is naar alle waarschijnlijkheid 05-03-1950 - verifiëren. Let op: geboortedatum en geslacht (mannelijk, uit context afgeleid) zijn verplichte veroordeelde-gegevens volgens de instructies, maar kennen geen apart veld in het template; verwerking volgens projectconventie.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Adres 'Guusjelaan 645, 2908 OF, Bladel' is intern inconsistent: postcode 2908 hoort bij Capelle aan den IJssel, terwijl Bladel de postcodes 5531-5533 kent. Verifieer straatnaam, huisnummer, postcode en woonplaats in het brondocument.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Sancties: dit arrest bevestigt uitsluitend het vonnis van de economische politierechter te Noord-Holland van 23-11-2018 (parketnummer 96-147785-18); de opgelegde straf/maatregel(en) worden in dit document niet genoemd. Haal deze op uit het vonnis van eerste aanleg en registreer ze onder 'sanctie', inclusief koppeling aan het strafbare feit en eventueel proeftijd, toezicht, betalingsregeling en tenuitvoerlegging_referentie.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"soort_beslissing strafbaar_feit: uit de bevestiging volgt een schuldigverklaring met strafoplegging; hiervoor bestaat geen passende code in de aangeleverde subset van tabel incident_beslissing. Voorlopig is code '?' (Strafbaar) gebruikt - bepaal de definitieve TSRTBESLRI-code.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Wetsartikel: in dit arrest wordt geen wetsartikel vermeld. Vul aan vanuit de tenlastelegging van het vonnis waarvan beroep (gezien de inhoudsindicatie vermoedelijk Wet personenvervoer 2000).\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Parketnummer genormaliseerd van '23-004379-18' naar '2300437918' vanwege type AN10; controleer of dit de juiste registratieconventie is. Voor het vonnis van eerste aanleg geldt analoog: 96-147785-18 -> 9614778518.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"datum_zitting: het onderzoek ter terechtzitting in hoger beroep vond plaats op 20-08-2020; de uitspraak is gedaan op de terechtzitting van 03-09-2020. Bevestig welke zittingsdatum geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"soort_rechtsprekend_forum ('Gerechtshof') en rechtsprekende_instantie ('Gerechtshof Amsterdam') zijn ingevuld zonder TFORUM-/TINSTANTIE-mapping (tabellen niet aangeleverd) - laat de operator de juiste codes bepalen.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Voorletters van de veroordeelde ontbreken in het document; uit de voornaam 'Alex' zou 'A' afgeleid kunnen worden - verifiëren.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"Pleeglocatie: het taxivervoer startte bij Restaurant Maanwilg op het Jan Boonplein te De Rijp; het stopteken volgde op de Julianalaan te De Rijp. De gemeente wordt niet genoemd (De Rijp valt sinds 2015 onder gemeente Alkmaar) - optioneel aanvullen. Bevestig tevens de gekozen locatieaanduiding.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2020:3979",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-09-03",
+    "datum_publicatie": "2021-10-20",
+    "parketnummer": "2300437918",
+    "veroordeelde_achternaam": "Höning",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Alex",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Guusjelaan",
+    "huisnummer": "645",
+    "postcode": "2908 OF",
+    "woonplaats": "Bladel",
+    "verdachten": [
+      {
+        "voornamen": "Alex",
+        "voorvoegsel": "",
+        "achternaam": "Höning"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-09-03",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": null,
+        "datum_zitting": "2020-08-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": "2018-04-06",
+        "pleegtijdstip": "20:35",
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Jan Boonplein (Restaurant Maanwilg)",
+                "plaats": {
+                  "naam": "De Rijp"
+                },
+                "gemeente": {
+                  "naam": null
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Taxivervoer verrichten zonder taxameter",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum: document toont 'geboren te Bussum op 05-03-2020 1950'; dit is een (OCR-)artefact, bedoeld is naar alle waarschijnlijkheid 05-03-1950 - verifiëren. Let op: geboortedatum en geslacht (mannelijk, uit context afgeleid) zijn verplichte veroordeelde-gegevens volgens de instructies, maar kennen geen apart veld in het template; verwerking volgens projectconventie."
+      },
+      {
+        "id": "2",
+        "opmerking": "Adres 'Guusjelaan 645, 2908 OF, Bladel' is intern inconsistent: postcode 2908 hoort bij Capelle aan den IJssel, terwijl Bladel de postcodes 5531-5533 kent. Verifieer straatnaam, huisnummer, postcode en woonplaats in het brondocument."
+      },
+      {
+        "id": "3",
+        "opmerking": "Sancties: dit arrest bevestigt uitsluitend het vonnis van de economische politierechter te Noord-Holland van 23-11-2018 (parketnummer 96-147785-18); de opgelegde straf/maatregel(en) worden in dit document niet genoemd. Haal deze op uit het vonnis van eerste aanleg en registreer ze onder 'sanctie', inclusief koppeling aan het strafbare feit en eventueel proeftijd, toezicht, betalingsregeling en tenuitvoerlegging_referentie."
+      },
+      {
+        "id": "4",
+        "opmerking": "soort_beslissing strafbaar_feit: uit de bevestiging volgt een schuldigverklaring met strafoplegging; hiervoor bestaat geen passende code in de aangeleverde subset van tabel incident_beslissing. Voorlopig is code '?' (Strafbaar) gebruikt - bepaal de definitieve TSRTBESLRI-code."
+      },
+      {
+        "id": "5",
+        "opmerking": "Wetsartikel: in dit arrest wordt geen wetsartikel vermeld. Vul aan vanuit de tenlastelegging van het vonnis waarvan beroep (gezien de inhoudsindicatie vermoedelijk Wet personenvervoer 2000)."
+      },
+      {
+        "id": "6",
+        "opmerking": "Parketnummer genormaliseerd van '23-004379-18' naar '2300437918' vanwege type AN10; controleer of dit de juiste registratieconventie is. Voor het vonnis van eerste aanleg geldt analoog: 96-147785-18 -> 9614778518."
+      },
+      {
+        "id": "7",
+        "opmerking": "datum_zitting: het onderzoek ter terechtzitting in hoger beroep vond plaats op 20-08-2020; de uitspraak is gedaan op de terechtzitting van 03-09-2020. Bevestig welke zittingsdatum geregistreerd moet worden."
+      },
+      {
+        "id": "8",
+        "opmerking": "soort_rechtsprekend_forum ('Gerechtshof') en rechtsprekende_instantie ('Gerechtshof Amsterdam') zijn ingevuld zonder TFORUM-/TINSTANTIE-mapping (tabellen niet aangeleverd) - laat de operator de juiste codes bepalen."
+      },
+      {
+        "id": "9",
+        "opmerking": "Voorletters van de veroordeelde ontbreken in het document; uit de voornaam 'Alex' zou 'A' afgeleid kunnen worden - verifiëren."
+      },
+      {
+        "id": "10",
+        "opmerking": "Pleeglocatie: het taxivervoer startte bij Restaurant Maanwilg op het Jan Boonplein te De Rijp; het stopteken volgde op de Julianalaan te De Rijp. De gemeente wordt niet genoemd (De Rijp valt sinds 2015 onder gemeente Alkmaar) - optioneel aanvullen. Bevestig tevens de gekozen locatieaanduiding."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 3726405,
+    "output_tokens": 734
+  },
+  "error": null
+}

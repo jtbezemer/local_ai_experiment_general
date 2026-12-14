@@ -1,0 +1,252 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_8219_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:49:45.306484+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBDHA:2026:8219\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2026-04-08\",\n  \"datum_publicatie\": \"2026-04-08\",\n  \"parketnummer\": \"09/185016-23\",\n  \"veroordeelde_achternaam\": \"de Leeuw-Steenbakkers\",\n  \"veroordeelde_voorgroepsel\": null,\n  \"veroordeelde_voornamen\": \"Merijn\",\n  \"veroordeelde_voorletters\": null,\n  \"straatnaam\": \"Jillboulevard\",\n  \"huisnummer\": \"362\",\n  \"postcode\": \"2369 VZ\",\n  \"woonplaats\": \"Winsum\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Merijn\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"de Leeuw-Steenbakkers\"\n    },\n    {\n      \"voornamen\": \"Elif\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"van Daal\"\n    },\n    {\n      \"voornamen\": \"Aimée\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Arens\"\n    },\n    {\n      \"voornamen\": \"Julian\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Momberg\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Julius\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"de Vroege\",\n      \"rol\": \"benadeelde partij / eigenaar auto\"\n    },\n    {\n      \"voornamen\": \"Isa\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Boddaugh\",\n      \"rol\": \"benadeelde partij / eigenaar auto\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2026-04-08\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Den Haag\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2026-03-25\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Taakstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"10\",\n            \"omschrijving\": \"Uitgevoerd\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 100,\n            \"eenheid\": {\n              \"code\": \"01\",\n              \"omschrijving\": \"Uren\"\n            }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gevangenisstraf\",\n        \"soort_sanctiedeel\": {\n          \"code\": \"15\",\n          \"omschrijving\": \"Uit te voeren\"\n        },\n        \"hoeveelheid\": {\n          \"aantal\": 50,\n          \"eenheid\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Dagen\"\n          }\n        }\n      }\n    },\n    {\n      \"identificatie_code\": \"2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 2697.05,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 2697.05\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-07-12\",\n                \"bedrag\": \"EUR 0.00\",\n                \"omschrijving\": \"Wettelijke rente\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-07-12\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"12 juli tot en met 13 juli 2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"s-Gravenhage\",\n              \"plaats\": {\n                \"naam\": \"Den Haag\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Den Haag\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Diefstal door twee of meer verenigde personen met valse sleutels\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"311\",\n              \"omschrijving\": \"Artikel 311 Wetboek van Strafrecht\",\n              \"uitvaardigende_instantie\": \"Nederland\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"2\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Controleer of de voorletters en de exacte spelling van de voornamen van de verdachte in het BRP overeenkomen met de tekst.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"De gijzeling wordt genoemd als dwangmiddel bij niet-betaling van de schadevergoeding; controleer of dit in het systeem als vervangende sanctie op de juiste plek landt.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2026:8219",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2026-04-08",
+    "datum_publicatie": "2026-04-08",
+    "parketnummer": "09/185016-23",
+    "veroordeelde_achternaam": "de Leeuw-Steenbakkers",
+    "veroordeelde_voorgroepsel": null,
+    "veroordeelde_voornamen": "Merijn",
+    "veroordeelde_voorletters": null,
+    "straatnaam": "Jillboulevard",
+    "huisnummer": "362",
+    "postcode": "2369 VZ",
+    "woonplaats": "Winsum",
+    "verdachten": [
+      {
+        "voornamen": "Merijn",
+        "voorvoegsel": null,
+        "achternaam": "de Leeuw-Steenbakkers"
+      },
+      {
+        "voornamen": "Elif",
+        "voorvoegsel": null,
+        "achternaam": "van Daal"
+      },
+      {
+        "voornamen": "Aimée",
+        "voorvoegsel": null,
+        "achternaam": "Arens"
+      },
+      {
+        "voornamen": "Julian",
+        "voorvoegsel": null,
+        "achternaam": "Momberg"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Julius",
+        "voorvoegsel": null,
+        "achternaam": "de Vroege",
+        "rol": "benadeelde partij / eigenaar auto"
+      },
+      {
+        "voornamen": "Isa",
+        "voorvoegsel": null,
+        "achternaam": "Boddaugh",
+        "rol": "benadeelde partij / eigenaar auto"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2026-04-08",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Den Haag",
+        "kanton": null,
+        "datum_zitting": "2026-03-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gevangenisstraf",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 50,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 2697.05,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 2697.05",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-07-12",
+                  "bedrag": "EUR 0.00",
+                  "omschrijving": "Wettelijke rente"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-07-12",
+        "pleegtijdstip": null,
+        "pleegperiode": "12 juli tot en met 13 juli 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "s-Gravenhage",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal door twee of meer verenigde personen met valse sleutels",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Artikel 311 Wetboek van Strafrecht",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de voorletters en de exacte spelling van de voornamen van de verdachte in het BRP overeenkomen met de tekst."
+      },
+      {
+        "id": "2",
+        "opmerking": "De gijzeling wordt genoemd als dwangmiddel bij niet-betaling van de schadevergoeding; controleer of dit in het systeem als vervangende sanctie op de juiste plek landt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 77648,
+    "output_tokens": 654
+  },
+  "error": null
+}

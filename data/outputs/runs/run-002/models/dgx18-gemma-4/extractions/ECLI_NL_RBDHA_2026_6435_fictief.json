@@ -1,0 +1,289 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_6435_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:48:13.335913+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBDHA:2026:6435\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2026-03-25\",\n  \"datum_publicatie\": \"2026-03-25\",\n  \"parketnummer\": \"09/225263-24\",\n  \"veroordeelde_achternaam\": \"van Breukelveen\",\n  \"veroordeelde_voorvoegsel\": \"Isis van\",\n  \"veroordeelde_voornamen\": \"Isis\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Noorring\",\n  \"huisnummer\": \"53\",\n  \"postcode\": \"3456 AA\",\n  \"woonplaats\": \"Mariënberg\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Isis\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Breukelveen\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Mees\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Schenkel\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Hidde\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Groenestein\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Evelien\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"de Roo\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Vajèn\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Velden\",\n      \"rol\": \"slachtoffer\"\n    },\n    {\n      \"voornamen\": \"Kick\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Lafleur\",\n      \"rol\": \"slachtoffer\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": true,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": true,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2026-03-25\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [\n    {\n      \"indicatie_buitenland\": false,\n      \"toezichthoudende_instantie\": {\n        \"instantie_code\": \"onbekend\"\n      }\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"10\",\n            \"omschrijving\": \"Uitgevoerd\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 0,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 5,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"TBS\",\n      \"indicatie_tbs_gemaximeerd\": true,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 0,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"S3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 9500,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 8000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2024-10-02\",\n                \"bedrag\": \"EUR 8000.00\",\n                \"omschrijving\": \"immateriële schade Mees Schenkel\"\n              }\n            },\n            {\n              \"bedrag\": \"EUR 1000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2024-10-02\",\n                \"bedrag\": \"EUR 1000.00\",\n                \"omschrijving\": \"immateriële schade Hidde Groenestein\"\n              }\n            },\n            {\n              \"bedrag\": \"EUR 500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2024-10-02\",\n                \"bedrag\": \"EUR 500.00\",\n                \"omschrijving\": \"immateriële schade Evelien de Roo\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"S4\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"Gijzeling\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 65,\n            \"eenheid\": {\n              \"code\": \"02\",\n              \"omschrijving\": \"Dagen\"\n            }\n          }\n        }\n      ],\n      \"omschrijving\": \"Gijzeling bij niet-betalen Mees Schenkel\"\n    },\n    {\n      \"identificatie_code\": \"S5\",\n      \"volgnummer\": \"5\",\n      \"soort_sanctie\": \"Gijzeling\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 20,\n            \"eenheid\": {\n              \"code\": \"02\",\n              \"omschrijving\": \"Dagen\"\n            }\n          }\n        }\n      ],\n      \"omschrijving\": \"Gijzeling bij niet-betalen Hidde Groenestein\"\n    },\n    {\n      \"identificatie_code\": \"S6\",\n      \"volgnummer\": \"6\",\n      \"soort_sanctie\": \"Gijzeling\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 10,\n            \"eenheid\": {\n              \"code\": \"02\",\n              \"omschrijving\": \"Dagen\"\n            }\n          }\n        }\n      ],\n      \"omschrijving\": \"Gijzeling bij niet-betalen Evelien de Roo\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"De exacte 'soort_sanctie' codes voor TBS en Gijzeling moeten worden gevalideerd tegen de definitieve tabel.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"De schadevergoedingsmaatregel is gesplitst over meerdere slachtoffers; controleer of de koppeling met de juiste sanctie-ID correct is in het systeem.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2026:6435",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2026-03-25",
+    "datum_publicatie": "2026-03-25",
+    "parketnummer": "09/225263-24",
+    "veroordeelde_achternaam": "van Breukelveen",
+    "veroordeelde_voorvoegsel": "Isis van",
+    "veroordeelde_voornamen": "Isis",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Noorring",
+    "huisnummer": "53",
+    "postcode": "3456 AA",
+    "woonplaats": "Mariënberg",
+    "verdachten": [
+      {
+        "voornamen": "Isis",
+        "voorvoegsel": "van",
+        "achternaam": "Breukelveen"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mees",
+        "voorvoegsel": "",
+        "achternaam": "Schenkel",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Hidde",
+        "voorvoegsel": "",
+        "achternaam": "Groenestein",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Evelien",
+        "voorvoegsel": "",
+        "achternaam": "de Roo",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Vajèn",
+        "voorvoegsel": "van der",
+        "achternaam": "Velden",
+        "rol": "slachtoffer"
+      },
+      {
+        "voornamen": "Kick",
+        "voorvoegsel": "",
+        "achternaam": "Lafleur",
+        "rol": "slachtoffer"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": true,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2026-03-25",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": "onbekend"
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 5,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "TBS",
+        "indicatie_tbs_gemaximeerd": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "S3",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 9500,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 8000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2024-10-02",
+                  "bedrag": "EUR 8000.00",
+                  "omschrijving": "immateriële schade Mees Schenkel"
+                }
+              },
+              {
+                "bedrag": "EUR 1000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2024-10-02",
+                  "bedrag": "EUR 1000.00",
+                  "omschrijving": "immateriële schade Hidde Groenestein"
+                }
+              },
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2024-10-02",
+                  "bedrag": "EUR 500.00",
+                  "omschrijving": "immateriële schade Evelien de Roo"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ]
+      },
+      {
+        "identificatie_code": "S4",
+        "volgnummer": "4",
+        "soort_sanctie": "Gijzeling",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 65,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "omschrijving": "Gijzeling bij niet-betalen Mees Schenkel"
+      },
+      {
+        "identificatie_code": "S5",
+        "volgnummer": "5",
+        "soort_sanctie": "Gijzeling",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 20,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "omschrijving": "Gijzeling bij niet-betalen Hidde Groenestein"
+      },
+      {
+        "identificatie_code": "S6",
+        "volgnummer": "6",
+        "soort_sanctie": "Gijzeling",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 10,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "omschrijving": "Gijzeling bij niet-betalen Evelien de Roo"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De exacte 'soort_sanctie' codes voor TBS en Gijzeling moeten worden gevalideerd tegen de definitieve tabel."
+      },
+      {
+        "id": "2",
+        "opmerking": "De schadevergoedingsmaatregel is gesplitst over meerdere slachtoffers; controleer of de koppeling met de juiste sanctie-ID correct is in het systeem."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 91934,
+    "output_tokens": 702
+  },
+  "error": null
+}

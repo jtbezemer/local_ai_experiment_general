@@ -1,0 +1,477 @@
+{
+  "case_id": "ECLI_NL_RBOBR_2025_489_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T15:14:07.070935+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBOBR:2025:489\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Oost-Brabant\",\n    \"datum_uitspraak\": \"2025-01-14\",\n    \"datum_publicatie\": \"2025-01-30\",\n    \"parketnummer\": \"0129383024\",\n\n    \"veroordeelde_achternaam\": \"Keijzer\",\n    \"veroordeelde_voorvoegsel\": \"de\",\n    \"veroordeelde_voornamen\": \"Pleun\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Jortlaan\",\n    \"huisnummer\": \"3\",\n    \"postcode\": \"2367BO\",\n    \"woonplaats\": \"Oud Gastel\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Pleun\",\n            \"voorvoegsel\": \"de\",\n            \"achternaam\": \"Keijzer\"\n        }\n    ],\n\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Janna\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Vastenhouw\",\n            \"rol\": \"Buitengewoon opsporingsambtenaar (domein 1 openbare ruimte); aangeefster en benadeelde partij; slachtoffer van feit 1 en feit 2\"\n        },\n        {\n            \"voornamen\": \"Alexander\",\n            \"voorvoegsel\": \"van der\",\n            \"achternaam\": \"Berg\",\n            \"rol\": \"Buitengewoon opsporingsambtenaar (domein 1 openbare ruimte); ambtenaar bij wiens aanhouding verzet is gepleegd (feit 2)\"\n        }\n    ],\n\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2025-01-14\",\n            \"soort_rechtsprekend_forum\": \"Politierechter\",\n            \"rechtsprekende_instantie\": \"Rechtbank Oost-Brabant, locatie 's-Hertogenbosch\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2025-01-14\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"SANC-1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"geldboete\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [\n                {\n                    \"hoeveelheid\": {\n                        \"aantal\": 2,\n                        \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n                    }\n                }\n            ],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [\n                {\n                    \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n                    \"hoeveelheid\": [],\n                    \"termijn_aanvang\": [],\n                    \"termijn_afronding\": [],\n                    \"omschrijving\": \"De veroordeelde zich voor het einde van de proeftijd niet schuldig zal maken aan een strafbaar feit (algemene voorwaarde)\"\n                }\n            ],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": { \"aantal\": 35000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n                    \"hoeveelheid\": { \"aantal\": 20000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": { \"aantal\": 15000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": { \"aantal\": 7, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n            }\n        },\n        {\n            \"identificatie_code\": \"SANC-2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"geldboete\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": { \"aantal\": 10, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n            }\n        },\n        {\n            \"identificatie_code\": \"SANC-3\",\n            \"volgnummer\": \"3\",\n            \"soort_sanctie\": \"schadevergoedingsmaatregel\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": { \"aantal\": 15000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": { \"aantal\": 15000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } },\n                    \"schadevergoedingsmaatregel\": [\n                        {\n                            \"immateriele_schade\": [\n                                {\n                                    \"bedrag\": \"EUR 150.00\",\n                                    \"vorderingsdeel\": {\n                                        \"ingangsdatum_wettelijke_rente\": \"2024-08-31\",\n                                        \"bedrag\": null,\n                                        \"omschrijving\": \"Wettelijke rente vanaf 31 augustus 2024 tot aan de dag der algehele voldoening\"\n                                    }\n                                }\n                            ],\n                            \"materiele_schade\": []\n                        }\n                    ]\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"gijzeling\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": { \"aantal\": 3, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n            }\n        }\n    ],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2024-08-31\",\n            \"pleegtijdstip\": \"20:00\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Oss\",\n                            \"plaats\": { \"naam\": \"Oss\" },\n                            \"gemeente\": { \"naam\": \"Oss\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Straafbaar\" },\n                    \"kwalificatie\": \"in het openbaar een ander indringend seksueel benaderen door middel van opmerkingen en geluiden op een wijze die vernederend, kwetsend en onterend is te achten\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"429ter\",\n                            \"omschrijving\": \"Seksuele intimidatie (artikel 429ter Wetboek van Strafrecht)\",\n                            \"uitvaardigende_instantie\": \"Wetgever\"\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        },\n        {\n            \"pleegdatum\": \"2024-08-31\",\n            \"pleegtijdstip\": \"20:00\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Oss\",\n                            \"plaats\": { \"naam\": \"Oss\" },\n                            \"gemeente\": { \"naam\": \"Oss\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Straafbaar\" },\n                    \"kwalificatie\": \"wederspannigheid\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"180\",\n                            \"omschrijving\": \"Wederspannigheid (artikel 180 Wetboek van Strafrecht)\",\n                            \"uitvaardigende_instantie\": \"Wetgever\"\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n\n    \"koppeling_sanctie_strafbaar_feit\": [\n        { \"referentie_sanctie\": \"SANC-1\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n        { \"referentie_sanctie\": \"SANC-2\", \"referentie_strafbaar_feit\": \"FEIT-2\" },\n        { \"referentie_sanctie\": \"SANC-3\", \"referentie_strafbaar_feit\": \"FEIT-1\" }\n    ],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Datum uitspraak verschilt: metadata/kop vermeldt 'Datum uitspraak 30-01-2025', het vonnis zelf vermeldt 'Datum uitspraak: 14 januari 2025' (mondeling vonnis uitgesproken ter terechtzitting van 14-01-2025). Ik heb 2025-01-14 als uitspraakdatum (consistent met datum_zitting) geregistreerd en 2025-01-30 als publicatiedatum. Controleer welke datum leidend is.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Parketnummer staat in het vonnis als '01.293830.24'; genormaliseerd naar '0129383024' vanwege veldlengte AN10. Controleer het vereiste formaat. Het zaaksregistratienummer van de politie (PL2100-2024191527) is bewust genegeerd (geen parketnummer).\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Geboortedata veroordeelde is alleen als jaar bekend ('geboren te Nijlande op 1998'); geslacht (mannelijk) volgt uit het vonnis ('hij/hem'). De template bevat geen velden voor geboortedatum/geboortejaar en geslacht; deze gegevens zijn hiermee gedocumenteerd - controleer of ze elders geregistreerd moeten worden.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Voorletters van de veroordeelde worden niet in het vonnis vermeld; veld leeg ('') gelaten (non-nullable). Eventueel aanvullen uit dossier/BRP.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Adres letterlijk overgenomen: Jortlaan 3, 2367BO Oud Gastel (postcode zonder spatie, formaat 4 cijfers + 2 letters). Controleer juistheid/normalisatie van postcode en woonplaats.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"soort_sanctie: SYSDA-tabel TSRTBESLRI (doc. p. 46) is niet beschikbaar; vrije omschrijvingen gebruikt ('geldboete', 'schadevergoedingsmaatregel', en bij vervangende sanctie 'hechtenis'/'gijzeling'). Codes (bijv. GELDB, SVM, GIJZ) moeten nog door operator/ontwikkelaar gemapt worden.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Boete feit 1: EUR 350 totaal, waarvan EUR 200 voorwaardelijk (proeftijd 2 jaren) en EUR 150 onvoorwaardelijk; geregistreerd als sanctiedelen Totaal/Voorwaardelijk/Uit te voeren in Eurocent. Controleer of het voorwaardelijk bedrag tevens als hoeveelheid bij de voorwaarde en/of de proeftijd als termijn_aanvang/termijn_afronding meegeleverd moet worden (nu leeg gelaten).\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"Vervangende hechtenis bij de boete voor feit 1 is totaal 7 dagen, waarvan 4 dagen voorwaardelijk (behorend bij het voorwaardelijk boetedeel van EUR 200). Het veld vervangende_sanctie ondersteunt slechts één soort_sanctiedeel; geregistreerd als 'Totaal' 7 dagen. Controleer of het voorwaardelijke deel (4 dagen) separaat geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Schadevergoedingsmaatregel EUR 150 (immateriele schade) ten behoeve van Janna Vastenhouw, vermeerderd met wettelijke rente vanaf 31-08-2024. Rentebedrag is onbekend (loopt tot de dag der algehele voldoening) en daarom null gelaten. De parallel toegewezen vordering van de benadeelde partij (zelfde bedrag en rente; proceskosten nihil) is niet als aparte sanctie opgenomen.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"De 'bij gebreke' gijzeling van 3 dagen bij de schadevergoedingsmaatregel is conform de instructie als vervangende_sanctie opgenomen; dit is formeel een dwangmaatregel en heft de betalingsverplichting niet op. Controleer registratiesoort (soort_sanctie 'gijzeling').\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"Pleegtijdstip: vonnis vermeldt 'omstreeks 20:00 uur'; geregistreerd als 20:00 (benadering). Pleegdatum exact volgens bewezenverklaring ('op 31 augustus 2024'); tenlastelegging zegt 'op of omstreeks'. Locatie: alleen 'te Oss' (op straat/in het openbaar) bekend, geen straat/huisnummer; locatieaanduiding met 'Oss' gevuld (verplicht bij lege gemeentecode en land NL); gemeentecode-mapping nodig.\"\n        },\n        {\n            \"id\": \"12\",\n            \"opmerking\": \"indicatie_dadelijk_uitvoerbaar: true gezet voor alle sancties (vonnissen zijn in beginsel dadelijk uitvoerbaar; zowel verdachte als OM hebben afstand van hoger beroep gedaan). Interpretatie conform doc. p. 46 controleren.\"\n        },\n        {\n            \"id\": \"13\",\n            \"opmerking\": \"indicatie_strafrechtelijk_beslag: in het vonnis wordt geen beslag vermeld; false gezet ondanks openstaande betalingsverplichtingen (boetes + schadevergoedingsmaatregel). Betekenis van de hint '(openstaand bedrag)' verifiëren.\"\n        },\n        {\n            \"id\": \"14\",\n            \"opmerking\": \"Slachtoffers: Janna Vastenhouw (feit 1 en 2; tevens aangeefster/benadeelde partij) en Alexander van der Berg (feit 2) opgenomen. Getuige Lauren Pons (mogelijk de stagiaire) bewust NIET als slachtoffer opgenomen; ook tolk M. Leszczynska en Slachtofferhulp-medewerker M. Kivits niet. Controleer of dit gewenst is.\"\n        },\n        {\n            \"id\": \"15\",\n            \"opmerking\": \"soort_beslissing per strafbaar feit: de aangeleverde tabel incident_beslissing bevat geen code voor een schuldigverklaring MET strafoplegging; conform de tabel is de entry code '?' (omschrijving 'Straafbaar') gebruikt. Juiste TSRTBESLRI-code controleren.\"\n        },\n        {\n            \"id\": \"16\",\n            \"opmerking\": \"soort_rechtsprekend_forum ('Politierechter') en rechtsprekende_instantie: SYSDA-tabellen TFORUM/TINSTANTIE (doc. p. 45) niet beschikbaar; als vrije tekst opgenomen. Veld kanton: onduidelijk of een politierechterzaak als 'kanton' telt; null gelaten - controleer doc. p. 45.\"\n        },\n        {\n            \"id\": \"17\",\n            \"opmerking\": \"Identificatiecodes 'SANC-1', 'SANC-2', 'SANC-3' (sancties) en 'FEIT-1', 'FEIT-2' (strafbare feiten, in volgorde van de tenlastelegging) zijn zelf toegekend en uniek binnen deze uitspraak; de koppelingen verwijzen hiernaar.\"\n        },\n        {\n            \"id\": \"18\",\n            \"opmerking\": \"Overdracht buitenland: false gezet; het vonnis bevat geen aanwijzingen voor overdracht/uitvoering in het buitenland. Wel wordt een tolk in de Poolse taal bijgestaan (nationaliteit verdachte niet vermeld) - bij twijfel controleren.\"\n        },\n        {\n            \"id\": \"19\",\n            \"opmerking\": \"Wetsartikelen: art. 429ter Sr (in werking getreden 01-07-2024) en art. 180 Sr zijn geldig op pleegdatum 31-08-2024 en niet dubbel opgenomen. 'uitvaardigende_instantie' is als 'Wetgever' ingevuld (vrije invulling) - mapping controleren.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBOBR:2025:489",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Oost-Brabant",
+    "datum_uitspraak": "2025-01-14",
+    "datum_publicatie": "2025-01-30",
+    "parketnummer": "0129383024",
+    "veroordeelde_achternaam": "Keijzer",
+    "veroordeelde_voorvoegsel": "de",
+    "veroordeelde_voornamen": "Pleun",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Jortlaan",
+    "huisnummer": "3",
+    "postcode": "2367BO",
+    "woonplaats": "Oud Gastel",
+    "verdachten": [
+      {
+        "voornamen": "Pleun",
+        "voorvoegsel": "de",
+        "achternaam": "Keijzer"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Janna",
+        "voorvoegsel": "",
+        "achternaam": "Vastenhouw",
+        "rol": "Buitengewoon opsporingsambtenaar (domein 1 openbare ruimte); aangeefster en benadeelde partij; slachtoffer van feit 1 en feit 2"
+      },
+      {
+        "voornamen": "Alexander",
+        "voorvoegsel": "van der",
+        "achternaam": "Berg",
+        "rol": "Buitengewoon opsporingsambtenaar (domein 1 openbare ruimte); ambtenaar bij wiens aanhouding verzet is gepleegd (feit 2)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-01-14",
+        "soort_rechtsprekend_forum": "Politierechter",
+        "rechtsprekende_instantie": "Rechtbank Oost-Brabant, locatie 's-Hertogenbosch",
+        "kanton": null,
+        "datum_zitting": "2025-01-14",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-1",
+        "volgnummer": "1",
+        "soort_sanctie": "geldboete",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "De veroordeelde zich voor het einde van de proeftijd niet schuldig zal maken aan een strafbaar feit (algemene voorwaarde)"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 35000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 20000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 15000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 7,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANC-2",
+        "volgnummer": "2",
+        "soort_sanctie": "geldboete",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANC-3",
+        "volgnummer": "3",
+        "soort_sanctie": "schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 15000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 15000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            },
+            "schadevergoedingsmaatregel": [
+              {
+                "immateriele_schade": [
+                  {
+                    "bedrag": "EUR 150.00",
+                    "vorderingsdeel": {
+                      "ingangsdatum_wettelijke_rente": "2024-08-31",
+                      "bedrag": null,
+                      "omschrijving": "Wettelijke rente vanaf 31 augustus 2024 tot aan de dag der algehele voldoening"
+                    }
+                  }
+                ],
+                "materiele_schade": []
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "gijzeling",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 3,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-08-31",
+        "pleegtijdstip": "20:00",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Oss",
+                "plaats": {
+                  "naam": "Oss"
+                },
+                "gemeente": {
+                  "naam": "Oss"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Straafbaar"
+            },
+            "kwalificatie": "in het openbaar een ander indringend seksueel benaderen door middel van opmerkingen en geluiden op een wijze die vernederend, kwetsend en onterend is te achten",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "429ter",
+                "omschrijving": "Seksuele intimidatie (artikel 429ter Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": "Wetgever"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2024-08-31",
+        "pleegtijdstip": "20:00",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Oss",
+                "plaats": {
+                  "naam": "Oss"
+                },
+                "gemeente": {
+                  "naam": "Oss"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Straafbaar"
+            },
+            "kwalificatie": "wederspannigheid",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "180",
+                "omschrijving": "Wederspannigheid (artikel 180 Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": "Wetgever"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANC-2",
+        "referentie_strafbaar_feit": "FEIT-2"
+      },
+      {
+        "referentie_sanctie": "SANC-3",
+        "referentie_strafbaar_feit": "FEIT-1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Datum uitspraak verschilt: metadata/kop vermeldt 'Datum uitspraak 30-01-2025', het vonnis zelf vermeldt 'Datum uitspraak: 14 januari 2025' (mondeling vonnis uitgesproken ter terechtzitting van 14-01-2025). Ik heb 2025-01-14 als uitspraakdatum (consistent met datum_zitting) geregistreerd en 2025-01-30 als publicatiedatum. Controleer welke datum leidend is."
+      },
+      {
+        "id": "2",
+        "opmerking": "Parketnummer staat in het vonnis als '01.293830.24'; genormaliseerd naar '0129383024' vanwege veldlengte AN10. Controleer het vereiste formaat. Het zaaksregistratienummer van de politie (PL2100-2024191527) is bewust genegeerd (geen parketnummer)."
+      },
+      {
+        "id": "3",
+        "opmerking": "Geboortedata veroordeelde is alleen als jaar bekend ('geboren te Nijlande op 1998'); geslacht (mannelijk) volgt uit het vonnis ('hij/hem'). De template bevat geen velden voor geboortedatum/geboortejaar en geslacht; deze gegevens zijn hiermee gedocumenteerd - controleer of ze elders geregistreerd moeten worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "Voorletters van de veroordeelde worden niet in het vonnis vermeld; veld leeg ('') gelaten (non-nullable). Eventueel aanvullen uit dossier/BRP."
+      },
+      {
+        "id": "5",
+        "opmerking": "Adres letterlijk overgenomen: Jortlaan 3, 2367BO Oud Gastel (postcode zonder spatie, formaat 4 cijfers + 2 letters). Controleer juistheid/normalisatie van postcode en woonplaats."
+      },
+      {
+        "id": "6",
+        "opmerking": "soort_sanctie: SYSDA-tabel TSRTBESLRI (doc. p. 46) is niet beschikbaar; vrije omschrijvingen gebruikt ('geldboete', 'schadevergoedingsmaatregel', en bij vervangende sanctie 'hechtenis'/'gijzeling'). Codes (bijv. GELDB, SVM, GIJZ) moeten nog door operator/ontwikkelaar gemapt worden."
+      },
+      {
+        "id": "7",
+        "opmerking": "Boete feit 1: EUR 350 totaal, waarvan EUR 200 voorwaardelijk (proeftijd 2 jaren) en EUR 150 onvoorwaardelijk; geregistreerd als sanctiedelen Totaal/Voorwaardelijk/Uit te voeren in Eurocent. Controleer of het voorwaardelijk bedrag tevens als hoeveelheid bij de voorwaarde en/of de proeftijd als termijn_aanvang/termijn_afronding meegeleverd moet worden (nu leeg gelaten)."
+      },
+      {
+        "id": "8",
+        "opmerking": "Vervangende hechtenis bij de boete voor feit 1 is totaal 7 dagen, waarvan 4 dagen voorwaardelijk (behorend bij het voorwaardelijk boetedeel van EUR 200). Het veld vervangende_sanctie ondersteunt slechts één soort_sanctiedeel; geregistreerd als 'Totaal' 7 dagen. Controleer of het voorwaardelijke deel (4 dagen) separaat geregistreerd moet worden."
+      },
+      {
+        "id": "9",
+        "opmerking": "Schadevergoedingsmaatregel EUR 150 (immateriele schade) ten behoeve van Janna Vastenhouw, vermeerderd met wettelijke rente vanaf 31-08-2024. Rentebedrag is onbekend (loopt tot de dag der algehele voldoening) en daarom null gelaten. De parallel toegewezen vordering van de benadeelde partij (zelfde bedrag en rente; proceskosten nihil) is niet als aparte sanctie opgenomen."
+      },
+      {
+        "id": "10",
+        "opmerking": "De 'bij gebreke' gijzeling van 3 dagen bij de schadevergoedingsmaatregel is conform de instructie als vervangende_sanctie opgenomen; dit is formeel een dwangmaatregel en heft de betalingsverplichting niet op. Controleer registratiesoort (soort_sanctie 'gijzeling')."
+      },
+      {
+        "id": "11",
+        "opmerking": "Pleegtijdstip: vonnis vermeldt 'omstreeks 20:00 uur'; geregistreerd als 20:00 (benadering). Pleegdatum exact volgens bewezenverklaring ('op 31 augustus 2024'); tenlastelegging zegt 'op of omstreeks'. Locatie: alleen 'te Oss' (op straat/in het openbaar) bekend, geen straat/huisnummer; locatieaanduiding met 'Oss' gevuld (verplicht bij lege gemeentecode en land NL); gemeentecode-mapping nodig."
+      },
+      {
+        "id": "12",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar: true gezet voor alle sancties (vonnissen zijn in beginsel dadelijk uitvoerbaar; zowel verdachte als OM hebben afstand van hoger beroep gedaan). Interpretatie conform doc. p. 46 controleren."
+      },
+      {
+        "id": "13",
+        "opmerking": "indicatie_strafrechtelijk_beslag: in het vonnis wordt geen beslag vermeld; false gezet ondanks openstaande betalingsverplichtingen (boetes + schadevergoedingsmaatregel). Betekenis van de hint '(openstaand bedrag)' verifiëren."
+      },
+      {
+        "id": "14",
+        "opmerking": "Slachtoffers: Janna Vastenhouw (feit 1 en 2; tevens aangeefster/benadeelde partij) en Alexander van der Berg (feit 2) opgenomen. Getuige Lauren Pons (mogelijk de stagiaire) bewust NIET als slachtoffer opgenomen; ook tolk M. Leszczynska en Slachtofferhulp-medewerker M. Kivits niet. Controleer of dit gewenst is."
+      },
+      {
+        "id": "15",
+        "opmerking": "soort_beslissing per strafbaar feit: de aangeleverde tabel incident_beslissing bevat geen code voor een schuldigverklaring MET strafoplegging; conform de tabel is de entry code '?' (omschrijving 'Straafbaar') gebruikt. Juiste TSRTBESLRI-code controleren."
+      },
+      {
+        "id": "16",
+        "opmerking": "soort_rechtsprekend_forum ('Politierechter') en rechtsprekende_instantie: SYSDA-tabellen TFORUM/TINSTANTIE (doc. p. 45) niet beschikbaar; als vrije tekst opgenomen. Veld kanton: onduidelijk of een politierechterzaak als 'kanton' telt; null gelaten - controleer doc. p. 45."
+      },
+      {
+        "id": "17",
+        "opmerking": "Identificatiecodes 'SANC-1', 'SANC-2', 'SANC-3' (sancties) en 'FEIT-1', 'FEIT-2' (strafbare feiten, in volgorde van de tenlastelegging) zijn zelf toegekend en uniek binnen deze uitspraak; de koppelingen verwijzen hiernaar."
+      },
+      {
+        "id": "18",
+        "opmerking": "Overdracht buitenland: false gezet; het vonnis bevat geen aanwijzingen voor overdracht/uitvoering in het buitenland. Wel wordt een tolk in de Poolse taal bijgestaan (nationaliteit verdachte niet vermeld) - bij twijfel controleren."
+      },
+      {
+        "id": "19",
+        "opmerking": "Wetsartikelen: art. 429ter Sr (in werking getreden 01-07-2024) en art. 180 Sr zijn geldig op pleegdatum 31-08-2024 en niet dubbel opgenomen. 'uitvaardigende_instantie' is als 'Wetgever' ingevuld (vrije invulling) - mapping controleren."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 7057545,
+    "output_tokens": 1949
+  },
+  "error": null
+}

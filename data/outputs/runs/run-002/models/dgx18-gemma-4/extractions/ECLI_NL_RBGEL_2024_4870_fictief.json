@@ -1,0 +1,231 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_4870_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:55:27.148299+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBGEL:2024:4870\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2024-06-21\",\n    \"datum_publicatie\": \"2024-07-31\",\n    \"parketnummer\": \"05/062807-23\",\n    \"veroordeelde_achternaam\": \"de Kok\",\n    \"veroordeelde_voorgroepsel\": \"de\",\n    \"veroordeelde_voornamen\": \"Bart\",\n    \"veroordeelde_voorletters\": \"B.\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Meeden\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Bart\",\n            \"voorvoegsel\": \"de\",\n            \"achternaam\": \"Kok\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Elias\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Schokman\",\n            \"rol\": \"aangever/benadeelde\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"1\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"1\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"2\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"indicatie_verstek\": false,\n    \"indicatie_tegenspraak\": true,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SZOVS\",\n                \"omschrijving\": \"Schuldigverklaring zonder oplegging van een straf\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"1\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2024-06-21\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2024-06-07\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2022-11-06\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Arnhem\",\n                            \"plaats\": {\n                                \"naam\": \"Arnhem\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Arnhem\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"51\",\n                        \"omschrijving\": \"Vrijspraak\"\n                    },\n                    \"kwalificatie\": \"zware mishandeling\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Art. 300 Sr\",\n                            \"omschrijving\": \"Mishandeling\",\n                            \"uitvaardigende_instantie\": \"Nederland\"\n                        }\n                    ]\n                },\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"diefstal door twee of meer verenigde personen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Art. 310 Sr\",\n                            \"omschrijving\": \"Diefstal\",\n                            \"uitvaardigende_instantie\": \"Nederland\"\n                        }\n                    ]\n                },\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"opzettelijk en wederrechtelijk enig goed vernielen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Art. 350 Sr\",\n                            \"omschrijving\": \"Vernieling\",\n                            \"uitvaardigende_instantie\": \"Nederland\"\n                        }\n                    ]\n                }\n            ]\n        },\n        {\n            \"pleegdatum\": \"2022-06-16\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Beuningen\",\n                            \"plaats\": {\n                                \"naam\": \"Beuningen\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Nijmegen\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"diefstal\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        },\n        {\n            \"pleegdatum\": \"2022-08-23\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Arnhem\",\n                            \"plaats\": {\n                                \"naam\": \"Arnhem\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Arnhem\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"vernieling\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"De verdachte is niet veroordeeld wegens toepassing van art. 9a Sr; er is geen straf/maatregel opgelegd, daarom is de 'sanctie' array leeg.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer adresgegevens van de verdachte (Meeden is een woonplaats, maar straat/huisnummer ontbreken in de tekst).\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2024:4870",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2024-06-21",
+    "datum_publicatie": "2024-07-31",
+    "parketnummer": "05/062807-23",
+    "veroordeelde_achternaam": "de Kok",
+    "veroordeelde_voorgroepsel": "de",
+    "veroordeelde_voornamen": "Bart",
+    "veroordeelde_voorletters": "B.",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Meeden",
+    "verdachten": [
+      {
+        "voornamen": "Bart",
+        "voorvoegsel": "de",
+        "achternaam": "Kok"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Elias",
+        "voorvoegsel": "",
+        "achternaam": "Schokman",
+        "rol": "aangever/benadeelde"
+      }
+    ],
+    "type_procedure": {
+      "code": "1",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "1",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "2",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "indicatie_verstek": false,
+    "indicatie_tegenspraak": true,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SZOVS",
+          "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+          "code": "1",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2024-06-21",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": null,
+        "datum_zitting": "2024-06-07",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": "2022-11-06",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Arnhem",
+                "plaats": {
+                  "naam": "Arnhem"
+                },
+                "gemeente": {
+                  "naam": "Arnhem"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "zware mishandeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 300 Sr",
+                "omschrijving": "Mishandeling",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "diefstal door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 310 Sr",
+                "omschrijving": "Diefstal",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "opzettelijk en wederrechtelijk enig goed vernielen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 350 Sr",
+                "omschrijving": "Vernieling",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2022-06-16",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Beuningen",
+                "plaats": {
+                  "naam": "Beuningen"
+                },
+                "gemeente": {
+                  "naam": "Nijmegen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "diefstal",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2022-08-23",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Arnhem",
+                "plaats": {
+                  "naam": "Arnhem"
+                },
+                "gemeente": {
+                  "naam": "Arnhem"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "vernieling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De verdachte is niet veroordeeld wegens toepassing van art. 9a Sr; er is geen straf/maatregel opgelegd, daarom is de 'sanctie' array leeg."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer adresgegevens van de verdachte (Meeden is een woonplaats, maar straat/huisnummer ontbreken in de tekst)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 65167,
+    "output_tokens": 562
+  },
+  "error": null
+}

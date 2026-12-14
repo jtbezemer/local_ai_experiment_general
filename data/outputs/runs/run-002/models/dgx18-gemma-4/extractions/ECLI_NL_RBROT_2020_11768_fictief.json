@@ -1,0 +1,324 @@
+{
+  "case_id": "ECLI_NL_RBROT_2020_11768_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:08:45.490261+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBROT:2020:11768\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Rotterdam\",\n    \"datum_uitspraak\": \"2020-12-15\",\n    \"datum_publicatie\": \"2020-12-17\",\n    \"parketnummer\": \"10/680382-18\",\n    \"veroordeelde_achternaam\": \"Pons\",\n    \"veroordeelde_voorgroepsel\": null,\n    \"veroordeelde_voornamen\": \"Maxim\",\n    \"veroordeelde_voorletters\": \"M\",\n    \"straatnaam\": \"Timlaan 6\",\n    \"huisnummer\": \"6\",\n    \"postcode\": \"5951SW\",\n    \"woonplaats\": \"Harskamp\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Maxim\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Pons\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": null,\n            \"voorvoegsel\": null,\n            \"achternaam\": \"van den Broek\",\n            \"rol\": \"medewerker Jeugdbescherming west\"\n        },\n        {\n            \"voornamen\": null,\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Soos\",\n            \"rol\": \"medewerker Jeugdbescherming west\"\n        },\n        {\n            \"voornamen\": null,\n            \"voorvoegsel\": null,\n            \"achternaam\": \"de Mol\",\n            \"rol\": \"medewerker Jeugdbescherming west\"\n        },\n        {\n            \"voornamen\": \"Noortje\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Elberts-Nijman\",\n            \"rol\": \"leraar basisschool\"\n        },\n        {\n            \"voornamen\": \"Josephine\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Jonkman\",\n            \"rol\": \"slachtoffer bedreiging\"\n        },\n        {\n            \"voornamen\": \"Mike\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"van Daal-Smit\",\n            \"rol\": \"slachtoffer bedreiging\"\n        },\n        {\n            \"voornamen\": \"Tijmen\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"van Mil\",\n            \"rol\": \"slachtoffer bedreiging\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"1\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"1\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"2\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"1\",\n                \"omschrijving\": \"Vonnis\"\n            },\n            \"datum_uitspraak\": \"2020-12-15\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Rotterdam\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [\n        {\n            \"indicatie_buitenland\": false,\n            \"toezichthoudende_instantie\": {\n                \"instantie_code\": \"Onbekend\"\n            }\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": 1,\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [\n                {\n                    \"hoeveelheid\": {\n                        \"aantal\": 3,\n                        \"eenheid\": {\n                            \"code\": \"5\",\n                            \"omschrijving\": \"Jaren\"\n                        }\n                    }\n                }\n            ],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 7,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"03\",\n                        \"omschrijving\": \"Voorwaardelijk\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 263,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"S2\",\n            \"volgnummer\": 2,\n            \"soort_sanctie\": \"Maatregel 38v Sr (gebiedsgebod/contactverbod)\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 5,\n                        \"eenheid\": {\n                            \"code\": \"5\",\n                            \"omschrijving\": \"Jaren\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Vervangende hechtenis\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 6,\n                    \"eenheid\": {\n                        \"code\": \"04\",\n                        \"omschrijving\": \"Maanden\"\n                    }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2016-03-10\",\n            \"pleegperiode\": \"10 maart 2016 tot en met 29 juli 2018\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Dordrecht\",\n                            \"plaats\": {\n                                \"naam\": \"Dordrecht\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Dordrecht\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Belaging\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Art. 289 Sr\",\n                            \"omschrijving\": \"Belaging\"\n                        }\n                    ]\n                }\n            ]\n        },\n        {\n            \"pleegdatum\": \"2017-12-13\",\n            \"pleegperiode\": \"13 december 2017 tot en met 4 juli 2018\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Dordrecht/Gorinchem\",\n                            \"plaats\": {\n                                \"naam\": \"Dordrecht\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Dordrecht\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Belaging\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Art. 289 Sr\",\n                            \"omschrijving\": \"Belaging\"\n                        }\n                    ]\n                }\n            ]\n        },\n        {\n            \"pleegdatum\": \"2018-08-01\",\n            \"pleegperiode\": \"1 augustus 2018 tot en met 9 augustus 2018\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Dordrecht\",\n                            \"plaats\": {\n                                \"naam\": \"Dordrecht\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Dordrecht\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Bedreiging met zware mishandeling\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Art. 285 Sr\",\n                            \"omschrijving\": \"Bedreiging\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Verifieer de exacte strafverdeling (7 dagen onvoorwaardelijk vs 263 dagen voorwaardelijk) bij de inwerking van het voorarrest.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer de exacte postcode voor de woonplaats (verschillende adressen/postcodes genoemd bij de verdachte).\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBROT:2020:11768",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+    "datum_uitspraak": "2020-12-15",
+    "datum_publicatie": "2020-12-17",
+    "parketnummer": "10/680382-18",
+    "veroordeelde_achternaam": "Pons",
+    "veroordeelde_voorgroepsel": null,
+    "veroordeelde_voornamen": "Maxim",
+    "veroordeelde_voorletters": "M",
+    "straatnaam": "Timlaan 6",
+    "huisnummer": "6",
+    "postcode": "5951SW",
+    "woonplaats": "Harskamp",
+    "verdachten": [
+      {
+        "voornamen": "Maxim",
+        "voorvoegsel": null,
+        "achternaam": "Pons"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "van den Broek",
+        "rol": "medewerker Jeugdbescherming west"
+      },
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "Soos",
+        "rol": "medewerker Jeugdbescherming west"
+      },
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "de Mol",
+        "rol": "medewerker Jeugdbescherming west"
+      },
+      {
+        "voornamen": "Noortje",
+        "voorvoegsel": null,
+        "achternaam": "Elberts-Nijman",
+        "rol": "leraar basisschool"
+      },
+      {
+        "voornamen": "Josephine",
+        "voorvoegsel": null,
+        "achternaam": "Jonkman",
+        "rol": "slachtoffer bedreiging"
+      },
+      {
+        "voornamen": "Mike",
+        "voorvoegsel": null,
+        "achternaam": "van Daal-Smit",
+        "rol": "slachtoffer bedreiging"
+      },
+      {
+        "voornamen": "Tijmen",
+        "voorvoegsel": null,
+        "achternaam": "van Mil",
+        "rol": "slachtoffer bedreiging"
+      }
+    ],
+    "type_procedure": {
+      "code": "1",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "1",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "2",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "1",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-12-15",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Rotterdam",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": "Onbekend"
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": 1,
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "5",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 7,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 263,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": 2,
+        "soort_sanctie": "Maatregel 38v Sr (gebiedsgebod/contactverbod)",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 5,
+              "eenheid": {
+                "code": "5",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Vervangende hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 6,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2016-03-10",
+        "pleegperiode": "10 maart 2016 tot en met 29 juli 2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Dordrecht",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Belaging",
+            "wetsartikel": [
+              {
+                "code": "Art. 289 Sr",
+                "omschrijving": "Belaging"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2017-12-13",
+        "pleegperiode": "13 december 2017 tot en met 4 juli 2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Dordrecht/Gorinchem",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Belaging",
+            "wetsartikel": [
+              {
+                "code": "Art. 289 Sr",
+                "omschrijving": "Belaging"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2018-08-01",
+        "pleegperiode": "1 augustus 2018 tot en met 9 augustus 2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Dordrecht",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Bedreiging met zware mishandeling",
+            "wetsartikel": [
+              {
+                "code": "Art. 285 Sr",
+                "omschrijving": "Bedreiging"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verifieer de exacte strafverdeling (7 dagen onvoorwaardelijk vs 263 dagen voorwaardelijk) bij de inwerking van het voorarrest."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer de exacte postcode voor de woonplaats (verschillende adressen/postcodes genoemd bij de verdachte)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 91080,
+    "output_tokens": 774
+  },
+  "error": null
+}

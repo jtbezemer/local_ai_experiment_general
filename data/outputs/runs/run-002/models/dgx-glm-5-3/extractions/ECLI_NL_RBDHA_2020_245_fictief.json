@@ -1,0 +1,963 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_245_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T12:51:17.737455+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBDHA:2020:245\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2020-01-16\",\n  \"datum_publicatie\": \"2020-01-16\",\n  \"parketnummer\": \"0984229718\",\n  \"veroordeelde_achternaam\": \"Nuwenhuijzen-Scardino\",\n  \"veroordeelde_voorvoegsel\": \"van den\",\n  \"veroordeelde_voornamen\": \"Silke\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Alistraat\",\n  \"huisnummer\": \"5\",\n  \"postcode\": \"2331 DC\",\n  \"woonplaats\": \"De Rijp\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Silke\",\n      \"voorvoegsel\": \"van den\",\n      \"achternaam\": \"Nuwenhuijzen-Scardino\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Mason\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Genefaas\",\n      \"rol\": \"Slachtoffer verkrachting (feit 1); benadeelde partij, vordering deels toegewezen (EUR 5371.27)\"\n    },\n    {\n      \"voornamen\": \"Alyssa\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Le Grand\",\n      \"rol\": \"Slachtoffer poging tot afdreiging (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Liza\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Strik\",\n      \"rol\": \"Slachtoffer poging tot afdreiging (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Sarah\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Veen\",\n      \"rol\": \"Slachtoffer poging tot afdreiging (feit 2); benadeelde partij, vordering deels toegewezen (EUR 500.00)\"\n    },\n    {\n      \"voornamen\": \"Alexander\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kloppert-Nijman\",\n      \"rol\": \"Slachtoffer poging tot afdreiging (feit 2)\"\n    },\n    {\n      \"voornamen\": \"Maxim\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Rijthoven\",\n      \"rol\": \"Aangeefster poging tot afdreiging (feit 2); vrijspraak omdat de pleegperiode buiten de ten laste gelegde periode valt\"\n    },\n    {\n      \"voornamen\": \"Dex\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Fremie\",\n      \"rol\": \"Slachtoffer afdreiging (feit 3)\"\n    },\n    {\n      \"voornamen\": \"Juliette\",\n      \"voorvoegsel\": \"van den\",\n      \"achternaam\": \"Hermans-Henric Nuwenhuse\",\n      \"rol\": \"Slachtoffer afdreiging (feit 3); benadeelde partij, vordering deels toegewezen (EUR 500.00); naamopbouw onzeker (initialen L.F.M.)\"\n    },\n    {\n      \"voornamen\": \"Aya\",\n      \"voorvoegsel\": \"van den\",\n      \"achternaam\": \"Broek\",\n      \"rol\": \"Slachtoffer afdreiging (feit 3)\"\n    },\n    {\n      \"voornamen\": \"Iris\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Stael de Jonge\",\n      \"rol\": \"Slachtoffer afdreiging (feit 3); benadeelde partij, vordering deels toegewezen (EUR 578.53); naamopbouw onzeker\"\n    },\n    {\n      \"voornamen\": \"Sep\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Eerden\",\n      \"rol\": \"Slachtoffer afdreiging (feit 3) en verkrachting (feit 4); benadeelde partij, vordering deels toegewezen (EUR 7580.00)\"\n    },\n    {\n      \"voornamen\": \"Dex\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Bruchem\",\n      \"rol\": \"Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging\"\n    },\n    {\n      \"voornamen\": \"Zoë\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Dachgelt\",\n      \"rol\": \"Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging; vordering niet-ontvankelijk\"\n    },\n    {\n      \"voornamen\": \"Jasper\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Pratt\",\n      \"rol\": \"Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging; vordering niet-ontvankelijk\"\n    },\n    {\n      \"voornamen\": \"Feline\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Persijn-Blom\",\n      \"rol\": \"Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging; vordering niet-ontvankelijk\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2020-01-16\",\n      \"soort_rechtsprekend_forum\": \"\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-01-16\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 6, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 537127, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 537127, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 5000.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-07-06\",\n                \"bedrag\": \"EUR 5000.00\",\n                \"omschrijving\": \"Immateriele schade (billijke toewijzing); wettelijke rente vanaf 6 juli 2018, ten behoeve van Mason Genefaas\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 371.27\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-07-06\",\n                \"bedrag\": \"EUR 371.27\",\n                \"omschrijving\": \"Materiele schade; wettelijke rente vanaf 6 juli 2018, ten behoeve van Mason Genefaas\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": { \"aantal\": 61, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"S3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 758000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 758000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 7500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-11-13\",\n                \"bedrag\": \"EUR 7500.00\",\n                \"omschrijving\": \"Immateriele schade (billijke toewijzing); wettelijke rente vanaf 13 november 2018, ten behoeve van Sep Eerden\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 80.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-11-13\",\n                \"bedrag\": \"EUR 80.00\",\n                \"omschrijving\": \"Materiele schade (Nike-trui en reiskosten); wettelijke rente vanaf 13 november 2018, ten behoeve van Sep Eerden\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": { \"aantal\": 72, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"S4\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-06-06\",\n                \"bedrag\": \"EUR 500.00\",\n                \"omschrijving\": \"Immateriele schade (billijke toewijzing); wettelijke rente vanaf 6 juni 2018, ten behoeve van Juliette Hermans-Henric van den Nuwenhuse\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": { \"aantal\": 10, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"S5\",\n      \"volgnummer\": \"5\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 57853, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 57853, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-11-30\",\n                \"bedrag\": \"EUR 500.00\",\n                \"omschrijving\": \"Immateriele schade (billijke toewijzing); wettelijke rente vanaf 30 november 2018, ten behoeve van Iris van der Stael de Jonge\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 78.53\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-11-30\",\n                \"bedrag\": \"EUR 78.53\",\n                \"omschrijving\": \"Materiele schade; wettelijke rente vanaf 30 november 2018, ten behoeve van Iris van der Stael de Jonge\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": { \"aantal\": 11, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"S6\",\n      \"volgnummer\": \"6\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2018-06-14\",\n                \"bedrag\": \"EUR 500.00\",\n                \"omschrijving\": \"Immateriele schade (billijke toewijzing); wettelijke rente vanaf 14 juni 2018, ten behoeve van Sarah van der Veen\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": { \"aantal\": 10, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"S7\",\n      \"volgnummer\": \"7\",\n      \"soort_sanctie\": \"Verbeurdverklaring\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": []\n    }\n  ],\n  \"incident\": [\n    {\n      \"identificatie_code\": \"F1\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"04-07-2018 t/m 06-07-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Den Haag (woning verdachte)\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"verkrachting\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"242\", \"omschrijving\": \"Verkrachting\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"F2\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-02-2018 t/m 31-08-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Den Haag en/of elders in Nederland\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"poging tot afdreiging, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"318\", \"omschrijving\": \"Afdreiging\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"45\", \"omschrijving\": \"Poging\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"F2V\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"Onbekend; pleegperiode valt buiten de ten laste gelegde periode van feit 2 (01-02-2018 t/m 31-08-2018)\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Den Haag en/of elders in Nederland\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"poging tot afdreiging (zaak aangeefster Maxim van Rijthoven)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"318\", \"omschrijving\": \"Afdreiging\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"45\", \"omschrijving\": \"Poging\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"F3\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-10-2017 t/m 27-11-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Den Haag en/of elders in Nederland\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"afdreiging, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"318\", \"omschrijving\": \"Afdreiging\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"F3NIO\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-10-2017 t/m 27-11-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Den Haag en/of elders in Nederland\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n          \"kwalificatie\": \"afdreiging, meermalen gepleegd (zaken Dex van Bruchem, Zoë Dachgelt, Jasper Pratt en Feline Persijn-Blom)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"318\", \"omschrijving\": \"Afdreiging\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"F4\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-05-2018 t/m 13-11-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Woning verdachte, Den Haag\",\n              \"plaats\": { \"naam\": \"Den Haag\" },\n              \"gemeente\": { \"naam\": \"Den Haag\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"Invalidentoilet universiteitsgebouw, Amstelveen\",\n              \"plaats\": { \"naam\": \"Amstelveen\" },\n              \"gemeente\": { \"naam\": \"Amstelveen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"verkrachting, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"242\", \"omschrijving\": \"Verkrachting\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F4\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S3\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"S3\", \"referentie_strafbaar_feit\": \"F4\" },\n    { \"referentie_sanctie\": \"S4\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"S5\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"S6\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"S7\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S7\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"S7\", \"referentie_strafbaar_feit\": \"F3\" },\n    { \"referentie_sanctie\": \"S7\", \"referentie_strafbaar_feit\": \"F4\" }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"OPV-01\",\n      \"opmerking\": \"Persoonsgegevens in de kop lijken geanonimiseerd/vervormd: '15-07-2022 1995 Margraten'. De datum 15-07-2022 kan niet de geboortedatum zijn naast geboortejaar 1995; geboortejaar 1995 (geboorteplaats Margraten) is aangenomen. Het template kent geen velden voor geboortedatum/geboorteplaats.\"\n    },\n    {\n      \"id\": \"OPV-02\",\n      \"opmerking\": \"Geslacht veroordeelde: het vonnis gebruikt mannelijke voornaamwoorden ('hij', 'zijn'), maar de (geanonimiseerde) voornaam 'Silke' suggereert vrouwelijk. Geslacht verifiëren; het template kent geen geslachtsveld.\"\n    },\n    {\n      \"id\": \"OPV-03\",\n      \"opmerking\": \"Voorletters van de veroordeelde komen niet expliciet in het document voor; veld leeg gelaten.\"\n    },\n    {\n      \"id\": \"OPV-04\",\n      \"opmerking\": \"Adres 'Alistraat 5, 2331 DC De Rijp': de postcode 2331 DC hoort normaliter bij een andere plaats (Leiden); controleer adresgegevens (mogelijk geanonimiseerd).\"\n    },\n    {\n      \"id\": \"OPV-05\",\n      \"opmerking\": \"Naamsplitsing onzeker bij 'Juliette Hermans-Henric van den Nuwenhuse' (initialen L.F.M., opgevat als voorvoegsel 'van den' + achternaam 'Hermans-Henric Nuwenhuse') en 'Iris van der Stael de Jonge' (voorvoegsel 'van der' + achternaam 'Stael de Jonge'); controleer.\"\n    },\n    {\n      \"id\": \"OPV-06\",\n      \"opmerking\": \"Gemengde uitspraak: bewezenverklaaring feiten 1-4, vrijspraak van het meer of anders ten laste gelegde (o.a. de geweldsonderdelen van feiten 1 en 4 en de zaak van Maxim van Rijthoven) en OM niet-ontvankelijk voor 4 zaken binnen feit 3. Op hoofdlijnen soort_beslissing 'SOPL' gekozen; deelsbeslissingen als incidenten F2V (vrijspraak) en F3NIO (niet-ontvankelijk) opgenomen. De geweldsonderdeel-vrijspraken binnen feiten 1 en 4 zijn NIET als aparte incidenten geregistreerd.\"\n    },\n    {\n      \"id\": \"OPV-07\",\n      \"opmerking\": \"Aftrek voorarrest: het vonnis meldt alleen dat de tijd in verzekering/voorlopige hechtenis 'geheel in mindering' wordt gebracht zonder aantal dagen; sanctiedeel 'Aftrek voorarrest' (code 04) daarom niet aangeleverd. Operator moet het aantal dagen bepalen en toevoegen.\"\n    },\n    {\n      \"id\": \"OPV-08\",\n      \"opmerking\": \"SYSDA-codetabellen (TSRTBESLRI voor soort_sanctie, TFORUM/TINSTANTIE) zijn niet beschikbaar; beschrijvende waarden gebruikt ('Gevangenisstraf', 'Schadevergoedingsmaatregel', 'Verbeurdverklaring') en soort_rechtsprekend_forum leeg gelaten. Mapping door operator/ontwikkelaar aanbrengen.\"\n    },\n    {\n      \"id\": \"OPV-09\",\n      \"opmerking\": \"Het blok 'schadevergoedingsmaatregel' (immateriele/materiele schade) is op sanctieniveau geplaatst als sibling van 'sanctiedeel', omdat de template-structuur daar intern onvalide/inconsistent is. Bedragen in de sanctiedelen zijn in eurocenten (totaal SVM's: 537127, 758000, 50000, 57853, 50000).\"\n    },\n    {\n      \"id\": \"OPV-10\",\n      \"opmerking\": \"vorderingsdeel.bedrag is gelijk gesteld aan het toegewezen schadebedrag en de ingangsdatum_wettelijke_rente per benadeelde partij is opgenomen (06-07-2018, 13-11-2018, 06-06-2018, 30-11-2018, 14-06-2018); controleer de mapping van het vorderingsdeel.\"\n    },\n    {\n      \"id\": \"OPV-11\",\n      \"opmerking\": \"Gijzeling (61 dagen Mason Genefaas, 72 dagen Sep Eerden, 10 dagen Juliette Hermans-Henric van den Nuwenhuse, 11 dagen Iris van der Stael de Jonge, 10 dagen Sarah van der Veen) is conform de instructie als vervangende_sanctie geregistreerd; soort_sanctiedeel 'Uit te voeren' is aangenomen. De gijzeling is formeel een dwangmaatregel en heft de betalingsverplichting niet op.\"\n    },\n    {\n      \"id\": \"OPV-12\",\n      \"opmerking\": \"Verbeurdverklaring van de inbeslaggenomen tablet/computer en Samsung Galaxy S9 is als sanctie S7 opgenomen; er bestaat geen passende eenheid in tabel 'eenheden' voor de hoeveelheid, daarom is het sanctiedeel leeg gelaten. De teruggave van de BlackBerry is geen sanctie en niet geregistreerd.\"\n    },\n    {\n      \"id\": \"OPV-13\",\n      \"opmerking\": \"indicatie_strafrechtelijk_beslag = true op basis van de hint 'openstaand bedrag' (totaal openstaand EUR 14529.80 aan schadevergoedingsmaatregelen ten laste van de veroordeelde); interpretatie controleren.\"\n    },\n    {\n      \"id\": \"OPV-14\",\n      \"opmerking\": \"Parketnummer genormaliseerd van '09/842297-18' naar '0984229718' (veldlengte AN10); controleer de gewenste notatie.\"\n    },\n    {\n      \"id\": \"OPV-15\",\n      \"opmerking\": \"datum_zitting is gevuld met de uitspraakdatum 16-01-2020 (openbare terechtzitting); de inhoudelijke behandeling was op 19-12-2019. Controleer welke zittingsdatum bedoeld is.\"\n    },\n    {\n      \"id\": \"OPV-16\",\n      \"opmerking\": \"Alicia Loep is getuige en niet als slachtoffer opgenomen. De niet-ontvankelijke aangeefsters (Dex van Bruchem, Zoë Dachgelt, Jasper Pratt, Feline Persijn-Blom) en de vrijsproken zaak van Maxim van Rijthoven zijn wel als slachtoffer/aangeefster opgenomen met rol-omschrijving.\"\n    },\n    {\n      \"id\": \"OPV-17\",\n      \"opmerking\": \"Aan elk incident is een identificatie_code (F1, F2, F2V, F3, F3NIO, F4) toegevoegd - geen template-veld - om de koppelingen sanctie-strafbaar feit te kunnen vullen; controleer of dit de beoogde referentie is.\"\n    },\n    {\n      \"id\": \"OPV-18\",\n      \"opmerking\": \"De officier van justitie vorderde een vrijheidsbeperkende maatregel op grond van art. 38v Sv (contactverbod); de rechtbank heeft deze NIET opgelegd. Daarom is de groep 'toezicht' leeg.\"\n    },\n    {\n      \"id\": \"OPV-19\",\n      \"opmerking\": \"Feiten 2 en 3 zijn gepleegd 'in Den Haag en/of elders in Nederland'; plaats/gemeente is gevuld met 'Den Haag' als benoemde plaats. Controleer/actualiseer de locatiegegevens.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2020:245",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2020-01-16",
+    "datum_publicatie": "2020-01-16",
+    "parketnummer": "0984229718",
+    "veroordeelde_achternaam": "Nuwenhuijzen-Scardino",
+    "veroordeelde_voorvoegsel": "van den",
+    "veroordeelde_voornamen": "Silke",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Alistraat",
+    "huisnummer": "5",
+    "postcode": "2331 DC",
+    "woonplaats": "De Rijp",
+    "verdachten": [
+      {
+        "voornamen": "Silke",
+        "voorvoegsel": "van den",
+        "achternaam": "Nuwenhuijzen-Scardino"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mason",
+        "voorvoegsel": "",
+        "achternaam": "Genefaas",
+        "rol": "Slachtoffer verkrachting (feit 1); benadeelde partij, vordering deels toegewezen (EUR 5371.27)"
+      },
+      {
+        "voornamen": "Alyssa",
+        "voorvoegsel": "",
+        "achternaam": "Le Grand",
+        "rol": "Slachtoffer poging tot afdreiging (feit 2)"
+      },
+      {
+        "voornamen": "Liza",
+        "voorvoegsel": "",
+        "achternaam": "Strik",
+        "rol": "Slachtoffer poging tot afdreiging (feit 2)"
+      },
+      {
+        "voornamen": "Sarah",
+        "voorvoegsel": "van der",
+        "achternaam": "Veen",
+        "rol": "Slachtoffer poging tot afdreiging (feit 2); benadeelde partij, vordering deels toegewezen (EUR 500.00)"
+      },
+      {
+        "voornamen": "Alexander",
+        "voorvoegsel": "",
+        "achternaam": "Kloppert-Nijman",
+        "rol": "Slachtoffer poging tot afdreiging (feit 2)"
+      },
+      {
+        "voornamen": "Maxim",
+        "voorvoegsel": "van",
+        "achternaam": "Rijthoven",
+        "rol": "Aangeefster poging tot afdreiging (feit 2); vrijspraak omdat de pleegperiode buiten de ten laste gelegde periode valt"
+      },
+      {
+        "voornamen": "Dex",
+        "voorvoegsel": "",
+        "achternaam": "Fremie",
+        "rol": "Slachtoffer afdreiging (feit 3)"
+      },
+      {
+        "voornamen": "Juliette",
+        "voorvoegsel": "van den",
+        "achternaam": "Hermans-Henric Nuwenhuse",
+        "rol": "Slachtoffer afdreiging (feit 3); benadeelde partij, vordering deels toegewezen (EUR 500.00); naamopbouw onzeker (initialen L.F.M.)"
+      },
+      {
+        "voornamen": "Aya",
+        "voorvoegsel": "van den",
+        "achternaam": "Broek",
+        "rol": "Slachtoffer afdreiging (feit 3)"
+      },
+      {
+        "voornamen": "Iris",
+        "voorvoegsel": "van der",
+        "achternaam": "Stael de Jonge",
+        "rol": "Slachtoffer afdreiging (feit 3); benadeelde partij, vordering deels toegewezen (EUR 578.53); naamopbouw onzeker"
+      },
+      {
+        "voornamen": "Sep",
+        "voorvoegsel": "",
+        "achternaam": "Eerden",
+        "rol": "Slachtoffer afdreiging (feit 3) en verkrachting (feit 4); benadeelde partij, vordering deels toegewezen (EUR 7580.00)"
+      },
+      {
+        "voornamen": "Dex",
+        "voorvoegsel": "van",
+        "achternaam": "Bruchem",
+        "rol": "Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging"
+      },
+      {
+        "voornamen": "Zoë",
+        "voorvoegsel": "",
+        "achternaam": "Dachgelt",
+        "rol": "Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging; vordering niet-ontvankelijk"
+      },
+      {
+        "voornamen": "Jasper",
+        "voorvoegsel": "",
+        "achternaam": "Pratt",
+        "rol": "Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging; vordering niet-ontvankelijk"
+      },
+      {
+        "voornamen": "Feline",
+        "voorvoegsel": "",
+        "achternaam": "Persijn-Blom",
+        "rol": "Aangeefster afdreiging (feit 3); OM niet-ontvankelijk in de vervolging; vordering niet-ontvankelijk"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-01-16",
+        "soort_rechtsprekend_forum": "",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2020-01-16",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 537127,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 537127,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 5000.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-07-06",
+                  "bedrag": "EUR 5000.00",
+                  "omschrijving": "Immateriele schade (billijke toewijzing); wettelijke rente vanaf 6 juli 2018, ten behoeve van Mason Genefaas"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 371.27",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-07-06",
+                  "bedrag": "EUR 371.27",
+                  "omschrijving": "Materiele schade; wettelijke rente vanaf 6 juli 2018, ten behoeve van Mason Genefaas"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 61,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S3",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 758000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 758000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 7500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-11-13",
+                  "bedrag": "EUR 7500.00",
+                  "omschrijving": "Immateriele schade (billijke toewijzing); wettelijke rente vanaf 13 november 2018, ten behoeve van Sep Eerden"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 80.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-11-13",
+                  "bedrag": "EUR 80.00",
+                  "omschrijving": "Materiele schade (Nike-trui en reiskosten); wettelijke rente vanaf 13 november 2018, ten behoeve van Sep Eerden"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 72,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S4",
+        "volgnummer": "4",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-06-06",
+                  "bedrag": "EUR 500.00",
+                  "omschrijving": "Immateriele schade (billijke toewijzing); wettelijke rente vanaf 6 juni 2018, ten behoeve van Juliette Hermans-Henric van den Nuwenhuse"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S5",
+        "volgnummer": "5",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 57853,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 57853,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-11-30",
+                  "bedrag": "EUR 500.00",
+                  "omschrijving": "Immateriele schade (billijke toewijzing); wettelijke rente vanaf 30 november 2018, ten behoeve van Iris van der Stael de Jonge"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 78.53",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-11-30",
+                  "bedrag": "EUR 78.53",
+                  "omschrijving": "Materiele schade; wettelijke rente vanaf 30 november 2018, ten behoeve van Iris van der Stael de Jonge"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 11,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S6",
+        "volgnummer": "6",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-06-14",
+                  "bedrag": "EUR 500.00",
+                  "omschrijving": "Immateriele schade (billijke toewijzing); wettelijke rente vanaf 14 juni 2018, ten behoeve van Sarah van der Veen"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "S7",
+        "volgnummer": "7",
+        "soort_sanctie": "Verbeurdverklaring",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": []
+      }
+    ],
+    "incident": [
+      {
+        "identificatie_code": "F1",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "04-07-2018 t/m 06-07-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Den Haag (woning verdachte)",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "verkrachting",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "242",
+                "omschrijving": "Verkrachting",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "F2",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "01-02-2018 t/m 31-08-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Den Haag en/of elders in Nederland",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot afdreiging, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "318",
+                "omschrijving": "Afdreiging",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "45",
+                "omschrijving": "Poging",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "F2V",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "Onbekend; pleegperiode valt buiten de ten laste gelegde periode van feit 2 (01-02-2018 t/m 31-08-2018)",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Den Haag en/of elders in Nederland",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "poging tot afdreiging (zaak aangeefster Maxim van Rijthoven)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "318",
+                "omschrijving": "Afdreiging",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "45",
+                "omschrijving": "Poging",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "F3",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "01-10-2017 t/m 27-11-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Den Haag en/of elders in Nederland",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "afdreiging, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "318",
+                "omschrijving": "Afdreiging",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "F3NIO",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "01-10-2017 t/m 27-11-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Den Haag en/of elders in Nederland",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "afdreiging, meermalen gepleegd (zaken Dex van Bruchem, Zoë Dachgelt, Jasper Pratt en Feline Persijn-Blom)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "318",
+                "omschrijving": "Afdreiging",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "F4",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "01-05-2018 t/m 13-11-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Woning verdachte, Den Haag",
+                "plaats": {
+                  "naam": "Den Haag"
+                },
+                "gemeente": {
+                  "naam": "Den Haag"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Invalidentoilet universiteitsgebouw, Amstelveen",
+                "plaats": {
+                  "naam": "Amstelveen"
+                },
+                "gemeente": {
+                  "naam": "Amstelveen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "verkrachting, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "242",
+                "omschrijving": "Verkrachting",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F4"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S3",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "S3",
+        "referentie_strafbaar_feit": "F4"
+      },
+      {
+        "referentie_sanctie": "S4",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "S5",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "S6",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "S7",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S7",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "S7",
+        "referentie_strafbaar_feit": "F3"
+      },
+      {
+        "referentie_sanctie": "S7",
+        "referentie_strafbaar_feit": "F4"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "OPV-01",
+        "opmerking": "Persoonsgegevens in de kop lijken geanonimiseerd/vervormd: '15-07-2022 1995 Margraten'. De datum 15-07-2022 kan niet de geboortedatum zijn naast geboortejaar 1995; geboortejaar 1995 (geboorteplaats Margraten) is aangenomen. Het template kent geen velden voor geboortedatum/geboorteplaats."
+      },
+      {
+        "id": "OPV-02",
+        "opmerking": "Geslacht veroordeelde: het vonnis gebruikt mannelijke voornaamwoorden ('hij', 'zijn'), maar de (geanonimiseerde) voornaam 'Silke' suggereert vrouwelijk. Geslacht verifiëren; het template kent geen geslachtsveld."
+      },
+      {
+        "id": "OPV-03",
+        "opmerking": "Voorletters van de veroordeelde komen niet expliciet in het document voor; veld leeg gelaten."
+      },
+      {
+        "id": "OPV-04",
+        "opmerking": "Adres 'Alistraat 5, 2331 DC De Rijp': de postcode 2331 DC hoort normaliter bij een andere plaats (Leiden); controleer adresgegevens (mogelijk geanonimiseerd)."
+      },
+      {
+        "id": "OPV-05",
+        "opmerking": "Naamsplitsing onzeker bij 'Juliette Hermans-Henric van den Nuwenhuse' (initialen L.F.M., opgevat als voorvoegsel 'van den' + achternaam 'Hermans-Henric Nuwenhuse') en 'Iris van der Stael de Jonge' (voorvoegsel 'van der' + achternaam 'Stael de Jonge'); controleer."
+      },
+      {
+        "id": "OPV-06",
+        "opmerking": "Gemengde uitspraak: bewezenverklaaring feiten 1-4, vrijspraak van het meer of anders ten laste gelegde (o.a. de geweldsonderdelen van feiten 1 en 4 en de zaak van Maxim van Rijthoven) en OM niet-ontvankelijk voor 4 zaken binnen feit 3. Op hoofdlijnen soort_beslissing 'SOPL' gekozen; deelsbeslissingen als incidenten F2V (vrijspraak) en F3NIO (niet-ontvankelijk) opgenomen. De geweldsonderdeel-vrijspraken binnen feiten 1 en 4 zijn NIET als aparte incidenten geregistreerd."
+      },
+      {
+        "id": "OPV-07",
+        "opmerking": "Aftrek voorarrest: het vonnis meldt alleen dat de tijd in verzekering/voorlopige hechtenis 'geheel in mindering' wordt gebracht zonder aantal dagen; sanctiedeel 'Aftrek voorarrest' (code 04) daarom niet aangeleverd. Operator moet het aantal dagen bepalen en toevoegen."
+      },
+      {
+        "id": "OPV-08",
+        "opmerking": "SYSDA-codetabellen (TSRTBESLRI voor soort_sanctie, TFORUM/TINSTANTIE) zijn niet beschikbaar; beschrijvende waarden gebruikt ('Gevangenisstraf', 'Schadevergoedingsmaatregel', 'Verbeurdverklaring') en soort_rechtsprekend_forum leeg gelaten. Mapping door operator/ontwikkelaar aanbrengen."
+      },
+      {
+        "id": "OPV-09",
+        "opmerking": "Het blok 'schadevergoedingsmaatregel' (immateriele/materiele schade) is op sanctieniveau geplaatst als sibling van 'sanctiedeel', omdat de template-structuur daar intern onvalide/inconsistent is. Bedragen in de sanctiedelen zijn in eurocenten (totaal SVM's: 537127, 758000, 50000, 57853, 50000)."
+      },
+      {
+        "id": "OPV-10",
+        "opmerking": "vorderingsdeel.bedrag is gelijk gesteld aan het toegewezen schadebedrag en de ingangsdatum_wettelijke_rente per benadeelde partij is opgenomen (06-07-2018, 13-11-2018, 06-06-2018, 30-11-2018, 14-06-2018); controleer de mapping van het vorderingsdeel."
+      },
+      {
+        "id": "OPV-11",
+        "opmerking": "Gijzeling (61 dagen Mason Genefaas, 72 dagen Sep Eerden, 10 dagen Juliette Hermans-Henric van den Nuwenhuse, 11 dagen Iris van der Stael de Jonge, 10 dagen Sarah van der Veen) is conform de instructie als vervangende_sanctie geregistreerd; soort_sanctiedeel 'Uit te voeren' is aangenomen. De gijzeling is formeel een dwangmaatregel en heft de betalingsverplichting niet op."
+      },
+      {
+        "id": "OPV-12",
+        "opmerking": "Verbeurdverklaring van de inbeslaggenomen tablet/computer en Samsung Galaxy S9 is als sanctie S7 opgenomen; er bestaat geen passende eenheid in tabel 'eenheden' voor de hoeveelheid, daarom is het sanctiedeel leeg gelaten. De teruggave van de BlackBerry is geen sanctie en niet geregistreerd."
+      },
+      {
+        "id": "OPV-13",
+        "opmerking": "indicatie_strafrechtelijk_beslag = true op basis van de hint 'openstaand bedrag' (totaal openstaand EUR 14529.80 aan schadevergoedingsmaatregelen ten laste van de veroordeelde); interpretatie controleren."
+      },
+      {
+        "id": "OPV-14",
+        "opmerking": "Parketnummer genormaliseerd van '09/842297-18' naar '0984229718' (veldlengte AN10); controleer de gewenste notatie."
+      },
+      {
+        "id": "OPV-15",
+        "opmerking": "datum_zitting is gevuld met de uitspraakdatum 16-01-2020 (openbare terechtzitting); de inhoudelijke behandeling was op 19-12-2019. Controleer welke zittingsdatum bedoeld is."
+      },
+      {
+        "id": "OPV-16",
+        "opmerking": "Alicia Loep is getuige en niet als slachtoffer opgenomen. De niet-ontvankelijke aangeefsters (Dex van Bruchem, Zoë Dachgelt, Jasper Pratt, Feline Persijn-Blom) en de vrijsproken zaak van Maxim van Rijthoven zijn wel als slachtoffer/aangeefster opgenomen met rol-omschrijving."
+      },
+      {
+        "id": "OPV-17",
+        "opmerking": "Aan elk incident is een identificatie_code (F1, F2, F2V, F3, F3NIO, F4) toegevoegd - geen template-veld - om de koppelingen sanctie-strafbaar feit te kunnen vullen; controleer of dit de beoogde referentie is."
+      },
+      {
+        "id": "OPV-18",
+        "opmerking": "De officier van justitie vorderde een vrijheidsbeperkende maatregel op grond van art. 38v Sv (contactverbod); de rechtbank heeft deze NIET opgelegd. Daarom is de groep 'toezicht' leeg."
+      },
+      {
+        "id": "OPV-19",
+        "opmerking": "Feiten 2 en 3 zijn gepleegd 'in Den Haag en/of elders in Nederland'; plaats/gemeente is gevuld met 'Den Haag' als benoemde plaats. Controleer/actualiseer de locatiegegevens."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 8597566,
+    "output_tokens": 3251
+  },
+  "error": null
+}

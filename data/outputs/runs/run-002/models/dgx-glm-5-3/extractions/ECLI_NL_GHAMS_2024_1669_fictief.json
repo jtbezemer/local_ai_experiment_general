@@ -1,0 +1,226 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_1669_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T11:37:01.799162+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHAMS:2024:1669\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2024-06-03\",\n    \"datum_publicatie\": \"2024-06-21\",\n    \"parketnummer\": \"2300273723\",\n\n    \"veroordeelde_achternaam\": \"Reimes-van Salmen\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Bart\",\n    \"veroordeelde_voorletters\": \"B\",\n    \"straatnaam\": \"Muurlaan\",\n    \"huisnummer\": \"18\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Duinwarden\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Bart\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Reimes-van Salmen\"\n        }\n    ],\n\n    \"slachtoffers\": [],\n\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"stroomrichting\": null,\n    \"kader_buitenlandse_zaak\": null,\n    \"land\": null,\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n            \"datum_uitspraak\": \"2024-06-03\",\n            \"soort_rechtsprekend_forum\": \"Hof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"kanton\": \"\",\n            \"datum_zitting\": null,\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"SANC-1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": null,\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n                }\n            ],\n            \"vervangende_sanctie\": null\n        }\n    ],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2023-09-24\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Amsterdam\",\n                            \"plaats\": { \"naam\": \"Amsterdam\" },\n                            \"gemeente\": { \"naam\": \"Amsterdam\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"poging tot diefstal door twee of meer verenigde personen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        { \"code\": \"45\", \"omschrijving\": \"Artikel 45 Wetboek van Strafrecht (poging)\", \"uitvaardigende_instantie\": \"Wetgever\" },\n                        { \"code\": \"63\", \"omschrijving\": \"Artikel 63 Wetboek van Strafrecht (twee of meer verenigde personen)\", \"uitvaardigende_instantie\": \"Wetgever\" },\n                        { \"code\": \"311\", \"omschrijving\": \"Artikel 311 Wetboek van Strafrecht (diefstal)\", \"uitvaardigende_instantie\": \"Wetgever\" }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        { \"referentie_sanctie\": \"SANC-1\", \"referentie_strafbaar_feit\": \"FEIT-1\" }\n    ],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Geboortedatum onduidelijk: het vonnis vermeldt 'op 31-12-2003 1998 te Dieverbrug (Falklandeilanden)' — twee geboortedata (31-12-2003 en 1998). Controleer welke geboortedatum correct is.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Geboorteplaats/geboorteland: combinatie 'Dieverbrug (Falklandeilanden)' is onwaarschijnlijk; controleer het geboorteland (bepaalt de landenindeling Nederland/Europa/Overig).\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Naam: het veld 'voornamen' in het vonnis bevat de volledige naam 'Bart Reimes-van Salmen'. Aangenomen is voornamen 'Bart' en achternaam 'Reimes-van Salmen'; controleer of 'van' als voorvoegsel geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Geslacht van de veroordeelde is niet vermeld in het vonnis; aanvullen vanuit basisregistratie indien vereist.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Adres: opgegeven adres is een verblijfadres in penitentiaire inrichting PI Duinwarden (Muurlaan 18, Duinwarden); postcode ontbreekt in het vonnis. Controleer of het verblijfadres geregistreerd moet worden en vul de postcode aan.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Parketnummer: geregistreerd is het parketnummer hoger beroep 23-002737-23 (zonder streepjes: 2300273723, conform AN10). Parketnummer eerste aanleg 13-243462-23 is niet geregistreerd; bevestig keuze en formaat.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Sanctiesoort: SYSDA-tabel TSRTBESLRI is niet beschikbaar; descriptieve waarde 'Gevangenisstraf' geleverd. Koppel de juiste code/omschrijving.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"Aftrek voorarrest: het vonnis beveelt mindering conform artikel 27 Sr, maar vermeldt niet hoeveel dagen voorarrest zijn doorgebracht. Sanctiedelen 'Aftrek voorarrest' (en daarmee 'Uit te voeren') zijn daarom niet gevuld; operator moet het aantal dagen voorarrest bepalen.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"indicatie_dadelijk_uitvoerbaar: aangenomen true, omdat de gevangenisstraf van 2 maarden onvoorwaardelijk is opgelegd (geen voorwaardelijk deel). Bevestig.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"soort_beslissing van het strafbaar feit: de tabel incident_beslissing bevat alleen '?;Strafbaar' voor een schuldigverklaring mét strafoplegging; code '?' geleverd. Verifieer de juiste code.\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"soort_rechtsprekend_forum en kanton: SYSDA-tabellen TFORUM/TINSTANTIE zijn niet beschikbaar; descriptieve waarden 'Hof' / 'Gerechtshof Amsterdam' geleverd en kanton leeg gelaten. Verifieer tegen de SYSDA-documentatie.\"\n        },\n        {\n            \"id\": \"12\",\n            \"opmerking\": \"Eerste aanleg: het vonnis van de politierechter rechtbank Amsterdam van 05-10-2023 (3 maanden gevangenisstraf) is door het hof vernietigd; alleen de hofuitspraak is als beslissing_rechtspraak geregistreerd. Bevestig of het vernietigde vonnis ook geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"13\",\n            \"opmerking\": \"Identificatiecodes 'SANC-1' en 'FEIT-1' zijn door de verwerker toegekend omdat het vonnis geen identificatiecodes bevat; bij registratie vervangen door systeemidentificaties.\"\n        },\n        {\n            \"id\": \"14\",\n            \"opmerking\": \"Wetsartikelen: 'uitvaardigende_instantie' is gevuld met 'Wetgever' als aanname; controleer welke instantie binnen de strafrechtketen dit gegeven beheert.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:1669",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-06-03",
+    "datum_publicatie": "2024-06-21",
+    "parketnummer": "2300273723",
+    "veroordeelde_achternaam": "Reimes-van Salmen",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Bart",
+    "veroordeelde_voorletters": "B",
+    "straatnaam": "Muurlaan",
+    "huisnummer": "18",
+    "postcode": "",
+    "woonplaats": "Duinwarden",
+    "verdachten": [
+      {
+        "voornamen": "Bart",
+        "voorvoegsel": "",
+        "achternaam": "Reimes-van Salmen"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": null,
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-06-03",
+        "soort_rechtsprekend_forum": "Hof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": null,
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-09-24",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Amsterdam",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot diefstal door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "45",
+                "omschrijving": "Artikel 45 Wetboek van Strafrecht (poging)",
+                "uitvaardigende_instantie": "Wetgever"
+              },
+              {
+                "code": "63",
+                "omschrijving": "Artikel 63 Wetboek van Strafrecht (twee of meer verenigde personen)",
+                "uitvaardigende_instantie": "Wetgever"
+              },
+              {
+                "code": "311",
+                "omschrijving": "Artikel 311 Wetboek van Strafrecht (diefstal)",
+                "uitvaardigende_instantie": "Wetgever"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum onduidelijk: het vonnis vermeldt 'op 31-12-2003 1998 te Dieverbrug (Falklandeilanden)' — twee geboortedata (31-12-2003 en 1998). Controleer welke geboortedatum correct is."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geboorteplaats/geboorteland: combinatie 'Dieverbrug (Falklandeilanden)' is onwaarschijnlijk; controleer het geboorteland (bepaalt de landenindeling Nederland/Europa/Overig)."
+      },
+      {
+        "id": "3",
+        "opmerking": "Naam: het veld 'voornamen' in het vonnis bevat de volledige naam 'Bart Reimes-van Salmen'. Aangenomen is voornamen 'Bart' en achternaam 'Reimes-van Salmen'; controleer of 'van' als voorvoegsel geregistreerd moet worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "Geslacht van de veroordeelde is niet vermeld in het vonnis; aanvullen vanuit basisregistratie indien vereist."
+      },
+      {
+        "id": "5",
+        "opmerking": "Adres: opgegeven adres is een verblijfadres in penitentiaire inrichting PI Duinwarden (Muurlaan 18, Duinwarden); postcode ontbreekt in het vonnis. Controleer of het verblijfadres geregistreerd moet worden en vul de postcode aan."
+      },
+      {
+        "id": "6",
+        "opmerking": "Parketnummer: geregistreerd is het parketnummer hoger beroep 23-002737-23 (zonder streepjes: 2300273723, conform AN10). Parketnummer eerste aanleg 13-243462-23 is niet geregistreerd; bevestig keuze en formaat."
+      },
+      {
+        "id": "7",
+        "opmerking": "Sanctiesoort: SYSDA-tabel TSRTBESLRI is niet beschikbaar; descriptieve waarde 'Gevangenisstraf' geleverd. Koppel de juiste code/omschrijving."
+      },
+      {
+        "id": "8",
+        "opmerking": "Aftrek voorarrest: het vonnis beveelt mindering conform artikel 27 Sr, maar vermeldt niet hoeveel dagen voorarrest zijn doorgebracht. Sanctiedelen 'Aftrek voorarrest' (en daarmee 'Uit te voeren') zijn daarom niet gevuld; operator moet het aantal dagen voorarrest bepalen."
+      },
+      {
+        "id": "9",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar: aangenomen true, omdat de gevangenisstraf van 2 maarden onvoorwaardelijk is opgelegd (geen voorwaardelijk deel). Bevestig."
+      },
+      {
+        "id": "10",
+        "opmerking": "soort_beslissing van het strafbaar feit: de tabel incident_beslissing bevat alleen '?;Strafbaar' voor een schuldigverklaring mét strafoplegging; code '?' geleverd. Verifieer de juiste code."
+      },
+      {
+        "id": "11",
+        "opmerking": "soort_rechtsprekend_forum en kanton: SYSDA-tabellen TFORUM/TINSTANTIE zijn niet beschikbaar; descriptieve waarden 'Hof' / 'Gerechtshof Amsterdam' geleverd en kanton leeg gelaten. Verifieer tegen de SYSDA-documentatie."
+      },
+      {
+        "id": "12",
+        "opmerking": "Eerste aanleg: het vonnis van de politierechter rechtbank Amsterdam van 05-10-2023 (3 maanden gevangenisstraf) is door het hof vernietigd; alleen de hofuitspraak is als beslissing_rechtspraak geregistreerd. Bevestig of het vernietigde vonnis ook geregistreerd moet worden."
+      },
+      {
+        "id": "13",
+        "opmerking": "Identificatiecodes 'SANC-1' en 'FEIT-1' zijn door de verwerker toegekend omdat het vonnis geen identificatiecodes bevat; bij registratie vervangen door systeemidentificaties."
+      },
+      {
+        "id": "14",
+        "opmerking": "Wetsartikelen: 'uitvaardigende_instantie' is gevuld met 'Wetgever' als aanname; controleer welke instantie binnen de strafrechtketen dit gegeven beheert."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 2748714,
+    "output_tokens": 898
+  },
+  "error": null
+}

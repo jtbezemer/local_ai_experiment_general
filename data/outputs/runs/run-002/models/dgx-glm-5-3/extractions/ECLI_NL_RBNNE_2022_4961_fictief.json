@@ -1,0 +1,203 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2022_4961_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T14:55:04.911189+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBNNE:2022:4961\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n  \"datum_uitspraak\": \"2022-12-06\",\n  \"datum_publicatie\": \"2022-12-30\",\n  \"parketnummer\": \"17/880426-11\",\n\n  \"veroordeelde_achternaam\": \"Kramer\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Helena\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Elizabethring\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"Zuidveen\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Helena\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kramer\"\n    }\n  ],\n\n  \"slachtoffers\": [],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [\n    {\n      \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n      \"parketnummer\": \"18/255164-22\",\n      \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n      \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" }\n    }\n  ],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2022-12-06\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Noord-Nederland (locatie Leeuwarden)\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2022-12-06\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANC-1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [\n        { \"parketnummer\": \"99-000187-34\" }\n      ],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 100, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 100, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": 1,\n      \"opmerking\": \"Geboortedatum conflicterend: 'geboren op 02-01-1951 1992 te Drogteropslagen' bevat twee jaartallen (1951 en 1992). Controleer de juiste geboortedatum in het brondocument/BRP.\"\n    },\n    {\n      \"id\": 2,\n      \"opmerking\": \"Geslacht onduidelijk: voornaam 'Helena' suggereert een vrouw, maar de tekst gebruikt mannelijke voornaamwoorden ('hij', 'zijn'). Geslacht is niet als outputveld in het template opgenomen; controleer vóór registratie.\"\n    },\n    {\n      \"id\": 3,\n      \"opmerking\": \"Adres onvolledig: alleen 'Elizabethring, Zuidveen' vermeld; huisnummer en postcode ontbreken. Aanvullen via BRP.\"\n    },\n    {\n      \"id\": 4,\n      \"opmerking\": \"Voorletters van de veroordeelde worden nergens in het document vermeld; veld leeg gelaten. Controleer.\"\n    },\n    {\n      \"id\": 5,\n      \"opmerking\": \"Veroordeelde verblijft thans gedetineerd in Stichting Rechtshulp Veldraven; het ingevulde adres is het vermelde woonadres (Elizabethring, Zuidveen). Bevestig welk adres geregistreerd moet worden.\"\n    },\n    {\n      \"id\": 6,\n      \"opmerking\": \"type_uitspraak: document is een beslissing op een vordering tot herroeping van de voorwaardelijke invrijheidstelling (geen dagvaardingszaak). Geclassificeerd als 'Vonnis' (01) omdat 'Beschikking' (03) volgens de veldregels in dit geval niet geleverd mag worden. Controleer.\"\n    },\n    {\n      \"id\": 7,\n      \"opmerking\": \"soort_beslissing: voor de herroepingsbeslissing is 'SOPL' (Strafoplegging) gekozen; tabel soort_beslissing bevat geen specifieke code voor herroeping v.i. Controleer mapping.\"\n    },\n    {\n      \"id\": 8,\n      \"opmerking\": \"soort_sanctie: SYSDA-tabel TSRTBESLRI niet beschikbaar; best-effort 'Gevangenisstraf' gebruikt voor de herroeping van de v.i. (strafrestant 100 dagen). Controleer de juiste code/omschrijving.\"\n    },\n    {\n      \"id\": 9,\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar: niet expliciet in het vonnis vermeld; aangenomen dat de herroepingsbeslissing dadelijk uitvoerbaar is. Controleer.\"\n    },\n    {\n      \"id\": 10,\n      \"opmerking\": \"tenuitvoerlegging_referentie: '99-000187-34' is het v.i.-zaaknummer; het parketnummer van de oorspronkelijke veroordeling (gerechtshof Arnhem-Leeuwarden, 08-02-2013, gevangenisstraf 8 jaren) ontbreekt in het document. Controleer de juiste referentie.\"\n    },\n    {\n      \"id\": 11,\n      \"opmerking\": \"Onderliggende strafbare feiten van de oorspronkelijke veroordeling zijn niet gespecificeerd (geen wetsartikelen, pleegdatum of kwalificatie in dit document); incident-array leeg gelaten. Koppeling sanctie-strafbaar_feit is achterwege gelaten omdat tenuitvoerlegging_referentie is meegeleverd; controleer of registratie van het oorspronkelijke feit alsnog vereist is.\"\n    },\n    {\n      \"id\": 12,\n      \"opmerking\": \"Resterende v.i. (strafrestant 103 dagen, proeftijd eindigt 18-02-2023) met bijzondere voorwaarden (meldplicht bij Verslavingszorg Noord-Nederland, contactverbod, drugs- en alcoholverbod, ambulante behandeling, begeleid wonen/maatschappelijke opvang, dagbesteding, schuldhulpverlening) is NIET als aparte sanctie geregistreerd omdat deze voortvloeit uit eerdere beslissingen (wijzigingsbesluit 17-10-2021) en niet uit deze uitspraak. Beoordeel of registratie inclusief toezicht gewenst is.\"\n    },\n    {\n      \"id\": 13,\n      \"opmerking\": \"gerelateerde_zaak 18/255164-22 (hangende strafzaak huiselijk geweld; schorsing voorlopige hechtenis op 20-12-2022 t.b.v. executie van de herroeping) opgenomen op basis van de definitie van gerelateerde zaken. Bevestig of deze koppeling gewenst is.\"\n    },\n    {\n      \"id\": 14,\n      \"opmerking\": \"Mogelijk slachtoffer: de partner van de veroordeelde wordt genoemd (huiselijk geweld, zaak 18/255164-22) maar niet bij naam; daarom niet opgenomen in de slachtoffers-array. Controleer.\"\n    },\n    {\n      \"id\": 15,\n      \"opmerking\": \"Eerdere (gedeeltelijke) herroepingen van 25-10-2017 (76 dagen), 02-05-2018 (180 dagen), 14-11-2019 (365 dagen) en 22-01-2021 (150 dagen) en de proeftijdverlenging van 05-10-2021 (365 dagen) betreffen eerdere beslissingen en zijn niet als sanctie in deze uitspraak opgenomen.\"\n    },\n    {\n      \"id\": 16,\n      \"opmerking\": \"In het document komen twee zaaknummers voor: parketnummer 17/880426-11 (dit vonnis) en v.i.-zaaknummer 99-000187-34. Controleer of 17/880426-11 de juiste registratiewaarde is voor het veld parketnummer (verwacht formaat N10).\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBNNE:2022:4961",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+    "datum_uitspraak": "2022-12-06",
+    "datum_publicatie": "2022-12-30",
+    "parketnummer": "17/880426-11",
+    "veroordeelde_achternaam": "Kramer",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Helena",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Elizabethring",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Zuidveen",
+    "verdachten": [
+      {
+        "voornamen": "Helena",
+        "voorvoegsel": "",
+        "achternaam": "Kramer"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+        "parketnummer": "18/255164-22",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "01",
+          "omschrijving": "Strafzaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2022-12-06",
+        "soort_rechtsprekend_forum": "Meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Noord-Nederland (locatie Leeuwarden)",
+        "kanton": "",
+        "datum_zitting": "2022-12-06",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [
+          {
+            "parketnummer": "99-000187-34"
+          }
+        ],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": 1,
+        "opmerking": "Geboortedatum conflicterend: 'geboren op 02-01-1951 1992 te Drogteropslagen' bevat twee jaartallen (1951 en 1992). Controleer de juiste geboortedatum in het brondocument/BRP."
+      },
+      {
+        "id": 2,
+        "opmerking": "Geslacht onduidelijk: voornaam 'Helena' suggereert een vrouw, maar de tekst gebruikt mannelijke voornaamwoorden ('hij', 'zijn'). Geslacht is niet als outputveld in het template opgenomen; controleer vóór registratie."
+      },
+      {
+        "id": 3,
+        "opmerking": "Adres onvolledig: alleen 'Elizabethring, Zuidveen' vermeld; huisnummer en postcode ontbreken. Aanvullen via BRP."
+      },
+      {
+        "id": 4,
+        "opmerking": "Voorletters van de veroordeelde worden nergens in het document vermeld; veld leeg gelaten. Controleer."
+      },
+      {
+        "id": 5,
+        "opmerking": "Veroordeelde verblijft thans gedetineerd in Stichting Rechtshulp Veldraven; het ingevulde adres is het vermelde woonadres (Elizabethring, Zuidveen). Bevestig welk adres geregistreerd moet worden."
+      },
+      {
+        "id": 6,
+        "opmerking": "type_uitspraak: document is een beslissing op een vordering tot herroeping van de voorwaardelijke invrijheidstelling (geen dagvaardingszaak). Geclassificeerd als 'Vonnis' (01) omdat 'Beschikking' (03) volgens de veldregels in dit geval niet geleverd mag worden. Controleer."
+      },
+      {
+        "id": 7,
+        "opmerking": "soort_beslissing: voor de herroepingsbeslissing is 'SOPL' (Strafoplegging) gekozen; tabel soort_beslissing bevat geen specifieke code voor herroeping v.i. Controleer mapping."
+      },
+      {
+        "id": 8,
+        "opmerking": "soort_sanctie: SYSDA-tabel TSRTBESLRI niet beschikbaar; best-effort 'Gevangenisstraf' gebruikt voor de herroeping van de v.i. (strafrestant 100 dagen). Controleer de juiste code/omschrijving."
+      },
+      {
+        "id": 9,
+        "opmerking": "indicatie_dadelijk_uitvoerbaar: niet expliciet in het vonnis vermeld; aangenomen dat de herroepingsbeslissing dadelijk uitvoerbaar is. Controleer."
+      },
+      {
+        "id": 10,
+        "opmerking": "tenuitvoerlegging_referentie: '99-000187-34' is het v.i.-zaaknummer; het parketnummer van de oorspronkelijke veroordeling (gerechtshof Arnhem-Leeuwarden, 08-02-2013, gevangenisstraf 8 jaren) ontbreekt in het document. Controleer de juiste referentie."
+      },
+      {
+        "id": 11,
+        "opmerking": "Onderliggende strafbare feiten van de oorspronkelijke veroordeling zijn niet gespecificeerd (geen wetsartikelen, pleegdatum of kwalificatie in dit document); incident-array leeg gelaten. Koppeling sanctie-strafbaar_feit is achterwege gelaten omdat tenuitvoerlegging_referentie is meegeleverd; controleer of registratie van het oorspronkelijke feit alsnog vereist is."
+      },
+      {
+        "id": 12,
+        "opmerking": "Resterende v.i. (strafrestant 103 dagen, proeftijd eindigt 18-02-2023) met bijzondere voorwaarden (meldplicht bij Verslavingszorg Noord-Nederland, contactverbod, drugs- en alcoholverbod, ambulante behandeling, begeleid wonen/maatschappelijke opvang, dagbesteding, schuldhulpverlening) is NIET als aparte sanctie geregistreerd omdat deze voortvloeit uit eerdere beslissingen (wijzigingsbesluit 17-10-2021) en niet uit deze uitspraak. Beoordeel of registratie inclusief toezicht gewenst is."
+      },
+      {
+        "id": 13,
+        "opmerking": "gerelateerde_zaak 18/255164-22 (hangende strafzaak huiselijk geweld; schorsing voorlopige hechtenis op 20-12-2022 t.b.v. executie van de herroeping) opgenomen op basis van de definitie van gerelateerde zaken. Bevestig of deze koppeling gewenst is."
+      },
+      {
+        "id": 14,
+        "opmerking": "Mogelijk slachtoffer: de partner van de veroordeelde wordt genoemd (huiselijk geweld, zaak 18/255164-22) maar niet bij naam; daarom niet opgenomen in de slachtoffers-array. Controleer."
+      },
+      {
+        "id": 15,
+        "opmerking": "Eerdere (gedeeltelijke) herroepingen van 25-10-2017 (76 dagen), 02-05-2018 (180 dagen), 14-11-2019 (365 dagen) en 22-01-2021 (150 dagen) en de proeftijdverlenging van 05-10-2021 (365 dagen) betreffen eerdere beslissingen en zijn niet als sanctie in deze uitspraak opgenomen."
+      },
+      {
+        "id": 16,
+        "opmerking": "In het document komen twee zaaknummers voor: parketnummer 17/880426-11 (dit vonnis) en v.i.-zaaknummer 99-000187-34. Controleer of 17/880426-11 de juiste registratiewaarde is voor het veld parketnummer (verwacht formaat N10)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4499519,
+    "output_tokens": 956
+  },
+  "error": null
+}

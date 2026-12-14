@@ -1,0 +1,279 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_3027_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:14:39.881722+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBZWB:2024:3027\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2024-05-08\",\n  \"datum_publicatie\": \"2024-05-08\",\n  \"parketnummer\": \"02/295135-23\",\n  \"veroordeelde_achternaam\": \"van Engelen\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Ilse\",\n  \"veroordeelde_voorletters\": \"I\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Ilse\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van Engelen\"\n    },\n    {\n      \"voornamen\": \"Emma\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Ketel\"\n    },\n    {\n      \"voornamen\": \"Luc\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kronenberg\"\n    },\n    {\n      \"voornamen\": \"Tijn\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Lonen\"\n    },\n    {\n      \"voornamen\": \"Isa\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van Kasteelen\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2024-05-08\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2024-04-19\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"niet schuldig maken aan een strafbaar feit\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"10\",\n            \"omschrijving\": \"Uitgevoerd\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 6,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"03\",\n            \"omschrijving\": \"Voorwaardelijk\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 6,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Gebiedsverbod (Vrijheidsbeperkende maatregel)\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"gebiedsverbod op de containerhavens in Vlissingen en Rotterdam\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gevangenisstraf\",\n        \"soort_sanctiedeel\": {\n          \"code\": \"02\",\n          \"omschrijving\": \"Totaal\"\n        },\n        \"hoeveelheid\": {\n          \"aantal\": 6,\n          \"eenheid\": {\n            \"code\": \"04\",\n            \"omschrijving\": \"Maanden\"\n          }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-11-06\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"6 november 2023 tot en met 8 november 2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Ritthem\",\n              \"plaats\": {\n                \"naam\": \"Vlissingen\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Vlissingen\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": 7,\n            \"omschrijving\": \"Schuldigverklaring zonder oplegging van straf of maatregel\"\n          },\n          \"kwalificatie\": \"medeplegen van opzettelijk handelen in strijd met artikel 2 onder A Opiumwet\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"artikel 2 lid 4 Opiumwet\",\n              \"omschrijving\": \"invoeren van verdovende middelen\",\n              \"uitvaardigende_instantie\": \"Staat\"\n            }\n          ]\n        },\n        {\n          \"soort_beslissing\": {\n            \"code\": 7,\n            \"omschrijving\": \"Schuldigverklaring zonder oplelegging van straf of maatregel\"\n          },\n          \"kwalificatie\": \"medeplegen van braak in een haven\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"artikel 138aa Wetboek van Strafrecht\",\n              \"omschrijving\": \"braak\",\n              \"uitvaardigende_instantie\": \"Staat\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"2\"\n    },\n    {\n      \"referentie_sanctie\": \"2\",\n      \"referentie_strafbaar_feit\": \"2\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Verifieer de woonplaats van de veroordeelde; het vonnis vermeldt dat hij/zij zonder vaste woonplaats is en in de PI Ter Apel zit, maar noemt ook Bulgarije als land van herkomst/verblijf.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Controleer de koppeling tussen de maatregel (gebiedsverbod) en de vervangende hechtenis om te bevestigen dat dit als 'vervangende_sanctie' binnen de sanctie-groep moet staan conform instructies.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:3027",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-05-08",
+    "datum_publicatie": "2024-05-08",
+    "parketnummer": "02/295135-23",
+    "veroordeelde_achternaam": "van Engelen",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Ilse",
+    "veroordeelde_voorletters": "I",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Ilse",
+        "voorvoegsel": "",
+        "achternaam": "van Engelen"
+      },
+      {
+        "voornamen": "Emma",
+        "voorvoegsel": "",
+        "achternaam": "Ketel"
+      },
+      {
+        "voornamen": "Luc",
+        "voorvoegsel": "",
+        "achternaam": "Kronenberg"
+      },
+      {
+        "voornamen": "Tijn",
+        "voorvoegsel": "",
+        "achternaam": "Lonen"
+      },
+      {
+        "voornamen": "Isa",
+        "voorvoegsel": "",
+        "achternaam": "van Kasteelen"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2024-05-08",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": null,
+        "datum_zitting": "2024-04-19",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "niet schuldig maken aan een strafbaar feit"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Gebiedsverbod (Vrijheidsbeperkende maatregel)",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "gebiedsverbod op de containerhavens in Vlissingen en Rotterdam",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gevangenisstraf",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-11-06",
+        "pleegtijdstip": null,
+        "pleegperiode": "6 november 2023 tot en met 8 november 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Ritthem",
+                "plaats": {
+                  "naam": "Vlissingen"
+                },
+                "gemeente": {
+                  "naam": "Vlissingen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": 7,
+              "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+            },
+            "kwalificatie": "medeplegen van opzettelijk handelen in strijd met artikel 2 onder A Opiumwet",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "artikel 2 lid 4 Opiumwet",
+                "omschrijving": "invoeren van verdovende middelen",
+                "uitvaardigende_instantie": "Staat"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": 7,
+              "omschrijving": "Schuldigverklaring zonder oplelegging van straf of maatregel"
+            },
+            "kwalificatie": "medeplegen van braak in een haven",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "artikel 138aa Wetboek van Strafrecht",
+                "omschrijving": "braak",
+                "uitvaardigende_instantie": "Staat"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "2"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verifieer de woonplaats van de veroordeelde; het vonnis vermeldt dat hij/zij zonder vaste woonplaats is en in de PI Ter Apel zit, maar noemt ook Bulgarije als land van herkomst/verblijf."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer de koppeling tussen de maatregel (gebiedsverbod) en de vervangende hechtenis om te bevestigen dat dit als 'vervangende_sanctie' binnen de sanctie-groep moet staan conform instructies."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 86957,
+    "output_tokens": 750
+  },
+  "error": null
+}

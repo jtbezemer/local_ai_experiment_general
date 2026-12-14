@@ -1,0 +1,115 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T12:22:50.589095+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:GHARL:2021:2224\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n  \"datum_uitspraak\": \"2021-03-09\",\n  \"datum_publicatie\": \"2021-03-09\",\n  \"parketnummer\": \"21-001287-20\",\n  \"veroordeelde_achternaam\": \"\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Job\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Jacobs\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Hoger beroep\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"\",\n        \"omschrijving\": \"\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Arrest\"\n      },\n      \"datum_uitspraak\": \"2021-03-09\",\n      \"soort_rechtsprekend_forum\": \"Enkelvoudige kamer\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Arnhem-Leeuwarden\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2021-02-23\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [],\n  \"incident\": [],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum verdachte: bron vermeldt 'geboren te Bovenkarspel op 09-09-1921 1948' (tegenstrijdig). De inhoudsindicatie (72-jarige verdachte bij uitspraak in 2021) ondersteunt 09-09-1948. Controleer de juiste geboortedatum; vermoedelijk typefout in de bron.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Dit is een tussenuitspraak (tussenarrest): het onderzoek wordt heropend en de zaak verwezen naar de meervoudige strafkamer. Er is geen veroordeling en er zijn geen sancties opgelegd; daarom zijn veroordeeldegegevens en sanctiedata niet aangeleverd. Controleer of het uiteindelijke arrest van de meervoudige kamer later als aparte uitspraak verwerkt/gekoppeld moet worden.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"soort_beslissing kon niet worden gemapt: geen van de codes uit tabel soort_beslissing (VRIJSP, SOPL, SZOVS, OVAR, VFAESA, OVRHBS) past bij dit tussenarrest (heropening onderzoek/verwijzing naar meervoudige kamer). Laat een menselijke operator de juiste code bepalen of bevestig dat een tussenuitspraak niet als beslissing_rechtspraak geregistreerd dient te worden.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Adres verdachte: in het document is alleen 'wonende te Ritthem' vermeld; geen straatnaam, huisnummer of postcode beschikbaar. Controleer het volledige adres (bijv. via BRP).\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"datum_zitting: het onderzoek vond plaats op de terechtzitting van het hof van 23-02-2021, het arrest is uitgesproken ter openbare terechtzitting van 09-03-2021. Controleer of 23-02-2021 de juiste registratie is voor datum_zitting.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Parketnummer '21-001287-20' (12 tekens inclusief streepjes) wijkt af van het verwachte formaat AN10; controleer of normalisatie nodig is (bijv. 2100128720).\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"In eerste aanleg is het vonnis van de rechtbank Midden-Nederland, zittingsplaats Utrecht, van 10-03-2020 genoemd met parketnummer 16-041455-20. Beoordeel of deze eerste-aanleg-zaak als gerelateerde zaak geregistreerd moet worden (huidige invulling: niet opgenomen, omdat gerelateerde_zaak alleen bedoeld is voor voorwaardelijke straffen die ten uitvoer worden gelegd na overtreding van algemene voorwaarden).\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"De tenlastelegging/feiten ontbreken volledig in dit tussenarrest; er zijn geen pleegdatum, locatie, wetsartikel of slachtoffers vermeld. Feitdetails dienen uit het eerste-aanleg-vonnis (parketnummer 16-041455-20) verkregen te worden.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"soort_rechtsprekend_forum is als vrije tekst 'Enkelvoudige kamer' ingevuld; controleer de mapping naar SYSDA-tabel TFORUM (en TINSTANTIE voor rechtsprekende_instantie).\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2021:2224",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2021-03-09",
+    "datum_publicatie": "2021-03-09",
+    "parketnummer": "21-001287-20",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Job",
+        "voorvoegsel": "",
+        "achternaam": "Jacobs"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "",
+          "omschrijving": ""
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2021-03-09",
+        "soort_rechtsprekend_forum": "Enkelvoudige kamer",
+        "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+        "kanton": null,
+        "datum_zitting": "2021-02-23",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum verdachte: bron vermeldt 'geboren te Bovenkarspel op 09-09-1921 1948' (tegenstrijdig). De inhoudsindicatie (72-jarige verdachte bij uitspraak in 2021) ondersteunt 09-09-1948. Controleer de juiste geboortedatum; vermoedelijk typefout in de bron."
+      },
+      {
+        "id": "2",
+        "opmerking": "Dit is een tussenuitspraak (tussenarrest): het onderzoek wordt heropend en de zaak verwezen naar de meervoudige strafkamer. Er is geen veroordeling en er zijn geen sancties opgelegd; daarom zijn veroordeeldegegevens en sanctiedata niet aangeleverd. Controleer of het uiteindelijke arrest van de meervoudige kamer later als aparte uitspraak verwerkt/gekoppeld moet worden."
+      },
+      {
+        "id": "3",
+        "opmerking": "soort_beslissing kon niet worden gemapt: geen van de codes uit tabel soort_beslissing (VRIJSP, SOPL, SZOVS, OVAR, VFAESA, OVRHBS) past bij dit tussenarrest (heropening onderzoek/verwijzing naar meervoudige kamer). Laat een menselijke operator de juiste code bepalen of bevestig dat een tussenuitspraak niet als beslissing_rechtspraak geregistreerd dient te worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "Adres verdachte: in het document is alleen 'wonende te Ritthem' vermeld; geen straatnaam, huisnummer of postcode beschikbaar. Controleer het volledige adres (bijv. via BRP)."
+      },
+      {
+        "id": "5",
+        "opmerking": "datum_zitting: het onderzoek vond plaats op de terechtzitting van het hof van 23-02-2021, het arrest is uitgesproken ter openbare terechtzitting van 09-03-2021. Controleer of 23-02-2021 de juiste registratie is voor datum_zitting."
+      },
+      {
+        "id": "6",
+        "opmerking": "Parketnummer '21-001287-20' (12 tekens inclusief streepjes) wijkt af van het verwachte formaat AN10; controleer of normalisatie nodig is (bijv. 2100128720)."
+      },
+      {
+        "id": "7",
+        "opmerking": "In eerste aanleg is het vonnis van de rechtbank Midden-Nederland, zittingsplaats Utrecht, van 10-03-2020 genoemd met parketnummer 16-041455-20. Beoordeel of deze eerste-aanleg-zaak als gerelateerde zaak geregistreerd moet worden (huidige invulling: niet opgenomen, omdat gerelateerde_zaak alleen bedoeld is voor voorwaardelijke straffen die ten uitvoer worden gelegd na overtreding van algemene voorwaarden)."
+      },
+      {
+        "id": "8",
+        "opmerking": "De tenlastelegging/feiten ontbreken volledig in dit tussenarrest; er zijn geen pleegdatum, locatie, wetsartikel of slachtoffers vermeld. Feitdetails dienen uit het eerste-aanleg-vonnis (parketnummer 16-041455-20) verkregen te worden."
+      },
+      {
+        "id": "9",
+        "opmerking": "soort_rechtsprekend_forum is als vrije tekst 'Enkelvoudige kamer' ingevuld; controleer de mapping naar SYSDA-tabel TFORUM (en TINSTANTIE voor rechtsprekende_instantie)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 1750527,
+    "output_tokens": 610
+  },
+  "error": null
+}

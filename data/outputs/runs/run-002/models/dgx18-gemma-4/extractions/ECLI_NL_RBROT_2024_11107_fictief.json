@@ -1,0 +1,146 @@
+{
+  "case_id": "ECLI_NL_RBROT_2024_11107_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:11:20.908264+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBROT:2024:11107\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Rotterdam\",\n    \"datum_uitspraak\": \"2024-10-17\",\n    \"datum_publicatie\": \"2024-11-08\",\n    \"parketnummer\": \"83/165976-23\",\n    \"veroordeelde_achternaam\": \"van der Steen\",\n    \"veroordeelde_voorvoegsel\": \"Elise\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Michaelboulevard\",\n    \"huisnummer\": \"20\",\n    \"postcode\": \"3823TJ\",\n    \"woonplaats\": \"Middenmeer\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Elise\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"van der Steen\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Ontnemingszaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2024-10-17\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Rotterdam\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2024-10-03\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 298310,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Gijzeling\",\n            \"omschrijving\": \"Maximale duur gijzeling indien betalingsverplichting niet wordt nagekomen\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 558,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2022-02-26\",\n            \"pleegperiode\": \"26 februari 2022 tot en met 19 juli 2023\",\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Sanctiewet 1977 en valsheid in geschrift\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"Sanctiewet 1977\",\n                            \"omschrijving\": \"Overtreding van de Sanctiewet 1977\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Controleer of de genoemde straffen in het strafvonnis (gevangenisstraf/taakstraf) ook als sancties in deze JSON moeten worden opgenomen of dat dit enkel een verwijzing is naar de basis van de ontneming.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Verifieer de koppeling tussen het ontnemingsbedrag en de gijzelingsduur om te zien of dit als een aparte sanctie of onderdeel van de ontneming moet worden gezien.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBROT:2024:11107",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+    "datum_uitspraak": "2024-10-17",
+    "datum_publicatie": "2024-11-08",
+    "parketnummer": "83/165976-23",
+    "veroordeelde_achternaam": "van der Steen",
+    "veroordeelde_voorvoegsel": "Elise",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Michaelboulevard",
+    "huisnummer": "20",
+    "postcode": "3823TJ",
+    "woonplaats": "Middenmeer",
+    "verdachten": [
+      {
+        "voornamen": "Elise",
+        "voorvoegsel": "",
+        "achternaam": "van der Steen"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2024-10-17",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Rotterdam",
+        "kanton": null,
+        "datum_zitting": "2024-10-03",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 298310,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Gijzeling",
+        "omschrijving": "Maximale duur gijzeling indien betalingsverplichting niet wordt nagekomen",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 558,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2022-02-26",
+        "pleegperiode": "26 februari 2022 tot en met 19 juli 2023",
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Sanctiewet 1977 en valsheid in geschrift",
+            "wetsartikel": [
+              {
+                "code": "Sanctiewet 1977",
+                "omschrijving": "Overtreding van de Sanctiewet 1977"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de genoemde straffen in het strafvonnis (gevangenisstraf/taakstraf) ook als sancties in deze JSON moeten worden opgenomen of dat dit enkel een verwijzing is naar de basis van de ontneming."
+      },
+      {
+        "id": "2",
+        "opmerking": "Verifieer de koppeling tussen het ontnemingsbedrag en de gijzelingsduur om te zien of dit als een aparte sanctie of onderdeel van de ontneming moet worden gezien."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 46751,
+    "output_tokens": 426
+  },
+  "error": null
+}

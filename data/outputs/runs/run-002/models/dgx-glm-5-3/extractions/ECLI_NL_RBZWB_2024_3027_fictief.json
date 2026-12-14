@@ -1,0 +1,441 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_3027_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T16:11:47.977109+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBZWB:2024:3027\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2024-05-08\",\n  \"datum_publicatie\": \"2024-05-08\",\n  \"parketnummer\": \"0229513523\",\n\n  \"veroordeelde_achternaam\": \"Engelen\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Ilse\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Ter Apelervenen\",\n  \"huisnummer\": \"10\",\n  \"postcode\": \"9561 MC\",\n  \"woonplaats\": \"Ter Apel\",\n\n  \"verdachten\": [\n    { \"voornamen\": \"Ilse\", \"voorvoegsel\": \"van\", \"achternaam\": \"Engelen\" },\n    { \"voornamen\": \"Emma\", \"voorvoegsel\": \"\", \"achternaam\": \"Ketel\" },\n    { \"voornamen\": \"Luc\", \"voorvoegsel\": \"\", \"achternaam\": \"Kronenberg\" },\n    { \"voornamen\": \"Tijn\", \"voorvoegsel\": \"\", \"achternaam\": \"Lonen\" },\n    { \"voornamen\": \"Isa\", \"voorvoegsel\": \"van\", \"achternaam\": \"Kasteelen\" }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Roodesteijn BV\",\n      \"rol\": \"Rechtspersoon; eigenaar van het afgesloten empty stack-terrein aan de Mustafaboulevard waar door middel van braak toegang toe is verschaft\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2024-05-08\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank - meervoudige kamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant, zittingsplaats Middelburg\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2024-04-19\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANCTIE-01\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"MGJ\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"Gevangenisstraf voor de duur van 12 maanden, waarvan 6 maanden voorwaardelijk met een proeftijd van 2 jaar, met aftrek van het voorarrest\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Algemene voorwaarde: verdachte maakt zich voor het einde van de proeftijd niet schuldig aan een strafbaar feit\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 12, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": { \"aantal\": 6, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 6, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SANCTIE-02\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"GEBV\",\n      \"type_erkende_leerstraf\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Vrijheidsbeperkende maatregel voor de duur van 2 jaar, inhoudende een gebiedsverbod: verdachte wordt bevolen zich niet op te houden in de containerhavens in Vlissingen en Rotterdam\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Hechtenis\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"03\", \"omschrijving\": \"Weken\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANCTIE-03\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"VERB\",\n      \"type_erkende_leerstraf\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 1, \"eenheid\": null }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"6 november 2023 tot en met 8 november 2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Empty stack-terrein van Roodesteijn BV aan de Mustafaboulevard\",\n              \"plaats\": { \"naam\": \"Ritthem\" },\n              \"gemeente\": { \"naam\": \"Vlissingen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"FEIT-1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"medeplegen van opzettelijk handelen in strijd met het in artikel 2 onder A van de Opiumwet gegeven verbod (verlengde invoer van 98,75 kilogram cocaïne)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"2\", \"omschrijving\": \"Opiumwet - artikel 2, onder A (verboden handelingen met middelen behorende tot lijst I)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"47\", \"omschrijving\": \"Wetboek van Strafrecht - artikel 47, eerste lid (medeplegen)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"55\", \"omschrijving\": \"Wetboek van Strafrecht - artikel 55, eerste lid (eendaadse samenloop)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-11-08\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Empty stack-terrein van Roodesteijn BV aan de Mustafaboulevard\",\n              \"plaats\": { \"naam\": \"Ritthem\" },\n              \"gemeente\": { \"naam\": \"Vlissingen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"FEIT-2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"medeplegen van het zich de toegang verschaffen tot een in een haven gelegen besloten plaats voor distributie, opslag en/of overslag van goederen door middel van braak\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"138aa\", \"omschrijving\": \"Wetboek van Strafrecht - artikel 138aa (zich de toegang verschaffen tot besloten plaats door middel van braak)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"47\", \"omschrijving\": \"Wetboek van Strafrecht - artikel 47, eerste lid (medeplegen)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"55\", \"omschrijving\": \"Wetboek van Strafrecht - artikel 55, eerste lid (eendaadse samenloop)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANCTIE-01\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SANCTIE-01\", \"referentie_strafbaar_feit\": \"FEIT-2\" },\n    { \"referentie_sanctie\": \"SANCTIE-02\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SANCTIE-02\", \"referentie_strafbaar_feit\": \"FEIT-2\" },\n    { \"referentie_sanctie\": \"SANCTIE-03\", \"referentie_strafbaar_feit\": \"FEIT-1\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    { \"id\": \"MO-01\", \"opmerking\": \"Geboortegegevens conflicteren: 'geboren op 30-01-1987 1998 te Boijl (Singapore)'. Geboortedatum (1987 of 1998) en geboorteland (Boijl/Nederland of Singapore) zijn onduidelijk. Geboortegegevens hebben geen veld in de template maar zijn wel relevant voor registratie.\" },\n    { \"id\": \"MO-02\", \"opmerking\": \"Geslacht onduidelijk: de voornaam 'Ilse' wijst op een vrouw, maar het vonnis spreekt consequent met mannelijke voornaamwoorden over verdachte ('hem', 'hij', 'zijn'). Bij registratie controleren.\" },\n    { \"id\": \"MO-03\", \"opmerking\": \"Adres: verdachte heeft 'zonder vaste woon- of verblijfplaats hier te lande'; als verblijfadres is het detentieadres (PI Ter Apel, Ter Apelervenen 10, 9561 MC Ter Apel) opgenomen. Verdediging meldt dat verdachte in Bulgarije woont; bevestigen of het detentieadres als verblijfadres geregistreerd moet worden.\" },\n    { \"id\": \"MO-04\", \"opmerking\": \"Voorletters van de veroordeelde worden niet expliciet in het vonnis genoemd; veld leeg gelaten.\" },\n    { \"id\": \"MO-05\", \"opmerking\": \"Aftrek voorarrest: het vonnis bepaalt dat tijd in voorarrest in mindering wordt gebracht, maar noemt geen aantal dagen. Het sanctiedeel 'Aftrek voorarrest' (code 04) bij SANCTIE-01 kon daardoor niet worden gevuld; aantal dagen voorarrest bepalen en toevoegen.\" },\n    { \"id\": \"MO-06\", \"opmerking\": \"Vervangende hechtenis bij het gebiedsverbod: 2 weken per overtreding, met een totale duur van ten hoogste 6 maanden. Geregistreerd als 2 weken (per keer); bevestigen of het maximum van 6 maanden separaat geregistreerd moet worden.\" },\n    { \"id\": \"MO-07\", \"opmerking\": \"Soort_sanctie-codes (SYSDA TSRTBESLRI) zijn niet beschikbaar: 'MGJ' (gevangenisstraf), 'GEBV' (gebiedsverbod), 'VERB' (verbeurdverklaring) en 'Hechtenis' (vervangende hechtenis) zijn aannames; codes verifiëren.\" },\n    { \"id\": \"MO-08\", \"opmerking\": \"Verbeurdverklaard voorwerp: '1.00 stuks Gereedschap (G2655829, ratel maat 12)'. De eenheid 'stuks' ontbreekt in de tabel eenheden (eenheid als null geleverd) en het omschrijving-veld mag volgens de regels niet worden gevuld bij verbeurdverklaring; bepalen waar de voorwerpinformatie geregistreerd moet worden.\" },\n    { \"id\": \"MO-09\", \"opmerking\": \"Roodesteijn BV is als slachtoffer opgenomen (rechtspersoon, eigenaar van het binnengedrongen terrein). Het vonnis benoemt geen slachtoffers expliciet; bevestigen of deze registratie gewenst is.\" },\n    { \"id\": \"MO-10\", \"opmerking\": \"Toezicht: geen toezichthoudende instantie benoemd in het vonnis (reclassering adviseerde een straf zonder bijzondere voorwaarden). Omdat wel een gebiedsverbod (GEBV) is opgelegd, controleren of alsnog een toezicht-element aangeleverd moet worden.\" },\n    { \"id\": \"MO-11\", \"opmerking\": \"Locatie: het empty stack-terrein wordt in het vonnis zowel 'te Ritthem' als 'te Vlissingen' genoemd. Bewezenverklaring luidt 'te Ritthem, gemeente Vlissingen'; gevuld met plaats Ritthem en gemeente Vlissingen - bevestigen.\" },\n    { \"id\": \"MO-12\", \"opmerking\": \"Datum zitting: inhoudelijke behandeling vond plaats op 19-04-2024 en het onderzoek ter zitting is op 24-04-2024 gesloten; datum_zitting gevuld met 19-04-2024 - bevestigen.\" },\n    { \"id\": \"MO-13\", \"opmerking\": \"soort_beslissing per strafbaar feit: tabel incident_beslissing kent 'Strafbaar' met code '?'; exacte code verifiëren.\" },\n    { \"id\": \"MO-14\", \"opmerking\": \"SYSDA-coderingen (TFORUM/TINSTANTIE) voor soort_rechtsprekend_forum en rechtsprekende_instantie zijn niet beschikbaar; er is vrije tekst geleverd die omgezet moet worden naar de juiste codes.\" },\n    { \"id\": \"MO-15\", \"opmerking\": \"wetsartikel.uitvaardigende_instantie is leeg gelaten (geen mapping in de bron beschikbaar); verplicht-veldregels controleren.\" },\n    { \"id\": \"MO-16\", \"opmerking\": \"Medeverdachten Emma Ketel, Luc Kronenberg, Tijn Lonen en Isa van Kasteelen worden in het vonnis genoemd maar zijn hier niet veroordeeld (vermoedelijk separate zaken); registratie en eventuele gerelateerde zaken controleren.\" },\n    { \"id\": \"MO-17\", \"opmerking\": \"Parketnummer staat in het vonnis als '02/295135-23'; geregistreerd als '0229513523' (AN10, zonder leestekens) - registratieformaat bevestigen.\" },\n    { \"id\": \"MO-18\", \"opmerking\": \"indicatie_strafrechtelijk_beslag is op false gezet (geen openstaand geldelijk bedrag); er is wel strafrechtelijk beslag (de ratel) dat verbeurd is verklaard - interpretatie bevestigen.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:3027",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-05-08",
+    "datum_publicatie": "2024-05-08",
+    "parketnummer": "0229513523",
+    "veroordeelde_achternaam": "Engelen",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Ilse",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Ter Apelervenen",
+    "huisnummer": "10",
+    "postcode": "9561 MC",
+    "woonplaats": "Ter Apel",
+    "verdachten": [
+      {
+        "voornamen": "Ilse",
+        "voorvoegsel": "van",
+        "achternaam": "Engelen"
+      },
+      {
+        "voornamen": "Emma",
+        "voorvoegsel": "",
+        "achternaam": "Ketel"
+      },
+      {
+        "voornamen": "Luc",
+        "voorvoegsel": "",
+        "achternaam": "Kronenberg"
+      },
+      {
+        "voornamen": "Tijn",
+        "voorvoegsel": "",
+        "achternaam": "Lonen"
+      },
+      {
+        "voornamen": "Isa",
+        "voorvoegsel": "van",
+        "achternaam": "Kasteelen"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Roodesteijn BV",
+        "rol": "Rechtspersoon; eigenaar van het afgesloten empty stack-terrein aan de Mustafaboulevard waar door middel van braak toegang toe is verschaft"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-05-08",
+        "soort_rechtsprekend_forum": "Rechtbank - meervoudige kamer",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant, zittingsplaats Middelburg",
+        "kanton": "",
+        "datum_zitting": "2024-04-19",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANCTIE-01",
+        "volgnummer": "1",
+        "soort_sanctie": "MGJ",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "Gevangenisstraf voor de duur van 12 maanden, waarvan 6 maanden voorwaardelijk met een proeftijd van 2 jaar, met aftrek van het voorarrest",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Algemene voorwaarde: verdachte maakt zich voor het einde van de proeftijd niet schuldig aan een strafbaar feit"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 12,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SANCTIE-02",
+        "volgnummer": "2",
+        "soort_sanctie": "GEBV",
+        "type_erkende_leerstraf": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "Vrijheidsbeperkende maatregel voor de duur van 2 jaar, inhoudende een gebiedsverbod: verdachte wordt bevolen zich niet op te houden in de containerhavens in Vlissingen en Rotterdam",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "03",
+              "omschrijving": "Weken"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANCTIE-03",
+        "volgnummer": "3",
+        "soort_sanctie": "VERB",
+        "type_erkende_leerstraf": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": null
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "6 november 2023 tot en met 8 november 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Empty stack-terrein van Roodesteijn BV aan de Mustafaboulevard",
+                "plaats": {
+                  "naam": "Ritthem"
+                },
+                "gemeente": {
+                  "naam": "Vlissingen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "FEIT-1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van opzettelijk handelen in strijd met het in artikel 2 onder A van de Opiumwet gegeven verbod (verlengde invoer van 98,75 kilogram cocaïne)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "2",
+                "omschrijving": "Opiumwet - artikel 2, onder A (verboden handelingen met middelen behorende tot lijst I)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "47",
+                "omschrijving": "Wetboek van Strafrecht - artikel 47, eerste lid (medeplegen)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "55",
+                "omschrijving": "Wetboek van Strafrecht - artikel 55, eerste lid (eendaadse samenloop)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-11-08",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Empty stack-terrein van Roodesteijn BV aan de Mustafaboulevard",
+                "plaats": {
+                  "naam": "Ritthem"
+                },
+                "gemeente": {
+                  "naam": "Vlissingen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "FEIT-2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van het zich de toegang verschaffen tot een in een haven gelegen besloten plaats voor distributie, opslag en/of overslag van goederen door middel van braak",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "138aa",
+                "omschrijving": "Wetboek van Strafrecht - artikel 138aa (zich de toegang verschaffen tot besloten plaats door middel van braak)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "47",
+                "omschrijving": "Wetboek van Strafrecht - artikel 47, eerste lid (medeplegen)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "55",
+                "omschrijving": "Wetboek van Strafrecht - artikel 55, eerste lid (eendaadse samenloop)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANCTIE-01",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANCTIE-01",
+        "referentie_strafbaar_feit": "FEIT-2"
+      },
+      {
+        "referentie_sanctie": "SANCTIE-02",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANCTIE-02",
+        "referentie_strafbaar_feit": "FEIT-2"
+      },
+      {
+        "referentie_sanctie": "SANCTIE-03",
+        "referentie_strafbaar_feit": "FEIT-1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-01",
+        "opmerking": "Geboortegegevens conflicteren: 'geboren op 30-01-1987 1998 te Boijl (Singapore)'. Geboortedatum (1987 of 1998) en geboorteland (Boijl/Nederland of Singapore) zijn onduidelijk. Geboortegegevens hebben geen veld in de template maar zijn wel relevant voor registratie."
+      },
+      {
+        "id": "MO-02",
+        "opmerking": "Geslacht onduidelijk: de voornaam 'Ilse' wijst op een vrouw, maar het vonnis spreekt consequent met mannelijke voornaamwoorden over verdachte ('hem', 'hij', 'zijn'). Bij registratie controleren."
+      },
+      {
+        "id": "MO-03",
+        "opmerking": "Adres: verdachte heeft 'zonder vaste woon- of verblijfplaats hier te lande'; als verblijfadres is het detentieadres (PI Ter Apel, Ter Apelervenen 10, 9561 MC Ter Apel) opgenomen. Verdediging meldt dat verdachte in Bulgarije woont; bevestigen of het detentieadres als verblijfadres geregistreerd moet worden."
+      },
+      {
+        "id": "MO-04",
+        "opmerking": "Voorletters van de veroordeelde worden niet expliciet in het vonnis genoemd; veld leeg gelaten."
+      },
+      {
+        "id": "MO-05",
+        "opmerking": "Aftrek voorarrest: het vonnis bepaalt dat tijd in voorarrest in mindering wordt gebracht, maar noemt geen aantal dagen. Het sanctiedeel 'Aftrek voorarrest' (code 04) bij SANCTIE-01 kon daardoor niet worden gevuld; aantal dagen voorarrest bepalen en toevoegen."
+      },
+      {
+        "id": "MO-06",
+        "opmerking": "Vervangende hechtenis bij het gebiedsverbod: 2 weken per overtreding, met een totale duur van ten hoogste 6 maanden. Geregistreerd als 2 weken (per keer); bevestigen of het maximum van 6 maanden separaat geregistreerd moet worden."
+      },
+      {
+        "id": "MO-07",
+        "opmerking": "Soort_sanctie-codes (SYSDA TSRTBESLRI) zijn niet beschikbaar: 'MGJ' (gevangenisstraf), 'GEBV' (gebiedsverbod), 'VERB' (verbeurdverklaring) en 'Hechtenis' (vervangende hechtenis) zijn aannames; codes verifiëren."
+      },
+      {
+        "id": "MO-08",
+        "opmerking": "Verbeurdverklaard voorwerp: '1.00 stuks Gereedschap (G2655829, ratel maat 12)'. De eenheid 'stuks' ontbreekt in de tabel eenheden (eenheid als null geleverd) en het omschrijving-veld mag volgens de regels niet worden gevuld bij verbeurdverklaring; bepalen waar de voorwerpinformatie geregistreerd moet worden."
+      },
+      {
+        "id": "MO-09",
+        "opmerking": "Roodesteijn BV is als slachtoffer opgenomen (rechtspersoon, eigenaar van het binnengedrongen terrein). Het vonnis benoemt geen slachtoffers expliciet; bevestigen of deze registratie gewenst is."
+      },
+      {
+        "id": "MO-10",
+        "opmerking": "Toezicht: geen toezichthoudende instantie benoemd in het vonnis (reclassering adviseerde een straf zonder bijzondere voorwaarden). Omdat wel een gebiedsverbod (GEBV) is opgelegd, controleren of alsnog een toezicht-element aangeleverd moet worden."
+      },
+      {
+        "id": "MO-11",
+        "opmerking": "Locatie: het empty stack-terrein wordt in het vonnis zowel 'te Ritthem' als 'te Vlissingen' genoemd. Bewezenverklaring luidt 'te Ritthem, gemeente Vlissingen'; gevuld met plaats Ritthem en gemeente Vlissingen - bevestigen."
+      },
+      {
+        "id": "MO-12",
+        "opmerking": "Datum zitting: inhoudelijke behandeling vond plaats op 19-04-2024 en het onderzoek ter zitting is op 24-04-2024 gesloten; datum_zitting gevuld met 19-04-2024 - bevestigen."
+      },
+      {
+        "id": "MO-13",
+        "opmerking": "soort_beslissing per strafbaar feit: tabel incident_beslissing kent 'Strafbaar' met code '?'; exacte code verifiëren."
+      },
+      {
+        "id": "MO-14",
+        "opmerking": "SYSDA-coderingen (TFORUM/TINSTANTIE) voor soort_rechtsprekend_forum en rechtsprekende_instantie zijn niet beschikbaar; er is vrije tekst geleverd die omgezet moet worden naar de juiste codes."
+      },
+      {
+        "id": "MO-15",
+        "opmerking": "wetsartikel.uitvaardigende_instantie is leeg gelaten (geen mapping in de bron beschikbaar); verplicht-veldregels controleren."
+      },
+      {
+        "id": "MO-16",
+        "opmerking": "Medeverdachten Emma Ketel, Luc Kronenberg, Tijn Lonen en Isa van Kasteelen worden in het vonnis genoemd maar zijn hier niet veroordeeld (vermoedelijk separate zaken); registratie en eventuele gerelateerde zaken controleren."
+      },
+      {
+        "id": "MO-17",
+        "opmerking": "Parketnummer staat in het vonnis als '02/295135-23'; geregistreerd als '0229513523' (AN10, zonder leestekens) - registratieformaat bevestigen."
+      },
+      {
+        "id": "MO-18",
+        "opmerking": "indicatie_strafrechtelijk_beslag is op false gezet (geen openstaand geldelijk bedrag); er is wel strafrechtelijk beslag (de ratel) dat verbeurd is verklaard - interpretatie bevestigen."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4917321,
+    "output_tokens": 1790
+  },
+  "error": null
+}

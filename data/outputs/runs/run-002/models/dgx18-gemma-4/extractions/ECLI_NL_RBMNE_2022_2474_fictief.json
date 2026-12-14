@@ -1,0 +1,176 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2022_2474_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:58:34.319023+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBMNE:2022:2474\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n  \"datum_uitspraak\": \"2022-06-27\",\n  \"datum_publicatie\": \"2022-06-27\",\n  \"parketnummer\": \"1627151221\",\n  \"veroordeelde_achternaam\": \"Kramer-Giselmeyer\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Tijmen\",\n  \"veroordeelde_voorletters\": \"T\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Tijmen\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kramer-Giselmeyer\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Pippa\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kuit-Vandenbergh\",\n      \"rol\": \"slachtoffer\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2022-06-27\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 12,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2021-09-29\",\n      \"pleegperiode\": \"29 september 2021 tot en met 7 oktober 2021\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Voorthuizen\",\n              \"plaats\": {\n                \"naam\": \"Voorthuizen\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Barneveld\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            },\n            {\n              \"locatieaanduiding\": \"Eemnes\",\n              \"plaats\": {\n                \"naam\": \"Eemnes\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Eemnes\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"46\",\n            \"omschrijving\": \"Schuldigverklaring zonder oplegging van straf\"\n          },\n          \"kwalificatie\": \"Mishandeling met de dood tot gevolg (feit 1 - ontslag)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"300 lid 1 en 3\",\n              \"omschrijving\": \"Mishandeling met de dood tot gevolg\",\n              \"uitvaardigende_instantie\": \"Nederland\"\n            }\n          ]\n        },\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Lijk verbergen of wegvoeren (feit 2)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"151\",\n              \"omschrijving\": \"Verbergen of wegvoeren van een lijk\",\n              \"uitvaardigende_instantie\": \"Nederland\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Verdachte is gedetineerd in P.I. Lelystad; controleer of adresgegevens uit het dossier aanwezig zijn voor volledige digitalisering.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Check of de 'aftrek voorarrest' exact berekend moet worden in de digitale verwerking (in vonnis enkel genoemd als principe).\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2022:2474",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2022-06-27",
+    "datum_publicatie": "2022-06-27",
+    "parketnummer": "1627151221",
+    "veroordeelde_achternaam": "Kramer-Giselmeyer",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Tijmen",
+    "veroordeelde_voorletters": "T",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Tijmen",
+        "voorvoegsel": "",
+        "achternaam": "Kramer-Giselmeyer"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Pippa",
+        "voorvoegsel": "",
+        "achternaam": "Kuit-Vandenbergh",
+        "rol": "slachtoffer"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2022-06-27",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 12,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2021-09-29",
+        "pleegperiode": "29 september 2021 tot en met 7 oktober 2021",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Voorthuizen",
+                "plaats": {
+                  "naam": "Voorthuizen"
+                },
+                "gemeente": {
+                  "naam": "Barneveld"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Eemnes",
+                "plaats": {
+                  "naam": "Eemnes"
+                },
+                "gemeente": {
+                  "naam": "Eemnes"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "46",
+              "omschrijving": "Schuldigverklaring zonder oplegging van straf"
+            },
+            "kwalificatie": "Mishandeling met de dood tot gevolg (feit 1 - ontslag)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "300 lid 1 en 3",
+                "omschrijving": "Mishandeling met de dood tot gevolg",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Lijk verbergen of wegvoeren (feit 2)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "151",
+                "omschrijving": "Verbergen of wegvoeren van een lijk",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verdachte is gedetineerd in P.I. Lelystad; controleer of adresgegevens uit het dossier aanwezig zijn voor volledige digitalisering."
+      },
+      {
+        "id": "2",
+        "opmerking": "Check of de 'aftrek voorarrest' exact berekend moet worden in de digitale verwerking (in vonnis enkel genoemd als principe)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 55744,
+    "output_tokens": 469
+  },
+  "error": null
+}

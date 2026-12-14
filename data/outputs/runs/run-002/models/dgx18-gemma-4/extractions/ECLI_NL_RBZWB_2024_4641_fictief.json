@@ -1,0 +1,129 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_4641_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:16:06.934741+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBZWB:2024:4641\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n    \"datum_uitspraak\": \"2024-07-09\",\n    \"datum_publicatie\": \"2024-07-09\",\n    \"parketnummer\": \"02/324469-21\",\n    \"veroordeelde_achternaam\": \"Hulst\",\n    \"veroordeelde_voorgesteld\": null,\n    \"veroordeelde_voornamen\": \"Hidde\",\n    \"veroordeelde_voorletters\": null,\n    \"straatnaam\": \"Bentebaan\",\n    \"huisnummer\": \"4\",\n    \"postcode\": \"8210BQ\",\n    \"woonplaats\": \"Castricum\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Hidde\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Hulst\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": null,\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Wooning\",\n            \"rol\": \"moeder en nabestaande van Lisa die Pelser\"\n        },\n        {\n            \"voornamen\": null,\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Lathrope\",\n            \"rol\": \"zoon en nabestaande van Sterre Hagendoorn-Dachgelder\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"97\",\n                \"omschrijving\": \"OM niet ontvankelijk HB\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis\"\n            },\n            \"datum_uitspraak\": \"2024-07-09\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [],\n    \"incident\": [\n        {\n            \"pleegdatum\": null,\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": \"6 november 2020 tot en met 2 november 2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"97\",\n                        \"omschrijving\": \"OM niet ontvankelijk HB\"\n                    },\n                    \"kwalificatie\": \"hulp bij zelfdoding van zeven personen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                },\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"97\",\n                        \"omschrijving\": \"OM niet ontvankelijk HB\"\n                    },\n                    \"kwalificatie\": \"witwassen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                },\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"97\",\n                        \"omschrijving\": \"OM niet ontvankelijk HB\"\n                    },\n                    \"kwalificatie\": \"vervoeren van gevaarlijke stoffen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"De verdachte is overleden tijdens de procedure, waardoor er geen straf of sanctie is opgelegd. De OM is niet-ontvankelijk verklaard.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer de geboortedatum/jaar (er staat 09-08-1985 1947, wat mogelijk een typefout in het origineel is).\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:4641",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-07-09",
+    "datum_publicatie": "2024-07-09",
+    "parketnummer": "02/324469-21",
+    "veroordeelde_achternaam": "Hulst",
+    "veroordeelde_voorgesteld": null,
+    "veroordeelde_voornamen": "Hidde",
+    "veroordeelde_voorletters": null,
+    "straatnaam": "Bentebaan",
+    "huisnummer": "4",
+    "postcode": "8210BQ",
+    "woonplaats": "Castricum",
+    "verdachten": [
+      {
+        "voornamen": "Hidde",
+        "voorvoegsel": null,
+        "achternaam": "Hulst"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "Wooning",
+        "rol": "moeder en nabestaande van Lisa die Pelser"
+      },
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "Lathrope",
+        "rol": "zoon en nabestaande van Sterre Hagendoorn-Dachgelder"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "97",
+          "omschrijving": "OM niet ontvankelijk HB"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-07-09",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": null,
+        "pleegperiode": "6 november 2020 tot en met 2 november 2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "97",
+              "omschrijving": "OM niet ontvankelijk HB"
+            },
+            "kwalificatie": "hulp bij zelfdoding van zeven personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          },
+          {
+            "soort_beslissing": {
+              "code": "97",
+              "omschrijving": "OM niet ontvankelijk HB"
+            },
+            "kwalificatie": "witwassen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          },
+          {
+            "soort_beslissing": {
+              "code": "97",
+              "omschrijving": "OM niet ontvankelijk HB"
+            },
+            "kwalificatie": "vervoeren van gevaarlijke stoffen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De verdachte is overleden tijdens de procedure, waardoor er geen straf of sanctie is opgelegd. De OM is niet-ontvankelijk verklaard."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer de geboortedatum/jaar (er staat 09-08-1985 1947, wat mogelijk een typefout in het origineel is)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 41671,
+    "output_tokens": 360
+  },
+  "error": null
+}

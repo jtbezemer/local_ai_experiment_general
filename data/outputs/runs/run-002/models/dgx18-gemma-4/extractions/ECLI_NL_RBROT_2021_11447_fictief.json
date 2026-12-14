@@ -1,0 +1,214 @@
+{
+  "case_id": "ECLI_NL_RBROT_2021_11447_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:10:16.608916+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBROT:2021:11447\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Rotterdam\",\n  \"datum_uitspraak\": \"2021-11-23\",\n  \"datum_publicatie\": \"2021-11-24\",\n  \"parketnummer\": \"10/996727-20\",\n  \"veroordeelde_achternaam\": \"Beourgeois\",\n  \"veroordeelde_voorset\": \"Royal\",\n  \"veroordeelde_voornamen\": \"\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Saarweg\",\n  \"huisnummer\": \"31\",\n  \"postcode\": \"1499OM\",\n  \"woonplaats\": \"Hekelingen\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"Royal\",\n      \"achternaam\": \"Beourgeois\"\n    },\n    {\n      \"voornamen\": \"Jolie\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Postma-van Tours\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2021-11-23\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Rotterdam\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2021-11-09\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Geldboete\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"de veroordeelde zal zich vóór het einde van de proeftijd niet aan een strafbaar feit schuldig maken\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"03\",\n            \"omschrijving\": \"Voorwaardelijk\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 75000,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 0,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2020-04-21\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Gerkesklooster, Baarle-Nassau, Lioessens\",\n              \"plaats\": {\n                \"naam\": \"Nederland\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Onbekend\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"artikel 5 Wet op de accijns\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 5 Wet op de accijns\",\n              \"omschrijving\": \"Wet op de accijns\",\n              \"uitvaardigende_instantie\": \"Overheid\"\n            }\n          ]\n        },\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"artikel 337 Wetboek van Strafrecht\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 337 Sr\",\n              \"omschrijving\": \"Wetboek van Strafrecht\",\n              \"uitvaardigende_instantie\": \"Overheid\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Controleer of de rechtspersoon als 'veroordeelde_achternaam' correct is geëxtraheerd (Royal Beourgeois).\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Controleer of de locatie van het incident volledig de drie genoemde plaatsen dekt in het JSON format.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBROT:2021:11447",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Rotterdam",
+    "datum_uitspraak": "2021-11-23",
+    "datum_publicatie": "2021-11-24",
+    "parketnummer": "10/996727-20",
+    "veroordeelde_achternaam": "Beourgeois",
+    "veroordeelde_voorset": "Royal",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Saarweg",
+    "huisnummer": "31",
+    "postcode": "1499OM",
+    "woonplaats": "Hekelingen",
+    "verdachten": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "Royal",
+        "achternaam": "Beourgeois"
+      },
+      {
+        "voornamen": "Jolie",
+        "voorvoegsel": "",
+        "achternaam": "Postma-van Tours"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2021-11-23",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Rotterdam",
+        "kanton": null,
+        "datum_zitting": "2021-11-09",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "de veroordeelde zal zich vóór het einde van de proeftijd niet aan een strafbaar feit schuldig maken"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 75000,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2020-04-21",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Gerkesklooster, Baarle-Nassau, Lioessens",
+                "plaats": {
+                  "naam": "Nederland"
+                },
+                "gemeente": {
+                  "naam": "Onbekend"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "artikel 5 Wet op de accijns",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 5 Wet op de accijns",
+                "omschrijving": "Wet op de accijns",
+                "uitvaardigende_instantie": "Overheid"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "artikel 337 Wetboek van Strafrecht",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 337 Sr",
+                "omschrijving": "Wetboek van Strafrecht",
+                "uitvaardigende_instantie": "Overheid"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de rechtspersoon als 'veroordeelde_achternaam' correct is geëxtraheerd (Royal Beourgeois)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer of de locatie van het incident volledig de drie genoemde plaatsen dekt in het JSON format."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 64203,
+    "output_tokens": 545
+  },
+  "error": null
+}

@@ -1,0 +1,308 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T11:37:01.900614+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHAMS:2024:272\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n  \"datum_uitspraak\": \"2024-02-06\",\n  \"datum_publicatie\": \"2024-02-09\",\n  \"parketnummer\": \"23-001730-23\",\n\n  \"veroordeelde_achternaam\": \"Laffray-de Gratie\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Maud\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Tychosteeg\",\n  \"huisnummer\": \"66\",\n  \"postcode\": \"3937 OE\",\n  \"woonplaats\": \"Lageland\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Maud\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Laffray-de Gratie\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Liander N.V.\",\n      \"rol\": \"Energiebedrijf, benadeelde van de diefstal van elektriciteit; betrokkene verklaarde met Liander N.V. een schikking van EUR 2.000,00 over de elektriciteitskosten te hebben getroffen (bewijs ontbrak, niet als kostenpost meegewogen)\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": null,\n  \"kader_buitenlandse_zaak\": null,\n  \"land\": null,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2024-02-06\",\n      \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2024-01-23\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANCTIE-1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Ontnemingsmaatregel\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 1912512, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 1912512, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 382, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"identificatie_code\": \"FEIT-1\",\n      \"pleegdatum\": \"2021-04-22\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Hennepkwekerij (kweekruimte) in de toenmalige woning van de betrokkene\",\n              \"plaats\": { \"naam\": \"\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"opzettelijk telen van 180 hennepplanten (feit 2 strafzaak)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"11a\", \"omschrijving\": \"Opiumwet\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-2\",\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"12 november 2020 tot en met 22 april 2021\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Woning/hennepkwekerij van de betrokkene\",\n              \"plaats\": { \"naam\": \"\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"diefstal in vereniging van elektriciteit door middel van verbreking\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"311\", \"omschrijving\": \"Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANCTIE-1\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SANCTIE-1\", \"referentie_strafbaar_feit\": \"FEIT-2\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    { \"id\": \"1\", \"opmerking\": \"Geboortedatum onzeker: document vermeldt 'geboren te Eibergen op 19-02-1959 1976' - controleer of 1959 of 1976 het juiste geboortejaar is. Let op: geboortedatum en geslacht hebben geen veld in het template; handmatig verwerken.\" },\n    { \"id\": \"2\", \"opmerking\": \"Geslacht onzeker: het arrest spreekt over de betrokkene met 'hij/hem', maar de voornaam 'Maud' en de dubbele achternaam wijzen mogelijk op een vrouw; verifieer in het bronsysteem.\" },\n    { \"id\": \"3\", \"opmerking\": \"Naamsontleding 'Maud Laffray-de Gratie': als complete achternaam 'Laffray-de Gratie' geregistreerd met leeg voorvoegsel; controleer of een andere splitsing (bijv. voorvoegsel 'de') gewenst is.\" },\n    { \"id\": \"4\", \"opmerking\": \"Voorletters van de veroordeelde komen niet in het document voor; eventueel afleiden (bijv. 'M.') na verificatie.\" },\n    { \"id\": \"5\", \"opmerking\": \"Wetsartikelen (11a Opiumwet; 311 Wetboek van Strafrecht) zijn niet letterlijk in dit arrest genoemd maar afgeleid uit de kwalificaties; verifieer artikelnummers incl. lid/sub-onderscheidingen (bijv. 311 lid 1 sub 1 en 3) tegen het parallelle strafzaak-arrest van 06-02-2024.\" },\n    { \"id\": \"6\", \"opmerking\": \"Eerdere hennepkweek/oogst in de periode voor 22-04-2021 is mede grondslag van de ontneming op basis van 'voldoende aanwijzingen' (art. 36e lid 2 Sr), maar niet bewezenverklaard; nu niet als strafbaar_feit geregistreerd - beoordeel of dit alsnog gewenst is.\" },\n    { \"id\": \"7\", \"opmerking\": \"Onderliggende strafzaak (arrest GHAMS 06-02-2024) en vonnis rechtbank Amsterdam 13-06-2023: parketnummers onbekend (eerste aanleg ontnemingszaak = 13-174584-21). 'gerelateerde_zaak' leeg gelaten omdat het criterium (voorwaardelijke straf i.v.m. overtreden algemene voorwaarde) niet van toepassing is; beoordeel of een koppeling gewenst is.\" },\n    { \"id\": \"8\", \"opmerking\": \"soort_sanctie 'Ontnemingsmaatregel' en vervangende sanctie 'Gijzeling' zijn tekstueel ingevuld; exacte SYSDA-codes (TSRTBESLRI) ontbreken in de instructie - laat operator/ontwikkelaar de codes vaststellen. Idem voor soort_beslissing 'SOPL' bij oplegging van een ontnemingsmaatregel.\" },\n    { \"id\": \"9\", \"opmerking\": \"Sanctiedelen: naast 'Totaal' is 'Uit te voeren' opgenomen met hetzelfde bedrag (1.912.512 eurocent = EUR 19.125,12); controleer de conventie of 'Uit te voeren' apart aangeleverd moet worden.\" },\n    { \"id\": \"10\", \"opmerking\": \"datum_zitting gevuld met 23-01-2024 (terechtzitting hoger beroep); de uitspraak is uitgesproken op 06-02-2024 - controleer welke zittingsdatum het systeem verwacht.\" },\n    { \"id\": \"11\", \"opmerking\": \"indicatie_dadelijk_uitvoerbaar: het arrest zwijgt hierover; als false ingevuld - controleer.\" },\n    { \"id\": \"12\", \"opmerking\": \"Koppeling sanctie-feit: ontnemingsmaatregel aan beide veroordeelde feiten gekoppeld; beoordeel of koppeling uitsluitend aan het hennep-telen feit (de ontnemingsgrondslag) gewenst is.\" },\n    { \"id\": \"13\", \"opmerking\": \"Slachtoffer 'Liander N.V.' is een rechtspersoon; controleer of dit veld rechtspersonen ondersteunt en of de naamparts-verdeling (voornamen leeg) correct verwerkt wordt.\" },\n    { \"id\": \"14\", \"opmerking\": \"Parketnummer '23-001730-23' telt 12 tekens incl. streepjes t.o.v. type AN10 - controleer formaatconventie.\" },\n    { \"id\": \"15\", \"opmerking\": \"soort_beslissing van de strafbare feiten: de aangeleverde tabel bevat code '?' (Strafbaar) zonder numerieke code - controleer de juiste TSRTBESLRI-code.\" },\n    { \"id\": \"16\", \"opmerking\": \"Aan de incidenten zijn identificatiecodes (FEIT-1/FEIT-2) toegevoegd om de verplichte koppeling sanctie-strafbaar_feit te kunnen vullen; het template voorziet hier niet in - bevestig de gewenste conventie.\" },\n    { \"id\": \"17\", \"opmerking\": \"Feitlocatie: pleegplaats is beschreven als 'toenmalige woning van de betrokkene' maar niet expliciet gelijkgesteld aan het bekende adres (Tychosteeg 66, 3937 OE Lageland); plaats/gemeente daarom leeg gelaten - verifieer.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:272",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-02-06",
+    "datum_publicatie": "2024-02-09",
+    "parketnummer": "23-001730-23",
+    "veroordeelde_achternaam": "Laffray-de Gratie",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Maud",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Tychosteeg",
+    "huisnummer": "66",
+    "postcode": "3937 OE",
+    "woonplaats": "Lageland",
+    "verdachten": [
+      {
+        "voornamen": "Maud",
+        "voorvoegsel": "",
+        "achternaam": "Laffray-de Gratie"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Liander N.V.",
+        "rol": "Energiebedrijf, benadeelde van de diefstal van elektriciteit; betrokkene verklaarde met Liander N.V. een schikking van EUR 2.000,00 over de elektriciteitskosten te hebben getroffen (bewijs ontbrak, niet als kostenpost meegewogen)"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": null,
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-02-06",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": null,
+        "datum_zitting": "2024-01-23",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANCTIE-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 1912512,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1912512,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 382,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "identificatie_code": "FEIT-1",
+        "pleegdatum": "2021-04-22",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Hennepkwekerij (kweekruimte) in de toenmalige woning van de betrokkene",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "opzettelijk telen van 180 hennepplanten (feit 2 strafzaak)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "11a",
+                "omschrijving": "Opiumwet",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-2",
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "12 november 2020 tot en met 22 april 2021",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Woning/hennepkwekerij van de betrokkene",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "diefstal in vereniging van elektriciteit door middel van verbreking",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANCTIE-1",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANCTIE-1",
+        "referentie_strafbaar_feit": "FEIT-2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum onzeker: document vermeldt 'geboren te Eibergen op 19-02-1959 1976' - controleer of 1959 of 1976 het juiste geboortejaar is. Let op: geboortedatum en geslacht hebben geen veld in het template; handmatig verwerken."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht onzeker: het arrest spreekt over de betrokkene met 'hij/hem', maar de voornaam 'Maud' en de dubbele achternaam wijzen mogelijk op een vrouw; verifieer in het bronsysteem."
+      },
+      {
+        "id": "3",
+        "opmerking": "Naamsontleding 'Maud Laffray-de Gratie': als complete achternaam 'Laffray-de Gratie' geregistreerd met leeg voorvoegsel; controleer of een andere splitsing (bijv. voorvoegsel 'de') gewenst is."
+      },
+      {
+        "id": "4",
+        "opmerking": "Voorletters van de veroordeelde komen niet in het document voor; eventueel afleiden (bijv. 'M.') na verificatie."
+      },
+      {
+        "id": "5",
+        "opmerking": "Wetsartikelen (11a Opiumwet; 311 Wetboek van Strafrecht) zijn niet letterlijk in dit arrest genoemd maar afgeleid uit de kwalificaties; verifieer artikelnummers incl. lid/sub-onderscheidingen (bijv. 311 lid 1 sub 1 en 3) tegen het parallelle strafzaak-arrest van 06-02-2024."
+      },
+      {
+        "id": "6",
+        "opmerking": "Eerdere hennepkweek/oogst in de periode voor 22-04-2021 is mede grondslag van de ontneming op basis van 'voldoende aanwijzingen' (art. 36e lid 2 Sr), maar niet bewezenverklaard; nu niet als strafbaar_feit geregistreerd - beoordeel of dit alsnog gewenst is."
+      },
+      {
+        "id": "7",
+        "opmerking": "Onderliggende strafzaak (arrest GHAMS 06-02-2024) en vonnis rechtbank Amsterdam 13-06-2023: parketnummers onbekend (eerste aanleg ontnemingszaak = 13-174584-21). 'gerelateerde_zaak' leeg gelaten omdat het criterium (voorwaardelijke straf i.v.m. overtreden algemene voorwaarde) niet van toepassing is; beoordeel of een koppeling gewenst is."
+      },
+      {
+        "id": "8",
+        "opmerking": "soort_sanctie 'Ontnemingsmaatregel' en vervangende sanctie 'Gijzeling' zijn tekstueel ingevuld; exacte SYSDA-codes (TSRTBESLRI) ontbreken in de instructie - laat operator/ontwikkelaar de codes vaststellen. Idem voor soort_beslissing 'SOPL' bij oplegging van een ontnemingsmaatregel."
+      },
+      {
+        "id": "9",
+        "opmerking": "Sanctiedelen: naast 'Totaal' is 'Uit te voeren' opgenomen met hetzelfde bedrag (1.912.512 eurocent = EUR 19.125,12); controleer de conventie of 'Uit te voeren' apart aangeleverd moet worden."
+      },
+      {
+        "id": "10",
+        "opmerking": "datum_zitting gevuld met 23-01-2024 (terechtzitting hoger beroep); de uitspraak is uitgesproken op 06-02-2024 - controleer welke zittingsdatum het systeem verwacht."
+      },
+      {
+        "id": "11",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar: het arrest zwijgt hierover; als false ingevuld - controleer."
+      },
+      {
+        "id": "12",
+        "opmerking": "Koppeling sanctie-feit: ontnemingsmaatregel aan beide veroordeelde feiten gekoppeld; beoordeel of koppeling uitsluitend aan het hennep-telen feit (de ontnemingsgrondslag) gewenst is."
+      },
+      {
+        "id": "13",
+        "opmerking": "Slachtoffer 'Liander N.V.' is een rechtspersoon; controleer of dit veld rechtspersonen ondersteunt en of de naamparts-verdeling (voornamen leeg) correct verwerkt wordt."
+      },
+      {
+        "id": "14",
+        "opmerking": "Parketnummer '23-001730-23' telt 12 tekens incl. streepjes t.o.v. type AN10 - controleer formaatconventie."
+      },
+      {
+        "id": "15",
+        "opmerking": "soort_beslissing van de strafbare feiten: de aangeleverde tabel bevat code '?' (Strafbaar) zonder numerieke code - controleer de juiste TSRTBESLRI-code."
+      },
+      {
+        "id": "16",
+        "opmerking": "Aan de incidenten zijn identificatiecodes (FEIT-1/FEIT-2) toegevoegd om de verplichte koppeling sanctie-strafbaar_feit te kunnen vullen; het template voorziet hier niet in - bevestig de gewenste conventie."
+      },
+      {
+        "id": "17",
+        "opmerking": "Feitlocatie: pleegplaats is beschreven als 'toenmalige woning van de betrokkene' maar niet expliciet gelijkgesteld aan het bekende adres (Tychosteeg 66, 3937 OE Lageland); plaats/gemeente daarom leeg gelaten - verifieer."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 6552288,
+    "output_tokens": 1260
+  },
+  "error": null
+}

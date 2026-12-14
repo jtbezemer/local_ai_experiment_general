@@ -1,0 +1,126 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_2219_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:31:14.023563+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHAMS:2024:2219\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2024-08-02\",\n    \"datum_publicatie\": \"2024-08-12\",\n    \"parketnummer\": \"23-003023-23\",\n    \"veroordeelde_achternaam\": \"Lamotte\",\n    \"veroordeelde_voornamen\": \"Jamie\",\n    \"veroordeelde_voorletters\": \"J\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Jamie\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Lamotte\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Hoger beroep\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"02\",\n                \"omschrijving\": \"Arrest\"\n            },\n            \"datum_uitspraak\": \"2024-08-02\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"10\",\n                        \"omschrijving\": \"Uitgevoerd\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 7,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"04\",\n                        \"omschrijving\": \"Aftrek voorarrest\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 0,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        }\n    ],\n    \"incident\": [\n        {\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Diefstal\"\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Adres van de veroordeelde is 'zonder bekende woon- of verblijfplaats'. Velden straatnaam, huisnummer, postcode en woonplaats zijn daarom leeg gelaten.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"De inhoudsindicatie noemt een gevangenisstraf van 7 dagen, maar de exacte sanctie-details (zoals de koppeling met het specifieke feit) staan niet expliciet in de beperkte tekst van de beslissing. Handmatige controle op de koppeling tussen de 7 dagen en de kwalificatie 'Diefstal' is aanbevolen.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:2219",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-08-02",
+    "datum_publicatie": "2024-08-12",
+    "parketnummer": "23-003023-23",
+    "veroordeelde_achternaam": "Lamotte",
+    "veroordeelde_voornamen": "Jamie",
+    "veroordeelde_voorletters": "J",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Jamie",
+        "voorvoegsel": "",
+        "achternaam": "Lamotte"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-08-02",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 7,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal"
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Adres van de veroordeelde is 'zonder bekende woon- of verblijfplaats'. Velden straatnaam, huisnummer, postcode en woonplaats zijn daarom leeg gelaten."
+      },
+      {
+        "id": "2",
+        "opmerking": "De inhoudsindicatie noemt een gevangenisstraf van 7 dagen, maar de exacte sanctie-details (zoals de koppeling met het specifieke feit) staan niet expliciet in de beperkte tekst van de beslissing. Handmatige controle op de koppeling tussen de 7 dagen en de kwalificatie 'Diefstal' is aanbevolen."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 37115,
+    "output_tokens": 337
+  },
+  "error": null
+}

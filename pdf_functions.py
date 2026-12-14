@@ -11,6 +11,8 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
@@ -160,9 +162,34 @@ def write_manifest(run_root: Path, run_name: str, run_label: str | None, model_i
     write_json(manifest_path, manifest)
 
 
+def extract_one(run_root: Path, model_id: str, stem: str, prompt: str) -> str | None:
+    """Eén document door één model laten extraheren en het resultaat wegschrijven. Geeft de fout terug (of None)."""
+    path = run_root / "models" / model_id / "extractions" / f"{stem}.json"
+    envelope: dict[str, Any] = {"case_id": stem, "model_id": model_id, "created_at": now_iso(),
+                                "raw": None, "output": None, "metrics": None, "error": None}
+    try:
+        answer = ask_model(model_id, read_document(stem), prompt)
+        envelope.update({
+            "raw": answer["text"],
+            "output": extract_json_object(answer["text"]) or None,
+            "metrics": {
+                "latency_ms": round(answer["e2e_latency_s"] * 1000),
+                "output_tokens": round(answer["output_tokens_est"]),
+            },
+        })
+    except Exception as exc:
+        envelope["error"] = str(exc)
+    write_json(path, envelope)
+    return envelope["error"]
+
+
 def run_extraction(run_name: str, model_ids: list[str], stems: list[str], run_label: str | None = None,
-                   force: bool = False) -> list[tuple[str, str, str]]:
+                   force: bool = False, max_concurrency: int | None = None) -> list[tuple[str, str, str]]:
     """Laat elk model de informatie uit elk document extraheren.
+
+    De modellen worden na elkaar afgehandeld; binnen een model gaan alle openstaande documenten
+    tegelijk als concurrent requests naar het model. Het maximum per model komt uit max_concurrency
+    (als opgegeven), anders uit max_concurrency van het model in pdf_config.yaml, anders: allemaal tegelijk.
 
     Resultaat per document: data/outputs/runs/<run>/models/<model>/extractions/<document>.json
     Geeft (model, document, fout) terug.
@@ -176,29 +203,34 @@ def run_extraction(run_name: str, model_ids: list[str], stems: list[str], run_la
     write_manifest(run_root, run_name, run_label, model_ids, stems, prompt, force)
     failures: list[tuple[str, str, str]] = []
     for model_id in model_ids:
-        for number, stem in enumerate(stems, start=1):
-            path = run_root / "models" / model_id / "extractions" / f"{stem}.json"
-            if not force and extraction_is_done(path):
-                print(f"[{model_id} {number}/{len(stems)}] Al aanwezig: {stem}")
-                continue
-            print(f"[{model_id} {number}/{len(stems)}] Extraheren: {stem}", flush=True)
-            envelope: dict[str, Any] = {"case_id": stem, "model_id": model_id, "created_at": now_iso(),
-                                        "raw": None, "output": None, "metrics": None, "error": None}
-            try:
-                answer = ask_model(model_id, read_document(stem), prompt)
-                envelope.update({
-                    "raw": answer["text"],
-                    "output": extract_json_object(answer["text"]) or None,
-                    "metrics": {
-                        "latency_ms": round(answer["e2e_latency_s"] * 1000),
-                        "output_tokens": round(answer["output_tokens_est"]),
-                    },
-                })
-            except Exception as exc:
-                envelope["error"] = str(exc)
-                failures.append((model_id, stem, str(exc)))
-                print(f"  Fout: {exc}")
-            write_json(path, envelope)
+        pending = [
+            stem for stem in stems
+            if force or not extraction_is_done(run_root / "models" / model_id / "extractions" / f"{stem}.json")
+        ]
+        skipped = len(stems) - len(pending)
+        if skipped:
+            print(f"[{model_id}] {skipped} document(en) al aanwezig, overgeslagen.")
+        if not pending:
+            continue
+        spec = config["models"][model_id]
+        limit = max_concurrency or spec.get("max_concurrency")
+        workers = min(len(pending), limit or len(pending))
+        get_client(spec["provider"], spec.get("deployment"))  # client één keer aanmaken vóór de threads starten
+        print(f"[{model_id}] {len(pending)} document(en) versturen, max. {workers} tegelijk...", flush=True)
+        started = time.perf_counter()
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = {pool.submit(extract_one, run_root, model_id, stem, prompt): stem for stem in pending}
+            for done, future in enumerate(as_completed(futures), start=1):
+                stem = futures[future]
+                error = future.result()
+                status = f"Fout: {error}" if error else "klaar"
+                print(f"[{model_id} {done}/{len(pending)}] {stem}: {status} ({time.perf_counter() - started:.0f}s)",
+                      flush=True)
+                if error:
+                    failures.append((model_id, stem, error))
+        print(f"[{model_id}] Klaar in {time.perf_counter() - started:.0f}s "
+              f"({len(pending) - sum(f[0] == model_id for f in failures)} gelukt, "
+              f"{sum(f[0] == model_id for f in failures)} mislukt).", flush=True)
     return failures
 
 

@@ -1,0 +1,139 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_7299_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:56:32.354542+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBGEL:2024:7299\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2024-09-25\",\n    \"datum_publicatie\": \"2024-10-23\",\n    \"parketnummer\": \"96/023120-20\",\n    \"veroordeelde_achternaam\": \"Haack\",\n    \"veroordeelde_voorsel\": null,\n    \"veroordeelde_voornamen\": \"Brian\",\n    \"veroordeelde_voorletters\": null,\n    \"straatnaam\": null,\n    \"huisnummer\": null,\n    \"postcode\": null,\n    \"woonplaats\": null,\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Brian\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Haack\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"03\",\n                \"omschrijving\": \"Beschikking\"\n            },\n            \"datum_uitspraak\": \"2024-09-25\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": 1,\n            \"soort_sanctie\": \"Taakstraf\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": null,\n            \"voorwaarde\": [\n                {\n                    \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n                    \"hoeveelheid\": [],\n                    \"termijn_aanvang\": [],\n                    \"termijn_afronding\": [\n                        {\n                            \"aantal\": 9,\n                            \"eenheid\": {\n                                \"code\": \"04\",\n                                \"omschrijving\": \"Maanden\"\n                            }\n                        }\n                    ],\n                    \"omschrijving\": \"binnen 9 maanden na heden moet worden voltooid\"\n                }\n            ],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 42,\n                        \"eenheid\": {\n                            \"code\": \"01\",\n                            \"omschrijving\": \"Uren\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 21,\n                    \"eenheid\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Dagen\"\n                    }\n                }\n            }\n        }\n    ],\n    \"incident\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"De verdachte heeft geen vaste woonplaats vermeld in het vonnis, adresgegevens ontbreken.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"De uitspraak betreft een bezwaarprocedure tegen een eerdere omzettingsbeslissing; de sanctie-informatie reflecteert de nieuwe beslissing van de rechtbank.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2024:7299",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2024-09-25",
+    "datum_publicatie": "2024-10-23",
+    "parketnummer": "96/023120-20",
+    "veroordeelde_achternaam": "Haack",
+    "veroordeelde_voorsel": null,
+    "veroordeelde_voornamen": "Brian",
+    "veroordeelde_voorletters": null,
+    "straatnaam": null,
+    "huisnummer": null,
+    "postcode": null,
+    "woonplaats": null,
+    "verdachten": [
+      {
+        "voornamen": "Brian",
+        "voorvoegsel": null,
+        "achternaam": "Haack"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "03",
+          "omschrijving": "Beschikking"
+        },
+        "datum_uitspraak": "2024-09-25",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": 1,
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [
+              {
+                "aantal": 9,
+                "eenheid": {
+                  "code": "04",
+                  "omschrijving": "Maanden"
+                }
+              }
+            ],
+            "omschrijving": "binnen 9 maanden na heden moet worden voltooid"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 42,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 21,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De verdachte heeft geen vaste woonplaats vermeld in het vonnis, adresgegevens ontbreken."
+      },
+      {
+        "id": "2",
+        "opmerking": "De uitspraak betreft een bezwaarprocedure tegen een eerdere omzettingsbeslissing; de sanctie-informatie reflecteert de nieuwe beslissing van de rechtbank."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 42076,
+    "output_tokens": 341
+  },
+  "error": null
+}

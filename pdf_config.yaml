@@ -1,5 +1,5 @@
 # Configuratie voor de PDF-extractiepijplijn (notebooks 01 en 02, generate_report.py).
-# Providers zijn die uit generic_functions.make_client: vlam, foundry, azure_openai, vllm, sglang.
+# Providers zijn die uit generic_functions.make_client: vlam, foundry, azure_openai, vllm, dgx18, dgx_glm, sglang.
 
 system_prompt_file: prompt.txt
 
@@ -15,6 +15,13 @@ models:
     label: GPT 6.1 Sol
     provider: foundry
     deployment: gpt-6.1-sol
+  dgx18-gemma-4:
+    label: Gemma 4 26B A4B NVFP4 (DGX18)
+    provider: dgx18
+  dgx-glm-5-3:
+    label: GLM 5.3 Flash NVFP4 (DGX)
+    provider: dgx_glm
+    max_concurrency: 10   # meer tegelijk laat de KV-cache vollopen en geeft timeouts
 
 # Model dat met dezelfde prompt de ground truth genereert (data/ground_truth/<document>.json).
 ground_truth_model: foundry-sol-6-1

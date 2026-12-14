@@ -1,0 +1,188 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_2165_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:51:02.974986+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBGEL:2021:2165\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2021-04-15\",\n  \"datum_publicatie\": \"2021-05-21\",\n  \"parketnummer\": \"05/720347-17\",\n  \"veroordeelde_achternaam\": \"Dennenberg-van den Nieuwenhuijsen\",\n  \"veroordeelde_voorvoegsel\": null,\n  \"veroordeelde_voornamen\": \"Jari\",\n  \"veroordeelde_voorletters\": \"J.\",\n  \"straatnaam\": \"Fayring\",\n  \"huisnummer\": \"280\",\n  \"postcode\": \"5583 JF\",\n  \"woonplaats\": \"Noordscheschut\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jari\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Dennenberg-van den Nieuwenhuijsen\"\n    },\n    {\n      \"voornamen\": \"Twan\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Carnotte\"\n    },\n    {\n      \"voornamen\": \"Bilal\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Krabbe-Heyne\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": null,\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Enexis\",\n      \"rol\": \"eigenaar elektriciteit\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2021-04-15\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2021-04-15\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"10\",\n            \"omschrijving\": \"Uitgevoerd\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 0,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 21,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2017-10-02\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"2 oktober 2017 tot en met 31 oktober 2017\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Davidbaan 9\",\n              \"plaats\": {\n                \"naam\": \"Zaltbommel\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Zaltbommel\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Medeplegen van voorbereidingshandelingen voor de productie van amfetamine en MDMA (artikel 10 Opiumwet)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"10a Opiumwet\",\n              \"omschrijving\": \"voorbereidingshandelingen voor de productie van middelen op lijst I\",\n              \"uitvaardigende_instantie\": \"Nederland\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Controleer of de aftrek van voorarrest correct is verwerkt in de totale strafmaat bij de sanctie-registratie, aangezien de tekst spreekt over '21 maanden met aftrek van voorarrest'.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2021:2165",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2021-04-15",
+    "datum_publicatie": "2021-05-21",
+    "parketnummer": "05/720347-17",
+    "veroordeelde_achternaam": "Dennenberg-van den Nieuwenhuijsen",
+    "veroordeelde_voorvoegsel": null,
+    "veroordeelde_voornamen": "Jari",
+    "veroordeelde_voorletters": "J.",
+    "straatnaam": "Fayring",
+    "huisnummer": "280",
+    "postcode": "5583 JF",
+    "woonplaats": "Noordscheschut",
+    "verdachten": [
+      {
+        "voornamen": "Jari",
+        "voorvoegsel": null,
+        "achternaam": "Dennenberg-van den Nieuwenhuijsen"
+      },
+      {
+        "voornamen": "Twan",
+        "voorvoegsel": null,
+        "achternaam": "Carnotte"
+      },
+      {
+        "voornamen": "Bilal",
+        "voorvoegsel": null,
+        "achternaam": "Krabbe-Heyne"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "Enexis",
+        "rol": "eigenaar elektriciteit"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2021-04-15",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": null,
+        "datum_zitting": "2021-04-15",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 21,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2017-10-02",
+        "pleegtijdstip": null,
+        "pleegperiode": "2 oktober 2017 tot en met 31 oktober 2017",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Davidbaan 9",
+                "plaats": {
+                  "naam": "Zaltbommel"
+                },
+                "gemeente": {
+                  "naam": "Zaltbommel"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Medeplegen van voorbereidingshandelingen voor de productie van amfetamine en MDMA (artikel 10 Opiumwet)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "10a Opiumwet",
+                "omschrijving": "voorbereidingshandelingen voor de productie van middelen op lijst I",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de aftrek van voorarrest correct is verwerkt in de totale strafmaat bij de sanctie-registratie, aangezien de tekst spreekt over '21 maanden met aftrek van voorarrest'."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 62612,
+    "output_tokens": 484
+  },
+  "error": null
+}

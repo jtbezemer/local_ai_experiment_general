@@ -1,0 +1,264 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:39:58.237989+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBAMS:2025:5609\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Amsterdam\",\n  \"datum_uitspraak\": \"2025-07-30\",\n  \"datum_publicatie\": \"2025-07-31\",\n  \"parketnummer\": \"13/121200-24\",\n  \"veroordeelde_achternaam\": \"Zeldenrust-Texier\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Amelia\",\n  \"veroordeelde_voorletters\": \"A\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Amelia\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Zeldenrust-Texier\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Laurens\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"de Boer\",\n      \"rol\": \"slachtoffer\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"indicatie_verstek\": false,\n  \"indicatie_tegenspraak\": true,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2025-07-30\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Amsterdam\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Gedragsbeïnvloedende en vrijheidsbeperkende maatregel\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"artikel 38z Wetboek van Strafrecht\",\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 0,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 500,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 500,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": {\n          \"code\": \"15\",\n          \"omschrijving\": \"Uit te voeren\"\n        },\n        \"hoeveelheid\": {\n          \"aantal\": 10,\n          \"eenheid\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Dagen\"\n          }\n        }\n      },\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 500.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2022-10-04\",\n                \"bedrag\": \"EUR 500.00\",\n                \"omschrijving\": \"immateriële schade\"\n              }\n            }\n          ],\n          \"materiele_schade\": []\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2022-10-04\",\n      \"pleegtijdstip\": \"05:00\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Michapad 135\",\n              \"plaats\": {\n                \"naam\": \"Amsterdam\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Amsterdam\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"poging tot doodslag\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"art. 287 Sr\",\n              \"omschrijving\": \"Doodslag\",\n              \"uitvaardigende_instantie\": \"Staat\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"2\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"3\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Adresgegevens van de verdachte ontbreken in het vonnis (vermeld als zonder vaste woonplaats).\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Controleer of de sanctie 'Gedragsbeïnvloedende en vrijheidsbeperkende maatregel' (art 38z) specifiek als een aparte sanctie-entiteit moet worden gemapt of onder een algemene categorie valt.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBAMS:2025:5609",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+    "datum_uitspraak": "2025-07-30",
+    "datum_publicatie": "2025-07-31",
+    "parketnummer": "13/121200-24",
+    "veroordeelde_achternaam": "Zeldenrust-Texier",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Amelia",
+    "veroordeelde_voorletters": "A",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Amelia",
+        "voorvoegsel": "",
+        "achternaam": "Zeldenrust-Texier"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Laurens",
+        "voorvoegsel": "",
+        "achternaam": "de Boer",
+        "rol": "slachtoffer"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "indicatie_verstek": false,
+    "indicatie_tegenspraak": true,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2025-07-30",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Amsterdam",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Gedragsbeïnvloedende en vrijheidsbeperkende maatregel",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "artikel 38z Wetboek van Strafrecht",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "3",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 500,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 500,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        },
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 500.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2022-10-04",
+                  "bedrag": "EUR 500.00",
+                  "omschrijving": "immateriële schade"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2022-10-04",
+        "pleegtijdstip": "05:00",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Michapad 135",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot doodslag",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 287 Sr",
+                "omschrijving": "Doodslag",
+                "uitvaardigende_instantie": "Staat"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "3",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Adresgegevens van de verdachte ontbreken in het vonnis (vermeld als zonder vaste woonplaats)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer of de sanctie 'Gedragsbeïnvloedende en vrijheidsbeperkende maatregel' (art 38z) specifiek als een aparte sanctie-entiteit moet worden gemapt of onder een algemene categorie valt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 79523,
+    "output_tokens": 634
+  },
+  "error": null
+}

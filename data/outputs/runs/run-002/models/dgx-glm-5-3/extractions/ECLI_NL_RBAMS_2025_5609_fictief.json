@@ -1,0 +1,359 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T12:44:39.412028+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBAMS:2025:5609\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Amsterdam\",\n  \"datum_uitspraak\": \"2025-07-30\",\n  \"datum_publicatie\": \"2025-07-31\",\n  \"parketnummer\": \"13/121200-24\",\n\n  \"veroordeelde_achternaam\": \"Zeldenrust-Texier\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Amelia\",\n  \"veroordeelde_voorletters\": \"A.\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Amelia\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Zeldenrust-Texier\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Laurens\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Boer\",\n      \"rol\": \"Slachtoffer en benadeelde partij; stiefvader van de veroordeelde (destijds partner van de moeder van de veroordeelde)\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2025-07-30\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Amsterdam\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2025-07-16\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [\n    {\n      \"indicatie_buitenland\": false,\n      \"toezichthoudende_instantie\": {\n        \"instantie_code\": \"\"\n      }\n    }\n  ],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"MGJ\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Gevangenisstraf voor de duur van 3 (drie) jaren, onvoorwaardelijk; tenuitvoerlegging binnen de penitentiaire inrichting\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 3, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"GEBV\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking (artikel 38z Wetboek van Strafrecht)\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"S3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"SVM\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } },\n          \"schadevergoedingsmaatregel\": [\n            {\n              \"immateriele_schade\": [\n                {\n                  \"bedrag\": \"EUR 500.00\",\n                  \"vorderingsdeel\": {\n                    \"ingangsdatum_wettelijke_rente\": \"2022-10-04\",\n                    \"bedrag\": null,\n                    \"omschrijving\": \"Wettelijke rente over het toegewezen bedrag vanaf 4 oktober 2022 tot aan de dag van algehele voldoening\"\n                  }\n                }\n              ],\n              \"materiele_schade\": []\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 10, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2022-10-04\",\n      \"pleegtijdstip\": \"05:00\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Michapad 135\",\n              \"plaats\": { \"naam\": \"Amsterdam\" },\n              \"gemeente\": { \"naam\": \"Amsterdam\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"poging tot doodslag\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"45\", \"omschrijving\": \"Poging (artikel 45 Wetboek van Strafrecht)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"287\", \"omschrijving\": \"Doodslag (artikel 287 Wetboek van Strafrecht)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S3\", \"referentie_strafbaar_feit\": \"F1\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    { \"id\": \"MO-01\", \"opmerking\": \"Geboortedatum is in het vonnis dubbelzinnig: 'geboren te Stiens (Kazachstan) op 21-12-2000 2001'. Gevuld als 2000-12-21; controleer of het geboortejaar 2000 of 2001 is.\" },\n    { \"id\": \"MO-02\", \"opmerking\": \"Geboorteplaats/geboorteland twijfelachtig: Stiens ligt in Friesland (Nederland), terwijl tussen haakjes 'Kazachstan' staat. Verifieer geboorteplaats en -land.\" },\n    { \"id\": \"MO-03\", \"opmerking\": \"Geslacht niet eenduidig: voornaam 'Amelia' suggereert vrouwelijk, maar het vonnis gebruikt consequent mannelijke voornaamwoorden ('hij', 'zijn raadsman'). Geslacht van de veroordeelde verifiëren (veld zit niet in dit template).\" },\n    { \"id\": \"MO-04\", \"opmerking\": \"Adres: veroordeelde is 'zonder vaste woon- of verblijfplaats in Nederland, momenteel gedetineerd in de PI Linderveld'. Adresvelden daarom leeg gelaten; controleer of detentieadres of ander adres geregistreerd moet worden.\" },\n    { \"id\": \"MO-05\", \"opmerking\": \"Voorletters 'A.' zijn afgeleid van de voornaam 'Amelia' en staan niet expliciet in het vonnis. Verifieer.\" },\n    { \"id\": \"MO-06\", \"opmerking\": \"Achternaam 'Zeldenrust-Texier' is als samengestelde naam in zijn geheel genomen (geen voorvoegsel herkend). Controleer of splitsing (Zeldenrust / Texier) bedoeld is.\" },\n    { \"id\": \"MO-07\", \"opmerking\": \"Parketnummer '13/121200-24' is 12 tekens inclusief scheidingstekens; specificatie zegt AN10. Controleer formaat/normalisatie.\" },\n    { \"id\": \"MO-08\", \"opmerking\": \"Locatie-contradicties: proces-verbaal noemt 'Michapad 135 1786 JY Ravenswaaij', verklaring verdachte noemt 'Matthijsring', tenlastelegging en bewezenverklaring zeggen 'te Amsterdam'; postcode 1786 JY past niet bij Amsterdam. Locatieaanduiding voorlopig 'Michapad 135' met plaats 'Amsterdam'; controleer de juiste plaats delict.\" },\n    { \"id\": \"MO-09\", \"opmerking\": \"Pleegtijdstip in het vonnis is 'omstreeks 05:00 uur' (gevuld als 05:00); camerabeelden noemen 04:53:44. Verifieer het exacte tijdstip.\" },\n    { \"id\": \"MO-10\", \"opmerking\": \"Aftrek voorarrest: mindering is bevolen, maar het aantal dagen in verzekering/voorlopige hechtenis wordt niet genoemd. Sanctiedeel 'Aftrek voorarrest' voor S1 daarom niet aangeleverd; operator moet het aantal dagen bepalen (aanhouding onder meer rond 9 april 2024).\" },\n    { \"id\": \"MO-11\", \"opmerking\": \"Duur/proeftijd van de GGB-maatregel (art. 38z Sr) is niet in het vonnis bepaald; proeftijd en sanctiedelen voor sanctie S2 zijn niet aangeleverd. Controleer de duur (bij gelijktijdige gevangenisstraf maximaal drie jaren) en de op te leggen voorwaarden/instructies.\" },\n    { \"id\": \"MO-12\", \"opmerking\": \"Soort_sanctie-codes 'MGJ' (gevangenisstraf), 'GEBV' (gedragsbeïnvloeding en vrijheidsbeperking), 'SVM' (schadevergoedingsmaatregel) en 'Gijzeling' zijn afgeleid uit de hints; SYSDA-tabel TSRTBESLRI is niet beschikbaar. Verifieer de codes.\" },\n    { \"id\": \"MO-13\", \"opmerking\": \"soort_rechtsprekend_forum ('Rechtbank') en rechtsprekende_instantie ('Rechtbank Amsterdam') zijn tekstueel gevuld; SYSDA-tabellen TFORUM/TINSTANTIE zijn niet beschikbaar. Vul/verifieer de codes.\" },\n    { \"id\": \"MO-14\", \"opmerking\": \"Toezicht: instantie_code van de toezichthoudende instantie (reclassering) ontbreekt in het vonnis en er is geen mapping beschikbaar; door operator aanvullen.\" },\n    { \"id\": \"MO-15\", \"opmerking\": \"Mogelijke gerelateerde zaken zonder parketnummer: recente voorwaardelijke invrijheidstelling van de veroordeelde in 'een andere zaak'; meldingen over brandstichting auto (december 2024) en aanslag op het leven (november 2024) van het slachtoffer. Controleer of gerelateerde zaken gekoppeld moeten worden.\" },\n    { \"id\": \"MO-16\", \"opmerking\": \"Dani Boddaugh (moeder van de veroordeelde) is in dit vonnis getuige (in de opsporing aanvankelijk als verdachte gehoord) en Milan Veldhorst komt voor als chatcontact; beiden zijn niet als verdachte of slachtoffer geregistreerd. Controleer.\" },\n    { \"id\": \"MO-17\", \"opmerking\": \"indicatie_strafrechtelijk_beslag is op true gezet vanwege het openstaande betalingsbedrag (schadevergoedingsmaatregel EUR 500 nog niet voldaan). Verifieer de interpretatie '(openstaand bedrag)'.\" },\n    { \"id\": \"MO-18\", \"opmerking\": \"soort_beslissing bij het strafbare feit: code '?' ('Strafbaar') gebruikt conform tabel incident_beslissing, omdat geen expliciete code bestaat voor schuldigverklaring mét strafoplegging. Verifieer. Artikelen 36f en 38z Sr (grondslagen van de maatregelen) zijn niet als wetsartikel van het feit opgenomen.\" },\n    { \"id\": \"MO-19\", \"opmerking\": \"Subsidiaire kwalificatie 'poging tot zware mishandeling' is impliciet ten laste gelegd maar niet bewezen verklaard (daarvan vrijspraak); alleen het primaire feit is geregistreerd.\" },\n    { \"id\": \"MO-20\", \"opmerking\": \"Wettelijke rente bij het vorderingsdeel is in het vonnis niet gekwantificeerd (bedrag null); ingangsdatum 4 oktober 2022 volgt uit het vonnis. Verifieer.\" },\n    { \"id\": \"MO-21\", \"opmerking\": \"datum_zitting: de behandelterechtzitting was 16 juli 2025, de uitspraak vond plaats op de openbare terechtzitting van 30 juli 2025. Gevuld met 2025-07-16; bevestig welke zittingdatum geregistreerd moet worden.\" },\n    { \"id\": \"MO-22\", \"opmerking\": \"Identificatiecodes S1/S2/S3 (sancties) en F1 (strafbaar feit) zijn gesynthetiseerd omdat het vonnis geen unieke ID's bevat; uniformeer bij import.\" },\n    { \"id\": \"MO-23\", \"opmerking\": \"Structuurinterpretatie: het schadevergoedingsmaatregel-blok is geplaatst binnen het sanctiedeel 'Uit te voeren' van S3 (conform het commentaar dat de som immaterieel + materieel gelijk is aan de hoeveelheid van sanctiedeel 'uit te voeren'). Controleer of dit overeenkomt met de verwachte structuur.\" },\n    { \"id\": \"MO-24\", \"opmerking\": \"Vordering benadeelde partij: totaal ca. EUR 9.795,00 gevorderd, waarvan EUR 500,00 immateriële schade toegewezen; voor het overige niet-ontvankelijk (o.a. omcirkelde EUR 17.500,00 affectieschade buiten beschouwing gelaten). Registratie is beperkt tot het toegewezen deel; controleer.\" },\n    { \"id\": \"MO-25\", \"opmerking\": \"indicatie_dadelijk_uitvoerbaar voor S2 (GGB) is null gelaten omdat het vonnis hierover niets bepaalt; voor S1 en S3 is true aangehouden. Controleer.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBAMS:2025:5609",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+    "datum_uitspraak": "2025-07-30",
+    "datum_publicatie": "2025-07-31",
+    "parketnummer": "13/121200-24",
+    "veroordeelde_achternaam": "Zeldenrust-Texier",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Amelia",
+    "veroordeelde_voorletters": "A.",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Amelia",
+        "voorvoegsel": "",
+        "achternaam": "Zeldenrust-Texier"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Laurens",
+        "voorvoegsel": "de",
+        "achternaam": "Boer",
+        "rol": "Slachtoffer en benadeelde partij; stiefvader van de veroordeelde (destijds partner van de moeder van de veroordeelde)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-07-30",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2025-07-16",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": ""
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "MGJ",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "Gevangenisstraf voor de duur van 3 (drie) jaren, onvoorwaardelijk; tenuitvoerlegging binnen de penitentiaire inrichting",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "GEBV",
+        "type_erkende_leerstraf": null,
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "proeftijd": [],
+        "omschrijving": "Maatregel strekkende tot gedragsbeïnvloeding en vrijheidsbeperking (artikel 38z Wetboek van Strafrecht)",
+        "voorwaarde": [],
+        "sanctiedeel": [],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "S3",
+        "volgnummer": "3",
+        "soort_sanctie": "SVM",
+        "type_erkende_leerstraf": null,
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            },
+            "schadevergoedingsmaatregel": [
+              {
+                "immateriele_schade": [
+                  {
+                    "bedrag": "EUR 500.00",
+                    "vorderingsdeel": {
+                      "ingangsdatum_wettelijke_rente": "2022-10-04",
+                      "bedrag": null,
+                      "omschrijving": "Wettelijke rente over het toegewezen bedrag vanaf 4 oktober 2022 tot aan de dag van algehele voldoening"
+                    }
+                  }
+                ],
+                "materiele_schade": []
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2022-10-04",
+        "pleegtijdstip": "05:00",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Michapad 135",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot doodslag",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "45",
+                "omschrijving": "Poging (artikel 45 Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "287",
+                "omschrijving": "Doodslag (artikel 287 Wetboek van Strafrecht)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S3",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-01",
+        "opmerking": "Geboortedatum is in het vonnis dubbelzinnig: 'geboren te Stiens (Kazachstan) op 21-12-2000 2001'. Gevuld als 2000-12-21; controleer of het geboortejaar 2000 of 2001 is."
+      },
+      {
+        "id": "MO-02",
+        "opmerking": "Geboorteplaats/geboorteland twijfelachtig: Stiens ligt in Friesland (Nederland), terwijl tussen haakjes 'Kazachstan' staat. Verifieer geboorteplaats en -land."
+      },
+      {
+        "id": "MO-03",
+        "opmerking": "Geslacht niet eenduidig: voornaam 'Amelia' suggereert vrouwelijk, maar het vonnis gebruikt consequent mannelijke voornaamwoorden ('hij', 'zijn raadsman'). Geslacht van de veroordeelde verifiëren (veld zit niet in dit template)."
+      },
+      {
+        "id": "MO-04",
+        "opmerking": "Adres: veroordeelde is 'zonder vaste woon- of verblijfplaats in Nederland, momenteel gedetineerd in de PI Linderveld'. Adresvelden daarom leeg gelaten; controleer of detentieadres of ander adres geregistreerd moet worden."
+      },
+      {
+        "id": "MO-05",
+        "opmerking": "Voorletters 'A.' zijn afgeleid van de voornaam 'Amelia' en staan niet expliciet in het vonnis. Verifieer."
+      },
+      {
+        "id": "MO-06",
+        "opmerking": "Achternaam 'Zeldenrust-Texier' is als samengestelde naam in zijn geheel genomen (geen voorvoegsel herkend). Controleer of splitsing (Zeldenrust / Texier) bedoeld is."
+      },
+      {
+        "id": "MO-07",
+        "opmerking": "Parketnummer '13/121200-24' is 12 tekens inclusief scheidingstekens; specificatie zegt AN10. Controleer formaat/normalisatie."
+      },
+      {
+        "id": "MO-08",
+        "opmerking": "Locatie-contradicties: proces-verbaal noemt 'Michapad 135 1786 JY Ravenswaaij', verklaring verdachte noemt 'Matthijsring', tenlastelegging en bewezenverklaring zeggen 'te Amsterdam'; postcode 1786 JY past niet bij Amsterdam. Locatieaanduiding voorlopig 'Michapad 135' met plaats 'Amsterdam'; controleer de juiste plaats delict."
+      },
+      {
+        "id": "MO-09",
+        "opmerking": "Pleegtijdstip in het vonnis is 'omstreeks 05:00 uur' (gevuld als 05:00); camerabeelden noemen 04:53:44. Verifieer het exacte tijdstip."
+      },
+      {
+        "id": "MO-10",
+        "opmerking": "Aftrek voorarrest: mindering is bevolen, maar het aantal dagen in verzekering/voorlopige hechtenis wordt niet genoemd. Sanctiedeel 'Aftrek voorarrest' voor S1 daarom niet aangeleverd; operator moet het aantal dagen bepalen (aanhouding onder meer rond 9 april 2024)."
+      },
+      {
+        "id": "MO-11",
+        "opmerking": "Duur/proeftijd van de GGB-maatregel (art. 38z Sr) is niet in het vonnis bepaald; proeftijd en sanctiedelen voor sanctie S2 zijn niet aangeleverd. Controleer de duur (bij gelijktijdige gevangenisstraf maximaal drie jaren) en de op te leggen voorwaarden/instructies."
+      },
+      {
+        "id": "MO-12",
+        "opmerking": "Soort_sanctie-codes 'MGJ' (gevangenisstraf), 'GEBV' (gedragsbeïnvloeding en vrijheidsbeperking), 'SVM' (schadevergoedingsmaatregel) en 'Gijzeling' zijn afgeleid uit de hints; SYSDA-tabel TSRTBESLRI is niet beschikbaar. Verifieer de codes."
+      },
+      {
+        "id": "MO-13",
+        "opmerking": "soort_rechtsprekend_forum ('Rechtbank') en rechtsprekende_instantie ('Rechtbank Amsterdam') zijn tekstueel gevuld; SYSDA-tabellen TFORUM/TINSTANTIE zijn niet beschikbaar. Vul/verifieer de codes."
+      },
+      {
+        "id": "MO-14",
+        "opmerking": "Toezicht: instantie_code van de toezichthoudende instantie (reclassering) ontbreekt in het vonnis en er is geen mapping beschikbaar; door operator aanvullen."
+      },
+      {
+        "id": "MO-15",
+        "opmerking": "Mogelijke gerelateerde zaken zonder parketnummer: recente voorwaardelijke invrijheidstelling van de veroordeelde in 'een andere zaak'; meldingen over brandstichting auto (december 2024) en aanslag op het leven (november 2024) van het slachtoffer. Controleer of gerelateerde zaken gekoppeld moeten worden."
+      },
+      {
+        "id": "MO-16",
+        "opmerking": "Dani Boddaugh (moeder van de veroordeelde) is in dit vonnis getuige (in de opsporing aanvankelijk als verdachte gehoord) en Milan Veldhorst komt voor als chatcontact; beiden zijn niet als verdachte of slachtoffer geregistreerd. Controleer."
+      },
+      {
+        "id": "MO-17",
+        "opmerking": "indicatie_strafrechtelijk_beslag is op true gezet vanwege het openstaande betalingsbedrag (schadevergoedingsmaatregel EUR 500 nog niet voldaan). Verifieer de interpretatie '(openstaand bedrag)'."
+      },
+      {
+        "id": "MO-18",
+        "opmerking": "soort_beslissing bij het strafbare feit: code '?' ('Strafbaar') gebruikt conform tabel incident_beslissing, omdat geen expliciete code bestaat voor schuldigverklaring mét strafoplegging. Verifieer. Artikelen 36f en 38z Sr (grondslagen van de maatregelen) zijn niet als wetsartikel van het feit opgenomen."
+      },
+      {
+        "id": "MO-19",
+        "opmerking": "Subsidiaire kwalificatie 'poging tot zware mishandeling' is impliciet ten laste gelegd maar niet bewezen verklaard (daarvan vrijspraak); alleen het primaire feit is geregistreerd."
+      },
+      {
+        "id": "MO-20",
+        "opmerking": "Wettelijke rente bij het vorderingsdeel is in het vonnis niet gekwantificeerd (bedrag null); ingangsdatum 4 oktober 2022 volgt uit het vonnis. Verifieer."
+      },
+      {
+        "id": "MO-21",
+        "opmerking": "datum_zitting: de behandelterechtzitting was 16 juli 2025, de uitspraak vond plaats op de openbare terechtzitting van 30 juli 2025. Gevuld met 2025-07-16; bevestig welke zittingdatum geregistreerd moet worden."
+      },
+      {
+        "id": "MO-22",
+        "opmerking": "Identificatiecodes S1/S2/S3 (sancties) en F1 (strafbaar feit) zijn gesynthetiseerd omdat het vonnis geen unieke ID's bevat; uniformeer bij import."
+      },
+      {
+        "id": "MO-23",
+        "opmerking": "Structuurinterpretatie: het schadevergoedingsmaatregel-blok is geplaatst binnen het sanctiedeel 'Uit te voeren' van S3 (conform het commentaar dat de som immaterieel + materieel gelijk is aan de hoeveelheid van sanctiedeel 'uit te voeren'). Controleer of dit overeenkomt met de verwachte structuur."
+      },
+      {
+        "id": "MO-24",
+        "opmerking": "Vordering benadeelde partij: totaal ca. EUR 9.795,00 gevorderd, waarvan EUR 500,00 immateriële schade toegewezen; voor het overige niet-ontvankelijk (o.a. omcirkelde EUR 17.500,00 affectieschade buiten beschouwing gelaten). Registratie is beperkt tot het toegewezen deel; controleer."
+      },
+      {
+        "id": "MO-25",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar voor S2 (GGB) is null gelaten omdat het vonnis hierover niets bepaalt; voor S1 en S3 is true aangehouden. Controleer."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 5167109,
+    "output_tokens": 1642
+  },
+  "error": null
+}
