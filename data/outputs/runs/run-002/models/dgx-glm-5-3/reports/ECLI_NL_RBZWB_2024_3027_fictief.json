@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_3027_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_3027_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4917321,
+    "output_tokens": 1790
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "02/295135-23",
+      "actual": "0229513523"
+    }
+  },
+  "judge": {
+    "score": 3.3,
+    "rationale": "The candidate captures the main case, defendants, offenses, sentence durations, and sanction links, but contains material sanction errors, omits numerous legal provisions and required fields, and moves some essential sanction details into review notes.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, dates, address, and defendants largely match. Initials are empty instead of I.; birth date, birth year, and sex fields are omitted. The parketnummer is reformatted, and the criminal-seizure indicator incorrectly reads false."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly captures 12 months imprisonment, 6 months conditional, two years probation, and the two-year area ban. Both immediate-enforceability flags incorrectly read true. The pretrial-credit part is omitted and replaced with an unsupported exact executable six-month part. Replacement detention lacks operative per-violation, maximum-duration, and continuing-obligation conditions. The confiscated tool is identified only in a review note."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Both offenses are separated with substantially correct decisions, qualifications, dates, and locations. Articles 2, 47, 55, and 138aa are captured, but Opiumwet articles 1(4) and 10 and Criminal Code articles 14a, 14b, 14c, 33, 33a, and 38v are missing. The qualifications omit the explicit cross-offense concurrence relationship."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.5,
+        "rationale": "The empty related-case and payment-link arrays match, and all five sanction-to-offense links preserve the expected relationships using consistent alternative identifiers. However, offenses use id rather than the expected identificatie_code field."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes extensive review notes covering most major uncertainties. Required personal fields and sanction structures are nevertheless missing or altered. Review does not capture the tool-size discrepancy or provisional-detention termination check, and essential replacement-detention details appear only in follow-up rather than the sanction."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.3,\n  \"rationale\": \"The candidate captures the main case, defendants, offenses, sentence durations, and sanction links, but contains material sanction errors, omits numerous legal provisions and required fields, and moves some essential sanction details into review notes.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, dates, address, and defendants largely match. Initials are empty instead of I.; birth date, birth year, and sex fields are omitted. The parketnummer is reformatted, and the criminal-seizure indicator incorrectly reads false.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly captures 12 months imprisonment, 6 months conditional, two years probation, and the two-year area ban. Both immediate-enforceability flags incorrectly read true. The pretrial-credit part is omitted and replaced with an unsupported exact executable six-month part. Replacement detention lacks operative per-violation, maximum-duration, and continuing-obligation conditions. The confiscated tool is identified only in a review note.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Both offenses are separated with substantially correct decisions, qualifications, dates, and locations. Articles 2, 47, 55, and 138aa are captured, but Opiumwet articles 1(4) and 10 and Criminal Code articles 14a, 14b, 14c, 33, 33a, and 38v are missing. The qualifications omit the explicit cross-offense concurrence relationship.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.5,\n      \"rationale\": \"The empty related-case and payment-link arrays match, and all five sanction-to-offense links preserve the expected relationships using consistent alternative identifiers. However, offenses use id rather than the expected identificatie_code field.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes extensive review notes covering most major uncertainties. Required personal fields and sanction structures are nevertheless missing or altered. Review does not capture the tool-size discrepancy or provisional-detention termination check, and essential replacement-detention details appear only in follow-up rather than the sanction.\"\n    }\n  ]\n}"
+  }
+}

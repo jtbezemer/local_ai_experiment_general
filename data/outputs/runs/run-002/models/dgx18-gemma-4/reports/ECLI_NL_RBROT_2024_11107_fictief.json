@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBROT_2024_11107_fictief",
+  "source_file": "ECLI_NL_RBROT_2024_11107_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 46751,
+    "output_tokens": 426
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "83/165976-23",
+      "actual": "83/165976-23"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures core case metadata, the monetary amount, and the 558-day duration, but misassigns personal-name fields, misrepresents sanction structure, merges the offenses, and omits all sanction-to-offense links and most required review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, ECLI, case number, dates, address, and procedure type match. Name components are incorrectly allocated, initials and birth date are missing, criminal seizure is incorrectly false, and the judicial forum lacks the specified chamber."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The amount is monetarily equivalent and 558 days is correct. However, gijzeling is a separate executable sanction rather than the specified replacement component; the total monetary part and statutory grounds are missing, and immediate enforceability is incorrectly asserted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Both offense subjects and the period appear, but the two offenses are merged, co-perpetration is omitted, an unsupported offense decision and specific offense date are supplied, and required identifiers and legal-provision details are absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "Both required sanction-to-offense links are missing, as are the related-case, payment-arrangement, and enforcement-reference arrays."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "The JSON broadly follows the template and flags the separate criminal judgment and gijzeling mapping. Numerous required fields and review flags are missing, including case-number discrepancy, sex, address consistency, seizure uncertainty, decision coding, underlying offenses, conflicting periods, and technical mapping."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures core case metadata, the monetary amount, and the 558-day duration, but misassigns personal-name fields, misrepresents sanction structure, merges the offenses, and omits all sanction-to-offense links and most required review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, ECLI, case number, dates, address, and procedure type match. Name components are incorrectly allocated, initials and birth date are missing, criminal seizure is incorrectly false, and the judicial forum lacks the specified chamber.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The amount is monetarily equivalent and 558 days is correct. However, gijzeling is a separate executable sanction rather than the specified replacement component; the total monetary part and statutory grounds are missing, and immediate enforceability is incorrectly asserted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Both offense subjects and the period appear, but the two offenses are merged, co-perpetration is omitted, an unsupported offense decision and specific offense date are supplied, and required identifiers and legal-provision details are absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"Both required sanction-to-offense links are missing, as are the related-case, payment-arrangement, and enforcement-reference arrays.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"The JSON broadly follows the template and flags the separate criminal judgment and gijzeling mapping. Numerous required fields and review flags are missing, including case-number discrepancy, sex, address consistency, seizure uncertainty, decision coding, underlying offenses, conflicting periods, and technical mapping.\"\n    }\n  ]\n}"
+  }
+}

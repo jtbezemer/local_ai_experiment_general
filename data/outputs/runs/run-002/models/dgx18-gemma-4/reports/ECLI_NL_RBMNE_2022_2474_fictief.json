@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2022_2474_fictief",
+  "source_file": "ECLI_NL_RBMNE_2022_2474_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 55744,
+    "output_tokens": 469
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "16-271512-21",
+      "actual": "1627151221"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures the main case identity and twelve-month prison term, but omits the property-return sanction, most offense decisions, all sanction-to-offense links, and substantial personal details and review requirements. It also incorrectly classifies the self-defense dismissal.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct ECLI, court, dates, defendant name, and procedure types. Missing birth information, sex, Lelystad residence, four injured parties, hearing date, and chamber designation; case-number and initials formatting differ."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Includes twelve months of imprisonment, but uses the wrong sanction-part classification, omits pretrial-detention credit and the return of all 29 seized items, and adds an unsupported immediate-enforceability flag."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Omits both acquittal alternatives and their statutes, incorrectly labels the self-defense dismissal as conviction without punishment, and omits article 41. Merges two incidents and abbreviates the article 151 qualification, losing its required concealment purpose."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "Omits the required prison-sanction-to-feit_2 link, offense identifiers, all seizure references, and the explicit empty related-case and payment-link arrays."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "Provides a broadly recognizable JSON structure and flags address verification and detention-credit calculation. Numerous required fields and seven review topics are missing, including coding ambiguity, mixed decisions, property ownership, seizure-indicator interpretation, and injured-party claims."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures the main case identity and twelve-month prison term, but omits the property-return sanction, most offense decisions, all sanction-to-offense links, and substantial personal details and review requirements. It also incorrectly classifies the self-defense dismissal.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct ECLI, court, dates, defendant name, and procedure types. Missing birth information, sex, Lelystad residence, four injured parties, hearing date, and chamber designation; case-number and initials formatting differ.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Includes twelve months of imprisonment, but uses the wrong sanction-part classification, omits pretrial-detention credit and the return of all 29 seized items, and adds an unsupported immediate-enforceability flag.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Omits both acquittal alternatives and their statutes, incorrectly labels the self-defense dismissal as conviction without punishment, and omits article 41. Merges two incidents and abbreviates the article 151 qualification, losing its required concealment purpose.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"Omits the required prison-sanction-to-feit_2 link, offense identifiers, all seizure references, and the explicit empty related-case and payment-link arrays.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"Provides a broadly recognizable JSON structure and flags address verification and detention-credit calculation. Numerous required fields and seven review topics are missing, including coding ambiguity, mixed decisions, property ownership, seizure-indicator interpretation, and injured-party claims.\"\n    }\n  ]\n}"
+  }
+}

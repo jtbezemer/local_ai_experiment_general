@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_4717_fictief",
+  "source_file": "ECLI_NL_RBGEL_2023_4717_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 31368,
+    "output_tokens": 295
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "05/142703-22",
+      "actual": "0514270322"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer matches core court metadata and correctly leaves sanctions and incidents empty, but incorrectly registers the requester as a current defendant and convicted person, assigns an OVAR decision, and omits most required review notes and several structural fields.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 2.0,
+        "rationale": "ECLI, court, and dates match. The parketnummer is reformatted, personal and address fields are populated instead of left empty, the compound name is incorrectly parsed, and the victim's first name Tirza is omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The empty sanctions array and recognition that historical sanctions are not newly imposed are correct. However, the review notes omit article 38v, the two-year duration, immediate enforceability, the 500-meter location restriction and address, and the detention limits."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Leaving incidents empty matches, but OVAR is not the expected non-admissibility disposition. The historical two assaults, missing offense particulars, rejection of adjournment, and articles 38v Sr and 6:6:23a1 Sv are not adequately recorded."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "The historical judgment is briefly referenced, but required empty related-case, supervision, and sanction-link arrays are missing. Review notes omit supervision in another case, the terminated FPK admission, and the need to consult the original judgment for offense and sanction links."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "Two review notes identify the historical-sanction context and name uncertainty, but most expected follow-up is absent, including conflicting birth data and unverified residence. The answer also misspells the voorvoegsel field, assigns unsupported procedure and adult-criminal-law values, and fails to leave decision registration empty."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer matches core court metadata and correctly leaves sanctions and incidents empty, but incorrectly registers the requester as a current defendant and convicted person, assigns an OVAR decision, and omits most required review notes and several structural fields.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 2,\n      \"rationale\": \"ECLI, court, and dates match. The parketnummer is reformatted, personal and address fields are populated instead of left empty, the compound name is incorrectly parsed, and the victim's first name Tirza is omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The empty sanctions array and recognition that historical sanctions are not newly imposed are correct. However, the review notes omit article 38v, the two-year duration, immediate enforceability, the 500-meter location restriction and address, and the detention limits.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Leaving incidents empty matches, but OVAR is not the expected non-admissibility disposition. The historical two assaults, missing offense particulars, rejection of adjournment, and articles 38v Sr and 6:6:23a1 Sv are not adequately recorded.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"The historical judgment is briefly referenced, but required empty related-case, supervision, and sanction-link arrays are missing. Review notes omit supervision in another case, the terminated FPK admission, and the need to consult the original judgment for offense and sanction links.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"Two review notes identify the historical-sanction context and name uncertainty, but most expected follow-up is absent, including conflicting birth data and unverified residence. The answer also misspells the voorvoegsel field, assigns unsupported procedure and adult-criminal-law values, and fails to leave decision registration empty.\"\n    }\n  ]\n}"
+  }
+}

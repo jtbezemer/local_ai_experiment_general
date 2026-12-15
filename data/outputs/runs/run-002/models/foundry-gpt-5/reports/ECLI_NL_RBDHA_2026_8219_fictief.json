@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_8219_fictief",
+  "source_file": "ECLI_NL_RBDHA_2026_8219_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 96833,
+    "output_tokens": 984
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09/185016-23",
+      "actual": "09/185016-23"
+    }
+  },
+  "judge": {
+    "score": 2.8,
+    "rationale": "The candidate captures most case metadata and the principal punishment amounts, but omits the civil compensation obligation, important payment conditions, five legal provisions, and valid offense references. It also assigns a qualification to the acquitted offense and leaves several required fields and review issues incomplete.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case numbers, dates, address, and named parties match. Birth-date and birth-year fields and gender are missing; victim roles omit vehicle identifiers and the inadmissibility of Isa Boddaugh's claim."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records 100 hours, 50 days replacement detention, EUR 2697.05, and 26 days gijzeling. Omits the separate civil compensation sanction, joint liability, payment discharge conditions, costs, and continued liability after gijzeling. The compensation total part is missing, the claim component incorrectly states EUR 0.00, and replacement-part codes differ."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Separates the two incidents and correctly records conviction versus acquittal and incident dates. Omits articles 9, 22c, 22d, 36f, and 63 Sr. Incorrectly supplies a qualification and article 311 for the acquitted offense instead of null and an empty article list."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The empty related-case list matches, and both recorded sanctions point toward the first incident. However, incident_1 is not a defined offense identifier, the civil-sanction link is absent, and the reciprocal payment and non-double-counting relationships are omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Provides valid JSON and flags the ambiguous birth date, address, reference convention, and decision-code uncertainty. Missing required personal fields, incorrectly nested compensation details, null-to-empty or false substitutions, and omitted review notes concerning civil-payment overlap, article 63, gender inference, and legal-code validation prevent completeness."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.8,\n  \"rationale\": \"The candidate captures most case metadata and the principal punishment amounts, but omits the civil compensation obligation, important payment conditions, five legal provisions, and valid offense references. It also assigns a qualification to the acquitted offense and leaves several required fields and review issues incomplete.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case numbers, dates, address, and named parties match. Birth-date and birth-year fields and gender are missing; victim roles omit vehicle identifiers and the inadmissibility of Isa Boddaugh's claim.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records 100 hours, 50 days replacement detention, EUR 2697.05, and 26 days gijzeling. Omits the separate civil compensation sanction, joint liability, payment discharge conditions, costs, and continued liability after gijzeling. The compensation total part is missing, the claim component incorrectly states EUR 0.00, and replacement-part codes differ.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Separates the two incidents and correctly records conviction versus acquittal and incident dates. Omits articles 9, 22c, 22d, 36f, and 63 Sr. Incorrectly supplies a qualification and article 311 for the acquitted offense instead of null and an empty article list.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The empty related-case list matches, and both recorded sanctions point toward the first incident. However, incident_1 is not a defined offense identifier, the civil-sanction link is absent, and the reciprocal payment and non-double-counting relationships are omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Provides valid JSON and flags the ambiguous birth date, address, reference convention, and decision-code uncertainty. Missing required personal fields, incorrectly nested compensation details, null-to-empty or false substitutions, and omitted review notes concerning civil-payment overlap, article 63, gender inference, and legal-code validation prevent completeness.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_9629_fictief",
+  "source_file": "ECLI_NL_RBDHA_2020_9629_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 118870,
+    "output_tokens": 950
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09/857035-18",
+      "actual": "09/857035-18"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures the main case metadata, 30-month prison sentence, and four forfeitures, but contains substantial omissions and errors in personal details, offenses, sanction components, references, and human-review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct ECLI, court, case number, dates, and defendant's given name. However, the surname duplicates the prefix, the address differs entirely, sex and birth fields are missing, three alleged victims are omitted, and the judicial forum is insufficiently specific."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Includes the 30-month sentence and all four forfeitures, with two monetary amounts correct. Omits pretrial-detention deduction and object details, incorrectly assigns one hour to the car forfeiture, truncates EUR 9,376.85 to EUR 9,376, and uses incorrect sanction-part classifications."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Includes possession of false identity papers and both money-laundering incidents, but omits two document-use offenses, the weapons offense, and the acquitted fraud charge. Qualifications are abbreviated, and several required substantive and general legal provisions are absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Lists six prison-sentence links, but offenses have no identifiers, making those references unresolved. All four forfeiture-to-F6 links and the related-case field are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides a parseable JSON body with much of the basic structure, but omits numerous required fields and nearly all expected review flags. It fails to flag birth-date and address ambiguity, uncertain seizure status, deduction calculation, monetary discrepancies, unresolved seized funds, victim status, and schema/code issues."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures the main case metadata, 30-month prison sentence, and four forfeitures, but contains substantial omissions and errors in personal details, offenses, sanction components, references, and human-review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct ECLI, court, case number, dates, and defendant's given name. However, the surname duplicates the prefix, the address differs entirely, sex and birth fields are missing, three alleged victims are omitted, and the judicial forum is insufficiently specific.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Includes the 30-month sentence and all four forfeitures, with two monetary amounts correct. Omits pretrial-detention deduction and object details, incorrectly assigns one hour to the car forfeiture, truncates EUR 9,376.85 to EUR 9,376, and uses incorrect sanction-part classifications.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Includes possession of false identity papers and both money-laundering incidents, but omits two document-use offenses, the weapons offense, and the acquitted fraud charge. Qualifications are abbreviated, and several required substantive and general legal provisions are absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Lists six prison-sentence links, but offenses have no identifiers, making those references unresolved. All four forfeiture-to-F6 links and the related-case field are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides a parseable JSON body with much of the basic structure, but omits numerous required fields and nearly all expected review flags. It fails to flag birth-date and address ambiguity, uncertain seizure status, deduction calculation, monetary discrepancies, unresolved seized funds, victim status, and schema/code issues.\"\n    }\n  ]\n}"
+  }
+}

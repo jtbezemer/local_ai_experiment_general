@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "source_file": "ECLI_NL_GHARL_2020_10688_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 7630226,
+    "output_tokens": 2999
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001589-20",
+      "actual": "21-001589-20"
+    }
+  },
+  "judge": {
+    "score": 3.4,
+    "rationale": "The candidate captures the core case, all eight incidents, the monetary sanction, detention duration, and sanction-to-offense links. However, it omits required personal fields, introduces unsupported offense decisions and legal provisions, misrecords seizure and related-case information, and leaves the partial joint-liability condition outside the structured sanction.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, case identifiers, dates, and residence match. Initials and birth/sex fields are missing; Kyan's surname is truncated and Timo's prefix is misallocated. The judicial forum and Arnhem sitting location are incomplete, seizure is incorrectly true, and foreign transfer is false rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.5,
+        "rationale": "Both sanction amounts and the 1080-day detention duration match. The EUR 2842.65 conditional reduction is mentioned only in follow-up rather than recorded as a sanction condition. The replacement sanction does not explicitly preserve the payment obligation or state that this is only the maximum duration that may be requested."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "All eight offenses are separately represented with matching qualifications. However, every offense receives an unsupported decision and inferred statutory article where the outline leaves these empty. Incident postcodes are omitted from structured locations, and the interval start is incorrectly recorded as an exact offense time."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "All eight sanction-to-offense references are internally consistent and substantively correct despite different identifiers. Enforcement and payment-plan references remain empty as expected. The first-instance case is incorrectly included in gerelateerde_zaak rather than confined to human follow-up."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The JSON is valid and flags many relevant uncertainties, including birth information, inferred provisions, joint liability, and the unsubstantiated payment arrangement. Required fields and the structured sanction condition are missing, some expected object structures are replaced with null, and a follow-up note falsely claims a birth date was entered. Several flagged issues remain encoded incorrectly, and some expected safeguards are absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.4,\n  \"rationale\": \"The candidate captures the core case, all eight incidents, the monetary sanction, detention duration, and sanction-to-offense links. However, it omits required personal fields, introduces unsupported offense decisions and legal provisions, misrecords seizure and related-case information, and leaves the partial joint-liability condition outside the structured sanction.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, case identifiers, dates, and residence match. Initials and birth/sex fields are missing; Kyan's surname is truncated and Timo's prefix is misallocated. The judicial forum and Arnhem sitting location are incomplete, seizure is incorrectly true, and foreign transfer is false rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3.5,\n      \"rationale\": \"Both sanction amounts and the 1080-day detention duration match. The EUR 2842.65 conditional reduction is mentioned only in follow-up rather than recorded as a sanction condition. The replacement sanction does not explicitly preserve the payment obligation or state that this is only the maximum duration that may be requested.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"All eight offenses are separately represented with matching qualifications. However, every offense receives an unsupported decision and inferred statutory article where the outline leaves these empty. Incident postcodes are omitted from structured locations, and the interval start is incorrectly recorded as an exact offense time.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"All eight sanction-to-offense references are internally consistent and substantively correct despite different identifiers. Enforcement and payment-plan references remain empty as expected. The first-instance case is incorrectly included in gerelateerde_zaak rather than confined to human follow-up.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The JSON is valid and flags many relevant uncertainties, including birth information, inferred provisions, joint liability, and the unsubstantiated payment arrangement. Required fields and the structured sanction condition are missing, some expected object structures are replaced with null, and a follow-up note falsely claims a birth date was entered. Several flagged issues remain encoded incorrectly, and some expected safeguards are absent.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_2347_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_2347_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 64391,
+    "output_tokens": 528
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/821099-18",
+      "actual": "02/821099-18"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate matches much of the basic case metadata and the 40-hour conditional task sentence, but materially misstates the probation period, personal-name fields, offense provisions, and sanction references. It omits an entire offense decision and most required uncertainty flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, case number, dates, and most address fields match. However, the defendant's name components are incorrectly assigned, initials and birth/sex fields are missing, 'Well L' becomes 'Well', and the hearing date and multi-judge chamber are not recorded correctly. The corporate victim is omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records a wholly conditional 40-hour task sentence and the general no-new-offense condition. However, probation is incorrectly one month instead of one year, the total sanction part is missing, and the explicit null replacement sanction is omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Separates the three convicted offenses and captures their periods, but omits fact 3 and its prosecutorial inadmissibility decision under article 66 Sr. Qualifications are incomplete, decision codes differ from the outline, and fact 4 cites 139 Sr instead of 139d Sr. Most other required provisions and all offense locations are missing; period starts are incorrectly treated as exact offense dates."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Only one sanction-to-offense link is provided instead of links to facts 1, 2, and 4. Its offense reference has no corresponding offense identifier. Related-case and payment-link arrays are omitted. Follow-up notes recognize the linking issue but do not correct it."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The JSON body is parseable and retains several main sections, but many required fields and identifiers are absent. Follow-up covers only sanction linking, omitting birth-data contradictions, address and location inconsistencies, replacement-custody verification, code mapping, legal-provision ambiguities, and compensation issues. Minority status is asserted false rather than left unknown."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate matches much of the basic case metadata and the 40-hour conditional task sentence, but materially misstates the probation period, personal-name fields, offense provisions, and sanction references. It omits an entire offense decision and most required uncertainty flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, case number, dates, and most address fields match. However, the defendant's name components are incorrectly assigned, initials and birth/sex fields are missing, 'Well L' becomes 'Well', and the hearing date and multi-judge chamber are not recorded correctly. The corporate victim is omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records a wholly conditional 40-hour task sentence and the general no-new-offense condition. However, probation is incorrectly one month instead of one year, the total sanction part is missing, and the explicit null replacement sanction is omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Separates the three convicted offenses and captures their periods, but omits fact 3 and its prosecutorial inadmissibility decision under article 66 Sr. Qualifications are incomplete, decision codes differ from the outline, and fact 4 cites 139 Sr instead of 139d Sr. Most other required provisions and all offense locations are missing; period starts are incorrectly treated as exact offense dates.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Only one sanction-to-offense link is provided instead of links to facts 1, 2, and 4. Its offense reference has no corresponding offense identifier. Related-case and payment-link arrays are omitted. Follow-up notes recognize the linking issue but do not correct it.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The JSON body is parseable and retains several main sections, but many required fields and identifiers are absent. Follow-up covers only sanction linking, omitting birth-data contradictions, address and location inconsistencies, replacement-custody verification, code mapping, legal-provision ambiguities, and compensation issues. Minority status is asserted false rather than left unknown.\"\n    }\n  ]\n}"
+  }
+}

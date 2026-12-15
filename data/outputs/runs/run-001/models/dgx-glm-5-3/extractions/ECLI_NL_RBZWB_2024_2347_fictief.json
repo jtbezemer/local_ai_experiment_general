@@ -1,0 +1,432 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_2347_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T16:10:42.956156+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBZWB:2024:2347\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2024-04-09\",\n  \"datum_publicatie\": \"2024-04-09\",\n  \"parketnummer\": \"0282109918\",\n  \"veroordeelde_achternaam\": \"Rooij\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Loïs\",\n  \"veroordeelde_voorletters\": \"L.\",\n  \"straatnaam\": \"Alyssadreef\",\n  \"huisnummer\": \"2\",\n  \"postcode\": \"5278 TR\",\n  \"woonplaats\": \"Well L\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Loïs\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Rooij\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Faye\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Zijl\",\n      \"rol\": \"directeur/eigenaar van Dümmen Orange B.V., benadeelde partij, doelwit van de (poging tot) afdreiging (feit 3) en van wie de inloggegevens zijn gebruikt bij de computervredebreuk (feiten 1 en 2)\"\n    },\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Dümmen Orange B.V.\",\n      \"rol\": \"werkgever van de veroordeelde, rechtspersoon in wiens geautomatiseerde werken (web e-mailserver en telefooncentrale) werd binnengedrongen (feiten 1, 2 en 4), aangifte namens het bedrijf gedaan door medewerkster Norah Woudenberg-Steenbakkers\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": null,\n  \"kader_buitenlandse_zaak\": null,\n  \"land\": null,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2024-04-09\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2024-03-26\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANC-001\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"TS\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 1,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [\n            { \"aantal\": 1, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n          ],\n          \"omschrijving\": \"Algemene voorwaarde: verdachte mag zich voor het einde van de proeftijd niet schuldig maken aan een strafbaar feit\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 40, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } },\n          \"schadevergoedingsmaatregel\": []\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": { \"aantal\": 40, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } },\n          \"schadevergoedingsmaatregel\": []\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 0, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } },\n          \"schadevergoedingsmaatregel\": []\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"14-05-2017 t/m 29-06-2018\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Usquert\",\n              \"plaats\": { \"naam\": \"Usquert\" },\n              \"gemeente\": { \"naam\": \"Hilvarenbeek\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"computervredebreuk, terwijl de dader vervolgens gegevens die zijn opgeslagen, worden verwerkt en worden overgedragen door middel van het geautomatiseerd werk waarin hij zich wederrechtelijk bevindt, voor zichzelf overneemt, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"138ab\", \"omschrijving\": \"computervredebreuk (opzettelijk en wederrechtelijk binnendringen in een geautomatiseerd werk), Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"139d\", \"omschrijving\": \"computervredebreuk (overnemen van gegevens uit een geautomatiseerd werk waarin de dader zich wederrechtelijk bevindt), Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-01-2015 t/m 17-06-2015\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Usquert\",\n              \"plaats\": { \"naam\": \"Usquert\" },\n              \"gemeente\": { \"naam\": \"Hilvarenbeek\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"computervredebreuk, terwijl de dader vervolgens gegevens die zijn opgeslagen, worden verwerkt en worden overgedragen door middel van het geautomatiseerd werk waarin hij zich wederrechtelijk bevindt, voor zichzelf overneemt, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"138ab\", \"omschrijving\": \"computervredebreuk (opzettelijk en wederrechtelijk binnendringen in een geautomatiseerd werk), Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"139d\", \"omschrijving\": \"computervredebreuk (overnemen van gegevens uit een geautomatiseerd werk waarin de dader zich wederrechtelijk bevindt), Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"26-06-2018 t/m 29-06-2018\",\n      \"locatie\": [],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-3\",\n          \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n          \"kwalificatie\": \"afdreiging (poging daartoe) - verdachte heeft geprobeerd Faye van der Zijl te chanteren\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"284\", \"omschrijving\": \"afdreiging, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"06-06-2018 t/m 07-02-2019\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Nieuwendijk\",\n              \"plaats\": { \"naam\": \"Nieuwendijk\" },\n              \"gemeente\": { \"naam\": \"Bladel\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-4\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"met het oogmerk dat daarmee een misdrijf als bedoeld in artikel 138ab, eerste lid, 138b of 139c van het Wetboek van Strafrecht wordt gepleegd, een computerwachtwoord, toegangscode of een daarmee vergelijkbaar gegeven waardoor toegang kan worden verkregen tot een geautomatiseerd werk of een deel daarvan, voorhanden hebben, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"139c\", \"omschrijving\": \"voorhanden hebben van computerwachtwoorden of toegangscodes met oogmerk om computervredebreuk of daarmee vergelijkbaar misdrijf te plegen, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANC-001\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SANC-001\", \"referentie_strafbaar_feit\": \"FEIT-2\" },\n    { \"referentie_sanctie\": \"SANC-001\", \"referentie_strafbaar_feit\": \"FEIT-4\" }\n  ],\n  \"menselijke_opvolging\": [\n    { \"id\": \"1\", \"opmerking\": \"Geboortedatum: het vonnis vermeldt 'geboren op 15-08-2008 1979 te Wilnis'; vermoedelijk is 15-08-1979 de correcte geboortedatum (geboortejaar 2008 is onverenigbaar met het dienstverband vanaf 01-07-2011). Verifieer de geboortedatum; indicatie_minderjarig is op basis van 1979 als false ingevuld.\" },\n    { \"id\": \"2\", \"opmerking\": \"Geslacht: de voornaam 'Loïs' suggereert een vrouw, maar het vonnis gebruikt consequent mannelijke vormen ('hij', 'zijn') voor de veroordeelde; het veld geslacht ontbreekt in het template, verifieer het geslacht.\" },\n    { \"id\": \"3\", \"opmerking\": \"Parketnummer staat in het vonnis als '02/821099-18' (tevens zaaknummer '02-821099-18') en is genormaliseerd naar '0282109918'; verifieer het gewenste formaat.\" },\n    { \"id\": \"4\", \"opmerking\": \"Adres veroordeelde 'Alyssadreef 2, 5278 TR Well L': controleer de combinatie postcode/woonplaats (voor Well (L) wordt doorgaans een andere postcode gehanteerd) en of de woonplaats 'Well L' of 'Well' moet zijn.\" },\n    { \"id\": \"5\", \"opmerking\": \"soort_sanctie 'TS' (taakstraf) is een aangenomen code; verifieer de exacte code in SYSDA-tabel TSRTBESLRI (documentatie pg 46).\" },\n    { \"id\": \"6\", \"opmerking\": \"Voor de bewezenverklaarde/strafbare feiten (1, 2 en 4) is als beslissing code '?' met omschrijving 'Strafbaar' overgenomen conform tabel incident_beslissing; verifieer de definitieve code.\" },\n    { \"id\": \"7\", \"opmerking\": \"Wetsartikel 284 Sr (afdreiging) bij feit 3 is afgeleid uit de context; de volledige tenlastelegging (bijlage I) is niet in de aangeleverde tekst opgenomen, verifieer het wetsartikel.\" },\n    { \"id\": \"8\", \"opmerking\": \"Feit 2: de ten laste gelegde periode (24-12-2014 t/m 17-06-2015) wijkt af van de bewezenverklaarde periode (01-01-2015 t/m 17-06-2015); bevestig welke periode geregistreerd moet worden.\" },\n    { \"id\": \"9\", \"opmerking\": \"Locaties overgenomen uit de bewezenverklaring: 'Usquert, gemeente Hilvarenbeek' (feiten 1 en 2) en 'Nieuwendijk, gemeente Bladel' (feit 4); de combinatie Usquert/Hilvarenbeek oogt geografisch afwijkend, verifieer plaats- en gemeentenamen.\" },\n    { \"id\": \"10\", \"opmerking\": \"datum_zitting is gevuld met 26-03-2024 (datum inhoudelijke behandeling ter zitting); bevestig dat niet de uitspraakzitting van 09-04-2024 bedoeld is.\" },\n    { \"id\": \"11\", \"opmerking\": \"soort_rechtsprekend_forum is beschrijvend gevuld ('Rechtbank') en kanton is leeg gelaten; SYSDA-tabellen TFORUM/TINSTANTIE (documentatie pg 45) zijn niet beschikbaar, verifieer de codes.\" },\n    { \"id\": \"12\", \"opmerking\": \"De benadeelde partij Faye van der Zijl is niet-ontvankelijk verklaard in zijn vordering (EUR 27.381,37 plus wettelijke rente); er is geen schadevergoedingsmaatregel opgelegd, bevestig dat hiervoor geen sanctie geregistreerd moet worden.\" },\n    { \"id\": \"13\", \"opmerking\": \"Dümmen Orange B.V. is als slachtoffer opgenomen als rechtspersoon; bevestig of rechtspersonen in de slachtoffersgroep thuishoren en hoe de naamslag moet zijn.\" },\n    { \"id\": \"14\", \"opmerking\": \"Raf van Mook wordt in het vonnis genoemd als (mogelijk) deelnemer aan een overgenomen/beluisterd telefoongesprek; beoordeel of ook hij als slachtoffer geregistreerd moet worden.\" },\n    { \"id\": \"15\", \"opmerking\": \"De identificatiecodes 'SANC-001' en 'FEIT-1' t/m 'FEIT-4' zijn door de verwerker gegenereerd omdat het template bij strafbare feiten geen identificatiecode voorziet; bevestig de coderingsconventie.\" },\n    { \"id\": \"16\", \"opmerking\": \"De taakstraf is geheel voorwaardelijk met alleen een algemene voorwaarde (geen bijzondere voorwaarden, geen toezicht reclassering); de toezichtgroep is daarom leeg gelaten, bevestig.\" },\n    { \"id\": \"17\", \"opmerking\": \"Het sanctiedeel 'Uit te voeren' is met aantal 0 geregistreerd (geheel voorwaardelijke straf); bevestig dat dit conform conventie is.\" },\n    { \"id\": \"18\", \"opmerking\": \"uitvaardigende_instantie is bij alle wetsartikelen leeg gelaten omdat de juiste mapping niet beschikbaar is; vul deze alsnog in.\" },\n    { \"id\": \"19\", \"opmerking\": \"De officier van justitie vorderde subsidiair 30 dagen vervangende hechtenis; de rechtbank heeft geen vervangende sanctie opgelegd (vervangende_sanctie = null), bevestig.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:2347",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-04-09",
+    "datum_publicatie": "2024-04-09",
+    "parketnummer": "0282109918",
+    "veroordeelde_achternaam": "Rooij",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Loïs",
+    "veroordeelde_voorletters": "L.",
+    "straatnaam": "Alyssadreef",
+    "huisnummer": "2",
+    "postcode": "5278 TR",
+    "woonplaats": "Well L",
+    "verdachten": [
+      {
+        "voornamen": "Loïs",
+        "voorvoegsel": "van",
+        "achternaam": "Rooij"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Faye",
+        "voorvoegsel": "van der",
+        "achternaam": "Zijl",
+        "rol": "directeur/eigenaar van Dümmen Orange B.V., benadeelde partij, doelwit van de (poging tot) afdreiging (feit 3) en van wie de inloggegevens zijn gebruikt bij de computervredebreuk (feiten 1 en 2)"
+      },
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Dümmen Orange B.V.",
+        "rol": "werkgever van de veroordeelde, rechtspersoon in wiens geautomatiseerde werken (web e-mailserver en telefooncentrale) werd binnengedrongen (feiten 1, 2 en 4), aangifte namens het bedrijf gedaan door medewerkster Norah Woudenberg-Steenbakkers"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": null,
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-04-09",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": "",
+        "datum_zitting": "2024-03-26",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-001",
+        "volgnummer": "1",
+        "soort_sanctie": "TS",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [
+              {
+                "aantal": 1,
+                "eenheid": {
+                  "code": "05",
+                  "omschrijving": "Jaren"
+                }
+              }
+            ],
+            "omschrijving": "Algemene voorwaarde: verdachte mag zich voor het einde van de proeftijd niet schuldig maken aan een strafbaar feit"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            },
+            "schadevergoedingsmaatregel": []
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            },
+            "schadevergoedingsmaatregel": []
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            },
+            "schadevergoedingsmaatregel": []
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "14-05-2017 t/m 29-06-2018",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Usquert",
+                "plaats": {
+                  "naam": "Usquert"
+                },
+                "gemeente": {
+                  "naam": "Hilvarenbeek"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "computervredebreuk, terwijl de dader vervolgens gegevens die zijn opgeslagen, worden verwerkt en worden overgedragen door middel van het geautomatiseerd werk waarin hij zich wederrechtelijk bevindt, voor zichzelf overneemt, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "138ab",
+                "omschrijving": "computervredebreuk (opzettelijk en wederrechtelijk binnendringen in een geautomatiseerd werk), Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "139d",
+                "omschrijving": "computervredebreuk (overnemen van gegevens uit een geautomatiseerd werk waarin de dader zich wederrechtelijk bevindt), Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "01-01-2015 t/m 17-06-2015",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Usquert",
+                "plaats": {
+                  "naam": "Usquert"
+                },
+                "gemeente": {
+                  "naam": "Hilvarenbeek"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "computervredebreuk, terwijl de dader vervolgens gegevens die zijn opgeslagen, worden verwerkt en worden overgedragen door middel van het geautomatiseerd werk waarin hij zich wederrechtelijk bevindt, voor zichzelf overneemt, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "138ab",
+                "omschrijving": "computervredebreuk (opzettelijk en wederrechtelijk binnendringen in een geautomatiseerd werk), Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "139d",
+                "omschrijving": "computervredebreuk (overnemen van gegevens uit een geautomatiseerd werk waarin de dader zich wederrechtelijk bevindt), Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "26-06-2018 t/m 29-06-2018",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-3",
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "afdreiging (poging daartoe) - verdachte heeft geprobeerd Faye van der Zijl te chanteren",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "284",
+                "omschrijving": "afdreiging, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "",
+        "pleegtijdstip": "",
+        "pleegperiode": "06-06-2018 t/m 07-02-2019",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Nieuwendijk",
+                "plaats": {
+                  "naam": "Nieuwendijk"
+                },
+                "gemeente": {
+                  "naam": "Bladel"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-4",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "met het oogmerk dat daarmee een misdrijf als bedoeld in artikel 138ab, eerste lid, 138b of 139c van het Wetboek van Strafrecht wordt gepleegd, een computerwachtwoord, toegangscode of een daarmee vergelijkbaar gegeven waardoor toegang kan worden verkregen tot een geautomatiseerd werk of een deel daarvan, voorhanden hebben, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "139c",
+                "omschrijving": "voorhanden hebben van computerwachtwoorden of toegangscodes met oogmerk om computervredebreuk of daarmee vergelijkbaar misdrijf te plegen, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-001",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANC-001",
+        "referentie_strafbaar_feit": "FEIT-2"
+      },
+      {
+        "referentie_sanctie": "SANC-001",
+        "referentie_strafbaar_feit": "FEIT-4"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum: het vonnis vermeldt 'geboren op 15-08-2008 1979 te Wilnis'; vermoedelijk is 15-08-1979 de correcte geboortedatum (geboortejaar 2008 is onverenigbaar met het dienstverband vanaf 01-07-2011). Verifieer de geboortedatum; indicatie_minderjarig is op basis van 1979 als false ingevuld."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht: de voornaam 'Loïs' suggereert een vrouw, maar het vonnis gebruikt consequent mannelijke vormen ('hij', 'zijn') voor de veroordeelde; het veld geslacht ontbreekt in het template, verifieer het geslacht."
+      },
+      {
+        "id": "3",
+        "opmerking": "Parketnummer staat in het vonnis als '02/821099-18' (tevens zaaknummer '02-821099-18') en is genormaliseerd naar '0282109918'; verifieer het gewenste formaat."
+      },
+      {
+        "id": "4",
+        "opmerking": "Adres veroordeelde 'Alyssadreef 2, 5278 TR Well L': controleer de combinatie postcode/woonplaats (voor Well (L) wordt doorgaans een andere postcode gehanteerd) en of de woonplaats 'Well L' of 'Well' moet zijn."
+      },
+      {
+        "id": "5",
+        "opmerking": "soort_sanctie 'TS' (taakstraf) is een aangenomen code; verifieer de exacte code in SYSDA-tabel TSRTBESLRI (documentatie pg 46)."
+      },
+      {
+        "id": "6",
+        "opmerking": "Voor de bewezenverklaarde/strafbare feiten (1, 2 en 4) is als beslissing code '?' met omschrijving 'Strafbaar' overgenomen conform tabel incident_beslissing; verifieer de definitieve code."
+      },
+      {
+        "id": "7",
+        "opmerking": "Wetsartikel 284 Sr (afdreiging) bij feit 3 is afgeleid uit de context; de volledige tenlastelegging (bijlage I) is niet in de aangeleverde tekst opgenomen, verifieer het wetsartikel."
+      },
+      {
+        "id": "8",
+        "opmerking": "Feit 2: de ten laste gelegde periode (24-12-2014 t/m 17-06-2015) wijkt af van de bewezenverklaarde periode (01-01-2015 t/m 17-06-2015); bevestig welke periode geregistreerd moet worden."
+      },
+      {
+        "id": "9",
+        "opmerking": "Locaties overgenomen uit de bewezenverklaring: 'Usquert, gemeente Hilvarenbeek' (feiten 1 en 2) en 'Nieuwendijk, gemeente Bladel' (feit 4); de combinatie Usquert/Hilvarenbeek oogt geografisch afwijkend, verifieer plaats- en gemeentenamen."
+      },
+      {
+        "id": "10",
+        "opmerking": "datum_zitting is gevuld met 26-03-2024 (datum inhoudelijke behandeling ter zitting); bevestig dat niet de uitspraakzitting van 09-04-2024 bedoeld is."
+      },
+      {
+        "id": "11",
+        "opmerking": "soort_rechtsprekend_forum is beschrijvend gevuld ('Rechtbank') en kanton is leeg gelaten; SYSDA-tabellen TFORUM/TINSTANTIE (documentatie pg 45) zijn niet beschikbaar, verifieer de codes."
+      },
+      {
+        "id": "12",
+        "opmerking": "De benadeelde partij Faye van der Zijl is niet-ontvankelijk verklaard in zijn vordering (EUR 27.381,37 plus wettelijke rente); er is geen schadevergoedingsmaatregel opgelegd, bevestig dat hiervoor geen sanctie geregistreerd moet worden."
+      },
+      {
+        "id": "13",
+        "opmerking": "Dümmen Orange B.V. is als slachtoffer opgenomen als rechtspersoon; bevestig of rechtspersonen in de slachtoffersgroep thuishoren en hoe de naamslag moet zijn."
+      },
+      {
+        "id": "14",
+        "opmerking": "Raf van Mook wordt in het vonnis genoemd als (mogelijk) deelnemer aan een overgenomen/beluisterd telefoongesprek; beoordeel of ook hij als slachtoffer geregistreerd moet worden."
+      },
+      {
+        "id": "15",
+        "opmerking": "De identificatiecodes 'SANC-001' en 'FEIT-1' t/m 'FEIT-4' zijn door de verwerker gegenereerd omdat het template bij strafbare feiten geen identificatiecode voorziet; bevestig de coderingsconventie."
+      },
+      {
+        "id": "16",
+        "opmerking": "De taakstraf is geheel voorwaardelijk met alleen een algemene voorwaarde (geen bijzondere voorwaarden, geen toezicht reclassering); de toezichtgroep is daarom leeg gelaten, bevestig."
+      },
+      {
+        "id": "17",
+        "opmerking": "Het sanctiedeel 'Uit te voeren' is met aantal 0 geregistreerd (geheel voorwaardelijke straf); bevestig dat dit conform conventie is."
+      },
+      {
+        "id": "18",
+        "opmerking": "uitvaardigende_instantie is bij alle wetsartikelen leeg gelaten omdat de juiste mapping niet beschikbaar is; vul deze alsnog in."
+      },
+      {
+        "id": "19",
+        "opmerking": "De officier van justitie vorderde subsidiair 30 dagen vervangende hechtenis; de rechtbank heeft geen vervangende sanctie opgelegd (vervangende_sanctie = null), bevestig."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 5464015,
+    "output_tokens": 1826
+  },
+  "error": null
+}

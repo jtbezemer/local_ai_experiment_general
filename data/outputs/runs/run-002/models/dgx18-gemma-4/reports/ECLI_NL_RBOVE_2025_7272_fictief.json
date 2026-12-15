@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBOVE_2025_7272_fictief",
+  "source_file": "ECLI_NL_RBOVE_2025_7272_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 58611,
+    "output_tokens": 493
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "84.267243.24",
+      "actual": "84.267243.24"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "The candidate captures the core case identifiers and fine amount, but materially diverges on sanction status, legal provisions, parties, ambiguous location data, reference integrity, and required human-review notes.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, court, case number, and dates match. However, it asserts ambiguous address details, omits two corporate defendants and the State as victim, misallocates the surname prefix, and replaces 'Meervoudige kamer' with 'Rechtbank'."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records the sole EUR 46,000 fine without conditions or replacement sanction; euros are monetarily equivalent to the expected eurocents. However, it incorrectly labels the sanction part 'Uitgevoerd' rather than 'Totaal' and sets immediate enforceability to false instead of null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Captures the basic tax offense and period, but omits commission by a legal person and repeated commission from the qualification. It miscites AWR as Awir, omits Sr 23, 51, and 57, asserts a specific offense date, and resolves uncertain locations without support."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The sanction reference resolves internally, but the offense reference does not because the offense lacks an identification code. The required empty related-case field is missing; empty enforcement and payment-link arrays are otherwise consistent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "Provides parseable JSON content and two review notes, but omits required related-case and incident payment-plan fields. Its address note understates the ambiguity, and it omits review of legal-person registration, multiple hearings, acquittal of co-perpetration, filing-date discrepancies, code uncertainty, corporate names, and the distinction between fiscal loss and sanctions."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"The candidate captures the core case identifiers and fine amount, but materially diverges on sanction status, legal provisions, parties, ambiguous location data, reference integrity, and required human-review notes.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, court, case number, and dates match. However, it asserts ambiguous address details, omits two corporate defendants and the State as victim, misallocates the surname prefix, and replaces 'Meervoudige kamer' with 'Rechtbank'.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records the sole EUR 46,000 fine without conditions or replacement sanction; euros are monetarily equivalent to the expected eurocents. However, it incorrectly labels the sanction part 'Uitgevoerd' rather than 'Totaal' and sets immediate enforceability to false instead of null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Captures the basic tax offense and period, but omits commission by a legal person and repeated commission from the qualification. It miscites AWR as Awir, omits Sr 23, 51, and 57, asserts a specific offense date, and resolves uncertain locations without support.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The sanction reference resolves internally, but the offense reference does not because the offense lacks an identification code. The required empty related-case field is missing; empty enforcement and payment-link arrays are otherwise consistent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"Provides parseable JSON content and two review notes, but omits required related-case and incident payment-plan fields. Its address note understates the ambiguity, and it omits review of legal-person registration, multiple hearings, acquittal of co-perpetration, filing-date discrepancies, code uncertainty, corporate names, and the distinction between fiscal loss and sanctions.\"\n    }\n  ]\n}"
+  }
+}

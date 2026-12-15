@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBOBR_2025_489_fictief",
+  "source_file": "ECLI_NL_RBOBR_2025_489_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 75688,
+    "output_tokens": 640
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "01.293830.24",
+      "actual": "0129383024"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures the main case metadata, fine amounts, and two offense labels, but omits substantial required information and introduces incorrect replacement-sanction types and unsupported codes. Sanction relationships and most human-review requirements are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, dates, address, and procedure are largely correct. The surname and prefix are incorrectly combined, initials are missing, birth information and gender are omitted, and Alexander van der Berg is absent. The hearing date and single-judge designation are incomplete."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The fine amounts, conditional amount, probation period, and replacement durations are captured. However, replacement detention is incorrectly labeled imprisonment. Executable fine parts, conditions, three-day gijzeling, civil award, and costs order are missing. Immediate enforceability is asserted without support, and compensation details are misplaced and incomplete."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Both offenses and their principal statutory articles are identified. They are incorrectly grouped into one incident with a shared time, lack identifiers and required flags, and omit the detailed sexual-intimidation qualification and seven additional statutory provisions. Decision code 45 differs from the expected unresolved code."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "All explicit sanction-to-offense links and the related-case field are missing. The compensation payment-discharge relationship is not recorded. A generic request to check links does not supply the required references."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The answer has a broadly recognizable JSON structure but omits numerous required fields, uses a misspelled prefix field, and places compensation details at the wrong level. Its two review notes do not address the expected date conflict, incomplete birth data, conditional replacement detention, duplicate compensation recovery, uncertain codes, costs, approximate timing, inferred indicators, or appeal waiver."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures the main case metadata, fine amounts, and two offense labels, but omits substantial required information and introduces incorrect replacement-sanction types and unsupported codes. Sanction relationships and most human-review requirements are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, dates, address, and procedure are largely correct. The surname and prefix are incorrectly combined, initials are missing, birth information and gender are omitted, and Alexander van der Berg is absent. The hearing date and single-judge designation are incomplete.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The fine amounts, conditional amount, probation period, and replacement durations are captured. However, replacement detention is incorrectly labeled imprisonment. Executable fine parts, conditions, three-day gijzeling, civil award, and costs order are missing. Immediate enforceability is asserted without support, and compensation details are misplaced and incomplete.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Both offenses and their principal statutory articles are identified. They are incorrectly grouped into one incident with a shared time, lack identifiers and required flags, and omit the detailed sexual-intimidation qualification and seven additional statutory provisions. Decision code 45 differs from the expected unresolved code.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"All explicit sanction-to-offense links and the related-case field are missing. The compensation payment-discharge relationship is not recorded. A generic request to check links does not supply the required references.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The answer has a broadly recognizable JSON structure but omits numerous required fields, uses a misspelled prefix field, and places compensation details at the wrong level. Its two review notes do not address the expected date conflict, incomplete birth data, conditional replacement detention, duplicate compensation recovery, uncertain codes, costs, approximate timing, inferred indicators, or appeal waiver.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2025_3524_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:01:38.284408+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBMNE:2025:3524\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n  \"datum_uitspraak\": \"2025-07-18\",\n  \"datum_publicatie\": \"2025-08-13\",\n  \"parketnummer\": \"\",\n  \"veroordeelde_achternaam\": \"Janse\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Tessa\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"Hendrik-Ido-Ambacht\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Tessa\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Janse\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Ontnemingszaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Inkomend\"\n  },\n  \"kader_buitenlandse_zaak\": null,\n  \"land\": null,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"VRIJSP\",\n        \"omschrijving\": \"Vrijspraak\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2025-07-18\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2025-07-09\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"EMG\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Educatieve Maatregel Gedrag en verkeer (EMG)\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 1,\n            \"eenheid\": {\n              \"code\": \"01\",\n              \"omschrijving\": \"Uren\"\n            }\n          }\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"A1\",\n              \"plaats\": {\n                \"naam\": \"\"\n              },\n              \"gemeente\": {\n                \"naam\": \"\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"7\",\n            \"omschrijving\": \"Schuldigverklaring zonder oplegging van straf of maatregel\"\n          },\n          \"kwalificatie\": \"Rijgedrag leidend tot rijongeschiktheid (snelheid, afstand, telefoongebruik, links rijden)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Art. 130/131 Wegenverkeerswet 1994\",\n              \"omschrijving\": \"Wegenverkeerswet 1994\",\n              \"uitvaardigende_instantie\": \"Overheid\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"De zaak is een bestuursrechtelijke procedure (EMG), maar de JSON template is primair gericht op strafrecht. De velden voor 'veroordeelde' en 'sanctie' zijn ingevuld op basis van de bestuursrechtelijke opgelegde maatregel.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Type zaak is gemapt als 'Ontnemingszaak' (02) omdat de template geen specifieke code heeft voor 'Bestuursrechtelijke maatregel'. Dit is een inconsistentie tussen document en template.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Check of 'EMG' als soort_sanctie correct wordt behandeld in het systeem, aangezien dit geen standaard strafrechtelijke sanctie is.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2025:3524",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2025-07-18",
+    "datum_publicatie": "2025-08-13",
+    "parketnummer": "",
+    "veroordeelde_achternaam": "Janse",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Tessa",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Hendrik-Ido-Ambacht",
+    "verdachten": [
+      {
+        "voornamen": "Tessa",
+        "voorvoegsel": "",
+        "achternaam": "Janse"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": {
+      "code": "01",
+      "omschrijving": "Inkomend"
+    },
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "VRIJSP",
+          "omschrijving": "Vrijspraak"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2025-07-18",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "kanton": null,
+        "datum_zitting": "2025-07-09",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "EMG",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Educatieve Maatregel Gedrag en verkeer (EMG)",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "A1",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "7",
+              "omschrijving": "Schuldigverklaring zonder oplegging van straf of maatregel"
+            },
+            "kwalificatie": "Rijgedrag leidend tot rijongeschiktheid (snelheid, afstand, telefoongebruik, links rijden)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Art. 130/131 Wegenverkeerswet 1994",
+                "omschrijving": "Wegenverkeerswet 1994",
+                "uitvaardigende_instantie": "Overheid"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De zaak is een bestuursrechtelijke procedure (EMG), maar de JSON template is primair gericht op strafrecht. De velden voor 'veroordeelde' en 'sanctie' zijn ingevuld op basis van de bestuursrechtelijke opgelegde maatregel."
+      },
+      {
+        "id": "2",
+        "opmerking": "Type zaak is gemapt als 'Ontnemingszaak' (02) omdat de template geen specifieke code heeft voor 'Bestuursrechtelijke maatregel'. Dit is een inconsistentie tussen document en template."
+      },
+      {
+        "id": "3",
+        "opmerking": "Check of 'EMG' als soort_sanctie correct wordt behandeld in het systeem, aangezien dit geen standaard strafrechtelijke sanctie is."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 55714,
+    "output_tokens": 498
+  },
+  "error": null
+}

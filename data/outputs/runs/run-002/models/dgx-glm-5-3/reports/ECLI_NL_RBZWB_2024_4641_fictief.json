@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_4641_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_4641_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 2333157,
+    "output_tokens": 1108
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/324469-21",
+      "actual": "02/324469-21"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case metadata, non-admissibility outcome, and three incident periods, but omits both required sanction records and two victim entries, incorrectly populates offense qualifications and applied criminal law, and misstates the seizure indicator.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Case identifiers, dates, defendant, and empty convicted-person/address fields match. Emma Wooning and Mara Lathrope are missing from the victims array, Lisa's prefix 'die' is removed, and the forum should be 'Meervoudige kamer'."
+      },
+      {
+        "name": "Sanctions",
+        "score": 1.0,
+        "rationale": "The sanctions array omits both withdrawal from circulation and return of seized property to the defendant's heirs. Follow-up notes correctly describe their item references, but do not replace the required structured records."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "All three incidents are separated correctly, with matching periods, non-admissibility decisions, and empty statutory provisions. However, alleged conduct is incorrectly entered as judicial qualifications, applied criminal law should remain null, and the main decision code should be null pending mapping review."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Empty related-case and sanction-link arrays match. Family relationships and seized-item references are largely preserved in text, although the missing beneficiary entries and sanction records leave these references incompletely represented."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes most required fields and flags missing annexes, uncertain names, birth data, decision mapping, and rejected compensation claims. Nevertheless, the seizure indicator is incorrectly false, several ambiguities are resolved through unsupported assumptions, and review notes do not remedy missing structured records."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case metadata, non-admissibility outcome, and three incident periods, but omits both required sanction records and two victim entries, incorrectly populates offense qualifications and applied criminal law, and misstates the seizure indicator.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Case identifiers, dates, defendant, and empty convicted-person/address fields match. Emma Wooning and Mara Lathrope are missing from the victims array, Lisa's prefix 'die' is removed, and the forum should be 'Meervoudige kamer'.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 1,\n      \"rationale\": \"The sanctions array omits both withdrawal from circulation and return of seized property to the defendant's heirs. Follow-up notes correctly describe their item references, but do not replace the required structured records.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"All three incidents are separated correctly, with matching periods, non-admissibility decisions, and empty statutory provisions. However, alleged conduct is incorrectly entered as judicial qualifications, applied criminal law should remain null, and the main decision code should be null pending mapping review.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Empty related-case and sanction-link arrays match. Family relationships and seized-item references are largely preserved in text, although the missing beneficiary entries and sanction records leave these references incompletely represented.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes most required fields and flags missing annexes, uncertain names, birth data, decision mapping, and rejected compensation claims. Nevertheless, the seizure indicator is incorrectly false, several ambiguities are resolved through unsupported assumptions, and review notes do not remedy missing structured records.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2025_3524_fictief",
+  "source_file": "ECLI_NL_RBMNE_2025_3524_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 43158,
+    "output_tokens": 343
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": null,
+      "actual": ""
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "The answer preserves the correct court metadata and empty criminal-sanction, offense, and reference arrays, and recognizes that the matter belongs in administrative processing. However, it assigns incorrect criminal classifications and several incorrect default values, and omits important identity uncertainties and administrative procedural details from human follow-up.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "ECLI, court, dates, procedure, and empty personal fields match. Parketnummer is an empty string rather than null, and the case is incorrectly classified as Strafzaak."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly leaves sanctions empty and explains that the CBR-imposed EMG is not a criminal sanction imposed by the court."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Correctly records no criminal offenses or criminal decisions, but incorrectly assigns Volwassenenstrafrecht instead of leaving the applicable criminal-law classification null."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "Related-case and sanction-link arrays correctly remain empty. The administrative case number is mentioned for alternative registration rather than treated as a criminal case reference."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes the required fields and flags administrative routing and classification limitations. However, follow-up omits the conflicting identity and representation information, missing demographic details, hearing date and location, and CBR decision dates. Several expected empty or null values are replaced with false or unsupported classifications."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"The answer preserves the correct court metadata and empty criminal-sanction, offense, and reference arrays, and recognizes that the matter belongs in administrative processing. However, it assigns incorrect criminal classifications and several incorrect default values, and omits important identity uncertainties and administrative procedural details from human follow-up.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"ECLI, court, dates, procedure, and empty personal fields match. Parketnummer is an empty string rather than null, and the case is incorrectly classified as Strafzaak.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly leaves sanctions empty and explains that the CBR-imposed EMG is not a criminal sanction imposed by the court.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records no criminal offenses or criminal decisions, but incorrectly assigns Volwassenenstrafrecht instead of leaving the applicable criminal-law classification null.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"Related-case and sanction-link arrays correctly remain empty. The administrative case number is mentioned for alternative registration rather than treated as a criminal case reference.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes the required fields and flags administrative routing and classification limitations. However, follow-up omits the conflicting identity and representation information, missing demographic details, hearing date and location, and CBR decision dates. Several expected empty or null values are replaced with false or unsupported classifications.\"\n    }\n  ]\n}"
+  }
+}

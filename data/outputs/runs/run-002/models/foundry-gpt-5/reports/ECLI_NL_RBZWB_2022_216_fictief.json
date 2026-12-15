@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2022_216_fictief",
+  "source_file": "ECLI_NL_RBZWB_2022_216_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 106496,
+    "output_tokens": 1421
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/216585-20",
+      "actual": "02/216585-20"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the main case details, prison terms, compensation amounts, and existing sanction links, but omits four sanctions, the primary-charge acquittal, several legal provisions, and important uncertainty handling.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, address, and named victims largely match. Birth and sex fields are omitted, minority status is incorrectly asserted as false, and criminal seizure is incorrectly marked false."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records the 30-month sentence, two-month enforcement sentence, compensation totals, and 330/35-day detention durations. Omits evidence retention, confiscation, both civil payment orders, pretrial-detention deduction, several sanction parts, payment-offset conditions, and Nadia's separate material-damage components."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Captures both convicted offenses and their principal statutes, but omits the attempted-manslaughter acquittal, merges distinct incidents and date scopes, and omits concurrence and articles Sr 55, 36f, 36b, and 36c."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.5,
+        "rationale": "Existing sanction-to-offense links and the enforcement case number are correct and internally consistent. Links for the omitted civil payment orders and their compensation equivalence are absent; the related case's court is asserted where the outline leaves it unknown."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Provides valid JSON and useful review flags for birth data, case-number inconsistency, names, interest, and detention deduction. However, required fields and sanctions are missing, compensation details are nested differently, and review of sex, detention address, inconsistent offense location, missing appendices, and payment double-counting is absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the main case details, prison terms, compensation amounts, and existing sanction links, but omits four sanctions, the primary-charge acquittal, several legal provisions, and important uncertainty handling.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, address, and named victims largely match. Birth and sex fields are omitted, minority status is incorrectly asserted as false, and criminal seizure is incorrectly marked false.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records the 30-month sentence, two-month enforcement sentence, compensation totals, and 330/35-day detention durations. Omits evidence retention, confiscation, both civil payment orders, pretrial-detention deduction, several sanction parts, payment-offset conditions, and Nadia's separate material-damage components.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Captures both convicted offenses and their principal statutes, but omits the attempted-manslaughter acquittal, merges distinct incidents and date scopes, and omits concurrence and articles Sr 55, 36f, 36b, and 36c.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3.5,\n      \"rationale\": \"Existing sanction-to-offense links and the enforcement case number are correct and internally consistent. Links for the omitted civil payment orders and their compensation equivalence are absent; the related case's court is asserted where the outline leaves it unknown.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Provides valid JSON and useful review flags for birth data, case-number inconsistency, names, interest, and detention deduction. However, required fields and sanctions are missing, compensation details are nested differently, and review of sex, detention address, inconsistent offense location, missing appendices, and payment double-counting is absent.\"\n    }\n  ]\n}"
+  }
+}

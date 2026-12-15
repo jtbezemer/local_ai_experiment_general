@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief (1)",
+  "source_file": "ECLI_NL_GHAMS_2020_169_fictief (1).pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 61131,
+    "output_tokens": 512
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001118-19",
+      "actual": "23-001118-19"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures the core case metadata, incident, and EUR 100 compensation measure with two days of gijzeling, but omits the separate civil obligation and substantial conditions, miscodes the offense, leaves references unresolved, and fails to flag the principal uncertainties.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, ECLI, case number, dates, and address match. Defendant and victim names are incorrectly split, initials and sex are missing, the forum is imprecise, and adult criminal law and non-minority are asserted despite the expected uncertainty."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records EUR 100 and two days of gijzeling, but omits the civil compensation obligation, total sanction parts, reciprocal payment discharge, continued liability after gijzeling, and civil claim disposition and costs. The claim component incorrectly shows EUR 0.00 and compensation details are misplaced structurally."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "The incident date, location, and broad insult qualification match, but the offense decision is incorrectly coded and lacks its identifier. Only article 9a Sr is included, with an incorrect description; the other six expected provisions are absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "The only sanction-to-offense link references an offense identifier that is never defined. The civil obligation link and related-case field are missing, and follow-up does not clearly establish the scope of case A or the exclusion of the other proceedings and overturned sanctions."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The answer contains parseable JSON within a code fence and many expected sections, but omits required fields and major structural elements. Follow-up partially mentions the prior imprisonment and gijzeling but misses birth-data ambiguity, address inconsistency, decision-code tension, duplicate-payment safeguards, and legal-provision mapping."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures the core case metadata, incident, and EUR 100 compensation measure with two days of gijzeling, but omits the separate civil obligation and substantial conditions, miscodes the offense, leaves references unresolved, and fails to flag the principal uncertainties.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, ECLI, case number, dates, and address match. Defendant and victim names are incorrectly split, initials and sex are missing, the forum is imprecise, and adult criminal law and non-minority are asserted despite the expected uncertainty.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records EUR 100 and two days of gijzeling, but omits the civil compensation obligation, total sanction parts, reciprocal payment discharge, continued liability after gijzeling, and civil claim disposition and costs. The claim component incorrectly shows EUR 0.00 and compensation details are misplaced structurally.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"The incident date, location, and broad insult qualification match, but the offense decision is incorrectly coded and lacks its identifier. Only article 9a Sr is included, with an incorrect description; the other six expected provisions are absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"The only sanction-to-offense link references an offense identifier that is never defined. The civil obligation link and related-case field are missing, and follow-up does not clearly establish the scope of case A or the exclusion of the other proceedings and overturned sanctions.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The answer contains parseable JSON within a code fence and many expected sections, but omits required fields and major structural elements. Follow-up partially mentions the prior imprisonment and gijzeling but misses birth-data ambiguity, address inconsistency, decision-code tension, duplicate-payment safeguards, and legal-provision mapping.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_4641_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-14T17:35:54.767897+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBZWB:2024:4641\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n    \"datum_uitspraak\": \"2024-07-09\",\n    \"datum_publicatie\": \"2024-07-09\",\n    \"parketnummer\": \"02/324469-21\",\n\n    \"veroordeelde_achternaam\": \"\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Hidde\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Hulst\"\n        }\n    ],\n\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Lisa\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Pelser\",\n            \"rol\": \"overleden slachtoffer van feit 1 (hulp bij zelfdoding); kind van benadeelde partij Emma Wooning (moeder/nabestaande); vermoedelijk één van de zeven genoemde personen\"\n        },\n        {\n            \"voornamen\": \"Sterre\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Hagendoorn-Dachgelder\",\n            \"rol\": \"overleden slachtoffer van feit 1 (hulp bij zelfdoding); ouder van benadeelde partij Mara Lathrope (zoon/nabestaande); vermoedelijk één van de zeven genoemde personen\"\n        }\n    ],\n\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2024-07-09\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2024-06-25\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n    \"sanctie\": [],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": null,\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"6 november 2020 tot en met 2 november 2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n                    \"kwalificatie\": \"hulp bij zelfdoding van zeven personen door aan hen de voor de zelfdoding benodigde poeder te verstrekken terwijl die zelfdoding is gevolgd\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        },\n        {\n            \"pleegdatum\": null,\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"16 januari 2020 tot en met 23 februari 2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n                    \"kwalificatie\": \"witwassen van ongeveer 75.000 euro\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        },\n        {\n            \"pleegdatum\": null,\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"16 januari 2020 tot en met 23 februari 2022\",\n            \"locatie\": [],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"48\", \"omschrijving\": \"OM niet ontvankelijk\" },\n                    \"kwalificatie\": \"meermalen niet op de voorgeschreven wijze vervoeren van gevaarlijke stoffen\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Hoofdbeslissing is 'officier van justitie niet-ontvankelijk' (artikel 69 Sr, overlijden verdachte na de zittingsdatum en voor de uitspraakdatum). Deze beslissing ontbreekt in tabel soort_beslissing; code 48 'OM niet ontvankelijk' uit de subsettabel incident_beslissing (TSRTBESLRI) is gebruikt voor beslissing_rechtspraak.soort_beslissing - laat een operator de juiste code verifiëren.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Verdachte is nergens veroordeeld (geen straf of maatregel opgelegd); daarom zijn de velden veroordeelde_* en de adresvelden leeg gelaten. Beschikbare personalia voor eventuele controle/registratie: Hidde Hulst, geboren 09-08-1985 te Teteringen, wonende Bentebaan 4, 8210BQ Castricum.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Geboorteregel verdachte bevat een onverklaard getal: 'geboren op 09-08-1985 1947 te Teteringen'. Mogelijk identificatienummer of OCR-artefact - controleer de bron-PDF.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Namen lijken OCR-vervormd: 'Lisa die Pelser' (geinterpreteerd als Lisa Pelser) en 'Sterre Hagendoorn-Dachgelder'; daarnaast staat er 'De heer Mara Lathrope' (mannelijk artikel bij ogenschijnlijk vrouwelijke naam). Verifieer exacte namen van slachtoffers en benadeelde partijen in de bron.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Feit 1 betreft zeven slachtoffers; slechts twee namen (Lisa Pelser, Sterre Hagendoorn-Dachgelder) zijn bekend via de benadeelde-partijsectie. Identiteit van de overige (vijf) slachtoffers ontbreekt in de aangeleverde pagina's - controleer en vul aan.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Bijlage I met de volledige tenlastelegging is niet aangeleverd; daarom zijn de wetsartikelen leeg gelaten. Laat de tenlastelegging opvragen en de wetsartikelen (o.a. hulp bij zelfdoding, witwassen, vervoer gevaarlijke stoffen) verifiëren.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Parketnummer '02/324469-21' telt 12 tekens terwijl de veldspecificatie AN10 is - controleer de gewenste notatie.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"Beslagbeslissingen (teruggave aan de erven van nummers 3, 4, 5 en 6; onttrekking aan het verkeer van nummers 1 en 7 tot en met 14) zijn niet als sanctie geregistreerd (categorie 'beslissing t.a.v. beslag'). De beslaglijst met omschrijvingen van de voorwerpen ontbreekt in de aangelevering - controleer de verwerking en omschrijvingen.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Indicatie_strafrechtelijk_beslag is op basis van de hint 'openstaand bedrag' op false gezet: geen geldelijke sanctie en beide vorderingen van benadeelde partijen niet-ontvankelijk. Er is wel fysiek beslag aanwezig - controleer of dit apart geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"Vorderingen benadeelde partijen: Emma Wooning 24.258,36 (4.258,36 materieel + 20.000,00 affectieschade) en Mara Lathrope 16.167,00 (1.167,00 materieel + 15.000,00 affectieschade); beide niet-ontvankelijk verklaard en verwezen naar de burgerlijke rechter. Geen schadevergoedingsmaatregel opgelegd - controleer of deze bedragen alsnog geregistreerd moeten worden.\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"Pleeglocaties van de feiten zijn nergens vermeld in de aangeleverde pagina's (zittingsplaats Breda is niet de pleeglocatie); de locatiegroep per feit is leeg gelaten - vul aan na controle van de volledige tenlastelegging.\"\n        },\n        {\n            \"id\": \"12\",\n            \"opmerking\": \"Bedrag bij feit 2 staat als 'ongeveer 75.000' zonder duidelijk valutateken in de OCR - vermoedelijk euro; verifieer het exacte bedrag en de valuta.\"\n        },\n        {\n            \"id\": \"13\",\n            \"opmerking\": \"Datum_zitting is gevuld met de datum van de inhoudelijke behandeling (25-06-2024); controleer of dit de bedoelde zittingsdatum is.\"\n        },\n        {\n            \"id\": \"14\",\n            \"opmerking\": \"soort_rechtsprekend_forum en rechtsprekende_instantie zijn als tekst gevuld ('Rechtbank' / 'Rechtbank Zeeland-West-Brabant', vonnis door de meervoudige kamer); de SYSDA-codes TFORUM en TINSTANTIE zijn nog niet vastgesteld.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:4641",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-07-09",
+    "datum_publicatie": "2024-07-09",
+    "parketnummer": "02/324469-21",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Hidde",
+        "voorvoegsel": "",
+        "achternaam": "Hulst"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Lisa",
+        "voorvoegsel": "",
+        "achternaam": "Pelser",
+        "rol": "overleden slachtoffer van feit 1 (hulp bij zelfdoding); kind van benadeelde partij Emma Wooning (moeder/nabestaande); vermoedelijk één van de zeven genoemde personen"
+      },
+      {
+        "voornamen": "Sterre",
+        "voorvoegsel": "",
+        "achternaam": "Hagendoorn-Dachgelder",
+        "rol": "overleden slachtoffer van feit 1 (hulp bij zelfdoding); ouder van benadeelde partij Mara Lathrope (zoon/nabestaande); vermoedelijk één van de zeven genoemde personen"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "48",
+          "omschrijving": "OM niet ontvankelijk"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-07-09",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": null,
+        "datum_zitting": "2024-06-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "6 november 2020 tot en met 2 november 2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "hulp bij zelfdoding van zeven personen door aan hen de voor de zelfdoding benodigde poeder te verstrekken terwijl die zelfdoding is gevolgd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "16 januari 2020 tot en met 23 februari 2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "witwassen van ongeveer 75.000 euro",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "16 januari 2020 tot en met 23 februari 2022",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "48",
+              "omschrijving": "OM niet ontvankelijk"
+            },
+            "kwalificatie": "meermalen niet op de voorgeschreven wijze vervoeren van gevaarlijke stoffen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Hoofdbeslissing is 'officier van justitie niet-ontvankelijk' (artikel 69 Sr, overlijden verdachte na de zittingsdatum en voor de uitspraakdatum). Deze beslissing ontbreekt in tabel soort_beslissing; code 48 'OM niet ontvankelijk' uit de subsettabel incident_beslissing (TSRTBESLRI) is gebruikt voor beslissing_rechtspraak.soort_beslissing - laat een operator de juiste code verifiëren."
+      },
+      {
+        "id": "2",
+        "opmerking": "Verdachte is nergens veroordeeld (geen straf of maatregel opgelegd); daarom zijn de velden veroordeelde_* en de adresvelden leeg gelaten. Beschikbare personalia voor eventuele controle/registratie: Hidde Hulst, geboren 09-08-1985 te Teteringen, wonende Bentebaan 4, 8210BQ Castricum."
+      },
+      {
+        "id": "3",
+        "opmerking": "Geboorteregel verdachte bevat een onverklaard getal: 'geboren op 09-08-1985 1947 te Teteringen'. Mogelijk identificatienummer of OCR-artefact - controleer de bron-PDF."
+      },
+      {
+        "id": "4",
+        "opmerking": "Namen lijken OCR-vervormd: 'Lisa die Pelser' (geinterpreteerd als Lisa Pelser) en 'Sterre Hagendoorn-Dachgelder'; daarnaast staat er 'De heer Mara Lathrope' (mannelijk artikel bij ogenschijnlijk vrouwelijke naam). Verifieer exacte namen van slachtoffers en benadeelde partijen in de bron."
+      },
+      {
+        "id": "5",
+        "opmerking": "Feit 1 betreft zeven slachtoffers; slechts twee namen (Lisa Pelser, Sterre Hagendoorn-Dachgelder) zijn bekend via de benadeelde-partijsectie. Identiteit van de overige (vijf) slachtoffers ontbreekt in de aangeleverde pagina's - controleer en vul aan."
+      },
+      {
+        "id": "6",
+        "opmerking": "Bijlage I met de volledige tenlastelegging is niet aangeleverd; daarom zijn de wetsartikelen leeg gelaten. Laat de tenlastelegging opvragen en de wetsartikelen (o.a. hulp bij zelfdoding, witwassen, vervoer gevaarlijke stoffen) verifiëren."
+      },
+      {
+        "id": "7",
+        "opmerking": "Parketnummer '02/324469-21' telt 12 tekens terwijl de veldspecificatie AN10 is - controleer de gewenste notatie."
+      },
+      {
+        "id": "8",
+        "opmerking": "Beslagbeslissingen (teruggave aan de erven van nummers 3, 4, 5 en 6; onttrekking aan het verkeer van nummers 1 en 7 tot en met 14) zijn niet als sanctie geregistreerd (categorie 'beslissing t.a.v. beslag'). De beslaglijst met omschrijvingen van de voorwerpen ontbreekt in de aangelevering - controleer de verwerking en omschrijvingen."
+      },
+      {
+        "id": "9",
+        "opmerking": "Indicatie_strafrechtelijk_beslag is op basis van de hint 'openstaand bedrag' op false gezet: geen geldelijke sanctie en beide vorderingen van benadeelde partijen niet-ontvankelijk. Er is wel fysiek beslag aanwezig - controleer of dit apart geregistreerd moet worden."
+      },
+      {
+        "id": "10",
+        "opmerking": "Vorderingen benadeelde partijen: Emma Wooning 24.258,36 (4.258,36 materieel + 20.000,00 affectieschade) en Mara Lathrope 16.167,00 (1.167,00 materieel + 15.000,00 affectieschade); beide niet-ontvankelijk verklaard en verwezen naar de burgerlijke rechter. Geen schadevergoedingsmaatregel opgelegd - controleer of deze bedragen alsnog geregistreerd moeten worden."
+      },
+      {
+        "id": "11",
+        "opmerking": "Pleeglocaties van de feiten zijn nergens vermeld in de aangeleverde pagina's (zittingsplaats Breda is niet de pleeglocatie); de locatiegroep per feit is leeg gelaten - vul aan na controle van de volledige tenlastelegging."
+      },
+      {
+        "id": "12",
+        "opmerking": "Bedrag bij feit 2 staat als 'ongeveer 75.000' zonder duidelijk valutateken in de OCR - vermoedelijk euro; verifieer het exacte bedrag en de valuta."
+      },
+      {
+        "id": "13",
+        "opmerking": "Datum_zitting is gevuld met de datum van de inhoudelijke behandeling (25-06-2024); controleer of dit de bedoelde zittingsdatum is."
+      },
+      {
+        "id": "14",
+        "opmerking": "soort_rechtsprekend_forum en rechtsprekende_instantie zijn als tekst gevuld ('Rechtbank' / 'Rechtbank Zeeland-West-Brabant', vonnis door de meervoudige kamer); de SYSDA-codes TFORUM en TINSTANTIE zijn nog niet vastgesteld."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 2333157,
+    "output_tokens": 1108
+  },
+  "error": null
+}

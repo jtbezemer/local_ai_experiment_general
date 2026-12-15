@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_9629_fictief",
+  "source_file": "ECLI_NL_RBDHA_2020_9629_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 94671,
+    "output_tokens": 1186
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09/857035-18",
+      "actual": "09/857035-18"
+    }
+  },
+  "judge": {
+    "score": 2.4,
+    "rationale": "The candidate captures the core case metadata, 30-month prison sentence, and all seven offense outcomes, but omits four forfeitures, pretrial-detention credit, all sanction-to-offense links, victims, and several legal provisions and review requirements.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Identity, court, case number, dates, and address match. Initials, gender, and birth fields are missing; all four victim entries are omitted. Criminal seizure is incorrectly marked false, and uncertain conservatory seizure is also marked false."
+      },
+      {
+        "name": "Sanctions",
+        "score": 1.5,
+        "rationale": "Correctly records 30 months of imprisonment, but omits pretrial-detention credit and all four forfeitures, including their objects and monetary amounts. Immediate enforceability is false rather than null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Includes six punishable offenses and the acquittal with matching principal dates and places. Qualifications lose some required details, the acquitted charge omits the Czech location, and article 1 WID, article 55 WWM, and all general applicable provisions are missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Correctly leaves related cases and payment links empty, but omits every required sanction-to-offense link and all offense identifiers needed for those references."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON and useful review notes address birth ambiguity, detention address, missing forfeitures, links, and seizure uncertainty. However, required fields and substantial sanction data remain absent, and review notes omit detention-credit calculation, conflicting bank amounts, undecided seizure item 5, victim status, alias handling, and code/schema issues."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.4,\n  \"rationale\": \"The candidate captures the core case metadata, 30-month prison sentence, and all seven offense outcomes, but omits four forfeitures, pretrial-detention credit, all sanction-to-offense links, victims, and several legal provisions and review requirements.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Identity, court, case number, dates, and address match. Initials, gender, and birth fields are missing; all four victim entries are omitted. Criminal seizure is incorrectly marked false, and uncertain conservatory seizure is also marked false.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 1.5,\n      \"rationale\": \"Correctly records 30 months of imprisonment, but omits pretrial-detention credit and all four forfeitures, including their objects and monetary amounts. Immediate enforceability is false rather than null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Includes six punishable offenses and the acquittal with matching principal dates and places. Qualifications lose some required details, the acquitted charge omits the Czech location, and article 1 WID, article 55 WWM, and all general applicable provisions are missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Correctly leaves related cases and payment links empty, but omits every required sanction-to-offense link and all offense identifiers needed for those references.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON and useful review notes address birth ambiguity, detention address, missing forfeitures, links, and seizure uncertainty. However, required fields and substantial sanction data remain absent, and review notes omit detention-credit calculation, conflicting bank amounts, undecided seizure item 5, victim status, alias handling, and code/schema issues.\"\n    }\n  ]\n}"
+  }
+}

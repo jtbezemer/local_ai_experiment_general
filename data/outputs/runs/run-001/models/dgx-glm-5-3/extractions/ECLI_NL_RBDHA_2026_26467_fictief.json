@@ -1,0 +1,115 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_26467_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T13:16:59.489988+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBDHA:2026:26467\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n    \"datum_uitspraak\": \"2026-09-11\",\n    \"datum_publicatie\": \"2026-09-22\",\n    \"parketnummer\": \"0976717813\",\n\n    \"veroordeelde_achternaam\": \"Mansveld\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Milou\",\n    \"veroordeelde_voorletters\": \"M\",\n    \"straatnaam\": \"Frederiquesteeg\",\n    \"huisnummer\": \"21\",\n    \"postcode\": \"2314IL\",\n    \"woonplaats\": \"Heiloo\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Milou\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Mansveld\"\n        }\n    ],\n\n    \"slachtoffers\": [],\n\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"02\", \"omschrijving\": \"Ontnemingszaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"stroomrichting\": null,\n    \"kader_buitenlandse_zaak\": null,\n    \"land\": null,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": null,\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2026-09-11\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2026-09-11\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Parketnummer: het vonnis bevat twee parketnummers (09/767178-13 (ontneming) en 09/817921-14 (ontneming), ttz. gev.). Het veld 'parketnummer' ondersteunt één waarde; gevuld met het eerste, genormaliseerd naar '0976717813' (AN10). Bevestig welk parketnummer geregistreerd moet worden of of beide zaken apart geregistreerd dienen te worden.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Geboortedatum veroordeelde is dubbelzinnig: 'geboren op 06-11-1988 1986 te Homoet' (twee jaartallen genoemd: 1988 en 1986). Controleer de juiste geboortedatum/geboorteplaats; het geboortedatum-veld zit niet in het template maar is wel relevant voor de persoonsregistratie.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Soort beslissing: de rechtbank verklaart dat 'de zaak van rechtswege is geëindigd' (declaratoir ontnemingsvonnis na schikking art. 511c Sv, art. 6:4:18 Sv). Deze beslissing heeft geen match in de tabel soort_beslissing; veld soort_beslissing leeg gelaten. Controleer de juiste registratie door de operator.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"De veroordeelde en zijn raadsman zijn met voorafgaand bericht niet verschenen ter terechtzitting; de raadsman heeft wel per e-mailbericht van 27-08-2026 een standpunt ingenomen. Controleer de indicaties tegenspraak (nu: true) en verstek (nu: false).\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Meerdere zittingsdata in het procesverloop (16-02-2018, 05-07-2023, 28-08-2026 en 11-09-2026). datum_zitting is gevuld met 11-09-2026 (de zitting waarop het vonnis is uitgesproken). Controleer welke zittingsdatum geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"soort_rechtsprekend_forum en rechtsprekende_instantie zijn gevuld op basis van interpretatie ('Rechtbank' / 'Rechtbank Den Haag'); de SYSDA-tabellen TFORUM/TINSTANTIE zijn niet beschikbaar voor exacte mapping. Controleer de juiste codes/omschrijvingen.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Geslacht van de veroordeelde is niet expliciet vermeld; de tekst verwijst naar 'zijn raadsman' (vermoedelijk mannelijke veroordeelde), terwijl de voornaam 'Milou' zowel mannelijk als vrouwelijk kan zijn. Geslacht is niet als veld in het template opgenomen; controleer voor de persoonsregistratie.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"In dit declaratoire vonnis wordt geen sanctie of maatregel opgelegd; de schikking ( EUR 15.000,00, volledig voldaan in termijnen conform CJIB-brief 02-04-2026) is geen sanctie. Bevestig dat er geen sanctie/maatregel geregistreerd moet worden; de oorspronkelijke vordering betrof EUR 35.790,02.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Voorletters 'M' zijn afgeleid van de voornaam 'Milou' (niet expliciet vermeld in het vonnis). Postcode is overgenomen als '2314IL' zonder spatie, conform het vonnis; controleer gewenste notatie ('2314 IL').\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2026:26467",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2026-09-11",
+    "datum_publicatie": "2026-09-22",
+    "parketnummer": "0976717813",
+    "veroordeelde_achternaam": "Mansveld",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Milou",
+    "veroordeelde_voorletters": "M",
+    "straatnaam": "Frederiquesteeg",
+    "huisnummer": "21",
+    "postcode": "2314IL",
+    "woonplaats": "Heiloo",
+    "verdachten": [
+      {
+        "voornamen": "Milou",
+        "voorvoegsel": "",
+        "achternaam": "Mansveld"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": null,
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": null,
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2026-09-11",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": null,
+        "datum_zitting": "2026-09-11",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Parketnummer: het vonnis bevat twee parketnummers (09/767178-13 (ontneming) en 09/817921-14 (ontneming), ttz. gev.). Het veld 'parketnummer' ondersteunt één waarde; gevuld met het eerste, genormaliseerd naar '0976717813' (AN10). Bevestig welk parketnummer geregistreerd moet worden of of beide zaken apart geregistreerd dienen te worden."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geboortedatum veroordeelde is dubbelzinnig: 'geboren op 06-11-1988 1986 te Homoet' (twee jaartallen genoemd: 1988 en 1986). Controleer de juiste geboortedatum/geboorteplaats; het geboortedatum-veld zit niet in het template maar is wel relevant voor de persoonsregistratie."
+      },
+      {
+        "id": "3",
+        "opmerking": "Soort beslissing: de rechtbank verklaart dat 'de zaak van rechtswege is geëindigd' (declaratoir ontnemingsvonnis na schikking art. 511c Sv, art. 6:4:18 Sv). Deze beslissing heeft geen match in de tabel soort_beslissing; veld soort_beslissing leeg gelaten. Controleer de juiste registratie door de operator."
+      },
+      {
+        "id": "4",
+        "opmerking": "De veroordeelde en zijn raadsman zijn met voorafgaand bericht niet verschenen ter terechtzitting; de raadsman heeft wel per e-mailbericht van 27-08-2026 een standpunt ingenomen. Controleer de indicaties tegenspraak (nu: true) en verstek (nu: false)."
+      },
+      {
+        "id": "5",
+        "opmerking": "Meerdere zittingsdata in het procesverloop (16-02-2018, 05-07-2023, 28-08-2026 en 11-09-2026). datum_zitting is gevuld met 11-09-2026 (de zitting waarop het vonnis is uitgesproken). Controleer welke zittingsdatum geregistreerd moet worden."
+      },
+      {
+        "id": "6",
+        "opmerking": "soort_rechtsprekend_forum en rechtsprekende_instantie zijn gevuld op basis van interpretatie ('Rechtbank' / 'Rechtbank Den Haag'); de SYSDA-tabellen TFORUM/TINSTANTIE zijn niet beschikbaar voor exacte mapping. Controleer de juiste codes/omschrijvingen."
+      },
+      {
+        "id": "7",
+        "opmerking": "Geslacht van de veroordeelde is niet expliciet vermeld; de tekst verwijst naar 'zijn raadsman' (vermoedelijk mannelijke veroordeelde), terwijl de voornaam 'Milou' zowel mannelijk als vrouwelijk kan zijn. Geslacht is niet als veld in het template opgenomen; controleer voor de persoonsregistratie."
+      },
+      {
+        "id": "8",
+        "opmerking": "In dit declaratoire vonnis wordt geen sanctie of maatregel opgelegd; de schikking ( EUR 15.000,00, volledig voldaan in termijnen conform CJIB-brief 02-04-2026) is geen sanctie. Bevestig dat er geen sanctie/maatregel geregistreerd moet worden; de oorspronkelijke vordering betrof EUR 35.790,02."
+      },
+      {
+        "id": "9",
+        "opmerking": "Voorletters 'M' zijn afgeleid van de voornaam 'Milou' (niet expliciet vermeld in het vonnis). Postcode is overgenomen als '2314IL' zonder spatie, conform het vonnis; controleer gewenste notatie ('2314 IL')."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 1980343,
+    "output_tokens": 637
+  },
+  "error": null
+}

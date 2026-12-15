@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_4717_fictief",
+  "source_file": "ECLI_NL_RBGEL_2023_4717_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 3171332,
+    "output_tokens": 941
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "05/142703-22",
+      "actual": "0514270322"
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "The candidate correctly treats the ruling as non-convicting, leaves current sanctions and incidents empty, and captures the historical measures and most review issues. It nevertheless populates several fields contrary to the outline, omits toezicht, and incompletely records the procedural decision and legal references.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, ECLI, dates, victim, and empty convicted-person/address fields match. The parketnummer is reformatted rather than preserved, and the requester is incorrectly included as a current verdachte."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly leaves current sanctions empty and identifies the historical contact and location prohibitions, two-year duration, immediate enforceability, 500-meter radius, and detention limits."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Correctly separates historical assaults from the present request and leaves incidents empty. It omits the rejection of adjournment and the explicit absence of a statutory basis, uses a differing rendering of the procedural article, and assigns adults' criminal law despite the expected uncertainty."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.5,
+        "rationale": "Historical sanctions are correctly referred to the original judgment, and related-case and sanction-link arrays remain empty. The other-case probation and FPK references are flagged, though the missing conditions and supervising authority are not explicitly identified."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.5,
+        "rationale": "Provides substantial review notes for the birth discrepancy, correspondence address, name, historical measures, and registration limitations. However, toezicht is missing, type_procedure is populated rather than null, and minority status is asserted false despite unresolved birth data and missing offense dates."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"The candidate correctly treats the ruling as non-convicting, leaves current sanctions and incidents empty, and captures the historical measures and most review issues. It nevertheless populates several fields contrary to the outline, omits toezicht, and incompletely records the procedural decision and legal references.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, ECLI, dates, victim, and empty convicted-person/address fields match. The parketnummer is reformatted rather than preserved, and the requester is incorrectly included as a current verdachte.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly leaves current sanctions empty and identifies the historical contact and location prohibitions, two-year duration, immediate enforceability, 500-meter radius, and detention limits.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly separates historical assaults from the present request and leaves incidents empty. It omits the rejection of adjournment and the explicit absence of a statutory basis, uses a differing rendering of the procedural article, and assigns adults' criminal law despite the expected uncertainty.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.5,\n      \"rationale\": \"Historical sanctions are correctly referred to the original judgment, and related-case and sanction-link arrays remain empty. The other-case probation and FPK references are flagged, though the missing conditions and supervising authority are not explicitly identified.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3.5,\n      \"rationale\": \"Provides substantial review notes for the birth discrepancy, correspondence address, name, historical measures, and registration limitations. However, toezicht is missing, type_procedure is populated rather than null, and minority status is asserted false despite unresolved birth data and missing offense dates.\"\n    }\n  ]\n}"
+  }
+}

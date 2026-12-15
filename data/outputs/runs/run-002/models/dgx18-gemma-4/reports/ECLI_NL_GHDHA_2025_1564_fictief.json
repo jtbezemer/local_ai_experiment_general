@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHDHA_2025_1564_fictief",
+  "source_file": "ECLI_NL_GHDHA_2025_1564_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 48779,
+    "output_tokens": 408
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09-026739-24",
+      "actual": "09-026739-24"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures the core case identity, fine amount, incident, and assault conviction, but materially misrepresents sanction parts, omits most legal provisions and all required relationship links, and inadequately handles source ambiguities and required fields.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct court, ECLI, dates, case number, names, street, house number, and postcode. However, initials are missing, the surname-prefix field is misspelled, ambiguous residence is asserted rather than left empty, birth and gender fields are omitted, and the judicial forum is insufficiently specific."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The €750 fine and 15-day replacement duration are captured. However, replacement detention is incorrectly labeled imprisonment; total and pretrial-detention deduction parts are replaced with unsupported executed and executable amounts; immediate enforceability is incorrectly asserted; and the €50-per-day deduction is omitted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Correctly identifies one punishable assault incident on the expected date and in the expected municipality. Omits articles 304, 23, 24, 24c, and 27 Sr, the offense identifier, the ad-informandum indicator, and the offense-period description."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "Omits the sanction-to-offense link and offense identifier, along with related-case, enforcement-reference, and payment-link fields. The follow-up request to verify replacement detention does not supply the required references."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides a parseable JSON object and flags a possible birth-date problem, but does not accurately describe the conflicting birth information. Omits numerous required fields and nearly all expected review flags, including gender, address, conflicting case numbers, unknown deduction days, hearing date, code mapping, and exclusion of the overturned first-instance sentence."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures the core case identity, fine amount, incident, and assault conviction, but materially misrepresents sanction parts, omits most legal provisions and all required relationship links, and inadequately handles source ambiguities and required fields.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct court, ECLI, dates, case number, names, street, house number, and postcode. However, initials are missing, the surname-prefix field is misspelled, ambiguous residence is asserted rather than left empty, birth and gender fields are omitted, and the judicial forum is insufficiently specific.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The €750 fine and 15-day replacement duration are captured. However, replacement detention is incorrectly labeled imprisonment; total and pretrial-detention deduction parts are replaced with unsupported executed and executable amounts; immediate enforceability is incorrectly asserted; and the €50-per-day deduction is omitted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly identifies one punishable assault incident on the expected date and in the expected municipality. Omits articles 304, 23, 24, 24c, and 27 Sr, the offense identifier, the ad-informandum indicator, and the offense-period description.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"Omits the sanction-to-offense link and offense identifier, along with related-case, enforcement-reference, and payment-link fields. The follow-up request to verify replacement detention does not supply the required references.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides a parseable JSON object and flags a possible birth-date problem, but does not accurately describe the conflicting birth information. Omits numerous required fields and nearly all expected review flags, including gender, address, conflicting case numbers, unknown deduction days, hearing date, code mapping, and exclusion of the overturned first-instance sentence.\"\n    }\n  ]\n}"
+  }
+}

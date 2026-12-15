@@ -1,0 +1,219 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_2619_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:16:48.696556+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBZWB:2025:2619\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n    \"datum_uitspraak\": \"2025-05-01\",\n    \"datum_publicatie\": \"2025-05-01\",\n    \"parketnummer\": \"02-324100-24\",\n    \"veroordeelde_achternaam\": \"Boers-Jekel\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Joey\",\n    \"veroordeelde_voorletters\": \"J\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Wildervank\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Joey\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Boers-Jekel\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2025-05-01\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"04\",\n                        \"omschrijving\": \"Aftrek voorarrest\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 0,\n                        \"eenheid\": {\n                            \"code\": \"01\",\n                            \"omschrijving\": \"Uren\"\n                        }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 44,\n                        \"eenheid\": {\n                            \"code\": \"04\",\n                            \"omschrijving\": \"Maanden\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 20000,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 135,\n                    \"eenheid\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Dagen\"\n                    }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2024-10-10\",\n            \"pleegtijdstip\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Wildervank\",\n                            \"plaats\": {\n                                \"naam\": \"Wildervank\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Wildervank\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Opzettelijk handelen in strijd met de Opiumwet\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"art 2, onder C, Opiumwet\",\n                            \"omschrijving\": \"Opzettelijk handelen in strijd met het in artikel 2, onder C, van de Opiumwet gegeven verbod\"\n                        }\n                    ]\n                },\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"Wet wapens en munitie\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"art 26 lid 1 Wet wapens en munitie\",\n                            \"omschrijving\": \"Handelen in strijd met artikel 26, eerste lid, van de Wet wapens en munitie\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"1\",\n            \"referentie_strafbaar_feit\": \"1\"\n        },\n        {\n            \"referentie_sanctie\": \"1\",\n            \"referentie_strafbaar_feit\": \"2\"\n        },\n        {\n            \"referentie_sanctie\": \"2\",\n            \"referentie_strafbaar_feit\": \"1\"\n        },\n        {\n            \"referentie_sanctie\": \"2\",\n            \"referentie_strafbaar_feit\": \"2\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Adresgegevens van de verdachte (straat, huisnummer, postcode) zijn niet volledig vermeld in het vonnis, enkel woonplaats Wildervank.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer exact aantal dagen voorarrest indien dit in de systemen moet worden verrekend met de 44 maanden.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2025:2619",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2025-05-01",
+    "datum_publicatie": "2025-05-01",
+    "parketnummer": "02-324100-24",
+    "veroordeelde_achternaam": "Boers-Jekel",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Joey",
+    "veroordeelde_voorletters": "J",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Wildervank",
+    "verdachten": [
+      {
+        "voornamen": "Joey",
+        "voorvoegsel": "",
+        "achternaam": "Boers-Jekel"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2025-05-01",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 44,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Geldboete",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 20000,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 135,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-10-10",
+        "pleegtijdstip": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Wildervank",
+                "plaats": {
+                  "naam": "Wildervank"
+                },
+                "gemeente": {
+                  "naam": "Wildervank"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk handelen in strijd met de Opiumwet",
+            "wetsartikel": [
+              {
+                "code": "art 2, onder C, Opiumwet",
+                "omschrijving": "Opzettelijk handelen in strijd met het in artikel 2, onder C, van de Opiumwet gegeven verbod"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Wet wapens en munitie",
+            "wetsartikel": [
+              {
+                "code": "art 26 lid 1 Wet wapens en munitie",
+                "omschrijving": "Handelen in strijd met artikel 26, eerste lid, van de Wet wapens en munitie"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "2"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Adresgegevens van de verdachte (straat, huisnummer, postcode) zijn niet volledig vermeld in het vonnis, enkel woonplaats Wildervank."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer exact aantal dagen voorarrest indien dit in de systemen moet worden verrekend met de 44 maanden."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 65122,
+    "output_tokens": 572
+  },
+  "error": null
+}

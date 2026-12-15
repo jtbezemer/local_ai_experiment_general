@@ -1,0 +1,658 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2024_1445_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T14:59:00.418249+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBNNE:2024:1445\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n  \"datum_uitspraak\": \"2024-04-19\",\n  \"datum_publicatie\": \"2024-04-19\",\n  \"parketnummer\": \"18.180750.23\",\n\n  \"veroordeelde_achternaam\": \"Stael\",\n  \"veroordeelde_voorvoegsel\": \"van der\",\n  \"veroordeelde_voornamen\": \"Seth\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Lunaboulevard\",\n  \"huisnummer\": \"69\",\n  \"postcode\": \"6165 TP\",\n  \"woonplaats\": \"Nieuweschoot\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Seth\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Stael\"\n    },\n    {\n      \"voornamen\": \"Demi\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Spruit\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Amber\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Drenthe-Stamrood\",\n      \"rol\": \"Eigenaresse Volvo V70; benadeelde van poging tot diefstal van katalysator (feit 1, parketnummer 18.180750.23, bewezen)\"\n    },\n    {\n      \"voornamen\": \"Mirthe\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Welf-van Buuren\",\n      \"rol\": \"Eigenaar Renault Scenic; slachtoffer diefstal katalysator (feit 2, bewezen); benadeelde partij met (deels) toegewezen vordering van EUR 100 materiële schade\"\n    },\n    {\n      \"voornamen\": \"Cornelia\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Metz-van Laar\",\n      \"rol\": \"Eigenaar VW Golf(-cabriolet); slachtoffer diefstal katalysator (feit 2, bewezen)\"\n    },\n    {\n      \"voornamen\": \"Yinthe\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Boer\",\n      \"rol\": \"Aangeefster/slachtoffer van (poging tot) oplichting 'vriend in nood' (parketnummer 18.048633.24 primair - vrijspraak); heeft EUR 3.400 overgemaakt, geld is afkomstig uit misdrijf (schuldwitwassen bewezen)\"\n    },\n    {\n      \"voornamen\": \"Selina\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Zijl\",\n      \"rol\": \"Aangever/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Lynn\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Beieren\",\n      \"rol\": \"Aangeefster/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Bo\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Saxo\",\n      \"rol\": \"Aangever/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Pim\",\n      \"voorvoegsel\": \"de\",\n      \"achternaam\": \"Mol\",\n      \"rol\": \"Aangever/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Dylan\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Tielemans\",\n      \"rol\": \"Genoemd in tenlastelegging feit 3 als (mede-)eigenaar van een van de katalysatoren (vrijspraak)\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2024-04-19\",\n      \"soort_rechtsprekend_forum\": \"rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Noord-Nederland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2024-04-05\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANC-01\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" }\n          }\n        }\n      ],\n      \"omschrijving\": \"Gevangenisstraf voor de duur van 4 maanden, waarvan een gedeelte groot 2 maanden voorwaardelijk met een proeftijd van 3 jaren; tijd in verzekering wordt geheel in mindering gebracht\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Algemene voorwaarde: de veroordeelde mag zich voor het einde van de proeftijd van 3 jaren niet aan een strafbaar feit schuldig maken; bij overtreding kan het voorwaardelijke gedeelte van 2 maanden alsnog ten uitvoer worden gelegd\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 4, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SANC-02\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 10000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 10000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 100.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-01-13\",\n                \"bedrag\": \"EUR 100.00\",\n                \"omschrijving\": \"Materiële schade (eigen risico reparatie Renault Scenic) ten behoeve van benadeelde partij Mirthe Welf-van Buuren, hoofdelijk opgelegd aan de Staat; wettelijke rente vanaf 13 januari 2023 tot de dag van algehele voldoening\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-01-13\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Lunaboulevard 69, Nieuweschoot (Hulten) - Volvo V70\",\n              \"plaats\": { \"naam\": \"Hulten\" },\n              \"gemeente\": { \"naam\": \"Emmen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"SF-01\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"poging tot diefstal, door twee of meer verenigde personen, waarbij de schuldige het weg te nemen goed onder zijn bereik heeft gebracht door middel van verbreking\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"311\", \"omschrijving\": \"Diefstal\", \"uitvaardigende_instantie\": \"Nederland\" },\n            { \"code\": \"45\", \"omschrijving\": \"Poging\", \"uitvaardigende_instantie\": \"Nederland\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-01-13\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Lunaboulevard 69, Nieuweschoot (Hulten) - Renault Scenic\",\n              \"plaats\": { \"naam\": \"Hulten\" },\n              \"gemeente\": { \"naam\": \"Emmen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"Gentlaan, Hulten - VW Golf(-cabriolet)\",\n              \"plaats\": { \"naam\": \"Hulten\" },\n              \"gemeente\": { \"naam\": \"Emmen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"SF-02\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"diefstal, door twee of meer verenigde personen, waarbij de schuldige het weg te nemen goed onder zijn bereik heeft gebracht door middel van verbreking, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"311\", \"omschrijving\": \"Diefstal\", \"uitvaardigende_instantie\": \"Nederland\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"primair: 09 januari 2023 tot en met 10 januari 2023; subsidiair: op of omstreeks 13 januari 2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Roden\" },\n              \"gemeente\": { \"naam\": \"Noordenveld\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Leek\" },\n              \"gemeente\": { \"naam\": \"Westerkwartier\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"Lunaboulevard 69, Nieuweschoot (woning verdachte)\",\n              \"plaats\": { \"naam\": \"Coevorden\" },\n              \"gemeente\": { \"naam\": \"Coevorden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"SF-03\",\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"diefstal (primair) / heling (subsidiair) - niet bewezen geacht, vrijspraak\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"311\", \"omschrijving\": \"Diefstal\", \"uitvaardigende_instantie\": \"Nederland\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2022-10-17\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Coevorden\" },\n              \"gemeente\": { \"naam\": \"Coevorden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Den Dolder\" },\n              \"gemeente\": { \"naam\": \"Zeist\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"SF-04\",\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"oplichting (vriend-in-noodfraude) - niet bewezen geacht, vrijspraak\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"326\", \"omschrijving\": \"Oplichting\", \"uitvaardigende_instantie\": \"Nederland\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2022-10-17\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Assen\" },\n              \"gemeente\": { \"naam\": \"Assen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Beilen\" },\n              \"gemeente\": { \"naam\": \"Midden-Drenthe\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"id\": \"SF-05\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"schuldwitwassen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"420quater\", \"omschrijving\": \"Schuldwitwassen\", \"uitvaardigende_instantie\": \"Nederland\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"SF-01\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"SF-02\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"SF-05\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"SF-02\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum veroordeelde inconsistent: vonnis vermeldt 'geboren op 23-03-2026 2000' (onmogelijke toekomstdatum); vermoedelijk 23-03-2000. Geslacht en geboortedatum hebben geen veld in het template - verifieer en registreer indien nodig.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Voorletters veroordeelde komen niet in het vonnis voor; veld (non-nullable) leeg gelaten - operator moet voorletters aanleveren.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Adres: Lunaboulevard 69, 6165 TP Nieuweschoot conform vonnis, maar bankstukken vermelden bij hetzelfde adres 'te Coevorden' - verifieer juiste woonplaats/gemeente (adres is mogelijk geanonimiseerd).\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Medeverdachte 'Demi Spruit': in het proces-verbaal is achternaam = voornaam (waarschijnlijk anonimiseringsartefact); naam op basis van overige tekst ('zijn broer Demi Spruit') geparseerd als voornaam Demi / achternaam Spruit. Verifieer volledige identiteit; vermoedelijk is er een parallel vonnis dat niet is aangeleverd.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"soort_beslissing 'SOPL' gekozen voor de uitspraak als geheel, maar er is deels vrijspraak (feit 3 parket 18.180750.23 en het primair ten laste gelegde oplichting parket 18.048633.24) - verifieer registratiewijze. Voor bewezen feiten is code '?' (tabel incident_beslissing) aangehouden - verifieer juiste TSRTBESLRI-code.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"SYSDA-tabellen TFORUM/TINSTANTIE niet beschikbaar: soort_rechtsprekend_forum vrij ingevuld als 'rechtbank' en rechtsprekende_instantie als tekst - verifieer codes. kanton niet van toepassing (geen kantonzaak).\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Vonnis vermeldt een Duitse veroordeling van 3 maart 2020 (voorwaardelijke gevangenisstraf 1 jaar en 9 maanden) waarvan de proeftijd is geschonden; de rechtbank heeft geen tenuitvoerlegging gelast - verifieer of dit als gerelateerde_zaak / tenuitvoerlegging_referentie geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"Aftrek voorarrest: 'geheel in mindering gebracht', maar het aantal dagen in verzekering wordt niet genoemd - operator moet dit bepalen; sanctiedeel 'Uit te voeren' (2 maanden) kan daardoor afwijken. Aftrek-sanctiedeel daarom niet aangeleverd.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar wordt in het vonnis niet expliciet vermeld - nu null gelaten, verifieer (voor het onvoorwaardelijke deel is uitvoerbaarheid gebruikelijk).\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"indicatie_strafrechtelijk_beslag op basis van '(openstaand bedrag)' gezet op true vanwege de openstaande betalingsverplichting (SANC-02, EUR 100 plus wettelijke rente) - verifieer.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Wetsartikel 326 Sr (oplichting, SF-04) is niet expliciet in het vonnis genoemd maar geïnferreerd; subsidiair heling bij SF-03 (vermoedelijk art. 416 Sr) is niet als wetsartikel opgenomen - verifieer.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"Feit 2 betreft twee voertuigen op mogelijk twee locaties (Lunaboulevard/Nieuweschoot en Gentlaan te Hulten) - verifieer locatieaanduidingen en pleegdatum(s).\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"Personen bij feit 3 (Selina van der Zijl, Lynn van Beieren, Bo Saxo, Pim de Mol, Dylan Tielemans) en Yinthe de Boer zijn als slachtoffer opgenomen, hoewel feit 3 tot vrijspraak en de benadeelde-partijvorderingen tot niet-ontvankelijkverklaring leidden - verifieer of zij geregistreerd moeten worden.\"\n    },\n    {\n      \"id\": \"14\",\n      \"opmerking\": \"Naamdelen van slachtoffers zijn mogelijk door anonimisering vertekend (samenstellingen als 'Welf-van Buuren', 'Drenthe-Stamrood', 'Metz-van Laar') - verifieer splitsing voornaam/voorvoegsel/achternaam.\"\n    },\n    {\n      \"id\": \"15\",\n      \"opmerking\": \"Schadevergoedingsmaatregel is hoofdelijk opgelegd met de mededader; gijzeling van 2 dagen is formeel een dwangmaatregel maar conform instructie als vervangende_sanctie geregistreerd met soort_sanctiedeel 'Totaal' - verifieer soort/code.\"\n    },\n    {\n      \"id\": \"16\",\n      \"opmerking\": \"Template nestte het blok 'schadevergoedingsmaatregel' binnen sanctiedeel (malformed); hier op sanctieniveau van SANC-02 geplaatst - verifieer gewenste plaatsing. Bedragen als Eurocent aangeleverd (10000 = EUR 100).\"\n    },\n    {\n      \"id\": \"17\",\n      \"opmerking\": \"Parketnummer '18.180750.23' aangehouden zoals in het vonnis (veldtype AN10; normaliseer eventueel naar 1818075023). Gevoegd parketnummer 18.048633.24 is binnen dit vonnis afgedaan en niet als gerelateerde_zaak opgevoerd. overdracht_buitenland = false, daarom zijn stroomrichting / kader_buitenlandse_zaak / land conform template niet geleverd.\"\n    },\n    {\n      \"id\": \"18\",\n      \"opmerking\": \"Identificatiecodes SANC-01/SANC-02 en feit-ids SF-01 t/m SF-05 zijn door mij gegenereerde placeholders voor de koppelingen - vervang door systeem-identificaties. soort_sanctie is als leesbare tekst opgenomen omdat TSRTBESLRI-codes niet beschikbaar zijn.\"\n    },\n    {\n      \"id\": \"19\",\n      \"opmerking\": \"Algemene voorwaarde (art. 14c) bij SANC-01 in de voorwaarde-array opgenomen met lege termijnvelden; proeftijd (3 jaren) is separaat in de proeftijd-groep geregistreerd. Verifieer of algemene voorwaarden apart geregistreerd moeten worden en of de toezicht-groep (nu leeg) vereist is.\"\n    },\n    {\n      \"id\": \"20\",\n      \"opmerking\": \"Teruggave van de in beslag genomen Samsung-telefoon (goednummer PL0100-2023011720-1565032) is geen sanctie en niet als zodanig geregistreerd - verwerk eventueel als beslagbeslissing.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBNNE:2024:1445",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+    "datum_uitspraak": "2024-04-19",
+    "datum_publicatie": "2024-04-19",
+    "parketnummer": "18.180750.23",
+    "veroordeelde_achternaam": "Stael",
+    "veroordeelde_voorvoegsel": "van der",
+    "veroordeelde_voornamen": "Seth",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Lunaboulevard",
+    "huisnummer": "69",
+    "postcode": "6165 TP",
+    "woonplaats": "Nieuweschoot",
+    "verdachten": [
+      {
+        "voornamen": "Seth",
+        "voorvoegsel": "van der",
+        "achternaam": "Stael"
+      },
+      {
+        "voornamen": "Demi",
+        "voorvoegsel": "",
+        "achternaam": "Spruit"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Amber",
+        "voorvoegsel": "van",
+        "achternaam": "Drenthe-Stamrood",
+        "rol": "Eigenaresse Volvo V70; benadeelde van poging tot diefstal van katalysator (feit 1, parketnummer 18.180750.23, bewezen)"
+      },
+      {
+        "voornamen": "Mirthe",
+        "voorvoegsel": "",
+        "achternaam": "Welf-van Buuren",
+        "rol": "Eigenaar Renault Scenic; slachtoffer diefstal katalysator (feit 2, bewezen); benadeelde partij met (deels) toegewezen vordering van EUR 100 materiële schade"
+      },
+      {
+        "voornamen": "Cornelia",
+        "voorvoegsel": "van",
+        "achternaam": "Metz-van Laar",
+        "rol": "Eigenaar VW Golf(-cabriolet); slachtoffer diefstal katalysator (feit 2, bewezen)"
+      },
+      {
+        "voornamen": "Yinthe",
+        "voorvoegsel": "de",
+        "achternaam": "Boer",
+        "rol": "Aangeefster/slachtoffer van (poging tot) oplichting 'vriend in nood' (parketnummer 18.048633.24 primair - vrijspraak); heeft EUR 3.400 overgemaakt, geld is afkomstig uit misdrijf (schuldwitwassen bewezen)"
+      },
+      {
+        "voornamen": "Selina",
+        "voorvoegsel": "van der",
+        "achternaam": "Zijl",
+        "rol": "Aangever/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Lynn",
+        "voorvoegsel": "van",
+        "achternaam": "Beieren",
+        "rol": "Aangeefster/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Bo",
+        "voorvoegsel": "",
+        "achternaam": "Saxo",
+        "rol": "Aangever/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Pim",
+        "voorvoegsel": "de",
+        "achternaam": "Mol",
+        "rol": "Aangever/benadeelde partij bij feit 3 (vrijspraak); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Dylan",
+        "voorvoegsel": "",
+        "achternaam": "Tielemans",
+        "rol": "Genoemd in tenlastelegging feit 3 als (mede-)eigenaar van een van de katalysatoren (vrijspraak)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-04-19",
+        "soort_rechtsprekend_forum": "rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Noord-Nederland",
+        "kanton": "",
+        "datum_zitting": "2024-04-05",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-01",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "Gevangenisstraf voor de duur van 4 maanden, waarvan een gedeelte groot 2 maanden voorwaardelijk met een proeftijd van 3 jaren; tijd in verzekering wordt geheel in mindering gebracht",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Algemene voorwaarde: de veroordeelde mag zich voor het einde van de proeftijd van 3 jaren niet aan een strafbaar feit schuldig maken; bij overtreding kan het voorwaardelijke gedeelte van 2 maanden alsnog ten uitvoer worden gelegd"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 4,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SANC-02",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 10000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 10000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 100.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-01-13",
+                  "bedrag": "EUR 100.00",
+                  "omschrijving": "Materiële schade (eigen risico reparatie Renault Scenic) ten behoeve van benadeelde partij Mirthe Welf-van Buuren, hoofdelijk opgelegd aan de Staat; wettelijke rente vanaf 13 januari 2023 tot de dag van algehele voldoening"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-01-13",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Lunaboulevard 69, Nieuweschoot (Hulten) - Volvo V70",
+                "plaats": {
+                  "naam": "Hulten"
+                },
+                "gemeente": {
+                  "naam": "Emmen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "SF-01",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot diefstal, door twee of meer verenigde personen, waarbij de schuldige het weg te nemen goed onder zijn bereik heeft gebracht door middel van verbreking",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Diefstal",
+                "uitvaardigende_instantie": "Nederland"
+              },
+              {
+                "code": "45",
+                "omschrijving": "Poging",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-01-13",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Lunaboulevard 69, Nieuweschoot (Hulten) - Renault Scenic",
+                "plaats": {
+                  "naam": "Hulten"
+                },
+                "gemeente": {
+                  "naam": "Emmen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Gentlaan, Hulten - VW Golf(-cabriolet)",
+                "plaats": {
+                  "naam": "Hulten"
+                },
+                "gemeente": {
+                  "naam": "Emmen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "SF-02",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "diefstal, door twee of meer verenigde personen, waarbij de schuldige het weg te nemen goed onder zijn bereik heeft gebracht door middel van verbreking, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Diefstal",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "primair: 09 januari 2023 tot en met 10 januari 2023; subsidiair: op of omstreeks 13 januari 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Roden"
+                },
+                "gemeente": {
+                  "naam": "Noordenveld"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Leek"
+                },
+                "gemeente": {
+                  "naam": "Westerkwartier"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Lunaboulevard 69, Nieuweschoot (woning verdachte)",
+                "plaats": {
+                  "naam": "Coevorden"
+                },
+                "gemeente": {
+                  "naam": "Coevorden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "SF-03",
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "diefstal (primair) / heling (subsidiair) - niet bewezen geacht, vrijspraak",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Diefstal",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2022-10-17",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Coevorden"
+                },
+                "gemeente": {
+                  "naam": "Coevorden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Den Dolder"
+                },
+                "gemeente": {
+                  "naam": "Zeist"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "SF-04",
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "oplichting (vriend-in-noodfraude) - niet bewezen geacht, vrijspraak",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "326",
+                "omschrijving": "Oplichting",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2022-10-17",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Assen"
+                },
+                "gemeente": {
+                  "naam": "Assen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Beilen"
+                },
+                "gemeente": {
+                  "naam": "Midden-Drenthe"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "id": "SF-05",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "schuldwitwassen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "420quater",
+                "omschrijving": "Schuldwitwassen",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "SF-01"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "SF-02"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "SF-05"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "SF-02"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum veroordeelde inconsistent: vonnis vermeldt 'geboren op 23-03-2026 2000' (onmogelijke toekomstdatum); vermoedelijk 23-03-2000. Geslacht en geboortedatum hebben geen veld in het template - verifieer en registreer indien nodig."
+      },
+      {
+        "id": "2",
+        "opmerking": "Voorletters veroordeelde komen niet in het vonnis voor; veld (non-nullable) leeg gelaten - operator moet voorletters aanleveren."
+      },
+      {
+        "id": "3",
+        "opmerking": "Adres: Lunaboulevard 69, 6165 TP Nieuweschoot conform vonnis, maar bankstukken vermelden bij hetzelfde adres 'te Coevorden' - verifieer juiste woonplaats/gemeente (adres is mogelijk geanonimiseerd)."
+      },
+      {
+        "id": "4",
+        "opmerking": "Medeverdachte 'Demi Spruit': in het proces-verbaal is achternaam = voornaam (waarschijnlijk anonimiseringsartefact); naam op basis van overige tekst ('zijn broer Demi Spruit') geparseerd als voornaam Demi / achternaam Spruit. Verifieer volledige identiteit; vermoedelijk is er een parallel vonnis dat niet is aangeleverd."
+      },
+      {
+        "id": "5",
+        "opmerking": "soort_beslissing 'SOPL' gekozen voor de uitspraak als geheel, maar er is deels vrijspraak (feit 3 parket 18.180750.23 en het primair ten laste gelegde oplichting parket 18.048633.24) - verifieer registratiewijze. Voor bewezen feiten is code '?' (tabel incident_beslissing) aangehouden - verifieer juiste TSRTBESLRI-code."
+      },
+      {
+        "id": "6",
+        "opmerking": "SYSDA-tabellen TFORUM/TINSTANTIE niet beschikbaar: soort_rechtsprekend_forum vrij ingevuld als 'rechtbank' en rechtsprekende_instantie als tekst - verifieer codes. kanton niet van toepassing (geen kantonzaak)."
+      },
+      {
+        "id": "7",
+        "opmerking": "Vonnis vermeldt een Duitse veroordeling van 3 maart 2020 (voorwaardelijke gevangenisstraf 1 jaar en 9 maanden) waarvan de proeftijd is geschonden; de rechtbank heeft geen tenuitvoerlegging gelast - verifieer of dit als gerelateerde_zaak / tenuitvoerlegging_referentie geregistreerd moet worden."
+      },
+      {
+        "id": "8",
+        "opmerking": "Aftrek voorarrest: 'geheel in mindering gebracht', maar het aantal dagen in verzekering wordt niet genoemd - operator moet dit bepalen; sanctiedeel 'Uit te voeren' (2 maanden) kan daardoor afwijken. Aftrek-sanctiedeel daarom niet aangeleverd."
+      },
+      {
+        "id": "9",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar wordt in het vonnis niet expliciet vermeld - nu null gelaten, verifieer (voor het onvoorwaardelijke deel is uitvoerbaarheid gebruikelijk)."
+      },
+      {
+        "id": "10",
+        "opmerking": "indicatie_strafrechtelijk_beslag op basis van '(openstaand bedrag)' gezet op true vanwege de openstaande betalingsverplichting (SANC-02, EUR 100 plus wettelijke rente) - verifieer."
+      },
+      {
+        "id": "11",
+        "opmerking": "Wetsartikel 326 Sr (oplichting, SF-04) is niet expliciet in het vonnis genoemd maar geïnferreerd; subsidiair heling bij SF-03 (vermoedelijk art. 416 Sr) is niet als wetsartikel opgenomen - verifieer."
+      },
+      {
+        "id": "12",
+        "opmerking": "Feit 2 betreft twee voertuigen op mogelijk twee locaties (Lunaboulevard/Nieuweschoot en Gentlaan te Hulten) - verifieer locatieaanduidingen en pleegdatum(s)."
+      },
+      {
+        "id": "13",
+        "opmerking": "Personen bij feit 3 (Selina van der Zijl, Lynn van Beieren, Bo Saxo, Pim de Mol, Dylan Tielemans) en Yinthe de Boer zijn als slachtoffer opgenomen, hoewel feit 3 tot vrijspraak en de benadeelde-partijvorderingen tot niet-ontvankelijkverklaring leidden - verifieer of zij geregistreerd moeten worden."
+      },
+      {
+        "id": "14",
+        "opmerking": "Naamdelen van slachtoffers zijn mogelijk door anonimisering vertekend (samenstellingen als 'Welf-van Buuren', 'Drenthe-Stamrood', 'Metz-van Laar') - verifieer splitsing voornaam/voorvoegsel/achternaam."
+      },
+      {
+        "id": "15",
+        "opmerking": "Schadevergoedingsmaatregel is hoofdelijk opgelegd met de mededader; gijzeling van 2 dagen is formeel een dwangmaatregel maar conform instructie als vervangende_sanctie geregistreerd met soort_sanctiedeel 'Totaal' - verifieer soort/code."
+      },
+      {
+        "id": "16",
+        "opmerking": "Template nestte het blok 'schadevergoedingsmaatregel' binnen sanctiedeel (malformed); hier op sanctieniveau van SANC-02 geplaatst - verifieer gewenste plaatsing. Bedragen als Eurocent aangeleverd (10000 = EUR 100)."
+      },
+      {
+        "id": "17",
+        "opmerking": "Parketnummer '18.180750.23' aangehouden zoals in het vonnis (veldtype AN10; normaliseer eventueel naar 1818075023). Gevoegd parketnummer 18.048633.24 is binnen dit vonnis afgedaan en niet als gerelateerde_zaak opgevoerd. overdracht_buitenland = false, daarom zijn stroomrichting / kader_buitenlandse_zaak / land conform template niet geleverd."
+      },
+      {
+        "id": "18",
+        "opmerking": "Identificatiecodes SANC-01/SANC-02 en feit-ids SF-01 t/m SF-05 zijn door mij gegenereerde placeholders voor de koppelingen - vervang door systeem-identificaties. soort_sanctie is als leesbare tekst opgenomen omdat TSRTBESLRI-codes niet beschikbaar zijn."
+      },
+      {
+        "id": "19",
+        "opmerking": "Algemene voorwaarde (art. 14c) bij SANC-01 in de voorwaarde-array opgenomen met lege termijnvelden; proeftijd (3 jaren) is separaat in de proeftijd-groep geregistreerd. Verifieer of algemene voorwaarden apart geregistreerd moeten worden en of de toezicht-groep (nu leeg) vereist is."
+      },
+      {
+        "id": "20",
+        "opmerking": "Teruggave van de in beslag genomen Samsung-telefoon (goednummer PL0100-2023011720-1565032) is geen sanctie en niet als zodanig geregistreerd - verwerk eventueel als beslagbeslissing."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 6533207,
+    "output_tokens": 2496
+  },
+  "error": null
+}

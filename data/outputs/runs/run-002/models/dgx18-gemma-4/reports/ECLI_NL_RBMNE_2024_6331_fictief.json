@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2024_6331_fictief",
+  "source_file": "ECLI_NL_RBMNE_2024_6331_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 56169,
+    "output_tokens": 455
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "16.081893.24",
+      "actual": "1608189324"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate preserves core identity and case metadata and the five-year prison duration, but omits three property dispositions, mislabels the prison term, substantially weakens offense qualifications and legal citations, and provides incomplete references and human-review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Identity, court, ECLI, and judgment/publication dates match. The case-number and initials formatting differ; disputed postcode and residence are populated instead of left blank. The hearing date is missing and the adjudicating forum is insufficiently specific."
+      },
+      {
+        "name": "Sanctions",
+        "score": 1.0,
+        "rationale": "Only the five-year imprisonment is captured, incorrectly classified as executed rather than total. Pretrial-detention credit, all three property dispositions and their item identifiers, and required replacement-sanction fields are absent. Immediate enforceability is added without support in the outline."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Three punishable offenses and their date are represented, but they are grouped under one location rather than separated as expected. Qualifications omit essential conduct and knowledge elements. The Opium Act provision is incorrect, most applicable articles are missing, and article 231 lacks subsection specificity."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Only one sanction-to-offense link is supplied instead of three, and its offense reference has no corresponding identifier. Related-case and payment-plan relationship arrays are missing; foreign transfer is false instead of null."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The JSON body is parseable but incomplete, with missing required arrays and fields, incorrect seizure indication, and inconsistent null handling. Two review notes provide limited coverage but omit address contradictions, unknown detention credit, duplicate seized-item identifiers, code/schema issues, location uncertainty, lex-specialis treatment, and other required checks."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate preserves core identity and case metadata and the five-year prison duration, but omits three property dispositions, mislabels the prison term, substantially weakens offense qualifications and legal citations, and provides incomplete references and human-review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Identity, court, ECLI, and judgment/publication dates match. The case-number and initials formatting differ; disputed postcode and residence are populated instead of left blank. The hearing date is missing and the adjudicating forum is insufficiently specific.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 1,\n      \"rationale\": \"Only the five-year imprisonment is captured, incorrectly classified as executed rather than total. Pretrial-detention credit, all three property dispositions and their item identifiers, and required replacement-sanction fields are absent. Immediate enforceability is added without support in the outline.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Three punishable offenses and their date are represented, but they are grouped under one location rather than separated as expected. Qualifications omit essential conduct and knowledge elements. The Opium Act provision is incorrect, most applicable articles are missing, and article 231 lacks subsection specificity.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Only one sanction-to-offense link is supplied instead of three, and its offense reference has no corresponding identifier. Related-case and payment-plan relationship arrays are missing; foreign transfer is false instead of null.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The JSON body is parseable but incomplete, with missing required arrays and fields, incorrect seizure indication, and inconsistent null handling. Two review notes provide limited coverage but omit address contradictions, unknown detention credit, duplicate seized-item identifiers, code/schema issues, location uncertainty, lex-specialis treatment, and other required checks.\"\n    }\n  ]\n}"
+  }
+}

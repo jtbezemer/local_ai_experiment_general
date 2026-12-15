@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2022_4961_fictief",
+  "source_file": "ECLI_NL_RBNNE_2022_4961_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4499519,
+    "output_tokens": 956
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "17/880426-11",
+      "actual": "17/880426-11"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the main case metadata, identity, address, and 100-day execution period, but misclassifies the decision and sanction, uses the wrong enforcement reference, and incorrectly includes a related case. Extensive review notes acknowledge many uncertainties but do not correct these substantive deviations.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, dates, case number, and address match. However, initials should be H.; birth date, birth year, and gender null fields are omitted; minority status is incorrectly false rather than unknown; and the unnamed partner is omitted from victims."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records 100 days to be executed and excludes historical sanctions and existing conditions. However, it labels the sanction imprisonment rather than partial revocation of conditional release, adds an unsupported total sanction part, and assumes immediate enforceability instead of null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly leaves offenses and sanction-to-offense links empty. However, it incorrectly codes the decision as Strafoplegging and Vonnis instead of leaving both uncoded, and omits the clarification that Article 6:2:13a Sv is an execution basis rather than an offense provision."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Incorrectly includes case 18/255164-22 in gerelateerde_zaak and uses v.i. number 99-000187-34 as the enforcement parketnummer instead of 17/880426-11. Review notes identify uncertainty but retain the incorrect structured values."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The structure is largely complete, with useful flags for conflicting birth information, address uncertainty, mapping issues, historical sanctions, and existing conditions. Nevertheless, required null fields are missing, several uncertain values are asserted rather than left unresolved, and review of process eligibility and the partner's identity across cases is incomplete."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the main case metadata, identity, address, and 100-day execution period, but misclassifies the decision and sanction, uses the wrong enforcement reference, and incorrectly includes a related case. Extensive review notes acknowledge many uncertainties but do not correct these substantive deviations.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, dates, case number, and address match. However, initials should be H.; birth date, birth year, and gender null fields are omitted; minority status is incorrectly false rather than unknown; and the unnamed partner is omitted from victims.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records 100 days to be executed and excludes historical sanctions and existing conditions. However, it labels the sanction imprisonment rather than partial revocation of conditional release, adds an unsupported total sanction part, and assumes immediate enforceability instead of null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly leaves offenses and sanction-to-offense links empty. However, it incorrectly codes the decision as Strafoplegging and Vonnis instead of leaving both uncoded, and omits the clarification that Article 6:2:13a Sv is an execution basis rather than an offense provision.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Incorrectly includes case 18/255164-22 in gerelateerde_zaak and uses v.i. number 99-000187-34 as the enforcement parketnummer instead of 17/880426-11. Review notes identify uncertainty but retain the incorrect structured values.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The structure is largely complete, with useful flags for conflicting birth information, address uncertainty, mapping issues, historical sanctions, and existing conditions. Nevertheless, required null fields are missing, several uncertain values are asserted rather than left unresolved, and review of process eligibility and the partner's identity across cases is incomplete.\"\n    }\n  ]\n}"
+  }
+}

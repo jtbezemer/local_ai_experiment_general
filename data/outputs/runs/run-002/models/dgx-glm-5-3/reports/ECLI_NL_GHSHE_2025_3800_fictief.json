@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHSHE_2025_3800_fictief",
+  "source_file": "ECLI_NL_GHSHE_2025_3800_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4732505,
+    "output_tokens": 1071
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "20-002636-21",
+      "actual": "2000263621"
+    }
+  },
+  "judge": {
+    "score": 3.3,
+    "rationale": "The candidate captures the main case, underlying offense, payment amount, and detention duration, but omits important sanction conditions and fields, introduces unsupported determinations, and leaves an unresolved offense reference.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core identity, court, dates, and address match. However, Sas BV and the birth and gender fields are omitted; adulthood is asserted despite unresolved birth data; the judicial forum and hearing date differ from the outline. The case number is reformatted rather than preserved."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.5,
+        "rationale": "Correctly records the EUR 66,676 payment obligation and 1,080 days of gijzeling. It omits the executable sanction part and the structured joint-liability/payment-discharge condition, mentioning the latter only in follow-up."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "The single underlying offense, qualification, decision, and offense period are substantially correct. Article 20(1) of the Meststoffenwet is identified, but its substantive description is missing. Follow-up does not fully preserve the additional legal grounds identified in the outline."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The sanction identifier is internally consistent, but the offense reference points to an identifier absent from the offense object. Related cases are discussed, although the underlying conviction and first-instance confiscation proceeding are not as clearly distinguished as in the outline."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes extensive review notes covering many uncertainties. Nevertheless, required fields and structures are missing or changed, the birth note falsely claims a date was populated, and uncertain adulthood and hearing-date information is entered rather than left unresolved. Several expected cautions are incomplete."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.3,\n  \"rationale\": \"The candidate captures the main case, underlying offense, payment amount, and detention duration, but omits important sanction conditions and fields, introduces unsupported determinations, and leaves an unresolved offense reference.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core identity, court, dates, and address match. However, Sas BV and the birth and gender fields are omitted; adulthood is asserted despite unresolved birth data; the judicial forum and hearing date differ from the outline. The case number is reformatted rather than preserved.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly records the EUR 66,676 payment obligation and 1,080 days of gijzeling. It omits the executable sanction part and the structured joint-liability/payment-discharge condition, mentioning the latter only in follow-up.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"The single underlying offense, qualification, decision, and offense period are substantially correct. Article 20(1) of the Meststoffenwet is identified, but its substantive description is missing. Follow-up does not fully preserve the additional legal grounds identified in the outline.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The sanction identifier is internally consistent, but the offense reference points to an identifier absent from the offense object. Related cases are discussed, although the underlying conviction and first-instance confiscation proceeding are not as clearly distinguished as in the outline.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes extensive review notes covering many uncertainties. Nevertheless, required fields and structures are missing or changed, the birth note falsely claims a date was populated, and uncertain adulthood and hearing-date information is entered rather than left unresolved. Several expected cautions are incomplete.\"\n    }\n  ]\n}"
+  }
+}

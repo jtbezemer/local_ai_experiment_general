@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_4641_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_4641_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 41671,
+    "output_tokens": 360
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/324469-21",
+      "actual": "02/324469-21"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer matches core case metadata and recognizes the OM's non-admissibility, but incorrectly treats the deceased suspect as convicted, omits both seizure decisions, uses incorrect decision codes, and merges three incidents. Required personal details, references, and human-review notes are substantially incomplete.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 2.5,
+        "rationale": "ECLI, court, case number, publication and judgment dates, and suspect identity match. Convicted-person and address fields should be empty; victim first names and two deceased victims are missing. The hearing date and chamber designation are absent or incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 0.0,
+        "rationale": "Both required seizure decisions—withdrawal from circulation and return to the suspect's heirs—are omitted. The criminal-seizure indicator is incorrectly false, and the follow-up incorrectly states that no sanction was imposed without distinguishing seizure decisions."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Recognizes non-admissibility and the three alleged offense categories, but uses code 97 and an appeal description instead of the expected decisions. It merges three incidents, assigns the first period to all offenses, and supplies qualifications where null is required. Empty offense-specific legal-provision arrays match, but the article 69 explanation is missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "Some family relationships appear in victim descriptions, but two victim records are missing. Required empty related-case and sanction-link arrays are omitted, as are seized-item references and the explanation for not linking seizure decisions to offenses."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "The JSON is parseable and flags the contradictory birth information and death. However, it misspells the convicted-person prefix field, omits required fields, and lacks most review notes concerning decision mapping, address and names, missing attachments, seizure specifications, rejected compensation claims, and unspecified applicable criminal law."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer matches core case metadata and recognizes the OM's non-admissibility, but incorrectly treats the deceased suspect as convicted, omits both seizure decisions, uses incorrect decision codes, and merges three incidents. Required personal details, references, and human-review notes are substantially incomplete.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 2.5,\n      \"rationale\": \"ECLI, court, case number, publication and judgment dates, and suspect identity match. Convicted-person and address fields should be empty; victim first names and two deceased victims are missing. The hearing date and chamber designation are absent or incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 0,\n      \"rationale\": \"Both required seizure decisions—withdrawal from circulation and return to the suspect's heirs—are omitted. The criminal-seizure indicator is incorrectly false, and the follow-up incorrectly states that no sanction was imposed without distinguishing seizure decisions.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Recognizes non-admissibility and the three alleged offense categories, but uses code 97 and an appeal description instead of the expected decisions. It merges three incidents, assigns the first period to all offenses, and supplies qualifications where null is required. Empty offense-specific legal-provision arrays match, but the article 69 explanation is missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"Some family relationships appear in victim descriptions, but two victim records are missing. Required empty related-case and sanction-link arrays are omitted, as are seized-item references and the explanation for not linking seizure decisions to offenses.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"The JSON is parseable and flags the contradictory birth information and death. However, it misspells the convicted-person prefix field, omits required fields, and lacks most review notes concerning decision mapping, address and names, missing attachments, seizure specifications, rejected compensation claims, and unspecified applicable criminal law.\"\n    }\n  ]\n}"
+  }
+}

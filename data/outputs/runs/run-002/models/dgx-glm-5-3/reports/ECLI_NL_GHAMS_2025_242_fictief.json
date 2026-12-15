@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2025_242_fictief",
+  "source_file": "ECLI_NL_GHAMS_2025_242_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4057421,
+    "output_tokens": 1191
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "23-000482-24",
+      "actual": "2300048224"
+    }
+  },
+  "judge": {
+    "score": 3.9,
+    "rationale": "The candidate captures the core case, both sanctions, offenses, and sanction links, but differs on the address, asserts an uncertain birth date, merges the incidents, and omits several required fields and review points.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Identity, court, principal dates, and procedure match. The address differs entirely from the expected current address, the case number loses its formatting, and the uncertain birth date is asserted. The forum is less specific than the expected Meervoudige strafkamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.8,
+        "rationale": "Both task sentences, total and executable hours, replacement detention durations, and absence of conditions match. The recognized-training sanction field is null rather than the required object with null members."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Both offenses, decisions, and articles 310 and 311 are substantively correct. They are incorrectly grouped into one incident, issuing authorities are added instead of null, and the review note covering articles 9, 22c, 22d, 57, and 63 is missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.6,
+        "rationale": "The related court and enforcement case are correct, and internally consistent identifiers link the first sanction to both offenses. Related-case and enforcement numbers omit the expected hyphens."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.2,
+        "rationale": "Substantial review notes flag name, birth, address, incomplete offense data, and coding uncertainties. However, overdracht_buitenland is missing, several null/object structures differ, unsupported personal fields are added, and expected review coverage of general sentencing provisions, possible additional measures, and unspecified indicators is incomplete."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.9,\n  \"rationale\": \"The candidate captures the core case, both sanctions, offenses, and sanction links, but differs on the address, asserts an uncertain birth date, merges the incidents, and omits several required fields and review points.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Identity, court, principal dates, and procedure match. The address differs entirely from the expected current address, the case number loses its formatting, and the uncertain birth date is asserted. The forum is less specific than the expected Meervoudige strafkamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4.8,\n      \"rationale\": \"Both task sentences, total and executable hours, replacement detention durations, and absence of conditions match. The recognized-training sanction field is null rather than the required object with null members.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Both offenses, decisions, and articles 310 and 311 are substantively correct. They are incorrectly grouped into one incident, issuing authorities are added instead of null, and the review note covering articles 9, 22c, 22d, 57, and 63 is missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.6,\n      \"rationale\": \"The related court and enforcement case are correct, and internally consistent identifiers link the first sanction to both offenses. Related-case and enforcement numbers omit the expected hyphens.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3.2,\n      \"rationale\": \"Substantial review notes flag name, birth, address, incomplete offense data, and coding uncertainties. However, overdracht_buitenland is missing, several null/object structures differ, unsupported personal fields are added, and expected review coverage of general sentencing provisions, possible additional measures, and unspecified indicators is incomplete.\"\n    }\n  ]\n}"
+  }
+}

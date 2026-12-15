@@ -1,0 +1,131 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:34:44.785261+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHARL:2020:10688\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Arnhem-Leeuwarden\",\n    \"datum_uitspraak\": \"2020-12-21\",\n    \"datum_publicatie\": \"2020-12-22\",\n    \"parketnummer\": \"21-001589-20\",\n    \"veroordeelde_achternaam\": \"de Wit\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Dewi\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Heelsum\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Dewi\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"de Wit\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Bastiaan\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Elbertse\",\n            \"rol\": \"benadeelde partij\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Hoger beroep\"\n    },\n    \"type_zaak\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Ontnemingszaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"02\",\n                \"omschrijving\": \"Arrest\"\n            },\n            \"datum_uitspraak\": \"2020-12-21\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Arnhem-Leeuwarden\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Ontnemingsmaatregel\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 28978.93,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ]\n        },\n        {\n            \"identificatie_code\": \"2\",\n            \"volgnummer\": \"2\",\n            \"soort_sanctie\": \"Gijzeling\",\n            \"omschrijving\": \"Gijzeling ter vervanging van de ontnemingsmaatregel\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 1080,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        }\n    ],\n    \"incident\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Controleer de exacte straatnaam en postcode voor de woonplaats van de veroordeelde, deze ontbreken in de tekst (alleen 'Heelsum' genoemd).\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Bevestig de koppeling tussen de ontnemingsmaatregel en de gijzeling als vervangende sanctie.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHARL:2020:10688",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Arnhem-Leeuwarden",
+    "datum_uitspraak": "2020-12-21",
+    "datum_publicatie": "2020-12-22",
+    "parketnummer": "21-001589-20",
+    "veroordeelde_achternaam": "de Wit",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Dewi",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Heelsum",
+    "verdachten": [
+      {
+        "voornamen": "Dewi",
+        "voorvoegsel": "",
+        "achternaam": "de Wit"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Bastiaan",
+        "voorvoegsel": "",
+        "achternaam": "Elbertse",
+        "rol": "benadeelde partij"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Ontnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-12-21",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Arnhem-Leeuwarden",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Ontnemingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 28978.93,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "Gijzeling",
+        "omschrijving": "Gijzeling ter vervanging van de ontnemingsmaatregel",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 1080,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer de exacte straatnaam en postcode voor de woonplaats van de veroordeelde, deze ontbreken in de tekst (alleen 'Heelsum' genoemd)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Bevestig de koppeling tussen de ontnemingsmaatregel en de gijzeling als vervangende sanctie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 40293,
+    "output_tokens": 324
+  },
+  "error": null
+}

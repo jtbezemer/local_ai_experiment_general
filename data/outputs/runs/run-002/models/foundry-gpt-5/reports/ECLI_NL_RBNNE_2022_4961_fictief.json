@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2022_4961_fictief",
+  "source_file": "ECLI_NL_RBNNE_2022_4961_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 54768,
+    "output_tokens": 560
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "17/880426-11",
+      "actual": "17/880426-11"
+    }
+  },
+  "judge": {
+    "score": 3.1,
+    "rationale": "The candidate captures the core case details and the 100-day partial revocation correctly, but misclassifies the decision, mishandles case references, and omits several required uncertainty flags and fields.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and address match. Birth date, birth year, and sex null fields are omitted; minority status is incorrectly false rather than unknown, and the unnamed partner victim entry is missing."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records one partial revocation with 100 days to execute and no newly imposed conditions or probation. Immediate enforceability is incorrectly false instead of null, and unsupported default sanction attributes are added."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly avoids inventing newly adjudicated offenses, but incorrectly codes the execution decision as Strafoplegging and Vonnis. Omits the clarification that Article 6:2:13a Sv is an execution basis, not an offense provision."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Omits the required enforcement reference to 17/880426-11 and incorrectly includes 18/255164-22 in gerelateerde_zaak. Empty sanction-to-offense links are correct, but the v.i. case number and separate-linkage review are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON flags birth, sex, address, and classification uncertainties. However, required null fields are missing, and follow-up omits process eligibility, detention-address concerns, historical sanctions, existing conditions and probation expiry, partner identity, and related-case handling. Classification uncertainty is acknowledged but still encoded incorrectly."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.1,\n  \"rationale\": \"The candidate captures the core case details and the 100-day partial revocation correctly, but misclassifies the decision, mishandles case references, and omits several required uncertainty flags and fields.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and address match. Birth date, birth year, and sex null fields are omitted; minority status is incorrectly false rather than unknown, and the unnamed partner victim entry is missing.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records one partial revocation with 100 days to execute and no newly imposed conditions or probation. Immediate enforceability is incorrectly false instead of null, and unsupported default sanction attributes are added.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly avoids inventing newly adjudicated offenses, but incorrectly codes the execution decision as Strafoplegging and Vonnis. Omits the clarification that Article 6:2:13a Sv is an execution basis, not an offense provision.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Omits the required enforcement reference to 17/880426-11 and incorrectly includes 18/255164-22 in gerelateerde_zaak. Empty sanction-to-offense links are correct, but the v.i. case number and separate-linkage review are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON flags birth, sex, address, and classification uncertainties. However, required null fields are missing, and follow-up omits process eligibility, detention-address concerns, historical sanctions, existing conditions and probation expiry, partner identity, and related-case handling. Classification uncertainty is acknowledged but still encoded incorrectly.\"\n    }\n  ]\n}"
+  }
+}

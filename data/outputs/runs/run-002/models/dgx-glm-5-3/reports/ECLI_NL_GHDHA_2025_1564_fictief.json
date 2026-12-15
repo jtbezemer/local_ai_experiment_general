@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHDHA_2025_1564_fictief",
+  "source_file": "ECLI_NL_GHDHA_2025_1564_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4385664,
+    "output_tokens": 933
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "09-026739-24",
+      "actual": "0902673924"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case, conviction, fine, and replacement detention, but makes unsupported personal and hearing-date assignments, omits the pretrial-detention deduction and most legal provisions, and leaves a broken offense reference. Human-review notes acknowledge many issues but do not resolve the deviations from the expected outline.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct court, ECLI, judgment and publication dates, names, and street details. However, birth date, sex, and residence are assigned despite expected uncertainty; birth year is missing. The parketnummer formatting and judicial forum differ, and the hearing date is incorrectly equated with the judgment date."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records the 75000-eurocent fine and 15 days of replacement detention, without importing the overturned community service. Omits the required pretrial-detention deduction part with unknown quantity and EUR 50-per-day description, and incorrectly sets immediate enforceability to true rather than null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Correctly identifies one punishable assault, its date, and its location. Only article 300 is recorded, omitting articles 304, 23, 24, 24c, and 27 Sr. The offense identifier and approximate offense-period wording are also missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Related cases and enforcement references are correctly empty. The sanction reference resolves, but the sanction-to-offense link targets FEIT-1 without assigning that identifier to the offense, leaving the required relationship broken."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Provides a broadly complete JSON structure and substantial review notes for ambiguous personal data, address, identifiers, deduction, and codes. Nevertheless, uncertain fields are populated rather than left unknown, the hearing-date uncertainty is not flagged, birth year and the deduction part are absent, and foreign transfer is false instead of null."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case, conviction, fine, and replacement detention, but makes unsupported personal and hearing-date assignments, omits the pretrial-detention deduction and most legal provisions, and leaves a broken offense reference. Human-review notes acknowledge many issues but do not resolve the deviations from the expected outline.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct court, ECLI, judgment and publication dates, names, and street details. However, birth date, sex, and residence are assigned despite expected uncertainty; birth year is missing. The parketnummer formatting and judicial forum differ, and the hearing date is incorrectly equated with the judgment date.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records the 75000-eurocent fine and 15 days of replacement detention, without importing the overturned community service. Omits the required pretrial-detention deduction part with unknown quantity and EUR 50-per-day description, and incorrectly sets immediate enforceability to true rather than null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly identifies one punishable assault, its date, and its location. Only article 300 is recorded, omitting articles 304, 23, 24, 24c, and 27 Sr. The offense identifier and approximate offense-period wording are also missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Related cases and enforcement references are correctly empty. The sanction reference resolves, but the sanction-to-offense link targets FEIT-1 without assigning that identifier to the offense, leaving the required relationship broken.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Provides a broadly complete JSON structure and substantial review notes for ambiguous personal data, address, identifiers, deduction, and codes. Nevertheless, uncertain fields are populated rather than left unknown, the hearing-date uncertainty is not flagged, birth year and the deduction part are absent, and foreign transfer is false instead of null.\"\n    }\n  ]\n}"
+  }
+}

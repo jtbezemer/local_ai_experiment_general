@@ -1,0 +1,191 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_2219_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T11:37:01.837593+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:GHAMS:2024:2219\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n  \"datum_uitspraak\": \"2024-08-02\",\n  \"datum_publicatie\": \"2024-08-12\",\n  \"parketnummer\": \"23-003023-23\",\n\n  \"veroordeelde_achternaam\": \"Lamotte\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Jamie\",\n  \"veroordeelde_voorletters\": \"J\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Jamie\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Lamotte\"\n    }\n  ],\n\n  \"slachtoffers\": [],\n\n  \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": null,\n  \"kader_buitenlandse_zaak\": null,\n  \"land\": null,\n\n  \"gerelateerde_zaak\": [\n    {\n      \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Amsterdam\",\n      \"parketnummer\": \"13-201456-22\",\n      \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n      \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" }\n    }\n  ],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n      \"datum_uitspraak\": \"2024-08-02\",\n      \"soort_rechtsprekend_forum\": \"Hof\",\n      \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n      \"kanton\": null,\n      \"datum_zitting\": null,\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Gevangenisstraf voor de duur van 7 dagen\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 7, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } },\n          \"schadevergoedingsmaatregel\": []\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": null,\n      \"locatie\": [],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Diefstal\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": []\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"1\", \"referentie_strafbaar_feit\": \"1\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Naamverdeling: bron vermeldt bij zowel 'naam' als 'voornamen' 'Jamie Lamotte'. Geinterpreteerd als voornaam 'Jamie' en achternaam 'Lamotte'; splitsing verifiëren in het brondocument.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Geboortegegevens ambigu: 'geboren op 21-12-1970 1991 te Heumen (Oostenrijk)' - dubbel jaartal en tegenstrijdige plaatsaanduiding (Heumen ligt in Nederland). Geboortedatum en geslacht zijn niet opgenomen in het template; controleer en laat zo nodig corrigeren.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Adres: verdachte staat te boek als 'zonder bekende woon- of verblijfplaats'; alle adresvelden zijn daarom leeg gelaten. Bevestig dat dit juist is geregistreerd.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Voorletters 'J' zijn afgeleid van de voornaam 'Jamie' (niet expliciet in de bron vermeld); verifiëren.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"Voor 'parketnummer' is het hogerberoep-parketnummer 23-003023-23 gebruikt. Parketnummer 13-201456-22 is gemarkeerd met '(TUL)': vermoedelijk wordt een eerder opgelegde (voorwaardelijke) sanctie uit die zaak tenuitvoergelegd. Controleer de volledige beslissing of naast de 7-daagse gevangenisstraf een extra (TUL-)sanctie en/of tenuitvoerlegging_referentie geregistreerd moet worden; parketnummer 13-293113-23 is het eerste-aanleg-parketnummer van deze zaak zelf.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Tenlastelegging ontbreekt in de aangeleverde pagina's: pleegdatum/-periode, locatie en wetsartikelen konden niet worden vastgesteld. Kwalificatie 'Diefstal' is afkomstig uit de inhoudsindicatie (vermoedelijk art. 310 Sr); het hof voegt tevens art. 63 Sr toe aan de toepasselijke wettelijke voorschriften. Aanvullen na controle van de tenlastelegging.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Aftrek overeenkomstig art. 27 Sr is genoemd, maar de omvang van het voorarrest is niet vermeld; de sanctiedelen 'Aftrek voorarrest' en 'Uit te voeren' dienen door een medewerker te worden aangevuld.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar is op true gezet omdat sprake lijkt van een onvoorwaardelijke gevangenisstraf; bevestigen.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"Codemapping: soort_sanctie is beschrijvend gevuld ('Gevangenisstraf', vermoedelijk TSRTBESLRI-code 'MGJ'), soort_rechtsprekend_forum 'Hof' i.p.v. TFORUM-code, rechtsprekende_instantie 'Gerechtshof Amsterdam' i.p.v. TINSTANTIE-code en incident-beslissing met placeholder-code '?' ('Strafbaar'); koppeling aan de SYSDA-tabellen bevestigen.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"Er zijn geen slachtoffers genoemd in de aangeleverde tekst; controleer of de (volledige) tenlastelegging toch slachtoffers noemt.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2024:2219",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2024-08-02",
+    "datum_publicatie": "2024-08-12",
+    "parketnummer": "23-003023-23",
+    "veroordeelde_achternaam": "Lamotte",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jamie",
+    "veroordeelde_voorletters": "J",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Jamie",
+        "voorvoegsel": "",
+        "achternaam": "Lamotte"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": null,
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [
+      {
+        "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Amsterdam",
+        "parketnummer": "13-201456-22",
+        "type_procedure": {
+          "code": "01",
+          "omschrijving": "Eerste aanleg"
+        },
+        "type_zaak": {
+          "code": "01",
+          "omschrijving": "Strafzaak"
+        }
+      }
+    ],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2024-08-02",
+        "soort_rechtsprekend_forum": "Hof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": null,
+        "datum_zitting": null,
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "Gevangenisstraf voor de duur van 7 dagen",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 7,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            },
+            "schadevergoedingsmaatregel": []
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": null,
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Naamverdeling: bron vermeldt bij zowel 'naam' als 'voornamen' 'Jamie Lamotte'. Geinterpreteerd als voornaam 'Jamie' en achternaam 'Lamotte'; splitsing verifiëren in het brondocument."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geboortegegevens ambigu: 'geboren op 21-12-1970 1991 te Heumen (Oostenrijk)' - dubbel jaartal en tegenstrijdige plaatsaanduiding (Heumen ligt in Nederland). Geboortedatum en geslacht zijn niet opgenomen in het template; controleer en laat zo nodig corrigeren."
+      },
+      {
+        "id": "3",
+        "opmerking": "Adres: verdachte staat te boek als 'zonder bekende woon- of verblijfplaats'; alle adresvelden zijn daarom leeg gelaten. Bevestig dat dit juist is geregistreerd."
+      },
+      {
+        "id": "4",
+        "opmerking": "Voorletters 'J' zijn afgeleid van de voornaam 'Jamie' (niet expliciet in de bron vermeld); verifiëren."
+      },
+      {
+        "id": "5",
+        "opmerking": "Voor 'parketnummer' is het hogerberoep-parketnummer 23-003023-23 gebruikt. Parketnummer 13-201456-22 is gemarkeerd met '(TUL)': vermoedelijk wordt een eerder opgelegde (voorwaardelijke) sanctie uit die zaak tenuitvoergelegd. Controleer de volledige beslissing of naast de 7-daagse gevangenisstraf een extra (TUL-)sanctie en/of tenuitvoerlegging_referentie geregistreerd moet worden; parketnummer 13-293113-23 is het eerste-aanleg-parketnummer van deze zaak zelf."
+      },
+      {
+        "id": "6",
+        "opmerking": "Tenlastelegging ontbreekt in de aangeleverde pagina's: pleegdatum/-periode, locatie en wetsartikelen konden niet worden vastgesteld. Kwalificatie 'Diefstal' is afkomstig uit de inhoudsindicatie (vermoedelijk art. 310 Sr); het hof voegt tevens art. 63 Sr toe aan de toepasselijke wettelijke voorschriften. Aanvullen na controle van de tenlastelegging."
+      },
+      {
+        "id": "7",
+        "opmerking": "Aftrek overeenkomstig art. 27 Sr is genoemd, maar de omvang van het voorarrest is niet vermeld; de sanctiedelen 'Aftrek voorarrest' en 'Uit te voeren' dienen door een medewerker te worden aangevuld."
+      },
+      {
+        "id": "8",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar is op true gezet omdat sprake lijkt van een onvoorwaardelijke gevangenisstraf; bevestigen."
+      },
+      {
+        "id": "9",
+        "opmerking": "Codemapping: soort_sanctie is beschrijvend gevuld ('Gevangenisstraf', vermoedelijk TSRTBESLRI-code 'MGJ'), soort_rechtsprekend_forum 'Hof' i.p.v. TFORUM-code, rechtsprekende_instantie 'Gerechtshof Amsterdam' i.p.v. TINSTANTIE-code en incident-beslissing met placeholder-code '?' ('Strafbaar'); koppeling aan de SYSDA-tabellen bevestigen."
+      },
+      {
+        "id": "10",
+        "opmerking": "Er zijn geen slachtoffers genoemd in de aangeleverde tekst; controleer of de (volledige) tenlastelegging toch slachtoffers noemt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4455837,
+    "output_tokens": 758
+  },
+  "error": null
+}

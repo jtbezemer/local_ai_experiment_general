@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_5627_fictief",
+  "source_file": "ECLI_NL_RBGEL_2021_5627_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4074987,
+    "output_tokens": 1134
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "05/181170-20",
+      "actual": "0518117020"
+    }
+  },
+  "judge": {
+    "score": 3.7,
+    "rationale": "The candidate captures the main case, parties, sentence, offense decisions, and sanction-to-offense link. However, it changes immediate enforceability, adds an unsupported sanction part, omits four legal provisions and the birth-year field, and resolves uncertain minority status incorrectly. Human-review notes cover many uncertainties but include unsupported assumptions.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.2,
+        "rationale": "Court, ECLI, dates, names, and address match. The parketnummer, initials, and gender use different formats; birth year is omitted, and minority status is false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.5,
+        "rationale": "Correctly records 40 hours of community service and 20 days of replacement detention, with no probation or conditions. Incorrectly marks immediate enforceability true and adds an extra 'Uit te voeren' sanction part."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.4,
+        "rationale": "Separates the primary acquittal from the subsidiary conviction and largely captures their qualifications. Omits articles 47, 9, 22c, and 22d of the Criminal Code, uses different article coding, and narrows the primary qualification. The incident period and precise entrance location are also missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.4,
+        "rationale": "Local identifiers are consistent, and the sanction correctly links only to the convicted subsidiary offense. Related-case and enforcement arrays match, but the follow-up introduces an unsupported parallel judgment and sentence for the co-defendant."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.3,
+        "rationale": "The JSON is structurally coherent and flags birth-date ambiguity, approximate timing, mapping issues, and local identifiers. It omits the birth-year field, substitutes an empty string for null canton, and leaves unsupported assumptions in substantive fields despite review notes. Adult-law uncertainty is not explicitly addressed as expected."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.7,\n  \"rationale\": \"The candidate captures the main case, parties, sentence, offense decisions, and sanction-to-offense link. However, it changes immediate enforceability, adds an unsupported sanction part, omits four legal provisions and the birth-year field, and resolves uncertain minority status incorrectly. Human-review notes cover many uncertainties but include unsupported assumptions.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4.2,\n      \"rationale\": \"Court, ECLI, dates, names, and address match. The parketnummer, initials, and gender use different formats; birth year is omitted, and minority status is false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly records 40 hours of community service and 20 days of replacement detention, with no probation or conditions. Incorrectly marks immediate enforceability true and adds an extra 'Uit te voeren' sanction part.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.4,\n      \"rationale\": \"Separates the primary acquittal from the subsidiary conviction and largely captures their qualifications. Omits articles 47, 9, 22c, and 22d of the Criminal Code, uses different article coding, and narrows the primary qualification. The incident period and precise entrance location are also missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.4,\n      \"rationale\": \"Local identifiers are consistent, and the sanction correctly links only to the convicted subsidiary offense. Related-case and enforcement arrays match, but the follow-up introduces an unsupported parallel judgment and sentence for the co-defendant.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3.3,\n      \"rationale\": \"The JSON is structurally coherent and flags birth-date ambiguity, approximate timing, mapping issues, and local identifiers. It omits the birth-year field, substitutes an empty string for null canton, and leaves unsupported assumptions in substantive fields despite review notes. Adult-law uncertainty is not explicitly addressed as expected.\"\n    }\n  ]\n}"
+  }
+}

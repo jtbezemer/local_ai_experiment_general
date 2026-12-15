@@ -1,0 +1,156 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2022_738_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:53:08.757414+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBGEL:2022:738\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2022-02-15\",\n    \"datum_publicatie\": \"2022-02-15\",\n    \"parketnummer\": \"05/115642-21\",\n    \"veroordeelde_achternaam\": \"Schenk\",\n    \"veroordeelde_voorgroepsel\": null,\n    \"veroordeelde_voornamen\": \"Merijn\",\n    \"veroordeelde_voorletters\": null,\n    \"straatnaam\": \"Joëllesingel\",\n    \"huisnummer\": \"39\",\n    \"postcode\": \"9514 JU\",\n    \"woonplaats\": \"Emmen\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Merijn\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Schenk\"\n        },\n        {\n            \"voornamen\": \"Mara\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Veldrijn\"\n        },\n        {\n            \"voornamen\": \"Timo\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Veldrijn\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Mason\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Spanhaak\",\n            \"rol\": \"kind\"\n        },\n        {\n            \"voornamen\": \"Adriana\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Korstman\",\n            \"rol\": \"kind\"\n        },\n        {\n            \"voornamen\": \"Cornelia\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"de Strigter\",\n            \"rol\": \"kind\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": true,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SZOVS\",\n                \"omschrijving\": \"Schuldigverklaring zonder oplegging van een straf\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2022-02-15\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2022-02-01\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2019-07-01\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": \"1 juli 2019 tot en met 27 november 2019\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Doetinchem\",\n                            \"plaats\": {\n                                \"naam\": \"Doetinchem\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Doetinchem\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"mishandeling, begaan tegen zijn kind, meermalen gepleegd\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"art. 300 Sr\",\n                            \"omschrijving\": \"mishandeling\",\n                            \"uitvaardigende_instantie\": \"Nederland\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Verdachte is veroordeeld onder art. 9a Sr (geen straf/maatregel), wat resulteert in een lege sanctie-array conform instructie dat er geen sanctie is opgelegd.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Controleer of de geboortedatum van Merijn Schenk (1996) correct is, aangezien de tekst ook '1994' noemt in de buurt van de geboortedatum.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2022:738",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2022-02-15",
+    "datum_publicatie": "2022-02-15",
+    "parketnummer": "05/115642-21",
+    "veroordeelde_achternaam": "Schenk",
+    "veroordeelde_voorgroepsel": null,
+    "veroordeelde_voornamen": "Merijn",
+    "veroordeelde_voorletters": null,
+    "straatnaam": "Joëllesingel",
+    "huisnummer": "39",
+    "postcode": "9514 JU",
+    "woonplaats": "Emmen",
+    "verdachten": [
+      {
+        "voornamen": "Merijn",
+        "voorvoegsel": null,
+        "achternaam": "Schenk"
+      },
+      {
+        "voornamen": "Mara",
+        "voorvoegsel": null,
+        "achternaam": "Veldrijn"
+      },
+      {
+        "voornamen": "Timo",
+        "voorvoegsel": null,
+        "achternaam": "Veldrijn"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mason",
+        "voorvoegsel": null,
+        "achternaam": "Spanhaak",
+        "rol": "kind"
+      },
+      {
+        "voornamen": "Adriana",
+        "voorvoegsel": null,
+        "achternaam": "Korstman",
+        "rol": "kind"
+      },
+      {
+        "voornamen": "Cornelia",
+        "voorvoegsel": null,
+        "achternaam": "de Strigter",
+        "rol": "kind"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SZOVS",
+          "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2022-02-15",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": null,
+        "datum_zitting": "2022-02-01",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": "2019-07-01",
+        "pleegtijdstip": null,
+        "pleegperiode": "1 juli 2019 tot en met 27 november 2019",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Doetinchem",
+                "plaats": {
+                  "naam": "Doetinchem"
+                },
+                "gemeente": {
+                  "naam": "Doetinchem"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "mishandeling, begaan tegen zijn kind, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 300 Sr",
+                "omschrijving": "mishandeling",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Verdachte is veroordeeld onder art. 9a Sr (geen straf/maatregel), wat resulteert in een lege sanctie-array conform instructie dat er geen sanctie is opgelegd."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer of de geboortedatum van Merijn Schenk (1996) correct is, aangezien de tekst ook '1994' noemt in de buurt van de geboortedatum."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 49828,
+    "output_tokens": 420
+  },
+  "error": null
+}

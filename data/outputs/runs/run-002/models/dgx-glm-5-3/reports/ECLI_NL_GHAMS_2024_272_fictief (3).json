@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief (3)",
+  "source_file": "ECLI_NL_GHAMS_2024_272_fictief (3).pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 5997558,
+    "output_tokens": 1291
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "23-001730-23",
+      "actual": "2300173023"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate correctly captures the case identity, ontnemingsmaatregel amount, and 382-day gijzeling, but materially misidentifies the relevant incident, omits its legal basis, and leaves the offense reference unresolved. Several required personal fields and the executable sanction part are missing, and the hearing date and postcode differ from the expected outline.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, ECLI, judgment/publication dates, name, and most address details match. The hearing date is incorrect, the postcode is populated rather than withheld, birth fields and sex are omitted, and the parketnummer is reformatted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records the ontnemingsmaatregel of 1,912,512 eurocent and replacement gijzeling of 382 days, with no conditions or enforcement references. However, the required 'Uit te voeren' sanction part is missing."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Registers cultivation of 180 plants on 22 April 2021 rather than the earlier completed cultivation underlying the benefit calculation. The expected period, sufficient-indications qualification, null decision code, and article 36e lid 2 Sr are missing or incorrect; the location is also incorrectly inferred from the current address."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Related cases and enforcement references are correctly empty. The sanction reference resolves to S1, but F1 is not assigned to any offense, leaving the sanction-to-offense link structurally unresolved and substantively linked to the wrong incident."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes substantial follow-up on birth ambiguity, name segmentation, coding, location, and related proceedings. Nevertheless, required personal fields and an offense identifier are absent, foreign transfer is false instead of null, and several flagged uncertainties remain incorrectly populated. The postcode anomaly and continuing payment obligation after gijzeling are not adequately captured."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate correctly captures the case identity, ontnemingsmaatregel amount, and 382-day gijzeling, but materially misidentifies the relevant incident, omits its legal basis, and leaves the offense reference unresolved. Several required personal fields and the executable sanction part are missing, and the hearing date and postcode differ from the expected outline.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, ECLI, judgment/publication dates, name, and most address details match. The hearing date is incorrect, the postcode is populated rather than withheld, birth fields and sex are omitted, and the parketnummer is reformatted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records the ontnemingsmaatregel of 1,912,512 eurocent and replacement gijzeling of 382 days, with no conditions or enforcement references. However, the required 'Uit te voeren' sanction part is missing.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Registers cultivation of 180 plants on 22 April 2021 rather than the earlier completed cultivation underlying the benefit calculation. The expected period, sufficient-indications qualification, null decision code, and article 36e lid 2 Sr are missing or incorrect; the location is also incorrectly inferred from the current address.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Related cases and enforcement references are correctly empty. The sanction reference resolves to S1, but F1 is not assigned to any offense, leaving the sanction-to-offense link structurally unresolved and substantively linked to the wrong incident.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes substantial follow-up on birth ambiguity, name segmentation, coding, location, and related proceedings. Nevertheless, required personal fields and an offense identifier are absent, foreign transfer is false instead of null, and several flagged uncertainties remain incorrectly populated. The postcode anomaly and continuing payment obligation after gijzeling are not adequately captured.\"\n    }\n  ]\n}"
+  }
+}

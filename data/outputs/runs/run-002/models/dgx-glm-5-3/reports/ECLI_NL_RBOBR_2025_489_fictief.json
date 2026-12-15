@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBOBR_2025_489_fictief",
+  "source_file": "ECLI_NL_RBOBR_2025_489_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 7057545,
+    "output_tokens": 1949
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "01.293830.24",
+      "actual": "0129383024"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the main case, both offenses, fine amounts, probation, and replacement sanctions, but omits two sanctions and several legal provisions. Offense references are unresolved, and required personal fields and compensation conditions are incomplete. Extensive review notes acknowledge some gaps but do not correct them.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, dates, and address match. However, initials are blank, birth and gender fields are missing, the parketnummer format differs, and the forum omits its single-judge designation."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Both fines, their parts, probation, and replacement durations are correct. The compensation principal and detention duration also match, but the separate civil award and costs order are omitted, compensation conditions are incomplete, and immediate enforceability is added without support in the outline."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Both offenses are separated and substantially correctly qualified. Only articles 429ter and 180 are included; seven additional provisions are missing. The second offense incorrectly receives a definite 20:00 time, and decision descriptions contain a typo."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The three included sanctions are linked to the intended offense labels, but those labels are never assigned as identification codes to the offense objects, leaving dangling references. Links for the omitted civil award and costs order are absent, and reciprocal compensation-payment effects are not represented."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The answer is valid JSON and flags many relevant uncertainties, including conflicting dates, incomplete birth information, and conditional replacement detention. Nevertheless, required personal fields, sanctions, and offense identifiers remain missing; review notes incorrectly claim the offense identifiers exist and do not fully address the second offense's unknown time."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the main case, both offenses, fine amounts, probation, and replacement sanctions, but omits two sanctions and several legal provisions. Offense references are unresolved, and required personal fields and compensation conditions are incomplete. Extensive review notes acknowledge some gaps but do not correct them.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, dates, and address match. However, initials are blank, birth and gender fields are missing, the parketnummer format differs, and the forum omits its single-judge designation.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Both fines, their parts, probation, and replacement durations are correct. The compensation principal and detention duration also match, but the separate civil award and costs order are omitted, compensation conditions are incomplete, and immediate enforceability is added without support in the outline.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Both offenses are separated and substantially correctly qualified. Only articles 429ter and 180 are included; seven additional provisions are missing. The second offense incorrectly receives a definite 20:00 time, and decision descriptions contain a typo.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The three included sanctions are linked to the intended offense labels, but those labels are never assigned as identification codes to the offense objects, leaving dangling references. Links for the omitted civil award and costs order are absent, and reciprocal compensation-payment effects are not represented.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The answer is valid JSON and flags many relevant uncertainties, including conflicting dates, incomplete birth information, and conditional replacement detention. Nevertheless, required personal fields, sanctions, and offense identifiers remain missing; review notes incorrectly claim the offense identifiers exist and do not fully address the second offense's unknown time.\"\n    }\n  ]\n}"
+  }
+}

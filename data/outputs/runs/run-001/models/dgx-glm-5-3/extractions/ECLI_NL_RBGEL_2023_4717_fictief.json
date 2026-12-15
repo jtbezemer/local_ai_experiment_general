@@ -1,0 +1,118 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_4717_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-14T17:35:54.521602+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:RBGEL:2023:4717\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2023-08-02\",\n    \"datum_publicatie\": \"2023-08-17\",\n    \"parketnummer\": \"0514270322\",\n    \"veroordeelde_achternaam\": \"\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Luca\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Rijntjes-Coreth von und zu Coredo und Starkenberg\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"Tirza\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Terry\",\n            \"rol\": \"Levensgezel van de verzoeker en moeder van zijn dochter; genoemd als slachtoffer van de eerdere mishandelingen; benoemde in het contactverbod ex art. 38v Sr\"\n        }\n    ],\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n    \"gerelateerde_zaak\": [],\n    \"beslissing_rechtspraak\": [],\n    \"sanctie\": [],\n    \"incident\": [],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"01\",\n            \"opmerking\": \"Geen veroordeelde: onder 'Beslissing' wordt de verzoeker niet-ontvankelijk verklaard in zijn verzoek tot opheffing van de maatregel ex art. 38v Sr; in deze uitspraak wordt niemand veroordeeld of gesanctioneerd. Veroordeelde- en adresvelden zijn daarom leeg gelaten. De verzoeker is wel als (eerdere) verdachte opgenomen in de verdachten-groep; controleer of aparte registratie van zijn persoonsgegevens gewenst is.\"\n        },\n        {\n            \"id\": \"02\",\n            \"opmerking\": \"Geboortedatum verzoeker onduidelijk: bron vermeldt 'geboren op 01-10-2013 1987 te Garmerwolde' (waarschijnlijk PDF-extractie-artefact). Gezien de context (volwassene met levensgezel en dochter, alcohol-/drugsproblematiek, kliniekopname) is 01-10-1987 aannemelijk. Verifieer in de originele PDF.\"\n        },\n        {\n            \"id\": \"03\",\n            \"opmerking\": \"Adres: 'Jillring 15, 4231EU Schiphol' is in het document aangeduid als correspondentieadres; elders staat dat de verzoeker 'geen verblijfsadres' heeft. De combinatie postcode 4231EU met plaats Schiphol is tevens opvallend. Verifieer de juiste adresregistratie (adresvelden in deze JSON niet gevuld).\"\n        },\n        {\n            \"id\": \"04\",\n            \"opmerking\": \"Parketnummer: document vermeldt '05/142703-22' (12 tekens); genormaliseerd naar '0514270322' i.v.m. maximale lengte AN10. Het zaaknummer bevat tevens '015602-23' (raadkamernummer 23-015602). Verifieer welk nummer leidend is voor registratie.\"\n        },\n        {\n            \"id\": \"05\",\n            \"opmerking\": \"Naamsplitsing verdachte/verzoeker: 'Luca Rijntjes-Coreth von und zu Coredo und Starkenberg'. Het deel 'von und zu Coredo und Starkenberg' lijkt (deels adellijke) geslachtsnaam. Huidige splitsing: voornaam 'Luca', achternaam 'Rijntjes-Coreth von und zu Coredo und Starkenberg', geen voorvoegsel. Verifieer.\"\n        },\n        {\n            \"id\": \"06\",\n            \"opmerking\": \"Slachtoffer: 'Tirza Terry' wordt genoemd als levensgezel en als 'de moeder van de dochter van verzoeker'. Verifieer volledige naam (tussenletters/voorvoegsel onbekend). De (uitsluitend naamloos genoemde) dochter is niet als slachtoffer opgenomen.\"\n        },\n        {\n            \"id\": \"07\",\n            \"opmerking\": \"beslissing_rechtspraak leeg gelaten: de uitspraak is een Beschikking (raadkamer) en volgens template mag type_uitspraak in deze groep geen beschikking zijn; bovendien biedt tabel soort_beslissing geen code voor 'verzoeker niet-ontvankelijk in verzoek'. Relevante gegevens voor eventuele registratie: datum uitspraak en zitting 02-08-2023, beslissing van de enkelvoudige strafkamer (politierechter mr. F.J.H. Hovens), Rechtbank Gelderland, zittingsplaats Arnhem, griffier mr. T.F.R. Litan. Verifieer registratiewijze.\"\n        },\n        {\n            \"id\": \"08\",\n            \"opmerking\": \"Geen sancties in deze uitspraak opgenomen: de maatregel ex art. 38v Sr (contactverbod ten aanzien van Tirza Terry en locatieverbod: zich niet binnen 500 meter van Lottelaan 42, 3476UR Dalfsen op te houden; duur twee jaar; dadelijk uitvoerbaar; bij overtreding hechtenis max. 2 weken met een maximum van 6 maanden) is opgelegd bij vonnis van de politierechter van 15-08-2022 in de onderliggende zaak, niet in deze uitspraak. Verifieer of deze maatregel in de registratie van die zaak staat/daar aan moet worden gekoppeld.\"\n        },\n        {\n            \"id\": \"09\",\n            \"opmerking\": \"Type procedure: verzoekschriftprocedure (art. 38v Sr jo. art. 6:6.23a1 Sv, raadkamer) is gemapt op '01 Eerste aanleg' en type_zaak op '01 Strafzaak'; verifieer of hiervoor een specifieke registratiewijze geldt.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"Indien beslissing_rechtspraak alsnog wordt geregistreerd: verzoeker en raadsvrouw zijn ondanks oproep niet op zitting verschenen; het OM is wel schriftelijk en ter zitting gehoord. Voorgestelde waarden: indicatie_verstek = false, indicatie_tegenspraak = false. Verifieer.\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"gerelateerde_zaak leeg: verwezen wordt naar de onderliggende zaak (vonnis politierechter 15-08-2022, parketnummer 05/142703-22), naar een recente (vermeende) overtreding van de maatregel en naar 'een andere zaak' met een negatieve retourrapportage van de reclassering (o.a. beëindigde FPK-opname De Woenselse Poort). Ontbrekende identificatiegegevens en niet-bestaande criteria; verifieer of gerelateerde zaken geregistreerd moeten worden.\"\n        },\n        {\n            \"id\": \"12\",\n            \"opmerking\": \"Incident-groep leeg: in deze beschikking worden geen strafbare feiten beoordeeld; de eerdere feiten (tweemaal mishandeling) zijn in de zaak van 15-08-2022 afgedaan. Controleer of incidentgegevens in de registratie van die onderliggende zaak thuishoren.\"\n        },\n        {\n            \"id\": \"13\",\n            \"opmerking\": \"Voorwaardelijke groepen conform de regels niet geleverd: grond_conservatoir_beslag (indicatie_conservatoir_beslag = false) en het overdracht_buitenland-blok (stroomrichting, kader_buitenlandse_zaak, land; overdracht_buitenland = false).\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2023:4717",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2023-08-02",
+    "datum_publicatie": "2023-08-17",
+    "parketnummer": "0514270322",
+    "veroordeelde_achternaam": "",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Luca",
+        "voorvoegsel": "",
+        "achternaam": "Rijntjes-Coreth von und zu Coredo und Starkenberg"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Tirza",
+        "voorvoegsel": "",
+        "achternaam": "Terry",
+        "rol": "Levensgezel van de verzoeker en moeder van zijn dochter; genoemd als slachtoffer van de eerdere mishandelingen; benoemde in het contactverbod ex art. 38v Sr"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [],
+    "sanctie": [],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "01",
+        "opmerking": "Geen veroordeelde: onder 'Beslissing' wordt de verzoeker niet-ontvankelijk verklaard in zijn verzoek tot opheffing van de maatregel ex art. 38v Sr; in deze uitspraak wordt niemand veroordeeld of gesanctioneerd. Veroordeelde- en adresvelden zijn daarom leeg gelaten. De verzoeker is wel als (eerdere) verdachte opgenomen in de verdachten-groep; controleer of aparte registratie van zijn persoonsgegevens gewenst is."
+      },
+      {
+        "id": "02",
+        "opmerking": "Geboortedatum verzoeker onduidelijk: bron vermeldt 'geboren op 01-10-2013 1987 te Garmerwolde' (waarschijnlijk PDF-extractie-artefact). Gezien de context (volwassene met levensgezel en dochter, alcohol-/drugsproblematiek, kliniekopname) is 01-10-1987 aannemelijk. Verifieer in de originele PDF."
+      },
+      {
+        "id": "03",
+        "opmerking": "Adres: 'Jillring 15, 4231EU Schiphol' is in het document aangeduid als correspondentieadres; elders staat dat de verzoeker 'geen verblijfsadres' heeft. De combinatie postcode 4231EU met plaats Schiphol is tevens opvallend. Verifieer de juiste adresregistratie (adresvelden in deze JSON niet gevuld)."
+      },
+      {
+        "id": "04",
+        "opmerking": "Parketnummer: document vermeldt '05/142703-22' (12 tekens); genormaliseerd naar '0514270322' i.v.m. maximale lengte AN10. Het zaaknummer bevat tevens '015602-23' (raadkamernummer 23-015602). Verifieer welk nummer leidend is voor registratie."
+      },
+      {
+        "id": "05",
+        "opmerking": "Naamsplitsing verdachte/verzoeker: 'Luca Rijntjes-Coreth von und zu Coredo und Starkenberg'. Het deel 'von und zu Coredo und Starkenberg' lijkt (deels adellijke) geslachtsnaam. Huidige splitsing: voornaam 'Luca', achternaam 'Rijntjes-Coreth von und zu Coredo und Starkenberg', geen voorvoegsel. Verifieer."
+      },
+      {
+        "id": "06",
+        "opmerking": "Slachtoffer: 'Tirza Terry' wordt genoemd als levensgezel en als 'de moeder van de dochter van verzoeker'. Verifieer volledige naam (tussenletters/voorvoegsel onbekend). De (uitsluitend naamloos genoemde) dochter is niet als slachtoffer opgenomen."
+      },
+      {
+        "id": "07",
+        "opmerking": "beslissing_rechtspraak leeg gelaten: de uitspraak is een Beschikking (raadkamer) en volgens template mag type_uitspraak in deze groep geen beschikking zijn; bovendien biedt tabel soort_beslissing geen code voor 'verzoeker niet-ontvankelijk in verzoek'. Relevante gegevens voor eventuele registratie: datum uitspraak en zitting 02-08-2023, beslissing van de enkelvoudige strafkamer (politierechter mr. F.J.H. Hovens), Rechtbank Gelderland, zittingsplaats Arnhem, griffier mr. T.F.R. Litan. Verifieer registratiewijze."
+      },
+      {
+        "id": "08",
+        "opmerking": "Geen sancties in deze uitspraak opgenomen: de maatregel ex art. 38v Sr (contactverbod ten aanzien van Tirza Terry en locatieverbod: zich niet binnen 500 meter van Lottelaan 42, 3476UR Dalfsen op te houden; duur twee jaar; dadelijk uitvoerbaar; bij overtreding hechtenis max. 2 weken met een maximum van 6 maanden) is opgelegd bij vonnis van de politierechter van 15-08-2022 in de onderliggende zaak, niet in deze uitspraak. Verifieer of deze maatregel in de registratie van die zaak staat/daar aan moet worden gekoppeld."
+      },
+      {
+        "id": "09",
+        "opmerking": "Type procedure: verzoekschriftprocedure (art. 38v Sr jo. art. 6:6.23a1 Sv, raadkamer) is gemapt op '01 Eerste aanleg' en type_zaak op '01 Strafzaak'; verifieer of hiervoor een specifieke registratiewijze geldt."
+      },
+      {
+        "id": "10",
+        "opmerking": "Indien beslissing_rechtspraak alsnog wordt geregistreerd: verzoeker en raadsvrouw zijn ondanks oproep niet op zitting verschenen; het OM is wel schriftelijk en ter zitting gehoord. Voorgestelde waarden: indicatie_verstek = false, indicatie_tegenspraak = false. Verifieer."
+      },
+      {
+        "id": "11",
+        "opmerking": "gerelateerde_zaak leeg: verwezen wordt naar de onderliggende zaak (vonnis politierechter 15-08-2022, parketnummer 05/142703-22), naar een recente (vermeende) overtreding van de maatregel en naar 'een andere zaak' met een negatieve retourrapportage van de reclassering (o.a. beëindigde FPK-opname De Woenselse Poort). Ontbrekende identificatiegegevens en niet-bestaande criteria; verifieer of gerelateerde zaken geregistreerd moeten worden."
+      },
+      {
+        "id": "12",
+        "opmerking": "Incident-groep leeg: in deze beschikking worden geen strafbare feiten beoordeeld; de eerdere feiten (tweemaal mishandeling) zijn in de zaak van 15-08-2022 afgedaan. Controleer of incidentgegevens in de registratie van die onderliggende zaak thuishoren."
+      },
+      {
+        "id": "13",
+        "opmerking": "Voorwaardelijke groepen conform de regels niet geleverd: grond_conservatoir_beslag (indicatie_conservatoir_beslag = false) en het overdracht_buitenland-blok (stroomrichting, kader_buitenlandse_zaak, land; overdracht_buitenland = false)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 3171332,
+    "output_tokens": 941
+  },
+  "error": null
+}

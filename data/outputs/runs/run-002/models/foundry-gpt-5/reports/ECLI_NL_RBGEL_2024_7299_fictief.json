@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_7299_fictief",
+  "source_file": "ECLI_NL_RBGEL_2024_7299_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 60763,
+    "output_tokens": 519
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "96/023120-20",
+      "actual": "96/023120-20"
+    }
+  },
+  "judge": {
+    "score": 3.7,
+    "rationale": "The candidate correctly captures the principal case metadata and the remaining sanction, but adds unsupported classifications, omits personal fields, and provides only part of the required human-review guidance.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, ECLI, case number, dates, name, and empty address fields match. Initials should be B.; birth-date, birth-year, and gender fields are missing, and the expected empty defendants array is populated."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.5,
+        "rationale": "Correctly records 42 remaining task-service hours, completion within nine months after 25 September 2024, and 21 days of replacement detention. Minor discrepancies include false instead of null for immediate enforceability and empty strings instead of null for the learning-sanction type."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Correctly leaves incidents and judicial decisions empty, but assigns adult criminal law and non-minor status where the outline leaves them undetermined. Omits the review notes explaining missing underlying offenses and distinguishing execution-related provisions from offense provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Related cases and sanction-offense/payment links remain empty as expected. The added enforcement reference uses the correct case number, but review guidance omits the original judgment date, original 60-hour/30-day sanction, and conflicting conversion-decision dates."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON flags the birth-date conflict, missing address, execution-decision scope, detention credit, and procedure uncertainty. However, required personal fields are omitted, procedure is populated despite uncertainty, and several expected follow-ups are missing, including council-chamber metadata, underlying-offense retrieval, conflicting dates, legal-provision treatment, and sanction-code verification."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.7,\n  \"rationale\": \"The candidate correctly captures the principal case metadata and the remaining sanction, but adds unsupported classifications, omits personal fields, and provides only part of the required human-review guidance.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, ECLI, case number, dates, name, and empty address fields match. Initials should be B.; birth-date, birth-year, and gender fields are missing, and the expected empty defendants array is populated.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4.5,\n      \"rationale\": \"Correctly records 42 remaining task-service hours, completion within nine months after 25 September 2024, and 21 days of replacement detention. Minor discrepancies include false instead of null for immediate enforceability and empty strings instead of null for the learning-sanction type.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly leaves incidents and judicial decisions empty, but assigns adult criminal law and non-minor status where the outline leaves them undetermined. Omits the review notes explaining missing underlying offenses and distinguishing execution-related provisions from offense provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Related cases and sanction-offense/payment links remain empty as expected. The added enforcement reference uses the correct case number, but review guidance omits the original judgment date, original 60-hour/30-day sanction, and conflicting conversion-decision dates.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON flags the birth-date conflict, missing address, execution-decision scope, detention credit, and procedure uncertainty. However, required personal fields are omitted, procedure is populated despite uncertainty, and several expected follow-ups are missing, including council-chamber metadata, underlying-offense retrieval, conflicting dates, legal-provision treatment, and sanction-code verification.\"\n    }\n  ]\n}"
+  }
+}

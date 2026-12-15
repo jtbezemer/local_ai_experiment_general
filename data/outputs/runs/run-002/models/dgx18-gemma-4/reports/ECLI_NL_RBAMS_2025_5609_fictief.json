@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2025_5609_fictief",
+  "source_file": "ECLI_NL_RBAMS_2025_5609_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 79523,
+    "output_tokens": 634
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/121200-24",
+      "actual": "13/121200-24"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "Captures the core case identifiers, conviction, three-year imprisonment, article 38z measure, and €500 compensation with ten days’ detention. However, it omits a separate civil payment obligation, important sanction conditions and legal provisions, and most required uncertainty flags, while introducing unsupported incident details and unresolved references.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core identity, court, case number, and judgment/publication dates match. Missing birth fields, sex, Dani’s roles, and hearing date; the forum is insufficiently specific, Laurens’s name is incorrectly split, and foreign transfer is false rather than null."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly captures the main imprisonment duration, article 38z measure, compensation amount, interest commencement, and ten-day gijzeling. Omits pretrial deduction, the civil payment obligation, reciprocal discharge and continuing-payment conditions; invents a zero-year measure duration and changes unknown immediate-enforceability values to false."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Correctly identifies one punishable attempted manslaughter offense and its date. Omits articles 45, 36f, and 38z from the offense provisions, assigns an unsupported issuing authority, and incorrectly treats 05:00 and Michapad 135 as established incident details."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.5,
+        "rationale": "Attempts links for three sanctions, but the referenced offense has no identification field, leaving those links unresolved. The fourth sanction and its link, related-case field, enforcement-reference arrays, and reciprocal payment relationship are absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "The JSON body is parseable and flags missing address data and measure mapping. Many required fields and most follow-up issues are omitted, including contradictory birth data, location and timing uncertainty, detention deduction, payment interaction, Dani’s roles, and reference/schema repair. Compensation detail is also nested differently from the expected structure."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"Captures the core case identifiers, conviction, three-year imprisonment, article 38z measure, and €500 compensation with ten days’ detention. However, it omits a separate civil payment obligation, important sanction conditions and legal provisions, and most required uncertainty flags, while introducing unsupported incident details and unresolved references.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core identity, court, case number, and judgment/publication dates match. Missing birth fields, sex, Dani’s roles, and hearing date; the forum is insufficiently specific, Laurens’s name is incorrectly split, and foreign transfer is false rather than null.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly captures the main imprisonment duration, article 38z measure, compensation amount, interest commencement, and ten-day gijzeling. Omits pretrial deduction, the civil payment obligation, reciprocal discharge and continuing-payment conditions; invents a zero-year measure duration and changes unknown immediate-enforceability values to false.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly identifies one punishable attempted manslaughter offense and its date. Omits articles 45, 36f, and 38z from the offense provisions, assigns an unsupported issuing authority, and incorrectly treats 05:00 and Michapad 135 as established incident details.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1.5,\n      \"rationale\": \"Attempts links for three sanctions, but the referenced offense has no identification field, leaving those links unresolved. The fourth sanction and its link, related-case field, enforcement-reference arrays, and reciprocal payment relationship are absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"The JSON body is parseable and flags missing address data and measure mapping. Many required fields and most follow-up issues are omitted, including contradictory birth data, location and timing uncertainty, detention deduction, payment interaction, Dani’s roles, and reference/schema repair. Compensation detail is also nested differently from the expected structure.\"\n    }\n  ]\n}"
+  }
+}

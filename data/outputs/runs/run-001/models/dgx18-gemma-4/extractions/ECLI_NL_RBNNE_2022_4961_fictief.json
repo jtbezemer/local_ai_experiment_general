@@ -1,0 +1,108 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2022_4961_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:04:10.302241+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBNNE:2022:4961\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n    \"datum_uitspraak\": \"2022-12-06\",\n    \"datum_publicatie\": \"2022-12-30\",\n    \"parketnummer\": \"1788042611\",\n    \"veroordeelde_achternaam\": \"Kramer\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Helena\",\n    \"veroordeelde_voorletters\": \"H\",\n    \"straatnaam\": \"Elizabethring\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Zuidveen\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Helena\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Kramer\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2022-12-06\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Noord-Nederland\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2022-12-06\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Gevangenisstraf\",\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": \"Gedeeltelijke herroeping van de voorwaardelijke invrijheidstelling\",\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 100,\n                        \"eenheid\": {\n                            \"code\": \"02\",\n                            \"omschrijving\": \"Dagen\"\n                        }\n                    }\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Huisnummer en postcode van de veroordeelde ontbreken in het vonnis.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"De sanctie is een herroeping van een eerdere v.i., wat technisch gezien een uitvoering van een bestaand strafrestant is. Controleer of de systeemkoppeling dit als een nieuwe sanctie of een modificatie van de oude zaak ziet.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBNNE:2022:4961",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+    "datum_uitspraak": "2022-12-06",
+    "datum_publicatie": "2022-12-30",
+    "parketnummer": "1788042611",
+    "veroordeelde_achternaam": "Kramer",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Helena",
+    "veroordeelde_voorletters": "H",
+    "straatnaam": "Elizabethring",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Zuidveen",
+    "verdachten": [
+      {
+        "voornamen": "Helena",
+        "voorvoegsel": "",
+        "achternaam": "Kramer"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2022-12-06",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Noord-Nederland",
+        "kanton": null,
+        "datum_zitting": "2022-12-06",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "Gedeeltelijke herroeping van de voorwaardelijke invrijheidstelling",
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Huisnummer en postcode van de veroordeelde ontbreken in het vonnis."
+      },
+      {
+        "id": "2",
+        "opmerking": "De sanctie is een herroeping van een eerdere v.i., wat technisch gezien een uitvoering van een bestaand strafrestant is. Controleer of de systeemkoppeling dit als een nieuwe sanctie of een modificatie van de oude zaak ziet."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 35335,
+    "output_tokens": 303
+  },
+  "error": null
+}

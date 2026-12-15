@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief (1)",
+  "source_file": "ECLI_NL_GHAMS_2020_169_fictief (1).pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 3422455,
+    "output_tokens": 1078
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001118-19",
+      "actual": "23-001118-19"
+    }
+  },
+  "judge": {
+    "score": 2.7,
+    "rationale": "The candidate captures the principal case, conviction, and EUR 100 compensation measure, but omits the separate civil obligation and most legal provisions, supplies unsupported certainty for ambiguous personal data, and contains an unresolved offense reference. Human-review notes identify several issues without correcting the structured data.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, court, case number, publication and judgment dates, address, and victim are correct. The hearing date and forum are wrong; birth and sex fields are omitted, and minority status and applicable criminal law are asserted despite the expected uncertainty."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records the EUR 100 compensation measure, total and executable parts, interest start date, and two-day detention. Omits the separate civil compensation obligation and essential payment-offset conditions, and incorrectly marks the measure immediately enforceable."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Correctly identifies one insult offense, its date and location, qualification, and conviction without punishment. Includes only an altered article 267 citation, omitting articles 266, 9a, 36f, and 63 Sr, 6:106 BW, and 422 lid 2 Sv."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Correctly leaves related cases empty and excludes case B from the incident. However, FEIT-001 is referenced without being defined on the offense, and the missing civil obligation also lacks its required offense link."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Provides substantial review notes covering birth ambiguity, decision coding, inferred law, case B, and detention. Nevertheless, required fields and a sanction are missing, address inconsistency and duplicate-payment mapping are not flagged, and several notes acknowledge errors left in the structured output."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.7,\n  \"rationale\": \"The candidate captures the principal case, conviction, and EUR 100 compensation measure, but omits the separate civil obligation and most legal provisions, supplies unsupported certainty for ambiguous personal data, and contains an unresolved offense reference. Human-review notes identify several issues without correcting the structured data.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, court, case number, publication and judgment dates, address, and victim are correct. The hearing date and forum are wrong; birth and sex fields are omitted, and minority status and applicable criminal law are asserted despite the expected uncertainty.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records the EUR 100 compensation measure, total and executable parts, interest start date, and two-day detention. Omits the separate civil compensation obligation and essential payment-offset conditions, and incorrectly marks the measure immediately enforceable.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly identifies one insult offense, its date and location, qualification, and conviction without punishment. Includes only an altered article 267 citation, omitting articles 266, 9a, 36f, and 63 Sr, 6:106 BW, and 422 lid 2 Sv.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Correctly leaves related cases empty and excludes case B from the incident. However, FEIT-001 is referenced without being defined on the offense, and the missing civil obligation also lacks its required offense link.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Provides substantial review notes covering birth ambiguity, decision coding, inferred law, case B, and detention. Nevertheless, required fields and a sanction are missing, address inconsistency and duplicate-payment mapping are not flagged, and several notes acknowledge errors left in the structured output.\"\n    }\n  ]\n}"
+  }
+}

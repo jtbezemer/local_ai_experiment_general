@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_2619_fictief",
+  "source_file": "ECLI_NL_RBZWB_2025_2619_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 86337,
+    "output_tokens": 866
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02-324100-24",
+      "actual": "02-324100-24"
+    }
+  },
+  "judge": {
+    "score": 3.7,
+    "rationale": "The candidate captures the core case, both convictions, principal penalties, and all sanction-to-offense links. It omits several personal fields, pretrial-detention credit, and legal provisions, and only partially covers the required human-review issues.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and residence match. Initials J., birth-date field, birth year 1969, and male gender are missing. Criminal seizure is incorrectly recorded as false, although flagged for review."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records 44 months imprisonment, the 2,000,000-eurocent fine, and 135 days replacement detention. Omits the pretrial-detention deduction part and uses the wrong sanction-part code for replacement detention."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Both offenses and their criminal decisions are retained, but grouped into one incident rather than two. Qualifications omit the 596 kilograms of MDMA and specific Beretta pistol; the garage location is missing. Opiumwet article 10 lacks subsection 3, and Criminal Code articles 23, 24c, and 57 are omitted."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "All four sanction-to-offense links are present and internally consistent. Related cases and payment-plan links correctly remain empty; different generated identifiers do not impair the references."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON with most major sections and useful review flags for birth-date ambiguity, address, seizure, decision coding, and identifiers. Missing required personal fields and review coverage for pretrial-credit duration, current detention address, sanction mapping, general legal provisions, and partial acquittal. Several expected null values are replaced with empty strings."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.7,\n  \"rationale\": \"The candidate captures the core case, both convictions, principal penalties, and all sanction-to-offense links. It omits several personal fields, pretrial-detention credit, and legal provisions, and only partially covers the required human-review issues.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and residence match. Initials J., birth-date field, birth year 1969, and male gender are missing. Criminal seizure is incorrectly recorded as false, although flagged for review.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records 44 months imprisonment, the 2,000,000-eurocent fine, and 135 days replacement detention. Omits the pretrial-detention deduction part and uses the wrong sanction-part code for replacement detention.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Both offenses and their criminal decisions are retained, but grouped into one incident rather than two. Qualifications omit the 596 kilograms of MDMA and specific Beretta pistol; the garage location is missing. Opiumwet article 10 lacks subsection 3, and Criminal Code articles 23, 24c, and 57 are omitted.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"All four sanction-to-offense links are present and internally consistent. Related cases and payment-plan links correctly remain empty; different generated identifiers do not impair the references.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON with most major sections and useful review flags for birth-date ambiguity, address, seizure, decision coding, and identifiers. Missing required personal fields and review coverage for pretrial-credit duration, current detention address, sanction mapping, general legal provisions, and partial acquittal. Several expected null values are replaced with empty strings.\"\n    }\n  ]\n}"
+  }
+}

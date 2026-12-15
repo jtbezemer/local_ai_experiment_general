@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHSHE_2025_3800_fictief",
+  "source_file": "ECLI_NL_GHSHE_2025_3800_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 45558,
+    "output_tokens": 373
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "20-002636-21",
+      "actual": "2000263621"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures much of the case metadata and the correct payment amount and detention duration, but omits key conditions, misrepresents the sanction structure, abbreviates the offense, lacks required references, and fails to flag most uncertainties.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct ECLI, court, dates, given names, initials, address, and case type. The case-number formatting differs, the surname incorrectly includes the prefix, the prefix field is misspelled, and Sas BV and birth/sex fields are omitted. Adult criminal law and minority status are asserted despite the expected uncertainty, and the specific judicial chamber is missing."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "EUR 66,676 and 1,080 days are correct, with the monetary amount equivalent to the expected eurocents. However, detention is listed as a separate sanction rather than nested as the replacement sanction; the executable part and joint-liability/payment-discharge condition are missing. Immediate enforceability is incorrectly set to false rather than null."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Identifies the underlying Meststoffenwet article 20(1) offense, but omits intentional commission by a legal person, factual leadership, and repeated commission. It invents a specific offense date, abbreviates the period, changes the decision code, and omits the expected discussion of other legal provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "No sanction-to-offense linkage or offense identifier is supplied. Enforcement-reference fields and the explanation of the underlying criminal case and first-instance confiscation case are absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides a largely recognizable JSON structure and two relevant review notes, but omits numerous required fields and collections. It does not flag contradictory birth details, address uncertainty, Sas BV's conflicting legal forms, registration ambiguity, payment adjustments, missing hearing/location information, or most technical mapping issues."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures much of the case metadata and the correct payment amount and detention duration, but omits key conditions, misrepresents the sanction structure, abbreviates the offense, lacks required references, and fails to flag most uncertainties.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct ECLI, court, dates, given names, initials, address, and case type. The case-number formatting differs, the surname incorrectly includes the prefix, the prefix field is misspelled, and Sas BV and birth/sex fields are omitted. Adult criminal law and minority status are asserted despite the expected uncertainty, and the specific judicial chamber is missing.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"EUR 66,676 and 1,080 days are correct, with the monetary amount equivalent to the expected eurocents. However, detention is listed as a separate sanction rather than nested as the replacement sanction; the executable part and joint-liability/payment-discharge condition are missing. Immediate enforceability is incorrectly set to false rather than null.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Identifies the underlying Meststoffenwet article 20(1) offense, but omits intentional commission by a legal person, factual leadership, and repeated commission. It invents a specific offense date, abbreviates the period, changes the decision code, and omits the expected discussion of other legal provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"No sanction-to-offense linkage or offense identifier is supplied. Enforcement-reference fields and the explanation of the underlying criminal case and first-instance confiscation case are absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides a largely recognizable JSON structure and two relevant review notes, but omits numerous required fields and collections. It does not flag contradictory birth details, address uncertainty, Sas BV's conflicting legal forms, registration ambiguity, payment adjustments, missing hearing/location information, or most technical mapping issues.\"\n    }\n  ]\n}"
+  }
+}

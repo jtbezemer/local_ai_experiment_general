@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_3027_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_3027_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 88318,
+    "output_tokens": 1115
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/295135-23",
+      "actual": "02/295135-23"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case metadata, defendants, two offenses, prison sentence, and area restriction, but omits a sanction, important enforcement terms, several legal provisions, and required review items. Sanction-to-offense references are incomplete and unresolved.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, address, and defendants match. Roodesteijn BV is omitted from victims, the criminal-seizure indicator is incorrectly false, and the required null birth and sex fields are absent."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records 12 months imprisonment, six months conditional, two years probation, and the two-year area restriction with two weeks replacement detention per violation. Omits forfeiture, pretrial-detention deduction, the six-month replacement-detention maximum, and continuation of the restriction after replacement detention. Incorrectly labels six months as the executable prison term despite unknown deduction."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Separates both offenses and captures their dates, locations, decisions, and principal qualifications. Omits single-act concurrence and articles 55, 14a–14c, 33, 33a, and 38v from the legal-provision records; issuing-authority values also differ from the expected nulls."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Related cases and payment links are correctly empty. However, offense references point to undefined FEIT1/FEIT2 identifiers, the area restriction is not linked to the first offense, and the forfeiture link is missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Provides valid JSON and flags birth inconsistency, detention address, coding, and placeholder references. Missing required null fields and review of gender, detention deduction and release date, victim registration, hearing closure date, seizure indicator, and conflicting tool sizes. Mentioning forfeiture for possible later addition does not replace recording the required sanction."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case metadata, defendants, two offenses, prison sentence, and area restriction, but omits a sanction, important enforcement terms, several legal provisions, and required review items. Sanction-to-offense references are incomplete and unresolved.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, address, and defendants match. Roodesteijn BV is omitted from victims, the criminal-seizure indicator is incorrectly false, and the required null birth and sex fields are absent.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records 12 months imprisonment, six months conditional, two years probation, and the two-year area restriction with two weeks replacement detention per violation. Omits forfeiture, pretrial-detention deduction, the six-month replacement-detention maximum, and continuation of the restriction after replacement detention. Incorrectly labels six months as the executable prison term despite unknown deduction.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Separates both offenses and captures their dates, locations, decisions, and principal qualifications. Omits single-act concurrence and articles 55, 14a–14c, 33, 33a, and 38v from the legal-provision records; issuing-authority values also differ from the expected nulls.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Related cases and payment links are correctly empty. However, offense references point to undefined FEIT1/FEIT2 identifiers, the area restriction is not linked to the first offense, and the forfeiture link is missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Provides valid JSON and flags birth inconsistency, detention address, coding, and placeholder references. Missing required null fields and review of gender, detention deduction and release date, victim registration, hearing closure date, seizure indicator, and conflicting tool sizes. Mentioning forfeiture for possible later addition does not replace recording the required sanction.\"\n    }\n  ]\n}"
+  }
+}

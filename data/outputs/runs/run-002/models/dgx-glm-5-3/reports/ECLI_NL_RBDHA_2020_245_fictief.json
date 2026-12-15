@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_245_fictief",
+  "source_file": "ECLI_NL_RBDHA_2020_245_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 8597566,
+    "output_tokens": 3251
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "09/842297-18",
+      "actual": "0984229718"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "Captures the main convictions, prison term, compensation amounts, interest dates, and gijzeling durations, but omits or misregisters several required personal details, sanction components, legal provisions, references, and review issues.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Court, ECLI, judgment/publication dates, principal name, and address match. Initials, birth fields, sex, and Sep Eerden's defendant status are missing; Juliette's name is split incorrectly. The hearing date is wrong and the judicial forum is blank. The case number is reformatted rather than preserved."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correct six-year sentence and all five compensation totals, damage splits, interest dates, and gijzeling durations. However, pretrial-detention deduction and BlackBerry return are omitted, forfeited objects appear only in review notes, payment conditions are absent, immediate enforceability is incorrectly asserted, and replacement-sanction parts use the wrong code."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly distinguishes the four convictions, Maxim's acquittal, and the four non-admissible prosecutions. Omits offense numbers and victim lists within offenses, the specific date for fact 1, and some location and repetition details. Article 66(1) Sr and the general applicable-articles list are missing; the review note incorrectly cites 38v Sv rather than Sr."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "All ten expected prison/compensation-to-offense links are present and related cases remain empty. However, offense identifiers are placed on incidents rather than offenses, four unsupported forfeiture links are added, and enforcement-reference fields are omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON with substantial review coverage for identity, names, deduction, mappings, and hearing-date ambiguity. Nevertheless, required fields and nesting differ from the outline, several known values are left blank or omitted, and review does not address Sep's dual role, Iris's period/interest-date discrepancy, civil-payment coordination, or execution-time payment and interest checks."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"Captures the main convictions, prison term, compensation amounts, interest dates, and gijzeling durations, but omits or misregisters several required personal details, sanction components, legal provisions, references, and review issues.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Court, ECLI, judgment/publication dates, principal name, and address match. Initials, birth fields, sex, and Sep Eerden's defendant status are missing; Juliette's name is split incorrectly. The hearing date is wrong and the judicial forum is blank. The case number is reformatted rather than preserved.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correct six-year sentence and all five compensation totals, damage splits, interest dates, and gijzeling durations. However, pretrial-detention deduction and BlackBerry return are omitted, forfeited objects appear only in review notes, payment conditions are absent, immediate enforceability is incorrectly asserted, and replacement-sanction parts use the wrong code.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly distinguishes the four convictions, Maxim's acquittal, and the four non-admissible prosecutions. Omits offense numbers and victim lists within offenses, the specific date for fact 1, and some location and repetition details. Article 66(1) Sr and the general applicable-articles list are missing; the review note incorrectly cites 38v Sv rather than Sr.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"All ten expected prison/compensation-to-offense links are present and related cases remain empty. However, offense identifiers are placed on incidents rather than offenses, four unsupported forfeiture links are added, and enforcement-reference fields are omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON with substantial review coverage for identity, names, deduction, mappings, and hearing-date ambiguity. Nevertheless, required fields and nesting differ from the outline, several known values are left blank or omitted, and review does not address Sep's dual role, Iris's period/interest-date discrepancy, civil-payment coordination, or execution-time payment and interest checks.\"\n    }\n  ]\n}"
+  }
+}

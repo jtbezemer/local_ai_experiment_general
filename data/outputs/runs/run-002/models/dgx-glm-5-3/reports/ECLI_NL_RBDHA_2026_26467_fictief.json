@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_26467_fictief",
+  "source_file": "ECLI_NL_RBDHA_2026_26467_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 1980343,
+    "output_tokens": 637
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "09/767178-13; 09/817921-14",
+      "actual": "0976717813"
+    }
+  },
+  "judge": {
+    "score": 3.5,
+    "rationale": "The candidate correctly captures most identity details, case classification, and the absence of sanctions, but differs materially on the parketnummer, hearing date, judicial forum, decision structure, and unsupported criminal-law and appearance indicators. Human-review notes address several ambiguities but do not fully match the expected safeguards.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Identity, address, ECLI, court, and judgment/publication dates largely match. However, the second parketnummer is omitted from the structured field, initials lack the expected period, datum_zitting is incorrect, and the forum should be Meervoudige kamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly leaves sanctions and payment-plan links empty and distinguishes the fully paid EUR 15,000 settlement and EUR 35,790.02 original claim from an imposed sanction."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "Correctly adds no offenses and identifies termination by operation of law under article 6:4:18 Sv in a review note. However, the structured decision description is missing, and adult criminal law and non-minority are asserted where the expected outline leaves them undetermined."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Related-case and sanction-link arrays correctly remain empty. Both joined case numbers are acknowledged in follow-up, but only one is retained in the structured parketnummer field."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Provides substantial review coverage for ambiguous birth information, case numbers, decision coding, attendance, and settlement amounts. It nevertheless replaces the required decision object with null, assigns unsupported appearance indicators, and omits explicit review of address consistency, eligibility to populate convicted-person details, and uncertainty about minority and applicable criminal law."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.5,\n  \"rationale\": \"The candidate correctly captures most identity details, case classification, and the absence of sanctions, but differs materially on the parketnummer, hearing date, judicial forum, decision structure, and unsupported criminal-law and appearance indicators. Human-review notes address several ambiguities but do not fully match the expected safeguards.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Identity, address, ECLI, court, and judgment/publication dates largely match. However, the second parketnummer is omitted from the structured field, initials lack the expected period, datum_zitting is incorrect, and the forum should be Meervoudige kamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly leaves sanctions and payment-plan links empty and distinguishes the fully paid EUR 15,000 settlement and EUR 35,790.02 original claim from an imposed sanction.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly adds no offenses and identifies termination by operation of law under article 6:4:18 Sv in a review note. However, the structured decision description is missing, and adult criminal law and non-minority are asserted where the expected outline leaves them undetermined.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Related-case and sanction-link arrays correctly remain empty. Both joined case numbers are acknowledged in follow-up, but only one is retained in the structured parketnummer field.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Provides substantial review coverage for ambiguous birth information, case numbers, decision coding, attendance, and settlement amounts. It nevertheless replaces the required decision object with null, assigns unsupported appearance indicators, and omits explicit review of address consistency, eligibility to populate convicted-person details, and uncertainty about minority and applicable criminal law.\"\n    }\n  ]\n}"
+  }
+}

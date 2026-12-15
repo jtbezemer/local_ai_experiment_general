@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_4870_fictief",
+  "source_file": "ECLI_NL_RBGEL_2024_4870_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 65167,
+    "output_tokens": 562
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/062807-23",
+      "actual": "05/062807-23"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate preserves core case metadata and correctly leaves sanctions empty, but substantially misrepresents offense separation, decisions, legal provisions, personal details, and required human-review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, case number, and dates are correct. The surname includes the prefix incorrectly, the prefix field is misspelled, Meeden is incorrectly recorded as residence, birth and gender fields are missing, and the forum should be Meervoudige kamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "The empty sanctions array correctly reflects that no punishment or measure was imposed. However, the follow-up incorrectly says the defendant was not convicted and omits clarification distinguishing requested sanctions and sanctions from the earlier conviction."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Incident dates are correct, but theft and destruction are incorrectly duplicated under the assault incident. Two acquitted assault alternatives are missing, convicted offenses use unknown decision codes instead of code 7, and the expected articles 311, 9a, 57, and 63 are absent. Article 300 is incorrectly supplied for the acquitted assault."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "No unsupported related case or enforcement sanction is added, but the required empty related-case and sanction-link arrays are missing. The unnamed co-defendant and organizational victims are omitted, and offense-to-incident associations are incorrect."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The JSON broadly follows the schema but omits required fields and uses incorrect field names and codes. Review notes fail to flag the contradictory birth information, disputed theft location, unnamed co-defendant, organizational victims, earlier sanctions, and legal-provision uncertainties; the address note instead reinforces an unsupported residence."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate preserves core case metadata and correctly leaves sanctions empty, but substantially misrepresents offense separation, decisions, legal provisions, personal details, and required human-review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, case number, and dates are correct. The surname includes the prefix incorrectly, the prefix field is misspelled, Meeden is incorrectly recorded as residence, birth and gender fields are missing, and the forum should be Meervoudige kamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"The empty sanctions array correctly reflects that no punishment or measure was imposed. However, the follow-up incorrectly says the defendant was not convicted and omits clarification distinguishing requested sanctions and sanctions from the earlier conviction.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Incident dates are correct, but theft and destruction are incorrectly duplicated under the assault incident. Two acquitted assault alternatives are missing, convicted offenses use unknown decision codes instead of code 7, and the expected articles 311, 9a, 57, and 63 are absent. Article 300 is incorrectly supplied for the acquitted assault.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"No unsupported related case or enforcement sanction is added, but the required empty related-case and sanction-link arrays are missing. The unnamed co-defendant and organizational victims are omitted, and offense-to-incident associations are incorrect.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The JSON broadly follows the schema but omits required fields and uses incorrect field names and codes. Review notes fail to flag the contradictory birth information, disputed theft location, unnamed co-defendant, organizational victims, earlier sanctions, and legal-provision uncertainties; the address note instead reinforces an unsupported residence.\"\n    }\n  ]\n}"
+  }
+}

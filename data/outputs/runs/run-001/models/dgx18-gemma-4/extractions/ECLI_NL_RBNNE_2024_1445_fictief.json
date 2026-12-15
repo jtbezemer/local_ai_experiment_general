@@ -1,0 +1,360 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2024_1445_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:04:45.722889+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBNNE:2024:1445\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Nederland\",\n  \"datum_uitspraak\": \"2024-04-19\",\n  \"datum_publicatie\": \"2024-04-19\",\n  \"parketnummer\": \"1818075023\",\n  \"veroordeelde_achternaam\": \"van der Stael\",\n  \"veroordeelde_voorvoegsel\": null,\n  \"veroordeelde_voornamen\": \"Seth\",\n  \"veroordeelde_voorletters\": \"S\",\n  \"straatnaam\": \"Lunaboulevard\",\n  \"huisnummer\": \"69\",\n  \"postcode\": \"6165 TP\",\n  \"woonplaats\": \"Nieuweschoot\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Seth\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"van der Stael\"\n    },\n    {\n      \"voornamen\": \"Demi\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Spruit\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Amber\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"van Drenthe-Stamrood\",\n      \"rol\": \"eigenaar voertuig\"\n    },\n    {\n      \"voornamen\": \"Mirthe\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Welf-van Buuren\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Cornelia\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"van Metz-van Laar\",\n      \"rol\": \"slachtoffer/eigenaar voertuig\"\n    },\n    {\n      \"voornamen\": \"Selina\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"van der Zijl\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Lynn\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"van Beieren\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Bo\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"Saxo\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Pim\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"de Mol\",\n      \"rol\": \"benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Yinthe\",\n      \"voorvoegsel\": null,\n      \"achternaam\": \"de Boer\",\n      \"rol\": \"slachtoffer oplichting\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n      },\n      \"datum_uitspraak\": \"2024-04-19\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Noord-Nederland\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": 1,\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 3,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 4,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"03\",\n            \"omschrijving\": \"Voorwaardelijk\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": 2,\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 100,\n            \"eenheid\": {\n              \"code\": \"06\",\n              \"omschrijving\": \"Euro\"\n            }\n          }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 100.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-01-13\",\n                \"bedrag\": \"EUR 0.00\",\n                \"omschrijving\": \"materiele schade\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": {\n          \"code\": \"15\",\n          \"omschrijving\": \"Uit te voeren\"\n        },\n        \"hoeveelheid\": {\n          \"aantal\": 2,\n          \"eenheid\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Dagen\"\n          }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-01-13\",\n      \"pleegtijdstip\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Hulten\",\n              \"plaats\": {\n                \"naam\": \"Hulten\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Emmen\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"poging tot diefstal\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"311\",\n              \"omschrijving\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        },\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"diefstal\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"311\",\n              \"omschrijving\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2022-10-17\",\n      \"pleegtijdstip\": \"15:20\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Assen\",\n              \"plaats\": {\n                \"naam\": \"Assen\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Midden-Drenthe\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        },\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Beilen\",\n              \"plaats\": {\n                \"naam\": \"Beilen\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Midden-Drenthe\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"schuldwitwassen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"420quater\",\n              \"omschrijving\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"2\"\n    },\n    {\n      \"referentie_sanctie\": \"S2\",\n      \"referentie_strafbaar_feit\": \"2\"\n    },\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"3\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Controleer of de koppeling tussen de witwas-sanctie en het incident correct is in de administratie, aangezien het een subsidiair feit betreft uit een tweede dossier.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Verifieer de exacte splitsing van de gevangenisstraf (4 maanden totaal, waarvan 2 maanden voorwaardelijk) in het bronsysteem.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBNNE:2024:1445",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Nederland",
+    "datum_uitspraak": "2024-04-19",
+    "datum_publicatie": "2024-04-19",
+    "parketnummer": "1818075023",
+    "veroordeelde_achternaam": "van der Stael",
+    "veroordeelde_voorvoegsel": null,
+    "veroordeelde_voornamen": "Seth",
+    "veroordeelde_voorletters": "S",
+    "straatnaam": "Lunaboulevard",
+    "huisnummer": "69",
+    "postcode": "6165 TP",
+    "woonplaats": "Nieuweschoot",
+    "verdachten": [
+      {
+        "voornamen": "Seth",
+        "voorvoegsel": null,
+        "achternaam": "van der Stael"
+      },
+      {
+        "voornamen": "Demi",
+        "voorvoegsel": null,
+        "achternaam": "Spruit"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Amber",
+        "voorvoegsel": null,
+        "achternaam": "van Drenthe-Stamrood",
+        "rol": "eigenaar voertuig"
+      },
+      {
+        "voornamen": "Mirthe",
+        "voorvoegsel": null,
+        "achternaam": "Welf-van Buuren",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Cornelia",
+        "voorvoegsel": null,
+        "achternaam": "van Metz-van Laar",
+        "rol": "slachtoffer/eigenaar voertuig"
+      },
+      {
+        "voornamen": "Selina",
+        "voorvoegsel": null,
+        "achternaam": "van der Zijl",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Lynn",
+        "voorvoegsel": null,
+        "achternaam": "van Beieren",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Bo",
+        "voorvoegsel": null,
+        "achternaam": "Saxo",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Pim",
+        "voorvoegsel": null,
+        "achternaam": "de Mol",
+        "rol": "benadeelde partij"
+      },
+      {
+        "voornamen": "Yinthe",
+        "voorvoegsel": null,
+        "achternaam": "de Boer",
+        "rol": "slachtoffer oplichting"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2024-04-19",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Noord-Nederland",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": 1,
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 3,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 4,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": 2,
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 100.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-01-13",
+                  "bedrag": "EUR 0.00",
+                  "omschrijving": "materiele schade"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-01-13",
+        "pleegtijdstip": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Hulten",
+                "plaats": {
+                  "naam": "Hulten"
+                },
+                "gemeente": {
+                  "naam": "Emmen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "poging tot diefstal",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Wetboek van Strafrecht"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "diefstal",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "311",
+                "omschrijving": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2022-10-17",
+        "pleegtijdstip": "15:20",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Assen",
+                "plaats": {
+                  "naam": "Assen"
+                },
+                "gemeente": {
+                  "naam": "Midden-Drenthe"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          },
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Beilen",
+                "plaats": {
+                  "naam": "Beilen"
+                },
+                "gemeente": {
+                  "naam": "Midden-Drenthe"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "schuldwitwassen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "420quater",
+                "omschrijving": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "2"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "2"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "3"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de koppeling tussen de witwas-sanctie en het incident correct is in de administratie, aangezien het een subsidiair feit betreft uit een tweede dossier."
+      },
+      {
+        "id": "2",
+        "opmerking": "Verifieer de exacte splitsing van de gevangenisstraf (4 maanden totaal, waarvan 2 maanden voorwaardelijk) in het bronsysteem."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 105259,
+    "output_tokens": 854
+  },
+  "error": null
+}

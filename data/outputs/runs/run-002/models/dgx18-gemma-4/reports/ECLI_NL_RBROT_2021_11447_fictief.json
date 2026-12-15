@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBROT_2021_11447_fictief",
+  "source_file": "ECLI_NL_RBROT_2021_11447_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 64203,
+    "output_tokens": 545
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "10/996727-20",
+      "actual": "10/996727-20"
+    }
+  },
+  "judge": {
+    "score": 2.4,
+    "rationale": "The candidate captures most case metadata and the core conditional fine, but omits the property-return decision, substantially under-specifies the offenses and legal provisions, and provides incomplete, unresolved sanction-to-offense references.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, case number, dates, address, and co-defendant are correct. However, Royal Beourgeois is incorrectly split into a prefix and surname, the prefix field is misnamed, and the adjudicating forum omits the multi-judge criminal chamber."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records a wholly conditional €75,000 fine, two-year probation, and the general condition. Omits the total sanction part and the return of seized administrative documents, and changes the immediate-enforceability value from null to false."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Recognizes two punishable offenses and their principal articles, but replaces full qualifications with article labels and omits most statutory provisions. Combines the expected incidents, loses 22 April from the offense period, and misstructures the locations."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Provides only one sanction-to-offense link instead of links to both offenses. Its offense reference cannot resolve because the offenses lack identification codes. The related-case field is also omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The JSON is parseable after removing the code fence, but required fields and offense identifiers are missing, and the criminal-seizure indicator is incorrect. Review notes flag identity and location concerns but omit the expected address, seizure, coding, legal-basis, and other ambiguity checks."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.4,\n  \"rationale\": \"The candidate captures most case metadata and the core conditional fine, but omits the property-return decision, substantially under-specifies the offenses and legal provisions, and provides incomplete, unresolved sanction-to-offense references.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, case number, dates, address, and co-defendant are correct. However, Royal Beourgeois is incorrectly split into a prefix and surname, the prefix field is misnamed, and the adjudicating forum omits the multi-judge criminal chamber.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records a wholly conditional €75,000 fine, two-year probation, and the general condition. Omits the total sanction part and the return of seized administrative documents, and changes the immediate-enforceability value from null to false.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Recognizes two punishable offenses and their principal articles, but replaces full qualifications with article labels and omits most statutory provisions. Combines the expected incidents, loses 22 April from the offense period, and misstructures the locations.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Provides only one sanction-to-offense link instead of links to both offenses. Its offense reference cannot resolve because the offenses lack identification codes. The related-case field is also omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The JSON is parseable after removing the code fence, but required fields and offense identifiers are missing, and the criminal-seizure indicator is incorrect. Review notes flag identity and location concerns but omit the expected address, seizure, coding, legal-basis, and other ambiguity checks.\"\n    }\n  ]\n}"
+  }
+}

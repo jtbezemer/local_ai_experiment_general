@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "source_file": "ECLI_NL_GHARL_2021_2224_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 27075,
+    "output_tokens": 237
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001287-20",
+      "actual": "21-001287-20"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The answer matches the core case metadata and correctly leaves sanctions empty, but incorrectly identifies a convicted person, assigns a substantive acquittal/enforcement decision, and assumes adult criminal law. It also omits required fields and most human-review warnings.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, case number, dates, and defendant name match. However, convicted-person fields should be empty, Ritthem should not be populated, empty strings are replaced with nulls, and the single-judge criminal chamber is omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "The empty sanctions array correctly reflects that this interlocutory judgment imposes no sanctions."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "No offenses or legal provisions are invented, but the VFAESA decision incorrectly asserts acquittal and enforcement. Applied criminal law should remain unspecified, and minority status should not be set to false."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "No concrete related cases or sanction links are invented, but the required empty related-case and linkage arrays are missing. The explanation distinguishing the challenged judgment from an enforcement-related case is also absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The answer recognizes an interlocutory referral without a substantive ruling, but contradicts that recognition in its decision code. It omits birth-data inconsistencies, missing offense-date warnings, decision-code review, and other required explanations. Several required arrays are absent, and veroordeelde_voorvoegsel is misspelled."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The answer matches the core case metadata and correctly leaves sanctions empty, but incorrectly identifies a convicted person, assigns a substantive acquittal/enforcement decision, and assumes adult criminal law. It also omits required fields and most human-review warnings.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, case number, dates, and defendant name match. However, convicted-person fields should be empty, Ritthem should not be populated, empty strings are replaced with nulls, and the single-judge criminal chamber is omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"The empty sanctions array correctly reflects that this interlocutory judgment imposes no sanctions.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"No offenses or legal provisions are invented, but the VFAESA decision incorrectly asserts acquittal and enforcement. Applied criminal law should remain unspecified, and minority status should not be set to false.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"No concrete related cases or sanction links are invented, but the required empty related-case and linkage arrays are missing. The explanation distinguishing the challenged judgment from an enforcement-related case is also absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The answer recognizes an interlocutory referral without a substantive ruling, but contradicts that recognition in its decision code. It omits birth-data inconsistencies, missing offense-date warnings, decision-code review, and other required explanations. Several required arrays are absent, and veroordeelde_voorvoegsel is misspelled.\"\n    }\n  ]\n}"
+  }
+}

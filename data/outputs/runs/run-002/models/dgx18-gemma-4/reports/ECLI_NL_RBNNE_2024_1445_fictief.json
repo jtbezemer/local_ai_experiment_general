@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2024_1445_fictief",
+  "source_file": "ECLI_NL_RBNNE_2024_1445_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 105259,
+    "output_tokens": 854
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "18.180750.23",
+      "actual": "1818075023"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures the main case identity, three convictions, and basic prison and compensation amounts, but omits substantial required content and introduces material sanction, reference, and structural errors.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, judgment/publication dates, given name, and address match. Name prefixes are incorrectly merged into surnames; birth details, gender, two victims, hearing date, and Assen chamber details are missing. The criminal-seizure indicator is incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Includes four months imprisonment, two months conditional, three years probation, EUR 100 compensation, and two days gijzeling. However, four months is incorrectly labeled executable rather than total; remand deduction and conditions are missing. S3 and the phone-return sanction S4 are omitted, and the compensation claim component incorrectly states EUR 0."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Identifies attempted theft, theft, and schuldwitwassen, but omits all three acquittal entries, offense identifiers and docket numbers, aggravating qualifications, and most required legal provisions. Incident locations lack required detail; Assen's municipality is wrong and the precise time is unsupported."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Some intended sanction-to-offense associations are recognizable, but references point to undefined numeric offense identifiers rather than F1, F2, and F6. The S3–F2 link and required empty relationship fields are missing, as is the explicit prevention of duplicate compensation collection."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides only two limited review notes instead of covering the expected identity, address, birth-date, financial, seizure, and source inconsistencies. Numerous required fields and objects are missing, compensation details are nested differently, and offense references cannot resolve."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures the main case identity, three convictions, and basic prison and compensation amounts, but omits substantial required content and introduces material sanction, reference, and structural errors.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, judgment/publication dates, given name, and address match. Name prefixes are incorrectly merged into surnames; birth details, gender, two victims, hearing date, and Assen chamber details are missing. The criminal-seizure indicator is incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Includes four months imprisonment, two months conditional, three years probation, EUR 100 compensation, and two days gijzeling. However, four months is incorrectly labeled executable rather than total; remand deduction and conditions are missing. S3 and the phone-return sanction S4 are omitted, and the compensation claim component incorrectly states EUR 0.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Identifies attempted theft, theft, and schuldwitwassen, but omits all three acquittal entries, offense identifiers and docket numbers, aggravating qualifications, and most required legal provisions. Incident locations lack required detail; Assen's municipality is wrong and the precise time is unsupported.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Some intended sanction-to-offense associations are recognizable, but references point to undefined numeric offense identifiers rather than F1, F2, and F6. The S3–F2 link and required empty relationship fields are missing, as is the explicit prevention of duplicate compensation collection.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides only two limited review notes instead of covering the expected identity, address, birth-date, financial, seizure, and source inconsistencies. Numerous required fields and objects are missing, compensation details are nested differently, and offense references cannot resolve.\"\n    }\n  ]\n}"
+  }
+}

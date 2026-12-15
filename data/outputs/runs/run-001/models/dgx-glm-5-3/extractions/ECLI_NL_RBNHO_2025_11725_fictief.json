@@ -1,0 +1,562 @@
+{
+  "case_id": "ECLI_NL_RBNHO_2025_11725_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T14:51:57.629695+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBNHO:2025:11725\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Noord-Holland\",\n  \"datum_uitspraak\": \"2025-09-24\",\n  \"datum_publicatie\": \"2025-10-14\",\n  \"parketnummer\": \"15/332793-23\",\n\n  \"veroordeelde_achternaam\": \"Walsteijn-Janse\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Roos\",\n  \"veroordeelde_voorletters\": \"R.\",\n  \"straatnaam\": \"Ivanstraat\",\n  \"huisnummer\": \"254\",\n  \"postcode\": \"6682ZD\",\n  \"woonplaats\": \"Kockengen\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Roos\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Walsteijn-Janse\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Victoria\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Kasteelen\",\n      \"rol\": \"Slachtoffer van feit 1 en benadeelde partij\"\n    },\n    {\n      \"voornamen\": \"Lily\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Friehus\",\n      \"rol\": \"Slachtoffer van feiten 2 en 3\"\n    },\n    {\n      \"voornamen\": \"Sarah\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Avoirt\",\n      \"rol\": \"Slachtoffer van feiten 2 en 3\"\n    },\n    {\n      \"voornamen\": \"Mirthe\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Honing\",\n      \"rol\": \"Slachtoffer van feit 4 en benadeelde partij; in de motivering aangeduid als 13-jarige\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": true,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"01\", \"omschrijving\": \"Jeugdstrafrecht\" },\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2025-09-24\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Noord-Holland (locatie Alkmaar)\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2025-09-10\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANC-1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Jeugddetentie\",\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 29, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"04\", \"omschrijving\": \"Aftrek voorarrest\" },\n          \"hoeveelheid\": { \"aantal\": 29, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 0, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"SANC-2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 86000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 86000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 800.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-14\",\n                \"bedrag\": \"EUR 800.00\",\n                \"omschrijving\": \"Immateriële schade benadeelde partij Victoria van Kasteelen ten gevolge van feit 1\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 60.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-12-14\",\n                \"bedrag\": \"EUR 60.00\",\n                \"omschrijving\": \"Materiële schade (jas) benadeelde partij Victoria van Kasteelen ten gevolge van feit 1\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 0, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANC-3\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 32000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 32000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"schadevergoedingsmaatregel\": [\n        {\n          \"immateriele_schade\": [\n            {\n              \"bedrag\": \"EUR 300.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-27\",\n                \"bedrag\": \"EUR 300.00\",\n                \"omschrijving\": \"Immateriële schade benadeelde partij Mirthe Honing ten gevolge van feit 4\"\n              }\n            }\n          ],\n          \"materiele_schade\": [\n            {\n              \"bedrag\": \"EUR 20.00\",\n              \"vorderingsdeel\": {\n                \"ingangsdatum_wettelijke_rente\": \"2023-11-27\",\n                \"bedrag\": \"EUR 20.00\",\n                \"omschrijving\": \"Materiële schade (gestolen pinbedrag) benadeelde partij Mirthe Honing ten gevolge van feit 4\"\n              }\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 0, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Openbare weg de Nieuwe Noord\",\n              \"plaats\": { \"naam\": \"Hoorn\" },\n              \"gemeente\": { \"naam\": \"Hoorn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"55\", \"omschrijving\": \"Medeplegen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n            { \"code\": \"317\", \"omschrijving\": \"Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Openbare weg het Stationsplein\",\n              \"plaats\": { \"naam\": \"Hoorn\" },\n              \"gemeente\": { \"naam\": \"Hoorn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Diefstal, voorafgegaan, vergezeld en gevolgd van geweld en bedreiging met geweld tegen personen, gepleegd met het oogmerk om die diefstal voor te bereiden en gemakkelijk te maken en om, bij betrapping op heterdaad, aan zichzelf of andere deelnemers aan het misdrijf hetzij de vlucht mogelijk te maken hetzij het bezit van het gestolene te verzekeren, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen (in eendaadse samenloop met feit 3)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"55\", \"omschrijving\": \"Medeplegen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n            { \"code\": \"312\", \"omschrijving\": \"Diefstal, voorafgegaan, vergezeld en gevolgd van geweld en bedreiging met geweld tegen personen, gepleegd op de openbare weg en door twee of meer verenigde personen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-12-14\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Openbare weg het Stationsplein\",\n              \"plaats\": { \"naam\": \"Hoorn\" },\n              \"gemeente\": { \"naam\": \"Hoorn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-3\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen (in eendaadse samenloop met feit 2)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"55\", \"omschrijving\": \"Medeplegen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n            { \"code\": \"317\", \"omschrijving\": \"Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2023-11-27\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": null,\n              \"plaats\": { \"naam\": \"Amsterdam\" },\n              \"gemeente\": { \"naam\": \"Amsterdam\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-4\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Afpersing, terwijl het feit wordt gepleegd door twee of meer verenigde personen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"55\", \"omschrijving\": \"Medeplegen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" },\n            { \"code\": \"317\", \"omschrijving\": \"Afpersing, terwijl het feit wordt gepleegd door twee of meer verenigde personen\", \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANC-1\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SANC-1\", \"referentie_strafbaar_feit\": \"FEIT-2\" },\n    { \"referentie_sanctie\": \"SANC-1\", \"referentie_strafbaar_feit\": \"FEIT-3\" },\n    { \"referentie_sanctie\": \"SANC-1\", \"referentie_strafbaar_feit\": \"FEIT-4\" },\n    { \"referentie_sanctie\": \"SANC-2\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SANC-3\", \"referentie_strafbaar_feit\": \"FEIT-4\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum van de veroordeelde staat in het vonnis als 22-02-1949 (te Heteren), maar de context (minderjarig strafrecht, jeugdstrafzaken, 'inmiddels 19 jaar oud', uit huis geplaatst op 17-jarige leeftijd) spreekt dit tegen. Controleer geboortedatum/geboortejaar; de indicatie_minderjarig (minderjarig op plegingsdatum) is daarvan afhankelijk.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Geslacht van de veroordeelde is niet expliciet vermeld; het vonnis gebruikt mannelijke voornaamwoorden ('hij', 'hem') terwijl de voornaam 'Roos' is. Er bestaat geen geslachtsveld in het template; verifieer de persoonsgegevens.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Het vonnis bevat twee parketnummers (gevoegde zaken): 15/332793-23 en 13/065922-24 (feit 4). Het veld 'parketnummer' is gevuld met 15/332793-23; bevestig welk nummer leidend is en of het tweede nummer apart geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Voorletters 'R.' zijn afgeleid van de voornaam 'Roos'; deze staan niet expliciet in het vonnis.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"Aftrek voorarrest: de rechtbank gaat ervan uit dat de verdachte de 29 dagen jeugddetentie reeds in voorarrest heeft doorgebracht, maar het exacte aantal dagen voorarrest wordt niet expliciet genoemd. Sanctiedeel 'Aftrek voorarrest' voorlopig op 29 dagen gezet; controleer het werkelijke aantal dagen.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Beide schadevergoedingsmaatregelen bevatten bij gebreke van betaling '0 dagen gijzeling'. Dit is ongebruikelijk (doorgaans een positief aantal dagen) en is strijdig met de regel dat aantal > 0 moet zijn behalve bij sanctiedeel 'Uit te voeren'. Controleer de gijzelingstermijn.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar is voor beide schadevergoedingsmaatregelen niet expliciet in het vonnis terug te vinden (null geplaatst); voor de jeugddetentie is true gezet (onvoorwaardelijk). Controleer.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"In het vonnis wordt een hoofdelijkheidsclausule toegepast met (naamloze) medeverdachte(n); namen van medeverdachten ontbreken in het vonnis. Controleer of koppeling met andere dossiers nodig is.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"Datum zitting: het onderzoek op de terechtzitting vond plaats op 10-09-2025, de uitspraak is op 24-09-2025 gedaan; datum_zitting is gevuld met 2025-09-10. Bevestig welke zittingsdatum bedoeld is.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"SYSDA-codetabellen (soort_sanctie / TSRTBESLRI, soort_rechtsprekend_forum / TFORUM, toezichthoudende instantie / TINSTANTIE) waren niet beschikbaar; leesbare omschrijvingen gebruikt ('Jeugddetentie', 'Schadevergoedingsmaatregel', 'Gijzeling', 'Rechtbank'). Mapping door operator/ontwikkelaar nodig.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"In de motivering wordt verwezen naar een eerdere veroordeling van de verdachte ('eerder op die dag veroordeeld voor andere strafbare feiten'); dit is niet als gerelateerde_zaak opgenomen omdat geen parketnummer of voorwaardelijke sanctie vermeld wordt. Controleer of een koppeling gewenst is.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"De vordering van benadeelde partij Mirthe Honing is slechts gedeeltelijk toegewezen (EUR 320 van EUR 4.202); voor het restant is zij niet-ontvankelijk verklaard. Controleer of het niet-toegewezen deel apart verwerkt moet worden.\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"De identificatiecodes SANC-1 t/m SANC-3 (sancties) en FEIT-1 t/m FEIT-4 (strafbare feiten) zijn door de verwerker zelf toegekend voor de koppelingen; controleer conform de registratieconventies.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBNHO:2025:11725",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Noord-Holland",
+    "datum_uitspraak": "2025-09-24",
+    "datum_publicatie": "2025-10-14",
+    "parketnummer": "15/332793-23",
+    "veroordeelde_achternaam": "Walsteijn-Janse",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Roos",
+    "veroordeelde_voorletters": "R.",
+    "straatnaam": "Ivanstraat",
+    "huisnummer": "254",
+    "postcode": "6682ZD",
+    "woonplaats": "Kockengen",
+    "verdachten": [
+      {
+        "voornamen": "Roos",
+        "voorvoegsel": "",
+        "achternaam": "Walsteijn-Janse"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Victoria",
+        "voorvoegsel": "van",
+        "achternaam": "Kasteelen",
+        "rol": "Slachtoffer van feit 1 en benadeelde partij"
+      },
+      {
+        "voornamen": "Lily",
+        "voorvoegsel": "",
+        "achternaam": "Friehus",
+        "rol": "Slachtoffer van feiten 2 en 3"
+      },
+      {
+        "voornamen": "Sarah",
+        "voorvoegsel": "van der",
+        "achternaam": "Avoirt",
+        "rol": "Slachtoffer van feiten 2 en 3"
+      },
+      {
+        "voornamen": "Mirthe",
+        "voorvoegsel": "",
+        "achternaam": "Honing",
+        "rol": "Slachtoffer van feit 4 en benadeelde partij; in de motivering aangeduid als 13-jarige"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": true,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "01",
+      "omschrijving": "Jeugdstrafrecht"
+    },
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-09-24",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Noord-Holland (locatie Alkmaar)",
+        "kanton": null,
+        "datum_zitting": "2025-09-10",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Jeugddetentie",
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 29,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": 29,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "SANC-2",
+        "volgnummer": "2",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 86000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 86000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 800.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-14",
+                  "bedrag": "EUR 800.00",
+                  "omschrijving": "Immateriële schade benadeelde partij Victoria van Kasteelen ten gevolge van feit 1"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 60.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-12-14",
+                  "bedrag": "EUR 60.00",
+                  "omschrijving": "Materiële schade (jas) benadeelde partij Victoria van Kasteelen ten gevolge van feit 1"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANC-3",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 32000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 32000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 300.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-27",
+                  "bedrag": "EUR 300.00",
+                  "omschrijving": "Immateriële schade benadeelde partij Mirthe Honing ten gevolge van feit 4"
+                }
+              }
+            ],
+            "materiele_schade": [
+              {
+                "bedrag": "EUR 20.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2023-11-27",
+                  "bedrag": "EUR 20.00",
+                  "omschrijving": "Materiële schade (gestolen pinbedrag) benadeelde partij Mirthe Honing ten gevolge van feit 4"
+                }
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 0,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2023-12-14",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Openbare weg de Nieuwe Noord",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "55",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "317",
+                "omschrijving": "Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-12-14",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Openbare weg het Stationsplein",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Diefstal, voorafgegaan, vergezeld en gevolgd van geweld en bedreiging met geweld tegen personen, gepleegd met het oogmerk om die diefstal voor te bereiden en gemakkelijk te maken en om, bij betrapping op heterdaad, aan zichzelf of andere deelnemers aan het misdrijf hetzij de vlucht mogelijk te maken hetzij het bezit van het gestolene te verzekeren, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen (in eendaadse samenloop met feit 3)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "55",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "312",
+                "omschrijving": "Diefstal, voorafgegaan, vergezeld en gevolgd van geweld en bedreiging met geweld tegen personen, gepleegd op de openbare weg en door twee of meer verenigde personen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-12-14",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Openbare weg het Stationsplein",
+                "plaats": {
+                  "naam": "Hoorn"
+                },
+                "gemeente": {
+                  "naam": "Hoorn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-3",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen (in eendaadse samenloop met feit 2)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "55",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "317",
+                "omschrijving": "Afpersing, terwijl het feit wordt gepleegd op de openbare weg en door twee of meer verenigde personen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2023-11-27",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": null,
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-4",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Afpersing, terwijl het feit wordt gepleegd door twee of meer verenigde personen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "55",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              },
+              {
+                "code": "317",
+                "omschrijving": "Afpersing, terwijl het feit wordt gepleegd door twee of meer verenigde personen",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-2"
+      },
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-3"
+      },
+      {
+        "referentie_sanctie": "SANC-1",
+        "referentie_strafbaar_feit": "FEIT-4"
+      },
+      {
+        "referentie_sanctie": "SANC-2",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SANC-3",
+        "referentie_strafbaar_feit": "FEIT-4"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum van de veroordeelde staat in het vonnis als 22-02-1949 (te Heteren), maar de context (minderjarig strafrecht, jeugdstrafzaken, 'inmiddels 19 jaar oud', uit huis geplaatst op 17-jarige leeftijd) spreekt dit tegen. Controleer geboortedatum/geboortejaar; de indicatie_minderjarig (minderjarig op plegingsdatum) is daarvan afhankelijk."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht van de veroordeelde is niet expliciet vermeld; het vonnis gebruikt mannelijke voornaamwoorden ('hij', 'hem') terwijl de voornaam 'Roos' is. Er bestaat geen geslachtsveld in het template; verifieer de persoonsgegevens."
+      },
+      {
+        "id": "3",
+        "opmerking": "Het vonnis bevat twee parketnummers (gevoegde zaken): 15/332793-23 en 13/065922-24 (feit 4). Het veld 'parketnummer' is gevuld met 15/332793-23; bevestig welk nummer leidend is en of het tweede nummer apart geregistreerd moet worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "Voorletters 'R.' zijn afgeleid van de voornaam 'Roos'; deze staan niet expliciet in het vonnis."
+      },
+      {
+        "id": "5",
+        "opmerking": "Aftrek voorarrest: de rechtbank gaat ervan uit dat de verdachte de 29 dagen jeugddetentie reeds in voorarrest heeft doorgebracht, maar het exacte aantal dagen voorarrest wordt niet expliciet genoemd. Sanctiedeel 'Aftrek voorarrest' voorlopig op 29 dagen gezet; controleer het werkelijke aantal dagen."
+      },
+      {
+        "id": "6",
+        "opmerking": "Beide schadevergoedingsmaatregelen bevatten bij gebreke van betaling '0 dagen gijzeling'. Dit is ongebruikelijk (doorgaans een positief aantal dagen) en is strijdig met de regel dat aantal > 0 moet zijn behalve bij sanctiedeel 'Uit te voeren'. Controleer de gijzelingstermijn."
+      },
+      {
+        "id": "7",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar is voor beide schadevergoedingsmaatregelen niet expliciet in het vonnis terug te vinden (null geplaatst); voor de jeugddetentie is true gezet (onvoorwaardelijk). Controleer."
+      },
+      {
+        "id": "8",
+        "opmerking": "In het vonnis wordt een hoofdelijkheidsclausule toegepast met (naamloze) medeverdachte(n); namen van medeverdachten ontbreken in het vonnis. Controleer of koppeling met andere dossiers nodig is."
+      },
+      {
+        "id": "9",
+        "opmerking": "Datum zitting: het onderzoek op de terechtzitting vond plaats op 10-09-2025, de uitspraak is op 24-09-2025 gedaan; datum_zitting is gevuld met 2025-09-10. Bevestig welke zittingsdatum bedoeld is."
+      },
+      {
+        "id": "10",
+        "opmerking": "SYSDA-codetabellen (soort_sanctie / TSRTBESLRI, soort_rechtsprekend_forum / TFORUM, toezichthoudende instantie / TINSTANTIE) waren niet beschikbaar; leesbare omschrijvingen gebruikt ('Jeugddetentie', 'Schadevergoedingsmaatregel', 'Gijzeling', 'Rechtbank'). Mapping door operator/ontwikkelaar nodig."
+      },
+      {
+        "id": "11",
+        "opmerking": "In de motivering wordt verwezen naar een eerdere veroordeling van de verdachte ('eerder op die dag veroordeeld voor andere strafbare feiten'); dit is niet als gerelateerde_zaak opgenomen omdat geen parketnummer of voorwaardelijke sanctie vermeld wordt. Controleer of een koppeling gewenst is."
+      },
+      {
+        "id": "12",
+        "opmerking": "De vordering van benadeelde partij Mirthe Honing is slechts gedeeltelijk toegewezen (EUR 320 van EUR 4.202); voor het restant is zij niet-ontvankelijk verklaard. Controleer of het niet-toegewezen deel apart verwerkt moet worden."
+      },
+      {
+        "id": "13",
+        "opmerking": "De identificatiecodes SANC-1 t/m SANC-3 (sancties) en FEIT-1 t/m FEIT-4 (strafbare feiten) zijn door de verwerker zelf toegekend voor de koppelingen; controleer conform de registratieconventies."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4793072,
+    "output_tokens": 2058
+  },
+  "error": null
+}

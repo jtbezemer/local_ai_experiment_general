@@ -1,0 +1,227 @@
+{
+  "case_id": "ECLI_NL_GHDHA_2025_1564_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T12:34:04.197537+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHDHA:2025:1564\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Den Haag\",\n    \"datum_uitspraak\": \"2025-07-30\",\n    \"datum_publicatie\": \"2025-08-13\",\n    \"parketnummer\": \"0902673924\",\n\n    \"veroordeelde_achternaam\": \"Verschuere\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Rosalie\",\n    \"veroordeelde_voorletters\": \"R.\",\n    \"veroordeelde_geboortedatum\": \"1969-01-28\",\n    \"veroordeelde_geslacht\": \"M\",\n    \"straatnaam\": \"Elizabethlaan\",\n    \"huisnummer\": \"89\",\n    \"postcode\": \"2572SN\",\n    \"woonplaats\": \"Ven-Zelderheide\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Rosalie\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Verschuere\"\n        }\n    ],\n\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"James\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Drysdale-Nedermeijer\",\n            \"rol\": \"Minderjarige zoon van de verdachte\"\n        }\n    ],\n\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n            \"datum_uitspraak\": \"2025-07-30\",\n            \"soort_rechtsprekend_forum\": \"Hof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Den Haag\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2025-07-30\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"SAN-1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": { \"aantal\": 75000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": { \"aantal\": 15, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n            }\n        }\n    ],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2024-01-23\",\n            \"pleegtijdstip\": \"\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Valkenburg\",\n                            \"plaats\": { \"naam\": \"Valkenburg\" },\n                            \"gemeente\": { \"naam\": \"Katwijk\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Mishandeling\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"300\",\n                            \"omschrijving\": \"Mishandeling\",\n                            \"uitvaardigende_instantie\": \"Wetboek van Strafrecht\"\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"SAN-1\",\n            \"referentie_strafbaar_feit\": \"FEIT-1\"\n        }\n    ],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"MO-01\",\n            \"opmerking\": \"Geboortedatum veroordeelde inconsistent in bron: 'geboren te Saasveld op 28-01-1920 1969' (twee jaartallen). Jaartal 1969 is aangehouden (plausibel: vader met minderjarige zoon, Justitiele Documentatie d.d. 2 juli 2025). Controleer de authentieke geboortedatum (vermoedelijk 28-01-1969); geboorteplaats Saasveld (gemeente Borne).\"\n        },\n        {\n            \"id\": \"MO-02\",\n            \"opmerking\": \"Geslacht: de voornaam 'Rosalie' suggereert een vrouw, maar de tekst spreekt consequent in mannelijke vorm ('hij', 'vader', 'zijn zoon'). Geslacht 'M' is aangehouden op basis van de tekst; verifieer.\"\n        },\n        {\n            \"id\": \"MO-03\",\n            \"opmerking\": \"Adres onzeker: 'Elizabethlaan 89 2572SN Ven-Zelderheide, Borne.' Postcode 2572 SN behoort tot Den Haag en past niet bij Ven-Zelderheide of Borne; twee plaatsnamen genoemd. Woonplaats 'Ven-Zelderheide' aangehouden (staat direct achter de postcode). Controleer volledig adres; mogelijk hoort 'Borne' bij de geboorteregel (Saasveld, gem. Borne) of is de woonplaats Den Haag.\"\n        },\n        {\n            \"id\": \"MO-04\",\n            \"opmerking\": \"Parketnummer '09-026739-24' genormaliseerd naar '0902673924' (10 posities). Controleer gewenste notatie. Zaaknummer hof (22-003172-25) en rolnummer (22-001372-24) zijn conform instructie genegeerd.\"\n        },\n        {\n            \"id\": \"MO-05\",\n            \"opmerking\": \"Arrest beveelt aftrek van voorarrest op de geldboete (maatstaf EUR 50 per dag), maar het aantal dagen voorarrest staat niet in dit arrest. Sanctiedelen 'Aftrek voorarrest' (04) en 'Uit te voeren' (15) konden daardoor niet worden aangeleverd; operator moet aantal dagen/bedrag bepalen (evt. via vonnis eerste aanleg).\"\n        },\n        {\n            \"id\": \"MO-06\",\n            \"opmerking\": \"Soort sancties beschrijvend aangeleverd ('Geldboete', 'Hechtenis'); bijbehorende TSRTBESLRI-codes volgen niet uit het document. Laat juiste codes toewijzen/verifieren.\"\n        },\n        {\n            \"id\": \"MO-07\",\n            \"opmerking\": \"Als toepasselijke voorschriften noemt het arrest ook art. 23, 24, 24c en 304 Sr. Alleen art. 300 Sr (mishandeling) is als wetsartikel bij het strafbare feit opgenomen. Bevestig of de overige (straf/sanctie)artikelen eveneens geregistreerd moeten worden.\"\n        },\n        {\n            \"id\": \"MO-08\",\n            \"opmerking\": \"Incidentbeslissing: voor de schuldigverklaring (bewezenverklaard en strafbaar) biedt de tabel alleen '?;Strafbaar'; code '?' geleverd. Verifieer de juiste code (schuldigverklaring met strafoplegging).\"\n        },\n        {\n            \"id\": \"MO-09\",\n            \"opmerking\": \"Pleegdatum luidt in het arrest 'op of omstreeks 23 januari 2024'; 2024-01-23 is aangehouden als benadering. Bevestig exacte datum.\"\n        },\n        {\n            \"id\": \"MO-10\",\n            \"opmerking\": \"Identificatiecodes 'SAN-1' (sanctie) en 'FEIT-1' (strafbaar feit) zijn door de verwerker toegekend; het arrest bevat geen unieke identificatiecodes. Vervang door systeemidentificaties en actualiseer de koppeling sanctie-strafbaar feit.\"\n        },\n        {\n            \"id\": \"MO-11\",\n            \"opmerking\": \"indicatie_dadelijk_uitvoerbaar is op true gezet (geldboete is doorgaans dadelijk uitvoerbaar); het arrest vermeldt dit niet expliciet. Verifieer.\"\n        },\n        {\n            \"id\": \"MO-12\",\n            \"opmerking\": \"Het vonnis van de politierechter te Den Haag van 28-03-2024 (taakstraf 40 uur, subsidiair 20 dagen hechtenis) is door dit arrest vernietigd en niet als sanctie of gerelateerde zaak opgenomen; alleen de uitspraak van het hof is verwerkt. Bevestig.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHDHA:2025:1564",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Den Haag",
+    "datum_uitspraak": "2025-07-30",
+    "datum_publicatie": "2025-08-13",
+    "parketnummer": "0902673924",
+    "veroordeelde_achternaam": "Verschuere",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Rosalie",
+    "veroordeelde_voorletters": "R.",
+    "veroordeelde_geboortedatum": "1969-01-28",
+    "veroordeelde_geslacht": "M",
+    "straatnaam": "Elizabethlaan",
+    "huisnummer": "89",
+    "postcode": "2572SN",
+    "woonplaats": "Ven-Zelderheide",
+    "verdachten": [
+      {
+        "voornamen": "Rosalie",
+        "voorvoegsel": "",
+        "achternaam": "Verschuere"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "James",
+        "voorvoegsel": "",
+        "achternaam": "Drysdale-Nedermeijer",
+        "rol": "Minderjarige zoon van de verdachte"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-07-30",
+        "soort_rechtsprekend_forum": "Hof",
+        "rechtsprekende_instantie": "Gerechtshof Den Haag",
+        "kanton": null,
+        "datum_zitting": "2025-07-30",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN-1",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 75000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 15,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-01-23",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Valkenburg",
+                "plaats": {
+                  "naam": "Valkenburg"
+                },
+                "gemeente": {
+                  "naam": "Katwijk"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Mishandeling",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "300",
+                "omschrijving": "Mishandeling",
+                "uitvaardigende_instantie": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN-1",
+        "referentie_strafbaar_feit": "FEIT-1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "MO-01",
+        "opmerking": "Geboortedatum veroordeelde inconsistent in bron: 'geboren te Saasveld op 28-01-1920 1969' (twee jaartallen). Jaartal 1969 is aangehouden (plausibel: vader met minderjarige zoon, Justitiele Documentatie d.d. 2 juli 2025). Controleer de authentieke geboortedatum (vermoedelijk 28-01-1969); geboorteplaats Saasveld (gemeente Borne)."
+      },
+      {
+        "id": "MO-02",
+        "opmerking": "Geslacht: de voornaam 'Rosalie' suggereert een vrouw, maar de tekst spreekt consequent in mannelijke vorm ('hij', 'vader', 'zijn zoon'). Geslacht 'M' is aangehouden op basis van de tekst; verifieer."
+      },
+      {
+        "id": "MO-03",
+        "opmerking": "Adres onzeker: 'Elizabethlaan 89 2572SN Ven-Zelderheide, Borne.' Postcode 2572 SN behoort tot Den Haag en past niet bij Ven-Zelderheide of Borne; twee plaatsnamen genoemd. Woonplaats 'Ven-Zelderheide' aangehouden (staat direct achter de postcode). Controleer volledig adres; mogelijk hoort 'Borne' bij de geboorteregel (Saasveld, gem. Borne) of is de woonplaats Den Haag."
+      },
+      {
+        "id": "MO-04",
+        "opmerking": "Parketnummer '09-026739-24' genormaliseerd naar '0902673924' (10 posities). Controleer gewenste notatie. Zaaknummer hof (22-003172-25) en rolnummer (22-001372-24) zijn conform instructie genegeerd."
+      },
+      {
+        "id": "MO-05",
+        "opmerking": "Arrest beveelt aftrek van voorarrest op de geldboete (maatstaf EUR 50 per dag), maar het aantal dagen voorarrest staat niet in dit arrest. Sanctiedelen 'Aftrek voorarrest' (04) en 'Uit te voeren' (15) konden daardoor niet worden aangeleverd; operator moet aantal dagen/bedrag bepalen (evt. via vonnis eerste aanleg)."
+      },
+      {
+        "id": "MO-06",
+        "opmerking": "Soort sancties beschrijvend aangeleverd ('Geldboete', 'Hechtenis'); bijbehorende TSRTBESLRI-codes volgen niet uit het document. Laat juiste codes toewijzen/verifieren."
+      },
+      {
+        "id": "MO-07",
+        "opmerking": "Als toepasselijke voorschriften noemt het arrest ook art. 23, 24, 24c en 304 Sr. Alleen art. 300 Sr (mishandeling) is als wetsartikel bij het strafbare feit opgenomen. Bevestig of de overige (straf/sanctie)artikelen eveneens geregistreerd moeten worden."
+      },
+      {
+        "id": "MO-08",
+        "opmerking": "Incidentbeslissing: voor de schuldigverklaring (bewezenverklaard en strafbaar) biedt de tabel alleen '?;Strafbaar'; code '?' geleverd. Verifieer de juiste code (schuldigverklaring met strafoplegging)."
+      },
+      {
+        "id": "MO-09",
+        "opmerking": "Pleegdatum luidt in het arrest 'op of omstreeks 23 januari 2024'; 2024-01-23 is aangehouden als benadering. Bevestig exacte datum."
+      },
+      {
+        "id": "MO-10",
+        "opmerking": "Identificatiecodes 'SAN-1' (sanctie) en 'FEIT-1' (strafbaar feit) zijn door de verwerker toegekend; het arrest bevat geen unieke identificatiecodes. Vervang door systeemidentificaties en actualiseer de koppeling sanctie-strafbaar feit."
+      },
+      {
+        "id": "MO-11",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar is op true gezet (geldboete is doorgaans dadelijk uitvoerbaar); het arrest vermeldt dit niet expliciet. Verifieer."
+      },
+      {
+        "id": "MO-12",
+        "opmerking": "Het vonnis van de politierechter te Den Haag van 28-03-2024 (taakstraf 40 uur, subsidiair 20 dagen hechtenis) is door dit arrest vernietigd en niet als sanctie of gerelateerde zaak opgenomen; alleen de uitspraak van het hof is verwerkt. Bevestig."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4385664,
+    "output_tokens": 933
+  },
+  "error": null
+}

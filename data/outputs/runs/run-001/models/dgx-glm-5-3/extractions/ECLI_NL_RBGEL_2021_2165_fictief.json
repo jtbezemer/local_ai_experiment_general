@@ -1,0 +1,286 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_2165_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T13:44:12.252665+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBGEL:2021:2165\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2021-04-15\",\n  \"datum_publicatie\": \"2021-05-21\",\n  \"parketnummer\": \"0572034717\",\n  \"veroordeelde_achternaam\": \"Dennenberg-van den Nieuwenhuijsen\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Jari\",\n  \"veroordeelde_voorletters\": \"J\",\n  \"veroordeelde_geboortedatum\": \"1993-07-24\",\n  \"veroordeelde_geslacht\": \"M\",\n  \"straatnaam\": \"Fayring\",\n  \"huisnummer\": \"280\",\n  \"postcode\": \"5583 JF\",\n  \"woonplaats\": \"Noordscheschut\",\n  \"verdachten\": [\n    { \"voornamen\": \"Jari\", \"voorvoegsel\": \"\", \"achternaam\": \"Dennenberg-van den Nieuwenhuijsen\" },\n    { \"voornamen\": \"Twan\", \"voorvoegsel\": \"\", \"achternaam\": \"Carnotte\" },\n    { \"voornamen\": \"Bilal\", \"voorvoegsel\": \"\", \"achternaam\": \"Krabbe-Heyne\" }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2021-04-15\",\n      \"soort_rechtsprekend_forum\": \"Meervoudige kamer (strafrecht)\",\n      \"rechtsprekende_instantie\": \"Rechtbank Gelderland, team strafrecht, zittingsplaats Arnhem\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2021-04-15\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANCTIE-01\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 21, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"02-10-2017 tot en met 31-10-2017\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Davidbaan 9, 8210 PU Zaltbommel\",\n              \"plaats\": { \"naam\": \"Zuidwolde\" },\n              \"gemeente\": { \"naam\": \"De Wolden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Medeplegen van: om een feit, bedoeld in het vierde lid van artikel 10 van de Opiumwet, voor te bereiden of te bevorderen, voorwerpen en stoffen voorhanden hebben, waarvan hij weet of ernstige reden heeft om te vermoeden dat zij bestemd zijn tot het plegen van dat feit.\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Artikel 10a Opiumwet\", \"omschrijving\": \"Voorbereidingshandelingen betreffende feiten omschreven in artikel 10, vierde lid, Opiumwet (harddrugs)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"Artikel 47 Wetboek van Strafrecht\", \"omschrijving\": \"Medeplegen\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"Artikel 63 Wetboek van Strafrecht\", \"omschrijving\": \"Voorbereiding misdrijf\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"Artikel 13 Opiumwet\", \"omschrijving\": \"Strafverzwaring bij plegen door twee of meer verenigde personen\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"01-06-2017 tot en met 31-10-2017\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Davidbaan 9, 8210 PU Zaltbommel\",\n              \"plaats\": { \"naam\": \"Zuidwolde\" },\n              \"gemeente\": { \"naam\": \"De Wolden\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"Diefstal: met het oogmerk van wederrechtelijke toe-eigening tezamen en in vereniging een hoeveelheid stroom/elektriciteit toebehorende aan Enexis weggenomen door middel van braak en/of verbreking (vrijspraak wegens het ontbreken van wettig en overtuigend bewijs).\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"Artikel 310 Wetboek van Strafrecht\", \"omschrijving\": \"Diefstal\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANCTIE-01\", \"referentie_strafbaar_feit\": \"F1\" }\n  ],\n  \"menselijke_opvolging\": [\n    { \"id\": \"1\", \"opmerking\": \"Geboortedatum onduidelijk: het vonnis vermeldt 'geboren op 24-07-1993 1988 in Radewijk' (strijdige vermeldingen: volledige datum 24-07-1993 en jaartal 1988). veroordeelde_geboortedatum is gevuld met 1993-07-24; controleer de juiste geboortedatum/geboortejaar.\" },\n    { \"id\": \"2\", \"opmerking\": \"Geslacht is nergens expliciet vermeld; 'M' is afgeleid uit de context (verwijzingen 'hij'). Tevens: de velden veroordeelde_geboortedatum en veroordeelde_geslacht zijn conform de instructie toegevoegd, maar ontbreken in het JSON-template.\" },\n    { \"id\": \"3\", \"opmerking\": \"Samengestelde (dubbele) achternaam 'Dennenberg-van den Nieuwenhuijsen': integraal als achternaam opgenomen met leeg voorvoegsel. Controleer of 'van den' als voorvoegsel en 'Dennenberg' als (deel)achternaam apart geregistreerd moet worden.\" },\n    { \"id\": \"4\", \"opmerking\": \"De rechter beveelt aftrek van de tijd in verzekering en voorlopige hechtenis, maar de duur daarvan staat niet in het vonnis. Het sanctiedeel 'Aftrek voorarrest' is daarom niet opgenomen; aantal dagen/maanden moet door een operator worden vastgesteld.\" },\n    { \"id\": \"5\", \"opmerking\": \"Enexis wordt genoemd als eigenaar van de weggenomen elektriciteit (feit 2, vrijspraak). Beoordeel of Enexis (rechtspersoon) als slachtoffer/benadeelde geregistreerd moet worden; slachtoffers is nu leeg gelaten.\" },\n    { \"id\": \"6\", \"opmerking\": \"Plegingslocatie tegenstrijdig: de tenlastelegging noemt 'te Zuidwolde, gemeente De Wolden', terwijl de panden aan 'Davidbaan 9, 8210 PU Zaltbommel' liggen. Controleer plaats/gemeente/locatieaanduiding.\" },\n    { \"id\": \"7\", \"opmerking\": \"Wetsartikel 310 Sr (diefstal) bij het vrijgesproken feit 2 is afgeleid uit de tenlastelegging en komt niet expliciet in het vonnis voor. Ook de omschrijvingen van de overige wetsartikelen (o.a. art. 13 Opiumwet) en het lege veld uitvaardigende_instantie moeten tegen de wetsartikel-mapping worden gecontroleerd.\" },\n    { \"id\": \"8\", \"opmerking\": \"Feit 1 is deels bewezen (voorbereidingshandelingen) en deels vrijspraak (productie van MDMA/amfetamine). Alleen het bewezenverklaarde deel is geregistreerd als strafbaar feit; beoordeel of het vrijspraak-deel afzonderlijk geregistreerd moet worden.\" },\n    { \"id\": \"9\", \"opmerking\": \"soort_sanctie is als leesbare omschrijving 'Gevangenisstraf' ingevuld; de mapping naar SYSDA-tabel TSRTBESLRI ontbreekt en moet alsnog worden bepaald.\" },\n    { \"id\": \"10\", \"opmerking\": \"Parketnummer '05/720347-17' is genormaliseerd naar '0572034717' vanwege veldlengte AN10. Controleer de gewenste notatie.\" },\n    { \"id\": \"11\", \"opmerking\": \"Amin Schipper wordt genoemd (herkenning NN1, Rijvink T-500-CC) maar wordt in het vonnis niet als verdachte aangeduid; niet opgenomen in verdachten. Controleer of dat juist is.\" },\n    { \"id\": \"12\", \"opmerking\": \"Er waren meerdere terechtzittingen (06-02-2018, 30-08-2018, 26-03-2020, 25-03-2021, 15-04-2021); datum_zitting is gevuld met de laatste (15-04-2021). Controleer welke zittingsdatum geregistreerd moet worden.\" },\n    { \"id\": \"13\", \"opmerking\": \"indicatie_dadelijk_uitvoerbaar staat op false: het vonnis bevat geen verklaring van (dadelijke) uitvoerbaarheid en de vordering tot opheffing van de schorsing van de voorlopige hechtenis is afgewezen. Controleer.\" },\n    { \"id\": \"14\", \"opmerking\": \"soort_rechtsprekend_forum en rechtsprekende_instantie zijn (zonder SYSDA-mapping TFORUM/TINSTANTIE) met leesbare waarden gevuld. Controleer de codes.\" },\n    { \"id\": \"15\", \"opmerking\": \"Koppelingsconventie: referentie_sanctie 'SANCTIE-01' = de gevangenisstraf; referentie_strafbaar_feit 'F1' = eerste (bewezen) ten laste gelegde feit en 'F2' = tweede (vrijgesproken) feit, in volgorde van de tenlastelegging.\" },\n    { \"id\": \"16\", \"opmerking\": \"De vordering tot betaling van een geldboete van EUR 40.000 (vervangend 235 dagen hechtenis) is afgewezen; er zijn geen geldelijke sancties, schadevergoedings- of ontnemingsmaatregelen opgelegd, daarom zijn betalingsregeling en schadevergoedingsblokken niet opgenomen.\" }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2021:2165",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2021-04-15",
+    "datum_publicatie": "2021-05-21",
+    "parketnummer": "0572034717",
+    "veroordeelde_achternaam": "Dennenberg-van den Nieuwenhuijsen",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Jari",
+    "veroordeelde_voorletters": "J",
+    "veroordeelde_geboortedatum": "1993-07-24",
+    "veroordeelde_geslacht": "M",
+    "straatnaam": "Fayring",
+    "huisnummer": "280",
+    "postcode": "5583 JF",
+    "woonplaats": "Noordscheschut",
+    "verdachten": [
+      {
+        "voornamen": "Jari",
+        "voorvoegsel": "",
+        "achternaam": "Dennenberg-van den Nieuwenhuijsen"
+      },
+      {
+        "voornamen": "Twan",
+        "voorvoegsel": "",
+        "achternaam": "Carnotte"
+      },
+      {
+        "voornamen": "Bilal",
+        "voorvoegsel": "",
+        "achternaam": "Krabbe-Heyne"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2021-04-15",
+        "soort_rechtsprekend_forum": "Meervoudige kamer (strafrecht)",
+        "rechtsprekende_instantie": "Rechtbank Gelderland, team strafrecht, zittingsplaats Arnhem",
+        "kanton": null,
+        "datum_zitting": "2021-04-15",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SANCTIE-01",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 21,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "02-10-2017 tot en met 31-10-2017",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Davidbaan 9, 8210 PU Zaltbommel",
+                "plaats": {
+                  "naam": "Zuidwolde"
+                },
+                "gemeente": {
+                  "naam": "De Wolden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Medeplegen van: om een feit, bedoeld in het vierde lid van artikel 10 van de Opiumwet, voor te bereiden of te bevorderen, voorwerpen en stoffen voorhanden hebben, waarvan hij weet of ernstige reden heeft om te vermoeden dat zij bestemd zijn tot het plegen van dat feit.",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Artikel 10a Opiumwet",
+                "omschrijving": "Voorbereidingshandelingen betreffende feiten omschreven in artikel 10, vierde lid, Opiumwet (harddrugs)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Artikel 47 Wetboek van Strafrecht",
+                "omschrijving": "Medeplegen",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Artikel 63 Wetboek van Strafrecht",
+                "omschrijving": "Voorbereiding misdrijf",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Artikel 13 Opiumwet",
+                "omschrijving": "Strafverzwaring bij plegen door twee of meer verenigde personen",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "01-06-2017 tot en met 31-10-2017",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Davidbaan 9, 8210 PU Zaltbommel",
+                "plaats": {
+                  "naam": "Zuidwolde"
+                },
+                "gemeente": {
+                  "naam": "De Wolden"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "Diefstal: met het oogmerk van wederrechtelijke toe-eigening tezamen en in vereniging een hoeveelheid stroom/elektriciteit toebehorende aan Enexis weggenomen door middel van braak en/of verbreking (vrijspraak wegens het ontbreken van wettig en overtuigend bewijs).",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Artikel 310 Wetboek van Strafrecht",
+                "omschrijving": "Diefstal",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANCTIE-01",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum onduidelijk: het vonnis vermeldt 'geboren op 24-07-1993 1988 in Radewijk' (strijdige vermeldingen: volledige datum 24-07-1993 en jaartal 1988). veroordeelde_geboortedatum is gevuld met 1993-07-24; controleer de juiste geboortedatum/geboortejaar."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht is nergens expliciet vermeld; 'M' is afgeleid uit de context (verwijzingen 'hij'). Tevens: de velden veroordeelde_geboortedatum en veroordeelde_geslacht zijn conform de instructie toegevoegd, maar ontbreken in het JSON-template."
+      },
+      {
+        "id": "3",
+        "opmerking": "Samengestelde (dubbele) achternaam 'Dennenberg-van den Nieuwenhuijsen': integraal als achternaam opgenomen met leeg voorvoegsel. Controleer of 'van den' als voorvoegsel en 'Dennenberg' als (deel)achternaam apart geregistreerd moet worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "De rechter beveelt aftrek van de tijd in verzekering en voorlopige hechtenis, maar de duur daarvan staat niet in het vonnis. Het sanctiedeel 'Aftrek voorarrest' is daarom niet opgenomen; aantal dagen/maanden moet door een operator worden vastgesteld."
+      },
+      {
+        "id": "5",
+        "opmerking": "Enexis wordt genoemd als eigenaar van de weggenomen elektriciteit (feit 2, vrijspraak). Beoordeel of Enexis (rechtspersoon) als slachtoffer/benadeelde geregistreerd moet worden; slachtoffers is nu leeg gelaten."
+      },
+      {
+        "id": "6",
+        "opmerking": "Plegingslocatie tegenstrijdig: de tenlastelegging noemt 'te Zuidwolde, gemeente De Wolden', terwijl de panden aan 'Davidbaan 9, 8210 PU Zaltbommel' liggen. Controleer plaats/gemeente/locatieaanduiding."
+      },
+      {
+        "id": "7",
+        "opmerking": "Wetsartikel 310 Sr (diefstal) bij het vrijgesproken feit 2 is afgeleid uit de tenlastelegging en komt niet expliciet in het vonnis voor. Ook de omschrijvingen van de overige wetsartikelen (o.a. art. 13 Opiumwet) en het lege veld uitvaardigende_instantie moeten tegen de wetsartikel-mapping worden gecontroleerd."
+      },
+      {
+        "id": "8",
+        "opmerking": "Feit 1 is deels bewezen (voorbereidingshandelingen) en deels vrijspraak (productie van MDMA/amfetamine). Alleen het bewezenverklaarde deel is geregistreerd als strafbaar feit; beoordeel of het vrijspraak-deel afzonderlijk geregistreerd moet worden."
+      },
+      {
+        "id": "9",
+        "opmerking": "soort_sanctie is als leesbare omschrijving 'Gevangenisstraf' ingevuld; de mapping naar SYSDA-tabel TSRTBESLRI ontbreekt en moet alsnog worden bepaald."
+      },
+      {
+        "id": "10",
+        "opmerking": "Parketnummer '05/720347-17' is genormaliseerd naar '0572034717' vanwege veldlengte AN10. Controleer de gewenste notatie."
+      },
+      {
+        "id": "11",
+        "opmerking": "Amin Schipper wordt genoemd (herkenning NN1, Rijvink T-500-CC) maar wordt in het vonnis niet als verdachte aangeduid; niet opgenomen in verdachten. Controleer of dat juist is."
+      },
+      {
+        "id": "12",
+        "opmerking": "Er waren meerdere terechtzittingen (06-02-2018, 30-08-2018, 26-03-2020, 25-03-2021, 15-04-2021); datum_zitting is gevuld met de laatste (15-04-2021). Controleer welke zittingsdatum geregistreerd moet worden."
+      },
+      {
+        "id": "13",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar staat op false: het vonnis bevat geen verklaring van (dadelijke) uitvoerbaarheid en de vordering tot opheffing van de schorsing van de voorlopige hechtenis is afgewezen. Controleer."
+      },
+      {
+        "id": "14",
+        "opmerking": "soort_rechtsprekend_forum en rechtsprekende_instantie zijn (zonder SYSDA-mapping TFORUM/TINSTANTIE) met leesbare waarden gevuld. Controleer de codes."
+      },
+      {
+        "id": "15",
+        "opmerking": "Koppelingsconventie: referentie_sanctie 'SANCTIE-01' = de gevangenisstraf; referentie_strafbaar_feit 'F1' = eerste (bewezen) ten laste gelegde feit en 'F2' = tweede (vrijgesproken) feit, in volgorde van de tenlastelegging."
+      },
+      {
+        "id": "16",
+        "opmerking": "De vordering tot betaling van een geldboete van EUR 40.000 (vervangend 235 dagen hechtenis) is afgewezen; er zijn geen geldelijke sancties, schadevergoedings- of ontnemingsmaatregelen opgelegd, daarom zijn betalingsregeling en schadevergoedingsblokken niet opgenomen."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 5397534,
+    "output_tokens": 1292
+  },
+  "error": null
+}

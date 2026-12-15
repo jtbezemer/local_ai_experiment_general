@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBROT_2020_11768_fictief",
+  "source_file": "ECLI_NL_RBROT_2020_11768_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 91080,
+    "output_tokens": 774
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "10/680382-18",
+      "actual": "10/680382-18"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures the core case identifiers, offense periods, and some sentencing quantities, but omits required references and substantial sanction details, cites the wrong stalking provision, and inadequately flags source ambiguities.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct ECLI, court, case number, judgment/publication dates, and defendant name. Birthdate, gender, and hearing date are missing; address fields contradict the outline; several victim names are incomplete or incorrectly split."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly captures 263 suspended days, three years of probation, and a five-year immediately enforceable measure. Omits the 270-day total, remand deduction, general condition, separate area/contact sanctions, prohibited address and contacts, and two-week detention per violation; records only the six-month maximum as replacement detention."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Separates the three offenses and preserves their periods and basic decisions. F1 lacks the repeated-offense qualification; stalking incorrectly cites article 289 rather than 285b; general sentencing provisions and offense identifiers are missing, and Gorinchem is not separately represented."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "Omits all seven required sanction-to-offense links, the related-case field, and the payment-link field. Missing offense identifiers and S3 prevent the expected references from being resolved."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides a broadly recognizable JSON structure and two review notes, but omits many required fields, introduces unsupported supervision, and uses incorrect field names and codes. Does not flag the implausible birthdate, victim inconsistencies, uncertain seizure status, joint enforcement limit, or legal-code mapping issues."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures the core case identifiers, offense periods, and some sentencing quantities, but omits required references and substantial sanction details, cites the wrong stalking provision, and inadequately flags source ambiguities.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct ECLI, court, case number, judgment/publication dates, and defendant name. Birthdate, gender, and hearing date are missing; address fields contradict the outline; several victim names are incomplete or incorrectly split.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly captures 263 suspended days, three years of probation, and a five-year immediately enforceable measure. Omits the 270-day total, remand deduction, general condition, separate area/contact sanctions, prohibited address and contacts, and two-week detention per violation; records only the six-month maximum as replacement detention.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Separates the three offenses and preserves their periods and basic decisions. F1 lacks the repeated-offense qualification; stalking incorrectly cites article 289 rather than 285b; general sentencing provisions and offense identifiers are missing, and Gorinchem is not separately represented.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"Omits all seven required sanction-to-offense links, the related-case field, and the payment-link field. Missing offense identifiers and S3 prevent the expected references from being resolved.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides a broadly recognizable JSON structure and two review notes, but omits many required fields, introduces unsupported supervision, and uses incorrect field names and codes. Does not flag the implausible birthdate, victim inconsistencies, uncertain seizure status, joint enforcement limit, or legal-code mapping issues.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_6820_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:17:53.874768+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBZWB:2025:6820\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2025-10-09\",\n  \"datum_publicatie\": \"2025-10-09\",\n  \"parketnummer\": \"02/054079-25\",\n  \"veroordeelde_achternaam\": \"van Ommeren\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Kyra\",\n  \"veroordeelde_voorletters\": \"K\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"Ulvenhout\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Kyra\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van Ommeren\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis\"\n      },\n      \"datum_uitspraak\": \"2025-10-09\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Zeeland-West-Brabant\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [\n    {\n      \"indicatie_buitenland\": false,\n      \"toezichthoudende_instantie\": {\n        \"instantie_code\": \"Reclassering\"\n      }\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"15\",\n            \"omschrijving\": \"Uit te voeren\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 6,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        },\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"03\",\n            \"omschrijving\": \"Voorwaardelijk\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 6,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        }\n      ]\n    },\n    {\n      \"identificatie_code\": \"2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"38v-maatregel\",\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"omschrijving\": \"gebiedsverbod op de containerhavens in Vlissingen en Rotterdam\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 2,\n            \"eenheid\": {\n              \"code\": \"05\",\n              \"omschrijving\": \"Jaren\"\n            }\n          }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Vervangende hechtenis\",\n        \"soort_sanctiedeel\": {\n          \"code\": \"02\",\n          \"omschrijving\": \"Totaal\"\n        },\n        \"hoeveelheid\": {\n          \"aantal\": 6,\n          \"eenheid\": {\n            \"code\": \"01\",\n            \"omschrijving\": \"Maanden\"\n          }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2025-02-20\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Westerlee\",\n              \"plaats\": {\n                \"naam\": \"Vlissingen\"\n              },\n              \"gemeente\": {\n                \"naam\": \"Vlissingen\"\n              },\n              \"land\": {\n                \"naam\": \"Nederland\"\n              }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"1\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"medeplegen van opzettelijk handelen in strijd met de Opiumwet\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"art 2 onder A Opiumwet\",\n              \"omschrijving\": \"Opiumwet\"\n            }\n          ]\n        },\n        {\n          \"soort_beslissing\": {\n            \"code\": \"1\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"medeplegen van het zich de toegang verschaffen tot een besloten plaats door middel van inklimming\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"art 138aa Wetboek van Strafrecht\",\n              \"omschrijving\": \"Wetboek van Strafrecht\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"2\"\n    },\n    {\n      \"referentie_sanctie\": \"2\",\n      \"referentie_strafbaar_feit\": \"1\"\n    },\n    {\n      \"referentie_sanctie\": \"2\",\n      \"referentie_strafbaar_feit\": \"2\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Adresgegevens van de veroordeelde (straat/huisnummer/postcode) zijn niet expliciet in de tekst vermeld, enkel woonplaats Ulvenhout.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Controleer of de 'aftrek voorarrest' correct verwerkt is in de hoeveelheid 'uit te voeren' sanctiedeel (12 maanden totaal - voorarrest).\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2025:6820",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2025-10-09",
+    "datum_publicatie": "2025-10-09",
+    "parketnummer": "02/054079-25",
+    "veroordeelde_achternaam": "van Ommeren",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Kyra",
+    "veroordeelde_voorletters": "K",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Ulvenhout",
+    "verdachten": [
+      {
+        "voornamen": "Kyra",
+        "voorvoegsel": "",
+        "achternaam": "van Ommeren"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-10-09",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Zeeland-West-Brabant",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": "Reclassering"
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "identificatie_code": "2",
+        "volgnummer": "2",
+        "soort_sanctie": "38v-maatregel",
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "omschrijving": "gebiedsverbod op de containerhavens in Vlissingen en Rotterdam"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Vervangende hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6,
+            "eenheid": {
+              "code": "01",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2025-02-20",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Westerlee",
+                "plaats": {
+                  "naam": "Vlissingen"
+                },
+                "gemeente": {
+                  "naam": "Vlissingen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "1",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van opzettelijk handelen in strijd met de Opiumwet",
+            "wetsartikel": [
+              {
+                "code": "art 2 onder A Opiumwet",
+                "omschrijving": "Opiumwet"
+              }
+            ]
+          },
+          {
+            "soort_beslissing": {
+              "code": "1",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van het zich de toegang verschaffen tot een besloten plaats door middel van inklimming",
+            "wetsartikel": [
+              {
+                "code": "art 138aa Wetboek van Strafrecht",
+                "omschrijving": "Wetboek van Strafrecht"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "2"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "1"
+      },
+      {
+        "referentie_sanctie": "2",
+        "referentie_strafbaar_feit": "2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Adresgegevens van de veroordeelde (straat/huisnummer/postcode) zijn niet expliciet in de tekst vermeld, enkel woonplaats Ulvenhout."
+      },
+      {
+        "id": "2",
+        "opmerking": "Controleer of de 'aftrek voorarrest' correct verwerkt is in de hoeveelheid 'uit te voeren' sanctiedeel (12 maanden totaal - voorarrest)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 70260,
+    "output_tokens": 594
+  },
+  "error": null
+}

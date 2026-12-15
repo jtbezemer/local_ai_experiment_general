@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief (1)",
+  "source_file": "ECLI_NL_GHAMS_2020_169_fictief (1).pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 59094,
+    "output_tokens": 771
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001118-19",
+      "actual": "23-001118-19"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the main case metadata, offense, decision, and EUR 100 compensation measure with two days of gijzeling, but omits the separate civil obligation, important payment conditions, several legal provisions, and a valid offense reference. It also asserts adult status and adult criminal law despite unresolved birth data.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, dates, and address match. Birth fields and sex are missing, the victim's roles are incomplete, and the adjudicating forum is incorrectly generalized to Gerechtshof rather than Meervoudige strafkamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records EUR 100, the interest start date, and two days of gijzeling. Omits the separate civil compensation obligation, total sanction parts, reciprocal payment discharge, continued liability after gijzeling, partial inadmissibility, and costs. Compensation details are also nested differently from the outline."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "The single offense, incident date and location, qualification, and guilty-without-punishment decision substantially match. Only articles 266 and 267 Sr are registered; articles 9a, 36f, and 63 Sr, 6:106 BW, and 422 lid 2 Sv are missing from the legal-provision list."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The related-case array correctly remains empty, but the sanction links to F1 without defining that offense identifier. The second sanction-to-offense link is absent, and the review notes do not clearly establish the exclusion of case B, the overturned fine, and the unrelated earlier sentence."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes useful review flags for birth data, address, decision coding, and the dangling reference. However, required fields and a sanction are missing, uncertain minority and criminal-law fields are populated definitively, and review of double-counting, payment interaction, and the full legal-provision mapping is absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the main case metadata, offense, decision, and EUR 100 compensation measure with two days of gijzeling, but omits the separate civil obligation, important payment conditions, several legal provisions, and a valid offense reference. It also asserts adult status and adult criminal law despite unresolved birth data.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, dates, and address match. Birth fields and sex are missing, the victim's roles are incomplete, and the adjudicating forum is incorrectly generalized to Gerechtshof rather than Meervoudige strafkamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records EUR 100, the interest start date, and two days of gijzeling. Omits the separate civil compensation obligation, total sanction parts, reciprocal payment discharge, continued liability after gijzeling, partial inadmissibility, and costs. Compensation details are also nested differently from the outline.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"The single offense, incident date and location, qualification, and guilty-without-punishment decision substantially match. Only articles 266 and 267 Sr are registered; articles 9a, 36f, and 63 Sr, 6:106 BW, and 422 lid 2 Sv are missing from the legal-provision list.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The related-case array correctly remains empty, but the sanction links to F1 without defining that offense identifier. The second sanction-to-offense link is absent, and the review notes do not clearly establish the exclusion of case B, the overturned fine, and the unrelated earlier sentence.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes useful review flags for birth data, address, decision coding, and the dangling reference. However, required fields and a sanction are missing, uncertain minority and criminal-law fields are populated definitively, and review of double-counting, payment interaction, and the full legal-provision mapping is absent.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_9629_fictief",
+  "source_file": "ECLI_NL_RBDHA_2020_9629_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 6167651,
+    "output_tokens": 2618
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09/857035-18",
+      "actual": "09/857035-18"
+    }
+  },
+  "judge": {
+    "score": 3.6,
+    "rationale": "The candidate captures the core case, seven offense outcomes, prison term, forfeiture amounts, and all sanction-to-offense links. However, it omits required structured details, asserts immediate enforceability without support, adds an incorrect legal provision, and does not fully preserve the expected uncertainty handling.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identity, court, case number, dates, and address match. Initials and explicit birth/gender fields are missing, the forum is insufficiently specific, and Koninklijke Lankle is replaced by an additional reporting person."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.3,
+        "rationale": "The 30-month sentence and four forfeitures with correct values are captured. The pretrial-detention deduction is omitted from sanction parts, forfeited-object fields appear only in follow-up notes, and immediate enforceability is incorrectly asserted."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.3,
+        "rationale": "All seven offenses, their principal dates and locations, and the acquittal are represented. Article 322 Sr is incorrectly added for fraud; article 1 WID and the general provisions 33, 33a, 57 Sr and 359(3) Sv are missing from the structured legal provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "All ten expected sanction-to-offense links are correctly represented using consistent alternative identifiers. Related-case, enforcement-reference, and payment-link arrays remain empty as expected."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Many uncertainties are flagged, including birth date, detention address, deduction days, coding, and undecided seized funds. However, the bank-balance discrepancy and uncertain conservatory seizure status are not adequately flagged, several required structured fields are absent, and some expected null or unknown values are replaced with unsupported assertions."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.6,\n  \"rationale\": \"The candidate captures the core case, seven offense outcomes, prison term, forfeiture amounts, and all sanction-to-offense links. However, it omits required structured details, asserts immediate enforceability without support, adds an incorrect legal provision, and does not fully preserve the expected uncertainty handling.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identity, court, case number, dates, and address match. Initials and explicit birth/gender fields are missing, the forum is insufficiently specific, and Koninklijke Lankle is replaced by an additional reporting person.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3.3,\n      \"rationale\": \"The 30-month sentence and four forfeitures with correct values are captured. The pretrial-detention deduction is omitted from sanction parts, forfeited-object fields appear only in follow-up notes, and immediate enforceability is incorrectly asserted.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.3,\n      \"rationale\": \"All seven offenses, their principal dates and locations, and the acquittal are represented. Article 322 Sr is incorrectly added for fraud; article 1 WID and the general provisions 33, 33a, 57 Sr and 359(3) Sv are missing from the structured legal provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"All ten expected sanction-to-offense links are correctly represented using consistent alternative identifiers. Related-case, enforcement-reference, and payment-link arrays remain empty as expected.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Many uncertainties are flagged, including birth date, detention address, deduction days, coding, and undecided seized funds. However, the bank-balance discrepancy and uncertain conservatory seizure status are not adequately flagged, several required structured fields are absent, and some expected null or unknown values are replaced with unsupported assertions.\"\n    }\n  ]\n}"
+  }
+}

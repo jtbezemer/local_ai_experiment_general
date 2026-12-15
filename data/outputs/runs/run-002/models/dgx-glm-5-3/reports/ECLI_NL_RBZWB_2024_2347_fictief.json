@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_2347_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_2347_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 5464015,
+    "output_tokens": 1826
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "02/821099-18",
+      "actual": "0282109918"
+    }
+  },
+  "judge": {
+    "score": 3.7,
+    "rationale": "The candidate captures the core case, four incidents, conditional task sentence, and correct sanction-to-offense links. However, several legal provisions are incorrect or omitted, required personal fields are missing, and uncertain minority status is asserted as false rather than left unknown.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, dates, and address match. The parketnummer is reformatted, the forum is incorrectly given as Rechtbank instead of Meervoudige kamer, and birth-date, birth-year, and sex fields are omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records 40 hours entirely conditional, one year of probation, the general condition, and no replacement sanction. Uses an unverified TS code, adds an unrequested zero-hour execution part and completion deadline, and omits the explicit conditional-enforcement explanation."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "All four offenses, periods, and principal decisions are separated correctly. However, 139d is wrongly attached and described for facts 1 and 2; fact 3 substitutes 284 for 66 Sr; fact 4 substitutes 139c for 139d Sr. The definition and general sentencing provisions are missing, and fact 3's qualification does not clearly preserve the absence of substantive proof."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "Related cases and payment links are correctly empty. Internally consistent identifiers link the sole sanction to facts 1, 2, and 4 only, excluding fact 3."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes most required groups and flags many uncertainties, including birth data, address, locations, codes, and replacement detention. Nevertheless, required personal fields are absent, minority status is guessed despite contradictory birth data, and follow-up does not adequately address the expected legal-provision distinctions, shared sentencing articles, civil EUR 7500 exclusion, or absence-based status flags."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.7,\n  \"rationale\": \"The candidate captures the core case, four incidents, conditional task sentence, and correct sanction-to-offense links. However, several legal provisions are incorrect or omitted, required personal fields are missing, and uncertain minority status is asserted as false rather than left unknown.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, dates, and address match. The parketnummer is reformatted, the forum is incorrectly given as Rechtbank instead of Meervoudige kamer, and birth-date, birth-year, and sex fields are omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records 40 hours entirely conditional, one year of probation, the general condition, and no replacement sanction. Uses an unverified TS code, adds an unrequested zero-hour execution part and completion deadline, and omits the explicit conditional-enforcement explanation.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"All four offenses, periods, and principal decisions are separated correctly. However, 139d is wrongly attached and described for facts 1 and 2; fact 3 substitutes 284 for 66 Sr; fact 4 substitutes 139c for 139d Sr. The definition and general sentencing provisions are missing, and fact 3's qualification does not clearly preserve the absence of substantive proof.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"Related cases and payment links are correctly empty. Internally consistent identifiers link the sole sanction to facts 1, 2, and 4 only, excluding fact 3.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes most required groups and flags many uncertainties, including birth data, address, locations, codes, and replacement detention. Nevertheless, required personal fields are absent, minority status is guessed despite contradictory birth data, and follow-up does not adequately address the expected legal-provision distinctions, shared sentencing articles, civil EUR 7500 exclusion, or absence-based status flags.\"\n    }\n  ]\n}"
+  }
+}

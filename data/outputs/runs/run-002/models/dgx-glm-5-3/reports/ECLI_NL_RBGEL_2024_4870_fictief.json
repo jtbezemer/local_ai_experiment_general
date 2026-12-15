@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_4870_fictief",
+  "source_file": "ECLI_NL_RBGEL_2024_4870_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 1933504,
+    "output_tokens": 1100
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/062807-23",
+      "actual": "05/062807-23"
+    }
+  },
+  "judge": {
+    "score": 3.5,
+    "rationale": "The candidate captures most case metadata, incident dates, parties, and the absence of sanctions. However, it resolves an ambiguous birth date without justification, collapses three acquitted charges into one, uses incorrect conviction decision codes, and omits or invents legal provisions.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, court, case number, and dates match. The birth date should be null, the birth-year field is missing, the unnamed second defendant is omitted, and the judicial forum should be Meervoudige kamer rather than Rechtbank."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly records no sanctions and recognizes that neither punishment nor a compensation measure was imposed."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Incident dates and the qualifications for facts 2 and 3 largely match. However, the three acquitted alternatives for fact 1 are collapsed and mischaracterized, unsupported article 300 is inserted, conviction codes are 46 instead of 7, and articles 9a, 57, and 63 are absent from the structured provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Related-case and sanction-link arrays are correctly empty, and victim-to-offense references are mostly accurate. The expected clarification distinguishing the earlier conviction and its sanctions from this judgment is missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The JSON broadly follows the expected structure and flags birth-date, address, location, and organizational-victim ambiguities. Nevertheless, it populates the uncertain birth date, omits the unnamed co-defendant and associated review, fails to preserve separate acquitted offenses, and lacks the expected guidance on prior sanctions and allocation of general legal provisions."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.5,\n  \"rationale\": \"The candidate captures most case metadata, incident dates, parties, and the absence of sanctions. However, it resolves an ambiguous birth date without justification, collapses three acquitted charges into one, uses incorrect conviction decision codes, and omits or invents legal provisions.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, court, case number, and dates match. The birth date should be null, the birth-year field is missing, the unnamed second defendant is omitted, and the judicial forum should be Meervoudige kamer rather than Rechtbank.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly records no sanctions and recognizes that neither punishment nor a compensation measure was imposed.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Incident dates and the qualifications for facts 2 and 3 largely match. However, the three acquitted alternatives for fact 1 are collapsed and mischaracterized, unsupported article 300 is inserted, conviction codes are 46 instead of 7, and articles 9a, 57, and 63 are absent from the structured provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Related-case and sanction-link arrays are correctly empty, and victim-to-offense references are mostly accurate. The expected clarification distinguishing the earlier conviction and its sanctions from this judgment is missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The JSON broadly follows the expected structure and flags birth-date, address, location, and organizational-victim ambiguities. Nevertheless, it populates the uncertain birth date, omits the unnamed co-defendant and associated review, fails to preserve separate acquitted offenses, and lacks the expected guidance on prior sanctions and allocation of general legal provisions.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_5627_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T13:47:09.887609+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBGEL:2021:5627\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n    \"datum_uitspraak\": \"2021-10-18\",\n    \"datum_publicatie\": \"2021-10-21\",\n    \"parketnummer\": \"0518117020\",\n\n    \"veroordeelde_achternaam\": \"Klashorst\",\n    \"veroordeelde_voorvoegsel\": \"van de\",\n    \"veroordeelde_voornamen\": \"Daan\",\n    \"veroordeelde_voorletters\": \"D\",\n    \"straatnaam\": \"Adamstraat\",\n    \"huisnummer\": \"266\",\n    \"postcode\": \"8060ZX\",\n    \"woonplaats\": \"Giesbeek\",\n    \"veroordeelde_geboortedatum\": null,\n    \"veroordeelde_geslacht\": \"M\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Daan\",\n            \"voorvoegsel\": \"van de\",\n            \"achternaam\": \"Klashorst\"\n        },\n        {\n            \"voornamen\": \"Stef\",\n            \"voorvoegsel\": \"van 't\",\n            \"achternaam\": \"Wel-Hendricks\"\n        }\n    ],\n\n    \"slachtoffers\": [],\n\n    \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": true,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n            \"datum_uitspraak\": \"2021-10-18\",\n            \"soort_rechtsprekend_forum\": \"Meervoudige militaire kamer\",\n            \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2021-10-04\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"S1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Taakstraf\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": null,\n            \"indicatie_elektronisch_toezicht\": null,\n            \"indicatie_tbs_gemaximeerd\": null,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"proeftijd\": [],\n            \"omschrijving\": \"\",\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                    \"hoeveelheid\": { \"aantal\": 40, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } }\n                },\n                {\n                    \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n                    \"hoeveelheid\": { \"aantal\": 40, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Vervangende hechtenis\",\n                \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n                \"hoeveelheid\": { \"aantal\": 20, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n            }\n        }\n    ],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2020-02-10\",\n            \"pleegtijdstip\": \"07:45\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Hellenburg te Amsterdam (Joodse school Laurens Blaak)\",\n                            \"plaats\": { \"naam\": \"Amsterdam\" },\n                            \"gemeente\": { \"naam\": \"Amsterdam\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"identificatie_code\": \"F1\",\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"medeplegen van als militair aan zijn schuld te wijten zijn dat hij een bijzondere verplichting betreffende de waakzaamheid of veiligheid niet vervult, terwijl als rechtstreeks en onmiddellijk gevolg daarvan schade te duchten is voor de bestrijding van gemeen gevaar voor personen of goederen, dan wel de veiligheid\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"108\",\n                            \"omschrijving\": \"Artikel 108 Wetboek van Militair Strafrecht\",\n                            \"uitvaardigende_instantie\": \"\"\n                        }\n                    ]\n                },\n                {\n                    \"identificatie_code\": \"F2\",\n                    \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n                    \"kwalificatie\": \"Primair ten laste gelegde: als militair opzettelijk zich onttrokken aan een bijzondere verplichting betreffende de waakzaamheid of veiligheid, terwijl als rechtstreeks en onmiddellijk gevolg daarvan schade te duchten is voor de bestrijding van gemeen gevaar voor personen en/of goederen, dan wel de veiligheid\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"107\",\n                            \"omschrijving\": \"Artikel 107 Wetboek van Militair Strafrecht\",\n                            \"uitvaardigende_instantie\": \"\"\n                        }\n                    ]\n                }\n            ],\n            \"betalingsregeling\": []\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"S1\",\n            \"referentie_strafbaar_feit\": \"F1\"\n        }\n    ],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Geboortedatum dubbelzinnig in bron: 'geboren op 05-06-2013 2000 in Vijfhuizen'. Waarschijnlijk 05-06-2000 (veroordeelde was volwassen militair); veld veroordeelde_geboortedatum daarom NULL gelaten. Controleer exacte geboortedatum en of indicatie_minderjarig (thans false) klopt.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Geslacht 'M' afgeleid uit tekst ('hij', 'zijn'); niet expliciet vermeld. Controleer.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Voorletters 'D' afgeleid van voornaam Daan; niet expliciet in vonnis. Controleer.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Parketnummer in bron: '05/181170-20'; genormaliseerd naar '0518117020' (AN10). Controleer formaat. Dossiernummer proces-verbaal PL27/AZ-20-400008 is genegeerd.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Geen mappings aangeleverd voor soort_sanctie (TSRTBESLRI), wetsartikelcodering, TFORUM/TINSTANTIE; omschrijvende waarden gebruikt ('Taakstraf', 'Vervangende hechtenis', 'Meervoudige militaire kamer', 'Rechtbank Gelderland'). Voor het bewezenverklaarde feit is soort_beslissing code '?' (omschrijving 'Strafbaar') gebruikt conform tabel incident_beslissing; controleer juiste TSRTBESLRI-code.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"Medeverdachte Stef van 't Wel-Hendricks is in dit vonnis alleen genoemd als medeverdachte/mededader en is hier niet de veroordeelde; volgens de inhoudsindicatie is hij (in een parallel vonnis) eveneens veroordeeld tot 40 uur taakstraf. Aparte verwerking/registratie als gerelateerde zaak overwegen; parketnummer van die zaak is onbekend.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"Geen individueel benoemde slachtoffers; alleen categorieën (leerlingen, leerkrachten, bezoekers) en het bewaakte object 'Joodse school Laurens Blaak'. 'Stichting Karlijn van de Ven' is een adviesorgaan (dreigingsrapport), geen slachtoffer. Beslis of school/community als slachtoffer geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"Verschillende namen lijken geanonimiseerd (school 'Laurens Blaak', 'Stichting Karlijn van de Ven', verbalisanten 'Lex van de Eerenbeemt' en 'Mart van der Horst'). Controleer echte identiteiten vóór registratie.\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Pleegtijdstip '07:45' is afgeleid van de bevindingen (groot licht geseind rond 07:45 uur); het exacte plegingstijdstip wordt in het vonnis niet vermeld ('op of omstreeks 10 februari 2020'). Controleer.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"datum_zitting gevuld met 04-10-2021 (zitting waarnaar het onderzoek is gewezen); vonnis uitgesproken op 18-10-2021. Controleer welke datum gewenst is.\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"indicatie_dadelijk_uitvoerbaar = true aangenomen (onvoorwaardelijke taakstraf zonder schorsing); niet expliciet in vonnis vermeld. Controleer.\"\n        },\n        {\n            \"id\": \"12\",\n            \"opmerking\": \"Sanctiedeel 'Uit te voeren' (40 uur) naast 'Totaal' opgenomen; geen aftrek voorarrest/OBM/VUL vermeld in vonnis. Controleer.\"\n        },\n        {\n            \"id\": \"13\",\n            \"opmerking\": \"Vervangende hechtenis van 20 dagen (bevel bij niet naar behoren verrichten van de taakstraf) geregistreerd als vervangende_sanctie. Controleer codering.\"\n        },\n        {\n            \"id\": \"14\",\n            \"opmerking\": \"Vrijspraak van het primair ten laste gelegde (opzetvariant, art. 107 WMS) geregistreerd als apart strafbaar_feit (F2) naast het bewezenverklaarde (F1, art. 108 WMS). Identificatiecodes S1/F1/F2 zijn zelf toegekend voor koppeling; controleer.\"\n        },\n        {\n            \"id\": \"15\",\n            \"opmerking\": \"Postcode '8060ZX' volgens bron lijkt niet te passen bij Giesbeek; controleer adresgegevens.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2021:5627",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2021-10-18",
+    "datum_publicatie": "2021-10-21",
+    "parketnummer": "0518117020",
+    "veroordeelde_achternaam": "Klashorst",
+    "veroordeelde_voorvoegsel": "van de",
+    "veroordeelde_voornamen": "Daan",
+    "veroordeelde_voorletters": "D",
+    "straatnaam": "Adamstraat",
+    "huisnummer": "266",
+    "postcode": "8060ZX",
+    "woonplaats": "Giesbeek",
+    "veroordeelde_geboortedatum": null,
+    "veroordeelde_geslacht": "M",
+    "verdachten": [
+      {
+        "voornamen": "Daan",
+        "voorvoegsel": "van de",
+        "achternaam": "Klashorst"
+      },
+      {
+        "voornamen": "Stef",
+        "voorvoegsel": "van 't",
+        "achternaam": "Wel-Hendricks"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": true,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2021-10-18",
+        "soort_rechtsprekend_forum": "Meervoudige militaire kamer",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": "",
+        "datum_zitting": "2021-10-04",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Vervangende hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 20,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2020-02-10",
+        "pleegtijdstip": "07:45",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Hellenburg te Amsterdam (Joodse school Laurens Blaak)",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "medeplegen van als militair aan zijn schuld te wijten zijn dat hij een bijzondere verplichting betreffende de waakzaamheid of veiligheid niet vervult, terwijl als rechtstreeks en onmiddellijk gevolg daarvan schade te duchten is voor de bestrijding van gemeen gevaar voor personen of goederen, dan wel de veiligheid",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "108",
+                "omschrijving": "Artikel 108 Wetboek van Militair Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          },
+          {
+            "identificatie_code": "F2",
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "Primair ten laste gelegde: als militair opzettelijk zich onttrokken aan een bijzondere verplichting betreffende de waakzaamheid of veiligheid, terwijl als rechtstreeks en onmiddellijk gevolg daarvan schade te duchten is voor de bestrijding van gemeen gevaar voor personen en/of goederen, dan wel de veiligheid",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "107",
+                "omschrijving": "Artikel 107 Wetboek van Militair Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum dubbelzinnig in bron: 'geboren op 05-06-2013 2000 in Vijfhuizen'. Waarschijnlijk 05-06-2000 (veroordeelde was volwassen militair); veld veroordeelde_geboortedatum daarom NULL gelaten. Controleer exacte geboortedatum en of indicatie_minderjarig (thans false) klopt."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht 'M' afgeleid uit tekst ('hij', 'zijn'); niet expliciet vermeld. Controleer."
+      },
+      {
+        "id": "3",
+        "opmerking": "Voorletters 'D' afgeleid van voornaam Daan; niet expliciet in vonnis. Controleer."
+      },
+      {
+        "id": "4",
+        "opmerking": "Parketnummer in bron: '05/181170-20'; genormaliseerd naar '0518117020' (AN10). Controleer formaat. Dossiernummer proces-verbaal PL27/AZ-20-400008 is genegeerd."
+      },
+      {
+        "id": "5",
+        "opmerking": "Geen mappings aangeleverd voor soort_sanctie (TSRTBESLRI), wetsartikelcodering, TFORUM/TINSTANTIE; omschrijvende waarden gebruikt ('Taakstraf', 'Vervangende hechtenis', 'Meervoudige militaire kamer', 'Rechtbank Gelderland'). Voor het bewezenverklaarde feit is soort_beslissing code '?' (omschrijving 'Strafbaar') gebruikt conform tabel incident_beslissing; controleer juiste TSRTBESLRI-code."
+      },
+      {
+        "id": "6",
+        "opmerking": "Medeverdachte Stef van 't Wel-Hendricks is in dit vonnis alleen genoemd als medeverdachte/mededader en is hier niet de veroordeelde; volgens de inhoudsindicatie is hij (in een parallel vonnis) eveneens veroordeeld tot 40 uur taakstraf. Aparte verwerking/registratie als gerelateerde zaak overwegen; parketnummer van die zaak is onbekend."
+      },
+      {
+        "id": "7",
+        "opmerking": "Geen individueel benoemde slachtoffers; alleen categorieën (leerlingen, leerkrachten, bezoekers) en het bewaakte object 'Joodse school Laurens Blaak'. 'Stichting Karlijn van de Ven' is een adviesorgaan (dreigingsrapport), geen slachtoffer. Beslis of school/community als slachtoffer geregistreerd moet worden."
+      },
+      {
+        "id": "8",
+        "opmerking": "Verschillende namen lijken geanonimiseerd (school 'Laurens Blaak', 'Stichting Karlijn van de Ven', verbalisanten 'Lex van de Eerenbeemt' en 'Mart van der Horst'). Controleer echte identiteiten vóór registratie."
+      },
+      {
+        "id": "9",
+        "opmerking": "Pleegtijdstip '07:45' is afgeleid van de bevindingen (groot licht geseind rond 07:45 uur); het exacte plegingstijdstip wordt in het vonnis niet vermeld ('op of omstreeks 10 februari 2020'). Controleer."
+      },
+      {
+        "id": "10",
+        "opmerking": "datum_zitting gevuld met 04-10-2021 (zitting waarnaar het onderzoek is gewezen); vonnis uitgesproken op 18-10-2021. Controleer welke datum gewenst is."
+      },
+      {
+        "id": "11",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar = true aangenomen (onvoorwaardelijke taakstraf zonder schorsing); niet expliciet in vonnis vermeld. Controleer."
+      },
+      {
+        "id": "12",
+        "opmerking": "Sanctiedeel 'Uit te voeren' (40 uur) naast 'Totaal' opgenomen; geen aftrek voorarrest/OBM/VUL vermeld in vonnis. Controleer."
+      },
+      {
+        "id": "13",
+        "opmerking": "Vervangende hechtenis van 20 dagen (bevel bij niet naar behoren verrichten van de taakstraf) geregistreerd als vervangende_sanctie. Controleer codering."
+      },
+      {
+        "id": "14",
+        "opmerking": "Vrijspraak van het primair ten laste gelegde (opzetvariant, art. 107 WMS) geregistreerd als apart strafbaar_feit (F2) naast het bewezenverklaarde (F1, art. 108 WMS). Identificatiecodes S1/F1/F2 zijn zelf toegekend voor koppeling; controleer."
+      },
+      {
+        "id": "15",
+        "opmerking": "Postcode '8060ZX' volgens bron lijkt niet te passen bij Giesbeek; controleer adresgegevens."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4074987,
+    "output_tokens": 1134
+  },
+  "error": null
+}

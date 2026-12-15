@@ -1,0 +1,434 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_6820_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T16:41:04.991936+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBZWB:2025:6820\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2025-10-09\",\n  \"datum_publicatie\": \"2025-10-09\",\n  \"parketnummer\": \"0205407925\",\n\n  \"veroordeelde_achternaam\": \"Ommeren\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Kyra\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"Ulvenhout\",\n\n  \"verdachten\": [\n    { \"voornamen\": \"Kyra\", \"voorvoegsel\": \"van\", \"achternaam\": \"Ommeren\" },\n    { \"voornamen\": \"Felix\", \"voorvoegsel\": \"van\", \"achternaam\": \"Baalen\" },\n    { \"voornamen\": \"Liz\", \"voorvoegsel\": \"\", \"achternaam\": \"Kok\" },\n    { \"voornamen\": \"Tobias\", \"voorvoegsel\": \"van der\", \"achternaam\": \"Plas\" }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Molegraaf Groep\",\n      \"rol\": \"Exploitant van het besloten haven-terrein waar feit 2 (art. 138aa Sr) plaatsvond\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2025-10-09\",\n      \"soort_rechtsprekend_forum\": \"rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2025-09-25\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [\n    {\n      \"indicatie_buitenland\": false,\n      \"toezichthoudende_instantie\": { \"instantie_code\": \"reclassering\" }\n    }\n  ],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [\n        { \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } } }\n      ],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Bijzondere voorwaarde: verdachte op geen enkele wijze - direct of indirect - contact heeft of zoekt met de medeverdachten Felix van Baalen, Liz Kok en Tobias van der Plas, zolang het openbaar ministerie dit verbod nodig vindt.\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Algemene voorwaarde: verdachte zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit.\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Van rechtswege: verdachte ten behoeve van het vaststellen van zijn identiteit medewerking verleent aan het nemen van een of meer vingerafdrukken of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aanbiedt.\"\n        },\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"hoeveelheid\": [],\n          \"termijn_aanvang\": [],\n          \"termijn_afronding\": [],\n          \"omschrijving\": \"Van rechtswege: verdachte medewerking verleent aan het reclasseringstoezicht, aan huisbezoeken en aan het zich melden bij de reclassering zo vaak en zolang als dit noodzakelijk wordt geacht.\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 12, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"03\", \"omschrijving\": \"Voorwaardelijk\" },\n          \"hoeveelheid\": { \"aantal\": 6, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"S2\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"GEBV\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Vrijheidsbeperkende maatregel (art. 38v Sr): gebiedsverbod - verdachte houdt zich voor de duur van 2 jaar niet op in de containerhavens in Vlissingen en Rotterdam, ter voorkoming van strafbare feiten.\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 2, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Vervangende hechtenis\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 6, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n      }\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2025-02-20\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Westerlee\",\n              \"plaats\": { \"naam\": \"Westerlee\" },\n              \"gemeente\": { \"naam\": \"Vlissingen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Medeplegen van opzettelijk handelen in strijd met het in artikel 2 onder A van de Opiumwet gegeven verbod (opzettelijk binnen het grondgebied van Nederland brengen van ongeveer 20 kilogram cocaïne)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"art. 10 lid 5 Opiumwet\", \"omschrijving\": \"Opiumwet, artikel 10, vijfde lid\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"art. 2 ahf/ond A Opiumwet\", \"omschrijving\": \"Opiumwet, artikel 2, onder A\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"art. 47 lid 1 ahf/sub 1 Wetboek van Strafrecht\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 47, eerste lid, onder 1 (medeplegen)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2025-02-20\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Besloten terrein van Molegraaf Groep\",\n              \"plaats\": { \"naam\": \"Westerlee\" },\n              \"gemeente\": { \"naam\": \"Vlissingen\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"F2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Medeplegen van het zich de toegang verschaffen tot een in een haven gelegen besloten plaats voor distributie/opslag/overslag van goederen door middel van inklimming (wederrechtelijk verblijf op het besloten terrein van Molegraaf Groep)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"art. 138aa lid 1 Wetboek van Strafrecht\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 138aa, eerste lid\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"art. 138aa lid 2 Wetboek van Strafrecht\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 138aa, tweede lid\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"art. 138aa lid 3 ahf/ond b Wetboek van Strafrecht\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 138aa, derde lid, onder b\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"art. 47 lid 1 ahf/sub 1 Wetboek van Strafrecht\", \"omschrijving\": \"Wetboek van Strafrecht, artikel 47, eerste lid, onder 1 (medeplegen)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ]\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"F2\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F1\" },\n    { \"referentie_sanctie\": \"S2\", \"referentie_strafbaar_feit\": \"F2\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    { \"id\": \"1\", \"opmerking\": \"Geboortedatum veroordeelde is in het bronbestand verhaspeld ('geboren op 31-08-2022 2004'); uitgegaan van 31-08-2004. Let op: het template bevat geen veld voor geboortedatum.\" },\n    { \"id\": \"2\", \"opmerking\": \"Geboorteplaats/land veroordeelde is tegenstrijdig ('te Zuidwolde (Nigeria)'); niet overgenomen - controleren.\" },\n    { \"id\": \"3\", \"opmerking\": \"Geslacht veroordeelde is niet expliciet vastgesteld en het template kent geen geslacht-veld; tenlastelegging gebruikt 'hij' terwijl de voornaam 'Kyra' doorgaans vrouwelijk is - controleren.\" },\n    { \"id\": \"4\", \"opmerking\": \"Voorletters van de veroordeelde staan niet expliciet in het vonnis; veld leeg gelaten.\" },\n    { \"id\": \"5\", \"opmerking\": \"Adres veroordeelde: alleen 'wonende te Ulvenhout' bekend; straatnaam, huisnummer en postcode ontbreken in het vonnis en zijn leeg gelaten.\" },\n    { \"id\": \"6\", \"opmerking\": \"De in het contactverbod genoemde medeverdachten (Felix van Baalen, Liz Kok, Tobias van der Plas) zijn als verdachten opgenomen; hun geboortedata zijn in het vonnis verhaspeld ('28-03-1992 2008', '17-09-1950 2000', '24-12-1978 2005') en daarom niet overgenomen - controleren.\" },\n    { \"id\": \"7\", \"opmerking\": \"Molegraaf Groep (rechtspersoon) is opgenomen als slachtoffer vanwege feit 2; bevestigen of een rechtspersoon als slachtoffer geregistreerd moet worden.\" },\n    { \"id\": \"8\", \"opmerking\": \"Soort_sanctie-codes conform TSRTBESLRI zijn niet beschikbaar: bij de gevangenisstraf is een beschrijvende waarde gebruikt en bij het gebiedsverbod de code 'GEBV' (volgens template-hint); mapping controleren.\" },\n    { \"id\": \"9\", \"opmerking\": \"Aftrek van voorarrest is bepaald, maar het aantal dagen staat niet in het vonnis; het sanctiedeel 'Aftrek voorarrest' (en het definitieve 'Uit te voeren'-deel van de gevangenisstraf) moet door een operator worden aangevuld.\" },\n    { \"id\": \"10\", \"opmerking\": \"indicatie_dadelijk_uitvoerbaar van de gevangenisstraf is op 'true' geschat (onvoorwaardelijk deel wordt ten uitvoer gelegd); het vonnis zegt dit niet expliciet - controleren.\" },\n    { \"id\": \"11\", \"opmerking\": \"De voorwaarden spreken over 'de jeugdreclassering' terwijl het volwassenenstrafrecht is toegepast; waarschijnlijke bronfout - controleren.\" },\n    { \"id\": \"12\", \"opmerking\": \"Toezichthoudende instantie: instantie_code voor de reclassering (TINSTANTIE) is niet beschikbaar; voorlopige waarde 'reclassering' geplaatst.\" },\n    { \"id\": \"13\", \"opmerking\": \"Soort forum/instantie: SYSDA-codes (TFORUM/TINSTANTIE) niet beschikbaar; beschrijvende waarden gebruikt. Vonnis gewezen door de meervoudige kamer (mr. L.W. Boogert, voorzitter, mr. H. Skalonjic en mr. K. Verschueren, rechters).\" },\n    { \"id\": \"14\", \"opmerking\": \"Het adres van Molegraaf Groep in het vonnis ('Suzesingel 0, 3124 SO Uithoorn te Westerlee') oogt gewijzigd/geanonimiseerd en conflicteert met de locatie haven Vlissingen; locatieaanduiding van feit 2 controleren.\" },\n    { \"id\": \"15\", \"opmerking\": \"Feit 1 is ten laste gelegd 'op of omstreeks 19 en/of 20 februari 2025'; bewezenverklaard is 20 februari 2025; pleegdatum 2025-02-20 aangehouden.\" },\n    { \"id\": \"16\", \"opmerking\": \"Identificatiecodes S1/S2 (sancties) en F1/F2 (strafbare feiten) zijn zelf toegekend omdat het template daarvoor geen bronveld bevat; koppelingen (beide sancties aan beide feiten i.v.m. eendaadse samenloop) controleren.\" },\n    { \"id\": \"17\", \"opmerking\": \"Vervangende hechtenis bij de 38v-maatregel: 2 weken per overtreding met een maximum van 6 maanden; geregistreerd als totaal van 6 maanden - registratiewijze controleren.\" },\n    { \"id\": \"18\", \"opmerking\": \"Parketnummer '02/054079-25' genormaliseerd naar '0205407925' (AN10) - formaat controleren.\" },\n    { \"id\": \"19\", \"opmerking\": \"Soort beslissing op feitniveau: de tabel incident_beslissing bevat geen expliciete code voor 'bewezen/strafbaar' (regel '?;Strafbaar'); code '?' gebruikt voor beide bewezen feiten - controleren.\" }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2025:6820",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2025-10-09",
+    "datum_publicatie": "2025-10-09",
+    "parketnummer": "0205407925",
+    "veroordeelde_achternaam": "Ommeren",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Kyra",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Ulvenhout",
+    "verdachten": [
+      {
+        "voornamen": "Kyra",
+        "voorvoegsel": "van",
+        "achternaam": "Ommeren"
+      },
+      {
+        "voornamen": "Felix",
+        "voorvoegsel": "van",
+        "achternaam": "Baalen"
+      },
+      {
+        "voornamen": "Liz",
+        "voorvoegsel": "",
+        "achternaam": "Kok"
+      },
+      {
+        "voornamen": "Tobias",
+        "voorvoegsel": "van der",
+        "achternaam": "Plas"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Molegraaf Groep",
+        "rol": "Exploitant van het besloten haven-terrein waar feit 2 (art. 138aa Sr) plaatsvond"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2025-10-09",
+        "soort_rechtsprekend_forum": "rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "kanton": "",
+        "datum_zitting": "2025-09-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": "reclassering"
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "omschrijving": "",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Bijzondere voorwaarde: verdachte op geen enkele wijze - direct of indirect - contact heeft of zoekt met de medeverdachten Felix van Baalen, Liz Kok en Tobias van der Plas, zolang het openbaar ministerie dit verbod nodig vindt."
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Algemene voorwaarde: verdachte zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit."
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Van rechtswege: verdachte ten behoeve van het vaststellen van zijn identiteit medewerking verleent aan het nemen van een of meer vingerafdrukken of een identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht ter inzage aanbiedt."
+          },
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "hoeveelheid": [],
+            "termijn_aanvang": [],
+            "termijn_afronding": [],
+            "omschrijving": "Van rechtswege: verdachte medewerking verleent aan het reclasseringstoezicht, aan huisbezoeken en aan het zich melden bij de reclassering zo vaak en zolang als dit noodzakelijk wordt geacht."
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 12,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 6,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "S2",
+        "volgnummer": "2",
+        "soort_sanctie": "GEBV",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": "Vrijheidsbeperkende maatregel (art. 38v Sr): gebiedsverbod - verdachte houdt zich voor de duur van 2 jaar niet op in de containerhavens in Vlissingen en Rotterdam, ter voorkoming van strafbare feiten.",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 2,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Vervangende hechtenis",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 6,
+            "eenheid": {
+              "code": "04",
+              "omschrijving": "Maanden"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2025-02-20",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Westerlee",
+                "plaats": {
+                  "naam": "Westerlee"
+                },
+                "gemeente": {
+                  "naam": "Vlissingen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Medeplegen van opzettelijk handelen in strijd met het in artikel 2 onder A van de Opiumwet gegeven verbod (opzettelijk binnen het grondgebied van Nederland brengen van ongeveer 20 kilogram cocaïne)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 10 lid 5 Opiumwet",
+                "omschrijving": "Opiumwet, artikel 10, vijfde lid",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "art. 2 ahf/ond A Opiumwet",
+                "omschrijving": "Opiumwet, artikel 2, onder A",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "art. 47 lid 1 ahf/sub 1 Wetboek van Strafrecht",
+                "omschrijving": "Wetboek van Strafrecht, artikel 47, eerste lid, onder 1 (medeplegen)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2025-02-20",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Besloten terrein van Molegraaf Groep",
+                "plaats": {
+                  "naam": "Westerlee"
+                },
+                "gemeente": {
+                  "naam": "Vlissingen"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "F2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Medeplegen van het zich de toegang verschaffen tot een in een haven gelegen besloten plaats voor distributie/opslag/overslag van goederen door middel van inklimming (wederrechtelijk verblijf op het besloten terrein van Molegraaf Groep)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "art. 138aa lid 1 Wetboek van Strafrecht",
+                "omschrijving": "Wetboek van Strafrecht, artikel 138aa, eerste lid",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "art. 138aa lid 2 Wetboek van Strafrecht",
+                "omschrijving": "Wetboek van Strafrecht, artikel 138aa, tweede lid",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "art. 138aa lid 3 ahf/ond b Wetboek van Strafrecht",
+                "omschrijving": "Wetboek van Strafrecht, artikel 138aa, derde lid, onder b",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "art. 47 lid 1 ahf/sub 1 Wetboek van Strafrecht",
+                "omschrijving": "Wetboek van Strafrecht, artikel 47, eerste lid, onder 1 (medeplegen)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "F2"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F1"
+      },
+      {
+        "referentie_sanctie": "S2",
+        "referentie_strafbaar_feit": "F2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum veroordeelde is in het bronbestand verhaspeld ('geboren op 31-08-2022 2004'); uitgegaan van 31-08-2004. Let op: het template bevat geen veld voor geboortedatum."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geboorteplaats/land veroordeelde is tegenstrijdig ('te Zuidwolde (Nigeria)'); niet overgenomen - controleren."
+      },
+      {
+        "id": "3",
+        "opmerking": "Geslacht veroordeelde is niet expliciet vastgesteld en het template kent geen geslacht-veld; tenlastelegging gebruikt 'hij' terwijl de voornaam 'Kyra' doorgaans vrouwelijk is - controleren."
+      },
+      {
+        "id": "4",
+        "opmerking": "Voorletters van de veroordeelde staan niet expliciet in het vonnis; veld leeg gelaten."
+      },
+      {
+        "id": "5",
+        "opmerking": "Adres veroordeelde: alleen 'wonende te Ulvenhout' bekend; straatnaam, huisnummer en postcode ontbreken in het vonnis en zijn leeg gelaten."
+      },
+      {
+        "id": "6",
+        "opmerking": "De in het contactverbod genoemde medeverdachten (Felix van Baalen, Liz Kok, Tobias van der Plas) zijn als verdachten opgenomen; hun geboortedata zijn in het vonnis verhaspeld ('28-03-1992 2008', '17-09-1950 2000', '24-12-1978 2005') en daarom niet overgenomen - controleren."
+      },
+      {
+        "id": "7",
+        "opmerking": "Molegraaf Groep (rechtspersoon) is opgenomen als slachtoffer vanwege feit 2; bevestigen of een rechtspersoon als slachtoffer geregistreerd moet worden."
+      },
+      {
+        "id": "8",
+        "opmerking": "Soort_sanctie-codes conform TSRTBESLRI zijn niet beschikbaar: bij de gevangenisstraf is een beschrijvende waarde gebruikt en bij het gebiedsverbod de code 'GEBV' (volgens template-hint); mapping controleren."
+      },
+      {
+        "id": "9",
+        "opmerking": "Aftrek van voorarrest is bepaald, maar het aantal dagen staat niet in het vonnis; het sanctiedeel 'Aftrek voorarrest' (en het definitieve 'Uit te voeren'-deel van de gevangenisstraf) moet door een operator worden aangevuld."
+      },
+      {
+        "id": "10",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar van de gevangenisstraf is op 'true' geschat (onvoorwaardelijk deel wordt ten uitvoer gelegd); het vonnis zegt dit niet expliciet - controleren."
+      },
+      {
+        "id": "11",
+        "opmerking": "De voorwaarden spreken over 'de jeugdreclassering' terwijl het volwassenenstrafrecht is toegepast; waarschijnlijke bronfout - controleren."
+      },
+      {
+        "id": "12",
+        "opmerking": "Toezichthoudende instantie: instantie_code voor de reclassering (TINSTANTIE) is niet beschikbaar; voorlopige waarde 'reclassering' geplaatst."
+      },
+      {
+        "id": "13",
+        "opmerking": "Soort forum/instantie: SYSDA-codes (TFORUM/TINSTANTIE) niet beschikbaar; beschrijvende waarden gebruikt. Vonnis gewezen door de meervoudige kamer (mr. L.W. Boogert, voorzitter, mr. H. Skalonjic en mr. K. Verschueren, rechters)."
+      },
+      {
+        "id": "14",
+        "opmerking": "Het adres van Molegraaf Groep in het vonnis ('Suzesingel 0, 3124 SO Uithoorn te Westerlee') oogt gewijzigd/geanonimiseerd en conflicteert met de locatie haven Vlissingen; locatieaanduiding van feit 2 controleren."
+      },
+      {
+        "id": "15",
+        "opmerking": "Feit 1 is ten laste gelegd 'op of omstreeks 19 en/of 20 februari 2025'; bewezenverklaard is 20 februari 2025; pleegdatum 2025-02-20 aangehouden."
+      },
+      {
+        "id": "16",
+        "opmerking": "Identificatiecodes S1/S2 (sancties) en F1/F2 (strafbare feiten) zijn zelf toegekend omdat het template daarvoor geen bronveld bevat; koppelingen (beide sancties aan beide feiten i.v.m. eendaadse samenloop) controleren."
+      },
+      {
+        "id": "17",
+        "opmerking": "Vervangende hechtenis bij de 38v-maatregel: 2 weken per overtreding met een maximum van 6 maanden; geregistreerd als totaal van 6 maanden - registratiewijze controleren."
+      },
+      {
+        "id": "18",
+        "opmerking": "Parketnummer '02/054079-25' genormaliseerd naar '0205407925' (AN10) - formaat controleren."
+      },
+      {
+        "id": "19",
+        "opmerking": "Soort beslissing op feitniveau: de tabel incident_beslissing bevat geen expliciete code voor 'bewezen/strafbaar' (regel '?;Strafbaar'); code '?' gebruikt voor beide bewezen feiten - controleren."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4273346,
+    "output_tokens": 1821
+  },
+  "error": null
+}

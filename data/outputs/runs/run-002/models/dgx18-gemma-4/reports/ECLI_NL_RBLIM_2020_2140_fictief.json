@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBLIM_2020_2140_fictief",
+  "source_file": "ECLI_NL_RBLIM_2020_2140_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 79789,
+    "output_tokens": 666
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "not_evaluable",
+      "passed": null,
+      "reason": "Modelantwoord kon niet als JSON-object worden gelezen"
+    }
+  },
+  "candidate_parse_error": "Geen geldig JSON-object in de modeluitvoer",
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures core case metadata and some sanction amounts, but omits substantial required information, misrepresents imprisonment and enforcement, leaves dangling references, and contains invalid JSON.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "ECLI, court, case number, judgment/publication dates, and address match. Name components are incorrect; birth date and gender are omitted; minority status is wrong; hearing date and chamber details are missing."
+      },
+      {
+        "name": "Sanctions",
+        "score": 1.5,
+        "rationale": "Captures the three-year probation, 182 conditional days, 60-hour task sentence, EUR 1,000 compensation, and 20-day detention figure. Omits the 365-day prison total, pretrial deduction, all probation conditions, civil payment obligation, and 30-day replacement custody. Incorrectly records 182 executable prison days and treats gijzeling as a separate sanction."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Identifies one punishable offense under article 282 and the correct incident date and city. Omits the substantive qualification, seven additional legal provisions, offense identifier, ad-informandum indicator, and detailed incident timing and location."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Sanction references point to existing candidate sanctions, but every offense reference is dangling because no offense identifier is supplied. The fourth link and reciprocal payment-discharge provisions are missing, and gijzeling is not correctly linked as compensation enforcement."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "An unterminated string makes the JSON invalid. Numerous required fields and nested structures are missing or misplaced, and several codes differ. Follow-up flags the irregular birth-date wording but omits victim identity inconsistencies, uncertain pretrial deduction, missing mappings, duplicate-payment risks, and other expected review issues."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures core case metadata and some sanction amounts, but omits substantial required information, misrepresents imprisonment and enforcement, leaves dangling references, and contains invalid JSON.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"ECLI, court, case number, judgment/publication dates, and address match. Name components are incorrect; birth date and gender are omitted; minority status is wrong; hearing date and chamber details are missing.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 1.5,\n      \"rationale\": \"Captures the three-year probation, 182 conditional days, 60-hour task sentence, EUR 1,000 compensation, and 20-day detention figure. Omits the 365-day prison total, pretrial deduction, all probation conditions, civil payment obligation, and 30-day replacement custody. Incorrectly records 182 executable prison days and treats gijzeling as a separate sanction.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Identifies one punishable offense under article 282 and the correct incident date and city. Omits the substantive qualification, seven additional legal provisions, offense identifier, ad-informandum indicator, and detailed incident timing and location.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Sanction references point to existing candidate sanctions, but every offense reference is dangling because no offense identifier is supplied. The fourth link and reciprocal payment-discharge provisions are missing, and gijzeling is not correctly linked as compensation enforcement.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"An unterminated string makes the JSON invalid. Numerous required fields and nested structures are missing or misplaced, and several codes differ. Follow-up flags the irregular birth-date wording but omits victim identity inconsistencies, uncertain pretrial deduction, missing mappings, duplicate-payment risks, and other expected review issues.\"\n    }\n  ]\n}"
+  }
+}

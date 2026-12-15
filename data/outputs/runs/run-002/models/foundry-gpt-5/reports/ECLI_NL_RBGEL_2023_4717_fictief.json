@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_4717_fictief",
+  "source_file": "ECLI_NL_RBGEL_2023_4717_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 45218,
+    "output_tokens": 324
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/142703-22",
+      "actual": "05/142703-22"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate correctly captures the main case metadata and avoids registering a new conviction or sanctions. However, it assigns unsupported procedure, age, and criminal-law classifications and omits substantial required follow-up about historical sanctions, offenses, legal provisions, and related proceedings.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Core identifiers, court, dates, and empty convicted-person/address fields match. The victim's role is incomplete, and the raadkamer number, hearing details, prior conviction date, and lack of a confirmed residential address are omitted."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly leaves sanctions empty because no new sanctions were imposed. Omits the required historical measure details: both prohibitions, location and 500-meter radius, two-year duration, immediate enforceability, and detention limits for violations."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Correctly leaves incidents and judicial-decision records empty and notes inadmissibility. Omits the two historical assaults, missing offense particulars, the lack of a statutory basis, rejection of adjournment, and article 6:6:23a1 Sv with its alternate notation."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The empty related-case, supervision, and sanction-link arrays match. However, the required follow-up linking historical measures and offenses to the original judgment is missing, as are references to supervision in another case and the terminated FPK admission."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Provides valid JSON with the required top-level fields and flags name, birth-date, and address uncertainties. Incorrectly fills type_procedure and toegepast_strafrecht instead of leaving them null, and sets minority to false despite unresolved birth information. Several required review explanations are absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate correctly captures the main case metadata and avoids registering a new conviction or sanctions. However, it assigns unsupported procedure, age, and criminal-law classifications and omits substantial required follow-up about historical sanctions, offenses, legal provisions, and related proceedings.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Core identifiers, court, dates, and empty convicted-person/address fields match. The victim's role is incomplete, and the raadkamer number, hearing details, prior conviction date, and lack of a confirmed residential address are omitted.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly leaves sanctions empty because no new sanctions were imposed. Omits the required historical measure details: both prohibitions, location and 500-meter radius, two-year duration, immediate enforceability, and detention limits for violations.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly leaves incidents and judicial-decision records empty and notes inadmissibility. Omits the two historical assaults, missing offense particulars, the lack of a statutory basis, rejection of adjournment, and article 6:6:23a1 Sv with its alternate notation.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The empty related-case, supervision, and sanction-link arrays match. However, the required follow-up linking historical measures and offenses to the original judgment is missing, as are references to supervision in another case and the terminated FPK admission.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Provides valid JSON with the required top-level fields and flags name, birth-date, and address uncertainties. Incorrectly fills type_procedure and toegepast_strafrecht instead of leaving them null, and sets minority to false despite unresolved birth information. Several required review explanations are absent.\"\n    }\n  ]\n}"
+  }
+}

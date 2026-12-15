@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_7299_fictief",
+  "source_file": "ECLI_NL_RBGEL_2024_7299_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 5290568,
+    "output_tokens": 1014
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "96/023120-20",
+      "actual": "96/023120-20"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case metadata and remaining sanction, and flags many uncertainties. However, it adds unsupported classifications and sanction parts, omits required personal fields and the structured completion condition, and does not correctly distinguish the enforcement decision from a new sentencing decision.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, ECLI, dates, case number, and empty address fields match. Initials B. and the birth-date, birth-year, and sex fields are missing; Brian is incorrectly added to verdachten."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records 42 remaining task-service hours and 21 replacement-detention days. It adds total and executed parts not required by the outline, misclassifies credited detention as executed task-service hours, uses the wrong replacement-sanction part, and leaves the nine-month completion condition only in follow-up text."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Correctly leaves offenses empty, but incorrectly assigns first-instance procedure, adult criminal law, a minority indicator, and a sentencing decision. It omits the explanation distinguishing the cited enforcement and jurisdiction provisions from underlying offense provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Related-case and sanction-to-offense arrays correctly remain empty. Follow-up describes the original sentence and detention credit, but the added executed sanction part blurs that enforcement relationship, and the original judgment's finality is omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Many important ambiguities are flagged, including birth years, address, conversion dates, sanction coding, and unavailable offense details. Nevertheless, required fields and nested structures are missing or altered, unsupported values remain populated despite warnings, and registration-scope review is not clearly requested."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case metadata and remaining sanction, and flags many uncertainties. However, it adds unsupported classifications and sanction parts, omits required personal fields and the structured completion condition, and does not correctly distinguish the enforcement decision from a new sentencing decision.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, ECLI, dates, case number, and empty address fields match. Initials B. and the birth-date, birth-year, and sex fields are missing; Brian is incorrectly added to verdachten.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records 42 remaining task-service hours and 21 replacement-detention days. It adds total and executed parts not required by the outline, misclassifies credited detention as executed task-service hours, uses the wrong replacement-sanction part, and leaves the nine-month completion condition only in follow-up text.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly leaves offenses empty, but incorrectly assigns first-instance procedure, adult criminal law, a minority indicator, and a sentencing decision. It omits the explanation distinguishing the cited enforcement and jurisdiction provisions from underlying offense provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Related-case and sanction-to-offense arrays correctly remain empty. Follow-up describes the original sentence and detention credit, but the added executed sanction part blurs that enforcement relationship, and the original judgment's finality is omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Many important ambiguities are flagged, including birth years, address, conversion dates, sanction coding, and unavailable offense details. Nevertheless, required fields and nested structures are missing or altered, unsupported values remain populated despite warnings, and registration-scope review is not clearly requested.\"\n    }\n  ]\n}"
+  }
+}

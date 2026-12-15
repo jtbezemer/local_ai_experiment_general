@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2022_738_fictief",
+  "source_file": "ECLI_NL_RBGEL_2022_738_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 5786562,
+    "output_tokens": 1072
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/115642-21",
+      "actual": "05/115642-21"
+    }
+  },
+  "judge": {
+    "score": 3.5,
+    "rationale": "The candidate captures most case metadata and correctly records no sanctions or sanction links. However, it resolves an uncertain birth date without justification, uses the wrong judicial forum and offense decision code, omits article 9a from the legal provisions, and adds an unsupported separate acquittal incident.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Most identity, court, dates, address, and party names match. The initials should be M., the birth date should remain null, the birth-year field is missing, and the judicial forum should be Meervoudige kamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly leaves sanctions empty and distinguishes the prosecutor's requested penalties from the court's decision to impose no punishment or measure."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "The principal qualification, period, location, and article 300 are substantially correct. However, the decision code should be 7 rather than 46, article 9a is missing, and the additional acquittal incident incorrectly separates material that the outline does not treat as another offense."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "Related cases and both sanction-link arrays correctly remain empty. No unsupported enforcement or sanction-to-offense references are introduced."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "The JSON is well formed and flags several identity, date, and address ambiguities. Nevertheless, it guesses disputed dates instead of preserving uncertainty, incompletely flags the conflicting parental identities, omits the lost-strikethrough concern and article 304 caveat, and lacks the required birth-year field."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.5,\n  \"rationale\": \"The candidate captures most case metadata and correctly records no sanctions or sanction links. However, it resolves an uncertain birth date without justification, uses the wrong judicial forum and offense decision code, omits article 9a from the legal provisions, and adds an unsupported separate acquittal incident.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Most identity, court, dates, address, and party names match. The initials should be M., the birth date should remain null, the birth-year field is missing, and the judicial forum should be Meervoudige kamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly leaves sanctions empty and distinguishes the prosecutor's requested penalties from the court's decision to impose no punishment or measure.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"The principal qualification, period, location, and article 300 are substantially correct. However, the decision code should be 7 rather than 46, article 9a is missing, and the additional acquittal incident incorrectly separates material that the outline does not treat as another offense.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"Related cases and both sanction-link arrays correctly remain empty. No unsupported enforcement or sanction-to-offense references are introduced.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"The JSON is well formed and flags several identity, date, and address ambiguities. Nevertheless, it guesses disputed dates instead of preserving uncertainty, incompletely flags the conflicting parental identities, omits the lost-strikethrough concern and article 304 caveat, and lacks the required birth-year field.\"\n    }\n  ]\n}"
+  }
+}

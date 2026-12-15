@@ -1,0 +1,185 @@
+{
+  "case_id": "ECLI_NL_RBOVE_2025_7272_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:07:46.822478+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:RBOVE:2025:7272\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Overijssel\",\n    \"datum_uitspraak\": \"2025-12-11\",\n    \"datum_publicatie\": \"2025-12-11\",\n    \"parketnummer\": \"84.267243.24\",\n    \"veroordeelde_achternaam\": \"Floor Stoffelsz B.V.\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Korenlind\",\n    \"huisnummer\": \"\",\n    \"postcode\": \"\",\n    \"woonplaats\": \"Rieterveld\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Floor Stoffelsz B.V.\"\n        },\n        {\n            \"voornamen\": \"Imran\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Beernink\"\n        },\n        {\n            \"voornamen\": \"Thijmen\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"van Rheineck\"\n        }\n    ],\n    \"slachtoffers\": [],\n    \"type_procedure\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Eerste aanleg\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"01\",\n                \"omschrijving\": \"Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)\"\n            },\n            \"datum_uitspraak\": \"2025-12-11\",\n            \"soort_rechtsprekend_forum\": \"Rechtbank\",\n            \"rechtsprekende_instantie\": \"Rechtbank Overijssel\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2025-11-27\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": null,\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"10\",\n                        \"omschrijving\": \"Uitgevoerd\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 46000,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": null\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2021-01-01\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": \"1 januari 2021 tot en met 22 april 2022\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Nederland\",\n                            \"plaats\": {\n                                \"naam\": \"Rieterveld\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        },\n                        {\n                            \"locatieaanduiding\": \"Nederland\",\n                            \"plaats\": {\n                                \"naam\": \"Korenlind\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"opzettelijk een bij de belastingwet voorziene aangifte onjuist of onvolledig doen, terwijl het feit ertoe strekt dat te weinig belasting wordt geheven\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"69 lid 2 Awir\",\n                            \"omschrijving\": \"Algemene wet inzake rijksbelastingen\",\n                            \"uitvaardigende_instantie\": \"Staat der Nederlanden\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"1\",\n            \"referentie_strafbaar_feit\": \"1\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Controleer adresgegevens van Floor Stoffelsz B.V.; het vonnis vermeldt alleen straatnaam en woonplaats zonder volledige postcode/nummer.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Verifieer of de 'identificatie_code' voor de sanctie correct is gekoppeld aan het feit (er is slechts 1 feit/sanctie).\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBOVE:2025:7272",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Overijssel",
+    "datum_uitspraak": "2025-12-11",
+    "datum_publicatie": "2025-12-11",
+    "parketnummer": "84.267243.24",
+    "veroordeelde_achternaam": "Floor Stoffelsz B.V.",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Korenlind",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "Rieterveld",
+    "verdachten": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Floor Stoffelsz B.V."
+      },
+      {
+        "voornamen": "Imran",
+        "voorvoegsel": "",
+        "achternaam": "Beernink"
+      },
+      {
+        "voornamen": "Thijmen",
+        "voorvoegsel": "",
+        "achternaam": "van Rheineck"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis (NB: uitspraak in een zaak die begint met een dagvaarding)"
+        },
+        "datum_uitspraak": "2025-12-11",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Overijssel",
+        "kanton": null,
+        "datum_zitting": "2025-11-27",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 46000,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2021-01-01",
+        "pleegtijdstip": null,
+        "pleegperiode": "1 januari 2021 tot en met 22 april 2022",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Nederland",
+                "plaats": {
+                  "naam": "Rieterveld"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "Nederland",
+                "plaats": {
+                  "naam": "Korenlind"
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "opzettelijk een bij de belastingwet voorziene aangifte onjuist of onvolledig doen, terwijl het feit ertoe strekt dat te weinig belasting wordt geheven",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "69 lid 2 Awir",
+                "omschrijving": "Algemene wet inzake rijksbelastingen",
+                "uitvaardigende_instantie": "Staat der Nederlanden"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer adresgegevens van Floor Stoffelsz B.V.; het vonnis vermeldt alleen straatnaam en woonplaats zonder volledige postcode/nummer."
+      },
+      {
+        "id": "2",
+        "opmerking": "Verifieer of de 'identificatie_code' voor de sanctie correct is gekoppeld aan het feit (er is slechts 1 feit/sanctie)."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 58611,
+    "output_tokens": 493
+  },
+  "error": null
+}

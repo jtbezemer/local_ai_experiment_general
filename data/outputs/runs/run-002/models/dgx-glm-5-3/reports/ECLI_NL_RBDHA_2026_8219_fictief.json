@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_8219_fictief",
+  "source_file": "ECLI_NL_RBDHA_2026_8219_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4210776,
+    "output_tokens": 1301
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "09/185016-23",
+      "actual": "0918501623"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures most identity and case details, the principal sanction amounts and durations, and the conviction/acquittal split. However, it omits the civil compensation sanction and important payment conditions, assigns unsupported values to uncertain fields, misses five legal provisions, and leaves offense references structurally unresolved.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Most names, address details, court, and dates match. The ambiguous birthdate is incorrectly populated instead of null, birth year is omitted, criminal seizure is incorrectly true, and the forum is not recorded as Meervoudige kamer. Parketnummer and initials also differ in formatting."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records 100 hours, 50 days replacement detention, EUR 2697.05, and 26 days gijzeling. Omits the separate civil compensation sanction, joint liability, reciprocal payment discharge, non-duplication, and costs conditions. Immediate enforceability is incorrectly true, and the material-damage component is incompletely represented."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Separates the two incidents and correctly records conviction for fact 1 and acquittal for fact 2. However, it omits articles 9, 22c, 22d, 36f, and 63 Sr, and incorrectly supplies a qualification and article for the acquitted fact. Location fields also depart from the outline."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The empty related-case array matches, and both recorded sanctions are intended to link to fact 1. However, F1 is never defined as an offense identifier, the civil-sanction link is missing, and reciprocal enforcement/payment relationships are absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Provides valid JSON and numerous review notes, including birthdate ambiguity and unavailable code mappings. Nevertheless, it guesses several uncertain values rather than preserving nulls, omits required fields and the third sanction, and fails to flag key issues such as duplicate compensation handling, address validation, and article 63 context."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures most identity and case details, the principal sanction amounts and durations, and the conviction/acquittal split. However, it omits the civil compensation sanction and important payment conditions, assigns unsupported values to uncertain fields, misses five legal provisions, and leaves offense references structurally unresolved.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Most names, address details, court, and dates match. The ambiguous birthdate is incorrectly populated instead of null, birth year is omitted, criminal seizure is incorrectly true, and the forum is not recorded as Meervoudige kamer. Parketnummer and initials also differ in formatting.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records 100 hours, 50 days replacement detention, EUR 2697.05, and 26 days gijzeling. Omits the separate civil compensation sanction, joint liability, reciprocal payment discharge, non-duplication, and costs conditions. Immediate enforceability is incorrectly true, and the material-damage component is incompletely represented.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Separates the two incidents and correctly records conviction for fact 1 and acquittal for fact 2. However, it omits articles 9, 22c, 22d, 36f, and 63 Sr, and incorrectly supplies a qualification and article for the acquitted fact. Location fields also depart from the outline.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The empty related-case array matches, and both recorded sanctions are intended to link to fact 1. However, F1 is never defined as an offense identifier, the civil-sanction link is missing, and reciprocal enforcement/payment relationships are absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Provides valid JSON and numerous review notes, including birthdate ambiguity and unavailable code mappings. Nevertheless, it guesses several uncertain values rather than preserving nulls, omits required fields and the third sanction, and fails to flag key issues such as duplicate compensation handling, address validation, and article 63 context.\"\n    }\n  ]\n}"
+  }
+}

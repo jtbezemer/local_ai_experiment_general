@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHARL_2020_10688_fictief",
+  "source_file": "ECLI_NL_GHARL_2020_10688_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 40293,
+    "output_tokens": 324
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001589-20",
+      "actual": "21-001589-20"
+    }
+  },
+  "judge": {
+    "score": 1.5,
+    "rationale": "The candidate captures the main case identifiers and monetary amount, but omits all eight offenses and their links, most people, and the partial joint-liability condition. It also incorrectly presents gijzeling as a separate executable sanction and provides only minimal human-review coverage.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core case identifiers, dates, procedure, case type, and residence match. Name components are incorrectly split, initials and demographic fields are missing, and the co-defendant and seven victims are omitted. Hearing date and specific court chamber/location are also missing."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The monetary amount and 1080-day duration match numerically. However, the total sanction part and EUR 2842.65 conditional reduction are missing. Gijzeling is incorrectly recorded as a separate executable sanction rather than a maximum replacement measure that does not extinguish payment, and immediate enforceability is unsupported."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 0.0,
+        "rationale": "The incident array is empty, omitting all eight separately identified offenses, their qualifications, locations, and available date information. The required review note concerning article 36e Sr and the underlying provisions is absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "All eight sanction-to-offense links are absent, as are the expected relationship and enforcement-reference fields. The first-instance reference and its review explanation are omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The candidate provides a JSON object and two review notes, but omits numerous required fields and most expected uncertainty flags. It does not address contradictory birth information, decision mapping, legal grounds, partial liability, unsupported payment arrangements, or schema compatibility."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 1.5,\n  \"rationale\": \"The candidate captures the main case identifiers and monetary amount, but omits all eight offenses and their links, most people, and the partial joint-liability condition. It also incorrectly presents gijzeling as a separate executable sanction and provides only minimal human-review coverage.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core case identifiers, dates, procedure, case type, and residence match. Name components are incorrectly split, initials and demographic fields are missing, and the co-defendant and seven victims are omitted. Hearing date and specific court chamber/location are also missing.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The monetary amount and 1080-day duration match numerically. However, the total sanction part and EUR 2842.65 conditional reduction are missing. Gijzeling is incorrectly recorded as a separate executable sanction rather than a maximum replacement measure that does not extinguish payment, and immediate enforceability is unsupported.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 0,\n      \"rationale\": \"The incident array is empty, omitting all eight separately identified offenses, their qualifications, locations, and available date information. The required review note concerning article 36e Sr and the underlying provisions is absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"All eight sanction-to-offense links are absent, as are the expected relationship and enforcement-reference fields. The first-instance reference and its review explanation are omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The candidate provides a JSON object and two review notes, but omits numerous required fields and most expected uncertainty flags. It does not address contradictory birth information, decision mapping, legal grounds, partial liability, unsupported payment arrangements, or schema compatibility.\"\n    }\n  ]\n}"
+  }
+}

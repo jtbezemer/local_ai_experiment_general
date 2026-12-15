@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_245_fictief",
+  "source_file": "ECLI_NL_RBDHA_2020_245_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 142302,
+    "output_tokens": 1106
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "09/842297-18",
+      "actual": "0984229718"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "Captures the core case, six-year prison term, five compensation amounts and interest dates, and four main offenses, but omits substantial required sanction details, procedural outcomes, references, and human-review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core identity, court, publication and judgment dates, and address are largely recognizable. Name components are incorrectly split, birth details and sex are missing, Sep Eerden is omitted as a suspect, victim roles are oversimplified, and the hearing date and correct chamber are absent."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "The prison duration and all five compensation principal amounts, damage splits, and interest dates are correct. However, imprisonment is incorrectly marked as executed and immediately enforceable; pretrial-detention deduction, all replacement detention terms, payment conditions, executable parts, forfeiture, and return of seized property are missing."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Identifies the four main offense categories and periods, but omits the partial acquittal and prosecution inadmissibility decisions, repeated-offense qualifications, victims, locations, and offense identifiers. Specific offense dates are incorrectly inferred from period starts, and article 45, article 66(1), and the general applicable-provisions list are absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.0,
+        "rationale": "No sanction-to-offense links or usable offense references are supplied. Required related-case and enforcement-reference fields are omitted, and compensation measures do not identify their beneficiaries."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The enclosed object is valid JSON, but many required fields and arrays are absent and compensation details are placed at the wrong structural level. Criminal seizure is incorrectly marked false. Two generic review notes do not address the expected birth-data ambiguity, identity and name issues, Sep Eerden's dual role, detention credit, seizure status, inconsistent dates, or other specified review matters."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"Captures the core case, six-year prison term, five compensation amounts and interest dates, and four main offenses, but omits substantial required sanction details, procedural outcomes, references, and human-review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core identity, court, publication and judgment dates, and address are largely recognizable. Name components are incorrectly split, birth details and sex are missing, Sep Eerden is omitted as a suspect, victim roles are oversimplified, and the hearing date and correct chamber are absent.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"The prison duration and all five compensation principal amounts, damage splits, and interest dates are correct. However, imprisonment is incorrectly marked as executed and immediately enforceable; pretrial-detention deduction, all replacement detention terms, payment conditions, executable parts, forfeiture, and return of seized property are missing.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Identifies the four main offense categories and periods, but omits the partial acquittal and prosecution inadmissibility decisions, repeated-offense qualifications, victims, locations, and offense identifiers. Specific offense dates are incorrectly inferred from period starts, and article 45, article 66(1), and the general applicable-provisions list are absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0,\n      \"rationale\": \"No sanction-to-offense links or usable offense references are supplied. Required related-case and enforcement-reference fields are omitted, and compensation measures do not identify their beneficiaries.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The enclosed object is valid JSON, but many required fields and arrays are absent and compensation details are placed at the wrong structural level. Criminal seizure is incorrectly marked false. Two generic review notes do not address the expected birth-data ambiguity, identity and name issues, Sep Eerden's dual role, detention credit, seizure status, inconsistent dates, or other specified review matters.\"\n    }\n  ]\n}"
+  }
+}

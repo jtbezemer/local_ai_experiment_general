@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2023_5693_fictief",
+  "source_file": "ECLI_NL_RBGEL_2023_5693_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4493207,
+    "output_tokens": 1773
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/881443-19",
+      "actual": "05/881443-19"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case metadata, confiscation amount, and three-year gijzeling, but departs materially from the outline in personal details, offense registration, legal provisions, and sanction completeness. Human-review notes flag many uncertainties but also introduce unsupported assumptions and incorrect legal concerns.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Court, ECLI, dates, case number, primary name, and address fields match. However, the birthdate is asserted despite contradictory source data, initials A. and the null birth-year field are missing, minority status is incorrectly resolved, and Esther Walter is omitted from defendants."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.5,
+        "rationale": "Correctly records the confiscation total of 22,158,334 eurocents and three years of gijzeling, without importing the earlier prison sentence. Omits the required 'Uit te voeren' sanction part and both sanction-level statutory provisions."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Adds an unsupported broad production incident and splits the expected production offense into two registrations. The Bakel manufacturing offense cites article 2 under C instead of D, with incorrect statutory descriptions elsewhere. The separate ICE sale is substantially captured, but its article 2 under B provision is missing and the production benefit allocation is omitted."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "Sanction references are internally consistent and related-case and payment-link arrays remain empty. However, the sanction is linked to an extra offense absent from the outline, and the follow-up incorrectly says the main-case number is not explicitly available."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Provides valid JSON and substantial review notes covering identity, birthdate, address, classification, hearing date, and uncertain sale dates. Nevertheless, required fields and sanction details are missing, uncertainty is not consistently preserved, Esther Walter's role is not reviewed, and article 6:6:25 is incorrectly questioned as a typo. The gijzeling note also omits that detention does not extinguish the payment obligation."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case metadata, confiscation amount, and three-year gijzeling, but departs materially from the outline in personal details, offense registration, legal provisions, and sanction completeness. Human-review notes flag many uncertainties but also introduce unsupported assumptions and incorrect legal concerns.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Court, ECLI, dates, case number, primary name, and address fields match. However, the birthdate is asserted despite contradictory source data, initials A. and the null birth-year field are missing, minority status is incorrectly resolved, and Esther Walter is omitted from defendants.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3.5,\n      \"rationale\": \"Correctly records the confiscation total of 22,158,334 eurocents and three years of gijzeling, without importing the earlier prison sentence. Omits the required 'Uit te voeren' sanction part and both sanction-level statutory provisions.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Adds an unsupported broad production incident and splits the expected production offense into two registrations. The Bakel manufacturing offense cites article 2 under C instead of D, with incorrect statutory descriptions elsewhere. The separate ICE sale is substantially captured, but its article 2 under B provision is missing and the production benefit allocation is omitted.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"Sanction references are internally consistent and related-case and payment-link arrays remain empty. However, the sanction is linked to an extra offense absent from the outline, and the follow-up incorrectly says the main-case number is not explicitly available.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Provides valid JSON and substantial review notes covering identity, birthdate, address, classification, hearing date, and uncertain sale dates. Nevertheless, required fields and sanction details are missing, uncertainty is not consistently preserved, Esther Walter's role is not reviewed, and article 6:6:25 is incorrectly questioned as a typo. The gijzeling note also omits that detention does not extinguish the payment obligation.\"\n    }\n  ]\n}"
+  }
+}

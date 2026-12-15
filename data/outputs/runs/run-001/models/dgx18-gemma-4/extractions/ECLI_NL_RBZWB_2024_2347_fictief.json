@@ -1,0 +1,199 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_2347_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T16:13:35.446871+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBZWB:2024:2347\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Zeeland-West-Brabant\",\n  \"datum_uitspraak\": \"2024-04-09\",\n  \"datum_publicatie\": \"2024-04-09\",\n  \"parketnummer\": \"02/821099-18\",\n  \"veroordeelde_achternaam\": \"van Rooij\",\n  \"veroordeelde_voorvoegsel\": \"Loïs\",\n  \"veroordeelde_voornamen\": \"\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Alyssadreef\",\n  \"huisnummer\": \"2\",\n  \"postcode\": \"5278 TR\",\n  \"woonplaats\": \"Well\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Loïs\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van Rooij\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Faye\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van der Zijl\",\n      \"rol\": \"benadeelde partij / directeur/eigenaar Dümmen Orange B.V.\"\n    }\n  ],\n  \"type_procedure\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Eerste aanleg\"\n  },\n  \"type_zaak\": {\n    \"code\": \"01\",\n    \"omschrijving\": \"Strafzaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Vonnis\"\n      },\n      \"datum_uitspraak\": \"2024-04-09\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Zeeland-West-Brabant\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Taakstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": false,\n      \"indicatie_elektronisch_toezicht\": false,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"indicatie_dadelijk_uitvoerbaar\": false,\n      \"proeftijd\": [\n        {\n          \"hoeveelheid\": {\n            \"aantal\": 1,\n            \"eenheid\": {\n              \"code\": \"04\",\n              \"omschrijving\": \"Maanden\"\n            }\n          }\n        }\n      ],\n      \"omschrijving\": \"voorwaardelijk\",\n      \"voorwaarde\": [\n        {\n          \"indicatie_dadelijk_uitvoerbaar_toezicht\": false,\n          \"omschrijving\": \"verdachte zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit\"\n        }\n      ],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"03\",\n            \"omschrijving\": \"Voorwaardelijk\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 40,\n            \"eenheid\": {\n              \"code\": \"01\",\n              \"omschrijving\": \"Uren\"\n            }\n          }\n        }\n      ]\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2017-05-14\",\n      \"pleegperiode\": \"14 mei 2017 tot en met 29 juni 2018\",\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"7\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"computervredebreuk\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"138ab Sr\",\n              \"omschrijving\": \"computervredebreuk\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2015-01-01\",\n      \"pleegperiode\": \"1 januari 2015 tot en met 17 juni 2015\",\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"7\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"computervredebreuk\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"138ab Sr\",\n              \"omschrijving\": \"computervredebreuk\"\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"pleegdatum\": \"2018-06-06\",\n      \"pleegperiode\": \"6 juni 2018 tot en met 7 februari 2019\",\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"7\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"voorhanden hebben van computerwachtwoorden\",\n          \"wetsartikel\": [\n            {\n              \"code\": \"138ab Sr\",\n              \"omschrijving\": \"computervredebreuk\"\n            },\n            {\n              \"code\": \"139 Sr\",\n              \"omschrijving\": \"\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Controleer of de koppeling tussen de voorwaardelijke taakstraf en alle drie de bewezen feiten (1, 2 en 4) correct is vastgelegd in de systeemkoppeling.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"De straf is voorwaardelijk opgelegd voor alle feiten; bevestig dat dit in de database voor alle incidenten geldt.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBZWB:2024:2347",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Zeeland-West-Brabant",
+    "datum_uitspraak": "2024-04-09",
+    "datum_publicatie": "2024-04-09",
+    "parketnummer": "02/821099-18",
+    "veroordeelde_achternaam": "van Rooij",
+    "veroordeelde_voorvoegsel": "Loïs",
+    "veroordeelde_voornamen": "",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Alyssadreef",
+    "huisnummer": "2",
+    "postcode": "5278 TR",
+    "woonplaats": "Well",
+    "verdachten": [
+      {
+        "voornamen": "Loïs",
+        "voorvoegsel": "",
+        "achternaam": "van Rooij"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Faye",
+        "voorvoegsel": "",
+        "achternaam": "van der Zijl",
+        "rol": "benadeelde partij / directeur/eigenaar Dümmen Orange B.V."
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2024-04-09",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Zeeland-West-Brabant",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [
+          {
+            "hoeveelheid": {
+              "aantal": 1,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "omschrijving": "voorwaardelijk",
+        "voorwaarde": [
+          {
+            "indicatie_dadelijk_uitvoerbaar_toezicht": false,
+            "omschrijving": "verdachte zich voor het einde van de proeftijd niet schuldig maakt aan een strafbaar feit"
+          }
+        ],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "03",
+              "omschrijving": "Voorwaardelijk"
+            },
+            "hoeveelheid": {
+              "aantal": 40,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2017-05-14",
+        "pleegperiode": "14 mei 2017 tot en met 29 juni 2018",
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "7",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "computervredebreuk",
+            "wetsartikel": [
+              {
+                "code": "138ab Sr",
+                "omschrijving": "computervredebreuk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2015-01-01",
+        "pleegperiode": "1 januari 2015 tot en met 17 juni 2015",
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "7",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "computervredebreuk",
+            "wetsartikel": [
+              {
+                "code": "138ab Sr",
+                "omschrijving": "computervredebreuk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pleegdatum": "2018-06-06",
+        "pleegperiode": "6 juni 2018 tot en met 7 februari 2019",
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "7",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "voorhanden hebben van computerwachtwoorden",
+            "wetsartikel": [
+              {
+                "code": "138ab Sr",
+                "omschrijving": "computervredebreuk"
+              },
+              {
+                "code": "139 Sr",
+                "omschrijving": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de koppeling tussen de voorwaardelijke taakstraf en alle drie de bewezen feiten (1, 2 en 4) correct is vastgelegd in de systeemkoppeling."
+      },
+      {
+        "id": "2",
+        "opmerking": "De straf is voorwaardelijk opgelegd voor alle feiten; bevestig dat dit in de database voor alle incidenten geldt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 64391,
+    "output_tokens": 528
+  },
+  "error": null
+}

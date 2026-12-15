@@ -1,0 +1,174 @@
+{
+  "case_id": "ECLI_NL_GHDHA_2025_1564_fictief",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:36:47.630326+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHDHA:2025:1564\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Den Haag\",\n    \"datum_uitspraak\": \"2025-07-30\",\n    \"datum_publicatie\": \"2025-08-13\",\n    \"parketnummer\": \"09-026739-24\",\n    \"veroordeelde_achternaam\": \"Verschuere\",\n    \"veroordeelde_voorgroepsel\": \"\",\n    \"veroordeelde_voornamen\": \"Rosalie\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Elizabethlaan\",\n    \"huisnummer\": \"89\",\n    \"postcode\": \"2572SN\",\n    \"woonplaats\": \"Ven-Zelderheide, Borne\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Rosalie\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Verschuere\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": \"James\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Drysdale-Nedermeijer\",\n            \"rol\": \"kind/zoon\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Hoger beroep\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SOPL\",\n                \"omschrijving\": \"Strafoplegging\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"02\",\n                \"omschrijving\": \"Arrest\"\n            },\n            \"datum_uitspraak\": \"2025-07-30\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Den Haag\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Geldboete\",\n            \"indicatie_dadelijk_uitvoerbaar\": true,\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"10\",\n                        \"omschrijving\": \"Uitgevoerd\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 0,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                },\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 750.0,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gevangenisstraf\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 15,\n                    \"eenheid\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Dagen\"\n                    }\n                }\n            }\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2024-01-23\",\n            \"pleegtijdstip\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Valkenburg\",\n                            \"plaats\": {\n                                \"naam\": \"Valkenburg\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Katwijk\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"mishandeling\",\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"art. 300 Sr\",\n                            \"omschrijving\": \"Mishandeling\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Controleer of de geboortedatum 1920 correct is of een typefout in de bron (gezien de leeftijd bij een zaak in 2025).\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Verifieer de koppeling tussen de geldboete en de vervangende hechtenis in het systeem.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHDHA:2025:1564",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Den Haag",
+    "datum_uitspraak": "2025-07-30",
+    "datum_publicatie": "2025-08-13",
+    "parketnummer": "09-026739-24",
+    "veroordeelde_achternaam": "Verschuere",
+    "veroordeelde_voorgroepsel": "",
+    "veroordeelde_voornamen": "Rosalie",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Elizabethlaan",
+    "huisnummer": "89",
+    "postcode": "2572SN",
+    "woonplaats": "Ven-Zelderheide, Borne",
+    "verdachten": [
+      {
+        "voornamen": "Rosalie",
+        "voorvoegsel": "",
+        "achternaam": "Verschuere"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "James",
+        "voorvoegsel": "",
+        "achternaam": "Drysdale-Nedermeijer",
+        "rol": "kind/zoon"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-07-30",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Den Haag",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Geldboete",
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 0,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 750.0,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gevangenisstraf",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 15,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2024-01-23",
+        "pleegtijdstip": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Valkenburg",
+                "plaats": {
+                  "naam": "Valkenburg"
+                },
+                "gemeente": {
+                  "naam": "Katwijk"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "mishandeling",
+            "wetsartikel": [
+              {
+                "code": "art. 300 Sr",
+                "omschrijving": "Mishandeling"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Controleer of de geboortedatum 1920 correct is of een typefout in de bron (gezien de leeftijd bij een zaak in 2025)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Verifieer de koppeling tussen de geldboete en de vervangende hechtenis in het systeem."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 48779,
+    "output_tokens": 408
+  },
+  "error": null
+}

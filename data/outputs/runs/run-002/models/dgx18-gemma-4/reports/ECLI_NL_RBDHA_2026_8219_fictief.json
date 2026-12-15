@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_8219_fictief",
+  "source_file": "ECLI_NL_RBDHA_2026_8219_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 77648,
+    "output_tokens": 654
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09/185016-23",
+      "actual": "09/185016-23"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures the main case metadata, task-straf duration, compensation amount, and convicted theft, but omits the acquitted offense and civil award, misclassifies sanction parts and replacement detention, and leaves major legal provisions, conditions, references, and human-review requirements incomplete.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core identifiers, dates, address, and names are largely correct. Name prefixes are incorrectly merged into surnames, the prefix field is misspelled, initials and birth/sex fields are missing, and the judicial forum is not identified as the multijudge chamber."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Includes 100 hours and EUR 2697.05, but labels the task sentence as already executed and substitutes imprisonment for hechtenis. Omits the civil compensation sanction, 26-day gijzeling, joint liability, payment-offset conditions, enforcement costs, and required sanction parts; the damages breakdown is incorrect."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Recognizes the convicted theft and article 311, but omits the separate acquitted offense and articles 9, 22c, 22d, 36f, and 63. The first incident's date is improperly made definite and its street location is missing."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Attempts two sanction-to-offense links, but their offense references have no corresponding identification fields. The civil-award link and related-case field are absent, and victim-to-offense associations and reciprocal payment/enforcement relationships are not recorded."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides a JSON object but omits major required fields and places the damages structure outside its expected sanction part. Review notes do not flag the ambiguous birth information, address validation, coding gaps, duplicate-debt risk, article 63 context, or unsupported negative indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures the main case metadata, task-straf duration, compensation amount, and convicted theft, but omits the acquitted offense and civil award, misclassifies sanction parts and replacement detention, and leaves major legal provisions, conditions, references, and human-review requirements incomplete.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core identifiers, dates, address, and names are largely correct. Name prefixes are incorrectly merged into surnames, the prefix field is misspelled, initials and birth/sex fields are missing, and the judicial forum is not identified as the multijudge chamber.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Includes 100 hours and EUR 2697.05, but labels the task sentence as already executed and substitutes imprisonment for hechtenis. Omits the civil compensation sanction, 26-day gijzeling, joint liability, payment-offset conditions, enforcement costs, and required sanction parts; the damages breakdown is incorrect.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Recognizes the convicted theft and article 311, but omits the separate acquitted offense and articles 9, 22c, 22d, 36f, and 63. The first incident's date is improperly made definite and its street location is missing.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Attempts two sanction-to-offense links, but their offense references have no corresponding identification fields. The civil-award link and related-case field are absent, and victim-to-offense associations and reciprocal payment/enforcement relationships are not recorded.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides a JSON object but omits major required fields and places the damages structure outside its expected sanction part. Review notes do not flag the ambiguous birth information, address validation, coding gaps, duplicate-debt risk, article 63 context, or unsupported negative indicators.\"\n    }\n  ]\n}"
+  }
+}

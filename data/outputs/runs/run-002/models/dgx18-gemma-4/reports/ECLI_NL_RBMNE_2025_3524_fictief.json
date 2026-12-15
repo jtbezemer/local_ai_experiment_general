@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2025_3524_fictief",
+  "source_file": "ECLI_NL_RBMNE_2025_3524_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 55714,
+    "output_tokens": 498
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": null,
+      "actual": ""
+    }
+  },
+  "judge": {
+    "score": 1.0,
+    "rationale": "The answer matches the court, ECLI, dates, and procedure code, but incorrectly converts an administrative case into criminal records. It invents a convicted person, suspect, confiscation-case classification, criminal decisions, sanction duration, offense, and sanction-to-offense link. Its review notes acknowledge a schema mismatch but do not provide the required routing and identity checks.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 2.0,
+        "rationale": "Court, ECLI, dates, and first-instance procedure match. However, personal and residence fields should remain empty, verdachten should be empty, and parketnummer should be null. The criminal case classification and adult-criminal-law designation are incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 0.0,
+        "rationale": "The expected sanction array is empty. The candidate wrongly records the CBR-imposed EMG as a court sanction and invents a one-hour sanction part."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 0.0,
+        "rationale": "The expected decision and incident arrays are empty. The candidate introduces an acquittal, a conflicting guilty-without-punishment decision, an offense qualification, and criminal-record legal provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Related cases and payment-plan links correctly remain empty, but the sanction-to-offense link should not exist and references an offense without a corresponding identifier."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "The core fields and review-note array are present, and the administrative/criminal schema mismatch is acknowledged. However, the notes justify incorrect mappings instead of routing to administrative processing, omit the actual administrative outcome and CBR decision dates, and fail to flag the identity and representation ambiguity."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 1,\n  \"rationale\": \"The answer matches the court, ECLI, dates, and procedure code, but incorrectly converts an administrative case into criminal records. It invents a convicted person, suspect, confiscation-case classification, criminal decisions, sanction duration, offense, and sanction-to-offense link. Its review notes acknowledge a schema mismatch but do not provide the required routing and identity checks.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 2,\n      \"rationale\": \"Court, ECLI, dates, and first-instance procedure match. However, personal and residence fields should remain empty, verdachten should be empty, and parketnummer should be null. The criminal case classification and adult-criminal-law designation are incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 0,\n      \"rationale\": \"The expected sanction array is empty. The candidate wrongly records the CBR-imposed EMG as a court sanction and invents a one-hour sanction part.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 0,\n      \"rationale\": \"The expected decision and incident arrays are empty. The candidate introduces an acquittal, a conflicting guilty-without-punishment decision, an offense qualification, and criminal-record legal provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Related cases and payment-plan links correctly remain empty, but the sanction-to-offense link should not exist and references an offense without a corresponding identifier.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"The core fields and review-note array are present, and the administrative/criminal schema mismatch is acknowledged. However, the notes justify incorrect mappings instead of routing to administrative processing, omit the actual administrative outcome and CBR decision dates, and fail to flag the identity and representation ambiguity.\"\n    }\n  ]\n}"
+  }
+}

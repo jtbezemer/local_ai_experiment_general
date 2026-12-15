@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_3979_fictief",
+  "source_file": "ECLI_NL_GHAMS_2020_3979_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 3726405,
+    "output_tokens": 734
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "23-004379-18",
+      "actual": "2300437918"
+    }
+  },
+  "judge": {
+    "score": 3.8,
+    "rationale": "The candidate captures most core case data, the offense, and the unknown-sanctions status, but differs on several personal and court fields and does not fully preserve the outline’s uncertainty handling.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Identity, court, principal dates, and most address fields match. The parketnummer formatting differs, initials are missing, birth-year and other personal fields are omitted, the invalid postcode is retained, and the forum is Gerechtshof rather than Meervoudige strafkamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.5,
+        "rationale": "Correctly leaves sanctions empty because their details are unknown and requests the first-instance judgment. Follow-up is less explicit about sanction parts, replacement sanctions, and conditions."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "The single offense, qualification, decision codes, and empty legal-provision array match. Follow-up does not explicitly request verification of the formal qualification and number of proven offenses, and incorrectly says no article is mentioned rather than distinguishing procedural Article 422(2)."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.5,
+        "rationale": "Related-case and sanction-link arrays match, and the first-instance judgment date and case number are correctly referenced in follow-up. The request to recover all sanction relationships is somewhat less comprehensive."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON contains most expected fields and substantial review notes. However, personal fields are missing, foreign transfer is false instead of null, and an extra incident field is added. Review notes speculate about birth date and sex, retain an invalid postcode, and omit the approximate-time and unsupported-indicator caveats."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.8,\n  \"rationale\": \"The candidate captures most core case data, the offense, and the unknown-sanctions status, but differs on several personal and court fields and does not fully preserve the outline’s uncertainty handling.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Identity, court, principal dates, and most address fields match. The parketnummer formatting differs, initials are missing, birth-year and other personal fields are omitted, the invalid postcode is retained, and the forum is Gerechtshof rather than Meervoudige strafkamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4.5,\n      \"rationale\": \"Correctly leaves sanctions empty because their details are unknown and requests the first-instance judgment. Follow-up is less explicit about sanction parts, replacement sanctions, and conditions.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"The single offense, qualification, decision codes, and empty legal-provision array match. Follow-up does not explicitly request verification of the formal qualification and number of proven offenses, and incorrectly says no article is mentioned rather than distinguishing procedural Article 422(2).\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4.5,\n      \"rationale\": \"Related-case and sanction-link arrays match, and the first-instance judgment date and case number are correctly referenced in follow-up. The request to recover all sanction relationships is somewhat less comprehensive.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON contains most expected fields and substantial review notes. However, personal fields are missing, foreign transfer is false instead of null, and an extra incident field is added. Review notes speculate about birth date and sex, retain an invalid postcode, and omit the approximate-time and unsupported-indicator caveats.\"\n    }\n  ]\n}"
+  }
+}

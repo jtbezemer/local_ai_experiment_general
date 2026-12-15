@@ -1,0 +1,663 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2020_9629_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T12:52:01.150438+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBDHA:2020:9629\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2020-10-02\",\n  \"datum_publicatie\": \"2020-10-02\",\n  \"parketnummer\": \"09/857035-18\",\n\n  \"veroordeelde_achternaam\": \"Strigt\",\n  \"veroordeelde_voorvoegsel\": \"van der\",\n  \"veroordeelde_voornamen\": \"Keano\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"Kerkeplaat\",\n  \"huisnummer\": \"25\",\n  \"postcode\": \"3313 LC\",\n  \"woonplaats\": \"Dordrecht\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Keano\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Strigt\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Equens\",\n      \"rol\": \"Benadeelde partij (rechtspersoon naar buitenlands recht); vordering tot schadevergoeding van EUR 4.000.000,- is niet-ontvankelijk verklaard; naar haar stelling opgelicht door de verdachte\"\n    },\n    {\n      \"voornamen\": \"Michelle\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Texier\",\n      \"rol\": \"Genoemd in tenlastelegging feit 7 (vrijspraak): door verdachte (met als dekmantel Stichting Geerts) bewogen tot afgifte van EUR 3.081,00\"\n    },\n    {\n      \"voornamen\": \"\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"van der Velden & Pierson\",\n      \"rol\": \"Rechtspersoon, genoemd in tenlastelegging feit 7 (vrijspraak): door verdachte bewogen tot afgifte van EUR 3.081,00 (verhuur privéjet)\"\n    },\n    {\n      \"voornamen\": \"Mika\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Velde\",\n      \"rol\": \"Aangever namens de Gemeente Alphen aan den Rijn (feit 2: inschrijfpoging met vervalst paspoort)\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2020-10-02\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2020-09-18\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SAN-01\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 30, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SAN-02\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Verbeurdverklaring\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 5800000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SAN-03\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Verbeurdverklaring\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 410549200, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SAN-04\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"Verbeurdverklaring\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 340900, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SAN-05\",\n      \"volgnummer\": \"5\",\n      \"soort_sanctie\": \"Verbeurdverklaring\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 937685, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2018-01-29\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-1\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Een reisdocument of identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht voorhanden hebben, waarvan verdachte wist of redelijkerwijs moest vermoeden dat het vals of vervalst was (Litouws paspoort, Italiaanse identiteitskaart en Italiaans rijbewijs op naam van Marijn Waltrade Walderade), meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"231\",\n              \"omschrijving\": \"Artikel 231 Wetboek van Strafrecht (vals/vervalst reisdocument of identiteitsbewijs)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2018-01-29\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-2\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Opzettelijk gebruik maken van een vervalst reisdocument als bedoeld in artikel 1 van de Wet op de identificatieplicht (Litouws paspoort op naam van Marijn Waltrade Walderade), door middels dat vervalste paspoort te willen inschrijven bij de Gemeente Alphen aan den Rijn\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"231\",\n              \"omschrijving\": \"Artikel 231 Wetboek van Strafrecht (opzettelijk gebruik maken van vervalst reisdocument)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2017-11-21\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Breda\" },\n              \"gemeente\": { \"naam\": \"Breda\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-3\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Opzettelijk gebruik maken van een vervalst reisdocument (Litouws paspoort op naam van Marijn Waltrade Walderade), door middels dat valse paspoort een bedrijf genaamd Suijker & Haack op te richten\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"231\",\n              \"omschrijving\": \"Artikel 231 Wetboek van Strafrecht (opzettelijk gebruik maken van vervalst reisdocument)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2017-11-22\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-4\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Witwassen: overdragen van een geldbedrag van 62.100 euro, terwijl verdachte wist dat dat voorwerp geheel of gedeeltelijk - onmiddellijk of middellijk - afkomstig was uit enig misdrijf\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"420bis\",\n              \"omschrijving\": \"Artikel 420bis Wetboek van Strafrecht (witwassen)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2018-01-29\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"gemeente\": { \"naam\": \"Alphen aan den Rijn\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-5\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Handelen in strijd met artikel 13, eerste lid, van de Wet wapens en munitie: een wapen van categorie I onder 7° voorhanden hebben, te weten een veerdrukwapen (balletjespistool) merk Crosman met sprekende gelijkenis met een vuurwapen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"13 lid 1\",\n              \"omschrijving\": \"Artikel 13, eerste lid, Wet wapens en munitie (wapen categorie I onder 7°: veerdrukwapen met sprekende gelijkenis met een vuurwapen)\",\n              \"uitvaardigende_instantie\": \"\"\n            },\n            {\n              \"code\": \"55\",\n              \"omschrijving\": \"Artikel 55 Wet wapens en munitie (in vonnis genoemd als grondslag)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": \"2018-02-14\",\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Dordrecht\" },\n              \"gemeente\": { \"naam\": \"Dordrecht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-6\",\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"Witwassen: voorhanden hebben van een geldbedrag van 4.105.492,66 euro (saldo van de bankrekening bij GarantiBank op naam van Suijker & Haack), terwijl verdachte wist dat dat voorwerp geheel of gedeeltelijk - onmiddellijk of middellijk - afkomstig was uit enig misdrijf\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"420bis\",\n              \"omschrijving\": \"Artikel 420bis Wetboek van Strafrecht (witwassen)\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"07-07-2017 tot en met 20-07-2017\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Maastricht\" },\n              \"gemeente\": { \"naam\": \"Maastricht\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            },\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"\" },\n              \"gemeente\": { \"naam\": \"\" },\n              \"land\": { \"naam\": \"Tsjechië\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"identificatie_code\": \"FEIT-7\",\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"Ten laste gelegd: opzettelijk met het oogmerk om zich en/of een ander wederrechtelijk te bevoordelen, door het aannemen van een valse naam en/of valse hoedanigheid en/of door listige kunstgrepen en/of door een samenweefsel van verdichtsels, Michelle Texier en/of van der Velden & Pierson bewogen tot de afgifte van een geldbedrag van 3.081,00 euro (zich voordoende als het legitieme bedrijf Stichting Geerts dat privéjets verhuurt); niet wettig en overtuigend bewezen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"322\",\n              \"omschrijving\": \"Artikel 322 Wetboek van Strafrecht (oplichting) - afgeleid uit de tenlastelegging, in vonnis niet expliciet genoemd\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SAN-01\", \"referentie_strafbaar_feit\": \"FEIT-1\" },\n    { \"referentie_sanctie\": \"SAN-01\", \"referentie_strafbaar_feit\": \"FEIT-2\" },\n    { \"referentie_sanctie\": \"SAN-01\", \"referentie_strafbaar_feit\": \"FEIT-3\" },\n    { \"referentie_sanctie\": \"SAN-01\", \"referentie_strafbaar_feit\": \"FEIT-4\" },\n    { \"referentie_sanctie\": \"SAN-01\", \"referentie_strafbaar_feit\": \"FEIT-5\" },\n    { \"referentie_sanctie\": \"SAN-01\", \"referentie_strafbaar_feit\": \"FEIT-6\" },\n    { \"referentie_sanctie\": \"SAN-02\", \"referentie_strafbaar_feit\": \"FEIT-6\" },\n    { \"referentie_sanctie\": \"SAN-03\", \"referentie_strafbaar_feit\": \"FEIT-6\" },\n    { \"referentie_sanctie\": \"SAN-04\", \"referentie_strafbaar_feit\": \"FEIT-6\" },\n    { \"referentie_sanctie\": \"SAN-05\", \"referentie_strafbaar_feit\": \"FEIT-6\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum onduidelijk: bron vermeldt 'geboren op 29-03-1968 1988 te Ellertshaar' (dezelfde dubbele vermelding bij de valse identiteit 'Marijn Waltrade Walderade'); controleer of de juiste geboortedatum 29-03-1968 of 29-03-1988 is. Geboortedatum en geslacht zijn geen aparte velden in het template; geslacht is in het vonnis niet expliciet vermeld (vermoedelijk mannelijk).\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Adres: het enige adres in het vonnis is de detentielocatie (verdachte verblijft 'uit anderen hoofde gedetineerd' in PI Dordrecht, Kerkeplaat 25, 3313 LC Dordrecht); geen eigen woonadres bekend - bevestig dat dit als verblijfadres geregistreerd mag worden.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"soort_sanctie: SYSDA-tabel TSRTBESLRI is niet beschikbaar; velden zijn gevuld met leesbare waarden ('Gevangenisstraf', 'Verbeurdverklaring'); koppel de juiste tabelcodes (verbeurdverklaring is hier een bijkomende straf art. 33a Sr, geen ontnemingsmaatregel).\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"soort_rechtsprekend_forum: TFORUM-tabel niet beschikbaar; gevuld met 'Rechtbank' - juiste code controleren (rechtsprekende instantie: Rechtbank Den Haag, meervoudige strafkamer).\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"Gevangenisstraf (SAN-01): vonnis bepaalt dat de tijd in verzekering/voorlopige hechtenis geheel in mindering wordt gebracht, maar het aantal dagen wordt niet genoemd; sanctiedeel 'Aftrek voorarrest' daarom niet meegeleverd - aantal dagen door operator vaststellen en invoeren (verdachte was op 14-02-2018 reeds in voorlopige hechtenis).\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Feit 1: vonnis noemt alleen art. 231 Sr; voor 'voorhanden hebben/afleveren' van een vals document controleer het exacte wetsartikel(lidnummer), eventueel juncto art. 230 Sr.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Feit 5: delictsomschrijving verwijst naar art. 13 lid 1 Wwm (wapen categorie I onder 7°); vonnis noemt tevens art. 55 Wwm als grondslag - beide opgenomen; controleer ondernummer en of art. 55 Wwm als zelfstandig wetsartikel thuishoort.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"Feit 7 (vrijspraak): wetsartikel 322 Sr (oplichting) is afgeleid uit de tenlastelegging; het vonnis noemt dit artikel niet expliciet - controleer.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"Voor de zes bewezenverklaarde feiten bevat de tabel incident_beslissing geen code voor 'schuldigverklaring/strafoplegging'; gebruikt is code '?' met omschrijving 'Strafbaar' conform de aangeleverde tabel - juiste code controleren.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"Slachtoffers: het vonnis wijst geen slachtoffers toe; opgenomen zijn Equens (benadeelde partij, niet-ontvankelijk verklaard), Michelle Texier en van der Velden & Pierson (feit 7, vrijspraak) en Mika van der Velde (aangever gemeente Alphen aan den Rijn); beoordeel of en welke van deze als slachtoffer geregistreerd moeten worden.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Verbeurdverklaringen zijn als vier afzonderlijke sancties (SAN-02 t/m SAN-05) op waarde in eurocenten geregistreerd: SAN-02 personenauto MI-UG-26 Landrover Range Rover (EUR 58.000,-), SAN-03 vordering GarantiBank / saldo bankrekening Suijker & Haack (EUR 4.105.492,-), SAN-04 geld IBG 29-01-2018 (EUR 3.409,-), SAN-05 geld 26-02-2018 (EUR 9.376,85). Het veld 'omschrijving' mag volgens de regels niet bij deze soort_sanctie, vandaar de objectomschrijvingen hier - registratiewijze controleren.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"Beslaglijst item 5 (geld EUR 1.634,64, IBG d.d. 05-06-2018) is niet verbeurdverklaard (OM vroeg daarvoor geen beslissing); nagaan hoe dit beslag moet worden afgehandeld.\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"Identificatiecodes SAN-01 t/m SAN-05 (sancties) en FEIT-1 t/m FEIT-7 (strafbare feiten) zijn zelf toegekend omdat het template geen ID-veld op incident/strafbaar_feit-niveau kent; koppelingen hierop bij import controleren.\"\n    },\n    {\n      \"id\": \"14\",\n      \"opmerking\": \"datum_zitting gevuld met 18-09-2020 (datum inhoudelijk onderzoek ter terechtzitting).\"\n    },\n    {\n      \"id\": \"15\",\n      \"opmerking\": \"Het bevroren saldo (EUR 4.105.492) staat op een bankrekening waarover justitie in Tsjechië beslag heeft laten leggen; overdracht_buitenland is op 'false' gezet omdat het vonnis geen overdracht aan het buitenland beveelt - controleer of executie van de verbeurdverklaring (SAN-03) een buitenlands hulpverzoek vergt.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2020:9629",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2020-10-02",
+    "datum_publicatie": "2020-10-02",
+    "parketnummer": "09/857035-18",
+    "veroordeelde_achternaam": "Strigt",
+    "veroordeelde_voorvoegsel": "van der",
+    "veroordeelde_voornamen": "Keano",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Kerkeplaat",
+    "huisnummer": "25",
+    "postcode": "3313 LC",
+    "woonplaats": "Dordrecht",
+    "verdachten": [
+      {
+        "voornamen": "Keano",
+        "voorvoegsel": "van der",
+        "achternaam": "Strigt"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "Equens",
+        "rol": "Benadeelde partij (rechtspersoon naar buitenlands recht); vordering tot schadevergoeding van EUR 4.000.000,- is niet-ontvankelijk verklaard; naar haar stelling opgelicht door de verdachte"
+      },
+      {
+        "voornamen": "Michelle",
+        "voorvoegsel": "",
+        "achternaam": "Texier",
+        "rol": "Genoemd in tenlastelegging feit 7 (vrijspraak): door verdachte (met als dekmantel Stichting Geerts) bewogen tot afgifte van EUR 3.081,00"
+      },
+      {
+        "voornamen": "",
+        "voorvoegsel": "",
+        "achternaam": "van der Velden & Pierson",
+        "rol": "Rechtspersoon, genoemd in tenlastelegging feit 7 (vrijspraak): door verdachte bewogen tot afgifte van EUR 3.081,00 (verhuur privéjet)"
+      },
+      {
+        "voornamen": "Mika",
+        "voorvoegsel": "van der",
+        "achternaam": "Velde",
+        "rol": "Aangever namens de Gemeente Alphen aan den Rijn (feit 2: inschrijfpoging met vervalst paspoort)"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2020-10-02",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2020-09-18",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "SAN-01",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 30,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SAN-02",
+        "volgnummer": "2",
+        "soort_sanctie": "Verbeurdverklaring",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 5800000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SAN-03",
+        "volgnummer": "3",
+        "soort_sanctie": "Verbeurdverklaring",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 410549200,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SAN-04",
+        "volgnummer": "4",
+        "soort_sanctie": "Verbeurdverklaring",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 340900,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SAN-05",
+        "volgnummer": "5",
+        "soort_sanctie": "Verbeurdverklaring",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 937685,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-01-29",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-1",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Een reisdocument of identiteitsbewijs als bedoeld in artikel 1 van de Wet op de identificatieplicht voorhanden hebben, waarvan verdachte wist of redelijkerwijs moest vermoeden dat het vals of vervalst was (Litouws paspoort, Italiaanse identiteitskaart en Italiaans rijbewijs op naam van Marijn Waltrade Walderade), meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "231",
+                "omschrijving": "Artikel 231 Wetboek van Strafrecht (vals/vervalst reisdocument of identiteitsbewijs)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2018-01-29",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-2",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk gebruik maken van een vervalst reisdocument als bedoeld in artikel 1 van de Wet op de identificatieplicht (Litouws paspoort op naam van Marijn Waltrade Walderade), door middels dat vervalste paspoort te willen inschrijven bij de Gemeente Alphen aan den Rijn",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "231",
+                "omschrijving": "Artikel 231 Wetboek van Strafrecht (opzettelijk gebruik maken van vervalst reisdocument)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2017-11-21",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Breda"
+                },
+                "gemeente": {
+                  "naam": "Breda"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-3",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Opzettelijk gebruik maken van een vervalst reisdocument (Litouws paspoort op naam van Marijn Waltrade Walderade), door middels dat valse paspoort een bedrijf genaamd Suijker & Haack op te richten",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "231",
+                "omschrijving": "Artikel 231 Wetboek van Strafrecht (opzettelijk gebruik maken van vervalst reisdocument)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2017-11-22",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-4",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Witwassen: overdragen van een geldbedrag van 62.100 euro, terwijl verdachte wist dat dat voorwerp geheel of gedeeltelijk - onmiddellijk of middellijk - afkomstig was uit enig misdrijf",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "420bis",
+                "omschrijving": "Artikel 420bis Wetboek van Strafrecht (witwassen)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2018-01-29",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "gemeente": {
+                  "naam": "Alphen aan den Rijn"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-5",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Handelen in strijd met artikel 13, eerste lid, van de Wet wapens en munitie: een wapen van categorie I onder 7° voorhanden hebben, te weten een veerdrukwapen (balletjespistool) merk Crosman met sprekende gelijkenis met een vuurwapen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "13 lid 1",
+                "omschrijving": "Artikel 13, eerste lid, Wet wapens en munitie (wapen categorie I onder 7°: veerdrukwapen met sprekende gelijkenis met een vuurwapen)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "55",
+                "omschrijving": "Artikel 55 Wet wapens en munitie (in vonnis genoemd als grondslag)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": "2018-02-14",
+        "pleegtijdstip": "",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Dordrecht"
+                },
+                "gemeente": {
+                  "naam": "Dordrecht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-6",
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Witwassen: voorhanden hebben van een geldbedrag van 4.105.492,66 euro (saldo van de bankrekening bij GarantiBank op naam van Suijker & Haack), terwijl verdachte wist dat dat voorwerp geheel of gedeeltelijk - onmiddellijk of middellijk - afkomstig was uit enig misdrijf",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "420bis",
+                "omschrijving": "Artikel 420bis Wetboek van Strafrecht (witwassen)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "07-07-2017 tot en met 20-07-2017",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Maastricht"
+                },
+                "gemeente": {
+                  "naam": "Maastricht"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              },
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": ""
+                },
+                "gemeente": {
+                  "naam": ""
+                },
+                "land": {
+                  "naam": "Tsjechië"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "identificatie_code": "FEIT-7",
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "Ten laste gelegd: opzettelijk met het oogmerk om zich en/of een ander wederrechtelijk te bevoordelen, door het aannemen van een valse naam en/of valse hoedanigheid en/of door listige kunstgrepen en/of door een samenweefsel van verdichtsels, Michelle Texier en/of van der Velden & Pierson bewogen tot de afgifte van een geldbedrag van 3.081,00 euro (zich voordoende als het legitieme bedrijf Stichting Geerts dat privéjets verhuurt); niet wettig en overtuigend bewezen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "322",
+                "omschrijving": "Artikel 322 Wetboek van Strafrecht (oplichting) - afgeleid uit de tenlastelegging, in vonnis niet expliciet genoemd",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SAN-01",
+        "referentie_strafbaar_feit": "FEIT-1"
+      },
+      {
+        "referentie_sanctie": "SAN-01",
+        "referentie_strafbaar_feit": "FEIT-2"
+      },
+      {
+        "referentie_sanctie": "SAN-01",
+        "referentie_strafbaar_feit": "FEIT-3"
+      },
+      {
+        "referentie_sanctie": "SAN-01",
+        "referentie_strafbaar_feit": "FEIT-4"
+      },
+      {
+        "referentie_sanctie": "SAN-01",
+        "referentie_strafbaar_feit": "FEIT-5"
+      },
+      {
+        "referentie_sanctie": "SAN-01",
+        "referentie_strafbaar_feit": "FEIT-6"
+      },
+      {
+        "referentie_sanctie": "SAN-02",
+        "referentie_strafbaar_feit": "FEIT-6"
+      },
+      {
+        "referentie_sanctie": "SAN-03",
+        "referentie_strafbaar_feit": "FEIT-6"
+      },
+      {
+        "referentie_sanctie": "SAN-04",
+        "referentie_strafbaar_feit": "FEIT-6"
+      },
+      {
+        "referentie_sanctie": "SAN-05",
+        "referentie_strafbaar_feit": "FEIT-6"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum onduidelijk: bron vermeldt 'geboren op 29-03-1968 1988 te Ellertshaar' (dezelfde dubbele vermelding bij de valse identiteit 'Marijn Waltrade Walderade'); controleer of de juiste geboortedatum 29-03-1968 of 29-03-1988 is. Geboortedatum en geslacht zijn geen aparte velden in het template; geslacht is in het vonnis niet expliciet vermeld (vermoedelijk mannelijk)."
+      },
+      {
+        "id": "2",
+        "opmerking": "Adres: het enige adres in het vonnis is de detentielocatie (verdachte verblijft 'uit anderen hoofde gedetineerd' in PI Dordrecht, Kerkeplaat 25, 3313 LC Dordrecht); geen eigen woonadres bekend - bevestig dat dit als verblijfadres geregistreerd mag worden."
+      },
+      {
+        "id": "3",
+        "opmerking": "soort_sanctie: SYSDA-tabel TSRTBESLRI is niet beschikbaar; velden zijn gevuld met leesbare waarden ('Gevangenisstraf', 'Verbeurdverklaring'); koppel de juiste tabelcodes (verbeurdverklaring is hier een bijkomende straf art. 33a Sr, geen ontnemingsmaatregel)."
+      },
+      {
+        "id": "4",
+        "opmerking": "soort_rechtsprekend_forum: TFORUM-tabel niet beschikbaar; gevuld met 'Rechtbank' - juiste code controleren (rechtsprekende instantie: Rechtbank Den Haag, meervoudige strafkamer)."
+      },
+      {
+        "id": "5",
+        "opmerking": "Gevangenisstraf (SAN-01): vonnis bepaalt dat de tijd in verzekering/voorlopige hechtenis geheel in mindering wordt gebracht, maar het aantal dagen wordt niet genoemd; sanctiedeel 'Aftrek voorarrest' daarom niet meegeleverd - aantal dagen door operator vaststellen en invoeren (verdachte was op 14-02-2018 reeds in voorlopige hechtenis)."
+      },
+      {
+        "id": "6",
+        "opmerking": "Feit 1: vonnis noemt alleen art. 231 Sr; voor 'voorhanden hebben/afleveren' van een vals document controleer het exacte wetsartikel(lidnummer), eventueel juncto art. 230 Sr."
+      },
+      {
+        "id": "7",
+        "opmerking": "Feit 5: delictsomschrijving verwijst naar art. 13 lid 1 Wwm (wapen categorie I onder 7°); vonnis noemt tevens art. 55 Wwm als grondslag - beide opgenomen; controleer ondernummer en of art. 55 Wwm als zelfstandig wetsartikel thuishoort."
+      },
+      {
+        "id": "8",
+        "opmerking": "Feit 7 (vrijspraak): wetsartikel 322 Sr (oplichting) is afgeleid uit de tenlastelegging; het vonnis noemt dit artikel niet expliciet - controleer."
+      },
+      {
+        "id": "9",
+        "opmerking": "Voor de zes bewezenverklaarde feiten bevat de tabel incident_beslissing geen code voor 'schuldigverklaring/strafoplegging'; gebruikt is code '?' met omschrijving 'Strafbaar' conform de aangeleverde tabel - juiste code controleren."
+      },
+      {
+        "id": "10",
+        "opmerking": "Slachtoffers: het vonnis wijst geen slachtoffers toe; opgenomen zijn Equens (benadeelde partij, niet-ontvankelijk verklaard), Michelle Texier en van der Velden & Pierson (feit 7, vrijspraak) en Mika van der Velde (aangever gemeente Alphen aan den Rijn); beoordeel of en welke van deze als slachtoffer geregistreerd moeten worden."
+      },
+      {
+        "id": "11",
+        "opmerking": "Verbeurdverklaringen zijn als vier afzonderlijke sancties (SAN-02 t/m SAN-05) op waarde in eurocenten geregistreerd: SAN-02 personenauto MI-UG-26 Landrover Range Rover (EUR 58.000,-), SAN-03 vordering GarantiBank / saldo bankrekening Suijker & Haack (EUR 4.105.492,-), SAN-04 geld IBG 29-01-2018 (EUR 3.409,-), SAN-05 geld 26-02-2018 (EUR 9.376,85). Het veld 'omschrijving' mag volgens de regels niet bij deze soort_sanctie, vandaar de objectomschrijvingen hier - registratiewijze controleren."
+      },
+      {
+        "id": "12",
+        "opmerking": "Beslaglijst item 5 (geld EUR 1.634,64, IBG d.d. 05-06-2018) is niet verbeurdverklaard (OM vroeg daarvoor geen beslissing); nagaan hoe dit beslag moet worden afgehandeld."
+      },
+      {
+        "id": "13",
+        "opmerking": "Identificatiecodes SAN-01 t/m SAN-05 (sancties) en FEIT-1 t/m FEIT-7 (strafbare feiten) zijn zelf toegekend omdat het template geen ID-veld op incident/strafbaar_feit-niveau kent; koppelingen hierop bij import controleren."
+      },
+      {
+        "id": "14",
+        "opmerking": "datum_zitting gevuld met 18-09-2020 (datum inhoudelijk onderzoek ter terechtzitting)."
+      },
+      {
+        "id": "15",
+        "opmerking": "Het bevroren saldo (EUR 4.105.492) staat op een bankrekening waarover justitie in Tsjechië beslag heeft laten leggen; overdracht_buitenland is op 'false' gezet omdat het vonnis geen overdracht aan het buitenland beveelt - controleer of executie van de verbeurdverklaring (SAN-03) een buitenlands hulpverzoek vergt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 6167651,
+    "output_tokens": 2618
+  },
+  "error": null
+}

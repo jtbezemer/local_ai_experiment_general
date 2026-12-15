@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2022_4961_fictief",
+  "source_file": "ECLI_NL_RBNNE_2022_4961_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 35335,
+    "output_tokens": 303
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "17/880426-11",
+      "actual": "1788042611"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "The candidate captures most basic metadata and the 100-day execution period, but misclassifies the execution decision as a new sentencing judgment and imprisonment sanction. It omits important references, required fields, and most uncertainty flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Identity, ECLI, dates, court organization, and address largely match. The parketnummer and initials differ in formatting; birth and sex fields are omitted, minority status is incorrectly asserted as false, and the chamber and Leeuwarden location are not recorded correctly."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records 100 days to be executed and describes partial revocation of conditional release, but labels the sanction as imprisonment, incorrectly asserts immediate enforceability, and omits the enforcement reference and empty conditions field."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Does not invent newly adjudicated offenses, but incorrectly codes the decision as Strafoplegging and Vonnis rather than leaving those classifications unresolved. It omits clarification that article 6:2:13a Sv is an execution ground, not an offense provision."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Omits the sanction's reference to parketnummer 17/880426-11, the unnamed partner victim entry, and follow-up references to case 18/255164-22 and v.i. number 99-000187-34. Required empty relationship groups are also absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "Provides structured JSON and flags missing address details and the execution-versus-new-sanction issue. However, many required fields and empty arrays are missing, and it fails to flag contradictory birth information, uncertain sex and minority status, decision coding, detention address, historical sanctions, existing conditions, and related-case uncertainties."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"The candidate captures most basic metadata and the 100-day execution period, but misclassifies the execution decision as a new sentencing judgment and imprisonment sanction. It omits important references, required fields, and most uncertainty flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Identity, ECLI, dates, court organization, and address largely match. The parketnummer and initials differ in formatting; birth and sex fields are omitted, minority status is incorrectly asserted as false, and the chamber and Leeuwarden location are not recorded correctly.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records 100 days to be executed and describes partial revocation of conditional release, but labels the sanction as imprisonment, incorrectly asserts immediate enforceability, and omits the enforcement reference and empty conditions field.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Does not invent newly adjudicated offenses, but incorrectly codes the decision as Strafoplegging and Vonnis rather than leaving those classifications unresolved. It omits clarification that article 6:2:13a Sv is an execution ground, not an offense provision.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Omits the sanction's reference to parketnummer 17/880426-11, the unnamed partner victim entry, and follow-up references to case 18/255164-22 and v.i. number 99-000187-34. Required empty relationship groups are also absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"Provides structured JSON and flags missing address details and the execution-versus-new-sanction issue. However, many required fields and empty arrays are missing, and it fails to flag contradictory birth information, uncertain sex and minority status, decision coding, detention address, historical sanctions, existing conditions, and related-case uncertainties.\"\n    }\n  ]\n}"
+  }
+}

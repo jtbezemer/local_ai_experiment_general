@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_26467_fictief",
+  "source_file": "ECLI_NL_RBDHA_2026_26467_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 41142,
+    "output_tokens": 333
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "not_evaluable",
+      "passed": null,
+      "reason": "Modelantwoord kon niet als JSON-object worden gelezen"
+    }
+  },
+  "candidate_parse_error": "Geen geldig JSON-object in de modeluitvoer",
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer reproduces much of the identity and date information, but misclassifies the declaratory termination as a guilty finding, invents an imposed sanction, omits a joined case number, and contains invalid JSON. Most required uncertainty and human-review notes are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Identity, court, dates, and address largely match. The second parketnummer and initials are missing, the first parketnummer is reformatted, and the judicial forum should be Meervoudige kamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 0.0,
+        "rationale": "The expected sanction array is empty. The answer incorrectly registers the EUR 15,000 settlement as an executed confiscation sanction rather than distinguishing it from a sanction imposed by this judgment."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "The answer incorrectly records a guilty finding without punishment instead of termination by operation of law. It also asserts adult criminal law without support and omits the article 6:4:18 Sv explanation."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "The empty related-case and sanction-link arrays match, and no enforcement references are fabricated. However, the joined second case number and the required explanation of how both cases should be registered are absent."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Many expected fields are present, but several unterminated code strings make the JSON invalid. The answer supplies unsupported minority and appearance-status values and omits most review flags, including conflicting birth years, address verification, gender uncertainty, joined-case handling, and the distinction between settlement payments and imposed sanctions."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer reproduces much of the identity and date information, but misclassifies the declaratory termination as a guilty finding, invents an imposed sanction, omits a joined case number, and contains invalid JSON. Most required uncertainty and human-review notes are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Identity, court, dates, and address largely match. The second parketnummer and initials are missing, the first parketnummer is reformatted, and the judicial forum should be Meervoudige kamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 0,\n      \"rationale\": \"The expected sanction array is empty. The answer incorrectly registers the EUR 15,000 settlement as an executed confiscation sanction rather than distinguishing it from a sanction imposed by this judgment.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"The answer incorrectly records a guilty finding without punishment instead of termination by operation of law. It also asserts adult criminal law without support and omits the article 6:4:18 Sv explanation.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"The empty related-case and sanction-link arrays match, and no enforcement references are fabricated. However, the joined second case number and the required explanation of how both cases should be registered are absent.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Many expected fields are present, but several unterminated code strings make the JSON invalid. The answer supplies unsupported minority and appearance-status values and omits most review flags, including conflicting birth years, address verification, gender uncertainty, joined-case handling, and the distinction between settlement payments and imposed sanctions.\"\n    }\n  ]\n}"
+  }
+}

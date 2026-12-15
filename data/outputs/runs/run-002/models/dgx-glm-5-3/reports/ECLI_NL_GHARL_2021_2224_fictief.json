@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHARL_2021_2224_fictief",
+  "source_file": "ECLI_NL_GHARL_2021_2224_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 1750527,
+    "output_tokens": 610
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "21-001287-20",
+      "actual": "21-001287-20"
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "The candidate largely matches the case metadata and correctly records no sanctions, offenses, or enforcement relationships for the interim judgment. However, it asserts adult criminal law and non-minority where the outline requires uncertainty, uses empty strings instead of null decision values, and incompletely reproduces the required human-review caveats.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.5,
+        "rationale": "Identity, court, case number, dates, and empty convicted-person/address fields match. The forum is less precise, and minority status is incorrectly set to false rather than left unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly leaves sanctions, supervision, incidents, and payment arrangements empty and explains that no sentence was imposed."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Correctly avoids inventing offenses or substantive decisions, but incorrectly specifies adult criminal law despite the outline requiring null values. Decision classification values are empty strings rather than null."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "Related cases and sanction-to-offense links remain empty. The first-instance court, date, and case number are correctly identified in follow-up, including the reason not to treat that case as an enforcement relationship."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.5,
+        "rationale": "Includes all expected main fields and flags the interim judgment, unmappable decision, inconsistent birth information, and missing offense details. It does not flag the inability to establish minority at the offense date or the unspecified applicable criminal law, and omits the expected explanation for false seizure, military, and foreign-transfer indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"The candidate largely matches the case metadata and correctly records no sanctions, offenses, or enforcement relationships for the interim judgment. However, it asserts adult criminal law and non-minority where the outline requires uncertainty, uses empty strings instead of null decision values, and incompletely reproduces the required human-review caveats.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4.5,\n      \"rationale\": \"Identity, court, case number, dates, and empty convicted-person/address fields match. The forum is less precise, and minority status is incorrectly set to false rather than left unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly leaves sanctions, supervision, incidents, and payment arrangements empty and explains that no sentence was imposed.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly avoids inventing offenses or substantive decisions, but incorrectly specifies adult criminal law despite the outline requiring null values. Decision classification values are empty strings rather than null.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"Related cases and sanction-to-offense links remain empty. The first-instance court, date, and case number are correctly identified in follow-up, including the reason not to treat that case as an enforcement relationship.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3.5,\n      \"rationale\": \"Includes all expected main fields and flags the interim judgment, unmappable decision, inconsistent birth information, and missing offense details. It does not flag the inability to establish minority at the offense date or the unspecified applicable criminal law, and omits the expected explanation for false seizure, military, and foreign-transfer indicators.\"\n    }\n  ]\n}"
+  }
+}

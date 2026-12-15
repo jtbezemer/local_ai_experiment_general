@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBROT_2020_11768_fictief",
+  "source_file": "ECLI_NL_RBROT_2020_11768_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 5379402,
+    "output_tokens": 2421
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "10/680382-18",
+      "actual": "10/680382-18"
+    }
+  },
+  "judge": {
+    "score": 3.2,
+    "rationale": "The candidate captures the core case, victims, offenses, prison term, and five-year restrictions, but materially diverges on replacement detention, pretrial-detention credit, legal provisions, references, and treatment of uncertain fields.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, case identifiers, court, dates, and victims largely match. However, postcode and residence are populated despite the expected unresolved address conflict, and the adjudicating forum is incorrectly generalized to 'Rechtbank'."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records 270 days, 263 conditional days, three-year probation, and immediately enforceable five-year restrictions. Omits the required unknown-quantity pretrial-credit part, codes the area prohibition as GEBG rather than GEBV, and records six months per replacement-sanction entry instead of two weeks per violation with one shared six-month maximum."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "All three offenses, qualifications, decisions, periods, and principal locations are substantively correct. Articles 57, 14a, 14b, 14c, 38v, and 38w Sr are missing from the legal-provision entries; article 285b is duplicated at F2 contrary to the expected registration."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "Related-case and payment-link arrays match, and most substantive sanction links are present. The area prohibition lacks its F2 link, and offense identifiers are placed on incidents rather than the referenced strafbaar_feit objects. The shared enforcement arrangement is acknowledged in follow-up but not correctly represented."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes substantial review notes addressing birth dates, address ambiguity, detention credit, and the joint detention cap. Nevertheless, unresolved minority and seizure indicators are asserted false, unsupported probation supervision is added, and required review of seizure status and legal-article mapping is absent. Several flagged uncertainties remain incorrectly encoded as settled data."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.2,\n  \"rationale\": \"The candidate captures the core case, victims, offenses, prison term, and five-year restrictions, but materially diverges on replacement detention, pretrial-detention credit, legal provisions, references, and treatment of uncertain fields.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, case identifiers, court, dates, and victims largely match. However, postcode and residence are populated despite the expected unresolved address conflict, and the adjudicating forum is incorrectly generalized to 'Rechtbank'.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records 270 days, 263 conditional days, three-year probation, and immediately enforceable five-year restrictions. Omits the required unknown-quantity pretrial-credit part, codes the area prohibition as GEBG rather than GEBV, and records six months per replacement-sanction entry instead of two weeks per violation with one shared six-month maximum.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"All three offenses, qualifications, decisions, periods, and principal locations are substantively correct. Articles 57, 14a, 14b, 14c, 38v, and 38w Sr are missing from the legal-provision entries; article 285b is duplicated at F2 contrary to the expected registration.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"Related-case and payment-link arrays match, and most substantive sanction links are present. The area prohibition lacks its F2 link, and offense identifiers are placed on incidents rather than the referenced strafbaar_feit objects. The shared enforcement arrangement is acknowledged in follow-up but not correctly represented.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes substantial review notes addressing birth dates, address ambiguity, detention credit, and the joint detention cap. Nevertheless, unresolved minority and seizure indicators are asserted false, unsupported probation supervision is added, and required review of seizure status and legal-article mapping is absent. Several flagged uncertainties remain incorrectly encoded as settled data.\"\n    }\n  ]\n}"
+  }
+}

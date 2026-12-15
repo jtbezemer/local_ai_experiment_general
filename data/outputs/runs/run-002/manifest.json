@@ -12,6 +12,9 @@
     },
     "dgx-glm-5-3": {
       "label": "GLM 5.3 Flash NVFP4 (DGX)"
+    },
+    "vlam": {
+      "label": "VLAM Medium (prepaid)"
     }
   },
   "case_ids": [

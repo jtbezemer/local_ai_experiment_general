@@ -1,0 +1,198 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_169_fictief (1)",
+  "model_id": "dgx18-gemma-4",
+  "created_at": "2026-12-10T15:27:13.422439+00:00",
+  "raw": "```json\n{\n    \"ecli\": \"ECLI:NL:GHAMS:2020:169\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2020-01-28\",\n    \"datum_publicatie\": \"2020-02-03\",\n    \"parketnummer\": \"23-001118-19\",\n    \"veroordeelde_achternaam\": \"Uit de Willigen-Zijlmans\",\n    \"veroordeelde_voorvoegsel\": null,\n    \"veroordeelde_voornamen\": \"Jesse\",\n    \"veroordeelde_voorletters\": null,\n    \"straatnaam\": \"Ibrahimsingel\",\n    \"huisnummer\": \"97\",\n    \"postcode\": \"1433 TL\",\n    \"woonplaats\": \"Overdinkel\",\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Jesse\",\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Uit de Willigen-Zijlmans\"\n        }\n    ],\n    \"slachtoffers\": [\n        {\n            \"voornamen\": null,\n            \"voorvoegsel\": null,\n            \"achternaam\": \"Kick van Landen\",\n            \"rol\": \"hoofdconductrice van de Nederlandse Spoorwegen\"\n        }\n    ],\n    \"type_procedure\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Hoger beroep\"\n    },\n    \"type_zaak\": {\n        \"code\": \"01\",\n        \"omschrijving\": \"Strafzaak\"\n    },\n    \"indicatie_conservatoir_beslag\": false,\n    \"grond_conservatoir_beslag\": [],\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Volwassenenstrafrecht\"\n    },\n    \"overdracht_buitenland\": false,\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": {\n                \"code\": \"SZOVS\",\n                \"omschrijving\": \"Schuldigverklaring zonder oplegging van een straf\"\n            },\n            \"type_uitspraak\": {\n                \"code\": \"02\",\n                \"omschrijving\": \"Arrest\"\n            },\n            \"datum_uitspraak\": \"2020-01-28\",\n            \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"kanton\": null,\n            \"datum_zitting\": \"2020-01-14\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n    \"toezicht\": [],\n    \"sanctie\": [\n        {\n            \"identificatie_code\": \"1\",\n            \"volgnummer\": \"1\",\n            \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n            \"type_erkende_leerstraf\": null,\n            \"indicatie_nachtdetentie\": false,\n            \"indicatie_elektronisch_toezicht\": false,\n            \"indicatie_tbs_gemaximeerd\": false,\n            \"tenuitvoerlegging_referentie\": [],\n            \"indicatie_dadelijk_uitvoerbaar\": false,\n            \"proeftijd\": [],\n            \"omschrijving\": null,\n            \"voorwaarde\": [],\n            \"sanctiedeel\": [\n                {\n                    \"soort_sanctiedeel\": {\n                        \"code\": \"15\",\n                        \"omschrijving\": \"Uit te voeren\"\n                    },\n                    \"hoeveelheid\": {\n                        \"aantal\": 100,\n                        \"eenheid\": {\n                            \"code\": \"06\",\n                            \"omschrijving\": \"Euro\"\n                        }\n                    }\n                }\n            ],\n            \"vervangende_sanctie\": {\n                \"soort_sanctie\": \"Gijzeling\",\n                \"soort_sanctiedeel\": {\n                    \"code\": \"15\",\n                    \"omschrijving\": \"Uit te voeren\"\n                },\n                \"hoeveelheid\": {\n                    \"aantal\": 2,\n                    \"eenheid\": {\n                        \"code\": \"02\",\n                        \"omschrijving\": \"Dagen\"\n                    }\n                }\n            },\n            \"schadevergoedingsmaatregel\": [\n                {\n                    \"immateriele_schade\": [\n                        {\n                            \"bedrag\": \"EUR 100.00\",\n                            \"vorderingsdeel\": {\n                                \"ingangsdatum_wettelijke_rente\": \"2018-01-02\",\n                                \"bedrag\": \"EUR 0.00\",\n                                \"omschrijving\": \"wettelijke rente\"\n                            }\n                        }\n                    ],\n                    \"materiele_schade\": []\n                }\n            ]\n        }\n    ],\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2018-01-02\",\n            \"pleegtijdstip\": null,\n            \"pleegperiode\": null,\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Amsterdam\",\n                            \"plaats\": {\n                                \"naam\": \"Amsterdam\"\n                            },\n                            \"gemeente\": {\n                                \"naam\": \"Amsterdam\"\n                            },\n                            \"land\": {\n                                \"naam\": \"Nederland\"\n                            }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": {\n                        \"code\": \"?\",\n                        \"omschrijving\": \"Strafbaar\"\n                    },\n                    \"kwalificatie\": \"eenvoudige belediging ambtenaar in functie\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": [\n                        {\n                            \"code\": \"9a Sr\",\n                            \"omschrijving\": \"Eenvoudige belediging ambtenaar in functie\",\n                            \"uitvaardigende_instantie\": \"Nederland\"\n                        }\n                    ]\n                }\n            ]\n        }\n    ],\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [\n        {\n            \"referentie_sanctie\": \"1\",\n            \"referentie_strafbaar_feit\": \"1\"\n        }\n    ],\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"De verdachte heeft reeds een andere gevangenisstraf ondergaan (vermeld in tekst) die niet in de sanctielijst van dit arrest staat; controleer of dit relevant is voor de registratie.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"De gijzeling wordt genoemd als vervangende sanctie voor de schadevergoeding; controleer of de koppeling met de schadevergoedingsmaatregel correct is verwerkt.\"\n        }\n    ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2020:169",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-01-28",
+    "datum_publicatie": "2020-02-03",
+    "parketnummer": "23-001118-19",
+    "veroordeelde_achternaam": "Uit de Willigen-Zijlmans",
+    "veroordeelde_voorvoegsel": null,
+    "veroordeelde_voornamen": "Jesse",
+    "veroordeelde_voorletters": null,
+    "straatnaam": "Ibrahimsingel",
+    "huisnummer": "97",
+    "postcode": "1433 TL",
+    "woonplaats": "Overdinkel",
+    "verdachten": [
+      {
+        "voornamen": "Jesse",
+        "voorvoegsel": null,
+        "achternaam": "Uit de Willigen-Zijlmans"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": null,
+        "voorvoegsel": null,
+        "achternaam": "Kick van Landen",
+        "rol": "hoofdconductrice van de Nederlandse Spoorwegen"
+      }
+    ],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SZOVS",
+          "omschrijving": "Schuldigverklaring zonder oplegging van een straf"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-01-28",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": null,
+        "datum_zitting": "2020-01-14",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "1",
+        "volgnummer": "1",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": false,
+        "indicatie_elektronisch_toezicht": false,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": false,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100,
+              "eenheid": {
+                "code": "06",
+                "omschrijving": "Euro"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 2,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        },
+        "schadevergoedingsmaatregel": [
+          {
+            "immateriele_schade": [
+              {
+                "bedrag": "EUR 100.00",
+                "vorderingsdeel": {
+                  "ingangsdatum_wettelijke_rente": "2018-01-02",
+                  "bedrag": "EUR 0.00",
+                  "omschrijving": "wettelijke rente"
+                }
+              }
+            ],
+            "materiele_schade": []
+          }
+        ]
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2018-01-02",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Amsterdam",
+                "plaats": {
+                  "naam": "Amsterdam"
+                },
+                "gemeente": {
+                  "naam": "Amsterdam"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "eenvoudige belediging ambtenaar in functie",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "9a Sr",
+                "omschrijving": "Eenvoudige belediging ambtenaar in functie",
+                "uitvaardigende_instantie": "Nederland"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "De verdachte heeft reeds een andere gevangenisstraf ondergaan (vermeld in tekst) die niet in de sanctielijst van dit arrest staat; controleer of dit relevant is voor de registratie."
+      },
+      {
+        "id": "2",
+        "opmerking": "De gijzeling wordt genoemd als vervangende sanctie voor de schadevergoeding; controleer of de koppeling met de schadevergoedingsmaatregel correct is verwerkt."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 61131,
+    "output_tokens": 512
+  },
+  "error": null
+}

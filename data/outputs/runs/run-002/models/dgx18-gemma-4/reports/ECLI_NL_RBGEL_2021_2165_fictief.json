@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2021_2165_fictief",
+  "source_file": "ECLI_NL_RBGEL_2021_2165_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 62612,
+    "output_tokens": 484
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/720347-17",
+      "actual": "05/720347-17"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "The candidate captures most core case metadata and the 21-month prison sentence, but omits both acquittals, several legal provisions, the required pretrial-detention deduction, and most human-review flags. It also changes the incident location and leaves the sanction-to-offense reference unresolved.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case numbers, dates, address, and defendant names largely match. Birth-date and birth-year null fields and gender are missing; empty prefixes become null, and the adjudicating forum is incorrectly given as Rechtbank rather than Meervoudige kamer."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Correctly records an unconditional 21-month prison sentence without adding the requested but un imposed fine. However, it omits the Aftrek voorarrest part with unknown days, invents an Uitgevoerd part of zero years, and omits the explicit null replacement sanction."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.5,
+        "rationale": "Includes the punishable preparation offense and article 10a Opiumwet, but omits the separate production and electricity-theft acquittals and articles 47 Sr, 63 Sr, and 13 Opiumwet. The qualification is incomplete, the location is incorrectly resolved to Zaltbommel, and a period start is incorrectly recorded as a specific offense date."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "The sanction identifier is internally consistent, but its offense reference points to an identifier absent from the offense object. The empty related-case field is omitted, and Enexis's role does not explain its connection to the acquitted electricity-theft charge."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "The JSON body is structurally readable but lacks required fields and two incident records. Only pretrial-detention review is flagged; conflicting birth details, address and location issues, source formatting, coding uncertainty, hearing dates, and other expected review notes are omitted."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"The candidate captures most core case metadata and the 21-month prison sentence, but omits both acquittals, several legal provisions, the required pretrial-detention deduction, and most human-review flags. It also changes the incident location and leaves the sanction-to-offense reference unresolved.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case numbers, dates, address, and defendant names largely match. Birth-date and birth-year null fields and gender are missing; empty prefixes become null, and the adjudicating forum is incorrectly given as Rechtbank rather than Meervoudige kamer.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Correctly records an unconditional 21-month prison sentence without adding the requested but un imposed fine. However, it omits the Aftrek voorarrest part with unknown days, invents an Uitgevoerd part of zero years, and omits the explicit null replacement sanction.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1.5,\n      \"rationale\": \"Includes the punishable preparation offense and article 10a Opiumwet, but omits the separate production and electricity-theft acquittals and articles 47 Sr, 63 Sr, and 13 Opiumwet. The qualification is incomplete, the location is incorrectly resolved to Zaltbommel, and a period start is incorrectly recorded as a specific offense date.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"The sanction identifier is internally consistent, but its offense reference points to an identifier absent from the offense object. The empty related-case field is omitted, and Enexis's role does not explain its connection to the acquitted electricity-theft charge.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"The JSON body is structurally readable but lacks required fields and two incident records. Only pretrial-detention review is flagged; conflicting birth details, address and location issues, source formatting, coding uncertainty, hearing dates, and other expected review notes are omitted.\"\n    }\n  ]\n}"
+  }
+}

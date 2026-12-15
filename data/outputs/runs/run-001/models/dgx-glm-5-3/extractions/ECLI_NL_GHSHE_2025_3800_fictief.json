@@ -1,0 +1,233 @@
+{
+  "case_id": "ECLI_NL_GHSHE_2025_3800_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T12:39:08.242139+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:GHSHE:2025:3800\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof 's-Hertogenbosch\",\n  \"datum_uitspraak\": \"2025-11-14\",\n  \"datum_publicatie\": \"2026-02-18\",\n  \"parketnummer\": \"2000263621\",\n  \"veroordeelde_achternaam\": \"Neustrië\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Daniël Luitgardis\",\n  \"veroordeelde_voorletters\": \"D.L.\",\n  \"straatnaam\": \"Diondreef\",\n  \"huisnummer\": \"2\",\n  \"postcode\": \"6662 EL\",\n  \"woonplaats\": \"Oudenhoorn\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Daniël Luitgardis\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Neustrië\"\n    }\n  ],\n  \"slachtoffers\": [],\n  \"type_procedure\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Hoger beroep\"\n  },\n  \"type_zaak\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Onnemingszaak\"\n  },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": {\n    \"code\": \"02\",\n    \"omschrijving\": \"Volwassenenstrafrecht\"\n  },\n  \"overdracht_buitenland\": false,\n  \"stroomrichting\": null,\n  \"kader_buitenlandse_zaak\": null,\n  \"land\": null,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": {\n        \"code\": \"SOPL\",\n        \"omschrijving\": \"Strafoplegging\"\n      },\n      \"type_uitspraak\": {\n        \"code\": \"02\",\n        \"omschrijving\": \"Arrest\"\n      },\n      \"datum_uitspraak\": \"2025-11-14\",\n      \"soort_rechtsprekend_forum\": \"Gerechtshof\",\n      \"rechtsprekende_instantie\": \"Gerechtshof 's-Hertogenbosch\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2025-11-14\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"ONTNEMINGSMAATREGEL\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Totaal\"\n          },\n          \"hoeveelheid\": {\n            \"aantal\": 6667600,\n            \"eenheid\": {\n              \"code\": \"07\",\n              \"omschrijving\": \"Eurocent\"\n            }\n          },\n          \"schadevergoedingsmaatregel\": []\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"GIJZELING\",\n        \"soort_sanctiedeel\": {\n          \"code\": \"02\",\n          \"omschrijving\": \"Totaal\"\n        },\n        \"hoeveelheid\": {\n          \"aantal\": 1080,\n          \"eenheid\": {\n            \"code\": \"02\",\n            \"omschrijving\": \"Dagen\"\n          }\n        }\n      }\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 januari 2015 tot en met 31 december 2016\",\n      \"locatie\": [],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": {\n            \"code\": \"?\",\n            \"omschrijving\": \"Strafbaar\"\n          },\n          \"kwalificatie\": \"Overtreding van een voorschrift gesteld bij artikel 20, eerste lid, van de Meststoffenwet, opzettelijk begaan door een rechtspersoon, terwijl verdachte feitelijk leiding heeft gegeven aan de verboden gedraging, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"20\",\n              \"omschrijving\": \"Meststoffenwet, artikel 20, eerste lid\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    {\n      \"referentie_sanctie\": \"S1\",\n      \"referentie_strafbaar_feit\": \"1\"\n    }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum: bron vermeldt 'geboren te Wolvega op 03-10-2013 1969'; dit lijkt een weergave-artefact, vermoedelijk 03-10-1969. Ingevuld als 1969-10-03; controleer geboortedatum in brondocument.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Geslacht van de veroordeelde is niet expliciet vermeld en ontbreekt als veld in het template; vermoedelijk man (voornaam Daniël). Controleer.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Voorletters 'D.L.' zijn afgeleid van de voornamen; deze worden niet expliciet in het document genoemd. Controleer.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Adres: postcode 6662 EL komt doorgaans niet overeen met woonplaats Oudenhoorn; controleer postcode/woonplaats-combinatie in het brondocument.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"In deze onnemingszaak (OWV) wordt de persoon aangeduid als 'betrokkene'; als veroordeelde opgenomen vanwege de opgelegde betalingsverplichting en de eerdere veroordeling (Rechtbank Oost-Brabant 17-12-2019, parketnummer 01-995004-19). Controleer.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"Sas BV (v.o.f.) is mede-betrokkene (toerekening gemeenschappelijk voordeel, hoofdelijke aansprakelijkheid, verval van de verplichting indien mededaders betalen), maar als rechtspersoon niet in de lijst verdachten opgenomen. Controleer of aparte registratie gewenst is.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Onderliggende strafzaak: parketnummer 01-995004-19 (vonnis Rechtbank Oost-Brabant 17-12-2019; vonnis waarvan beroep 26-10-2021). 'gerelateerde_zaak' is leeg gelaten omdat dit veld bedoeld is voor voorwaardelijke straffen die ten uitvoer worden gelegd; controleer of koppeling naar de strafzaak nodig is.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"soort_sanctie: exacte SYSDA-codes (TSRTBESLRI) zijn niet beschikbaar in de instructies; beschrijvende waarden 'ONTNEMINGSMAATREGEL' en 'GIJZELING' gebruikt. Vertaal naar de juiste codes.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"beslissing_rechtspraak.soort_beslissing: SOPL (Strafoplegging) gekozen als beste match voor het opleggen van de ontnemingsmaatregel; controleer of voor onnemingszaken een andere code van toepassing is.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"incident.strafbaar_feit.soort_beslissing: code '?' (Strafbaar) gebruikt conform tabel incident_beslissing, omdat het hof het feit in dit arrest niet opnieuw beoordeelt. Controleer.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Gijzeling (maximaal 1080 dagen, indien verhaal niet mogelijk blijkt) is geregistreerd als vervangende_sanctie bij de ontnemingsmaatregel; controleer of dit de juiste registratiewijze is (eventueel aparte sanctie).\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"Bedragen: vastgesteld wederrechtelijk voordeel 76.676,00 euro; opgelegde betalingsverplichting 66.676,00 euro na matiging van tweemaal 5.000,00 (bron bevat mogelijk weergave-artefact '· 275,00 = 10.000,00', vermoedelijk '2 × 5.000,00'). Sanctiedeel 'Totaal' gevuld met 6.667.600 eurocent. Controleer bedragen.\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"indicatie_strafrechtelijk_beslag op false gezet: er wordt geen beslag genoemd, maar er is wel een openstaande betalingsverplichting; controleer de interpretatie van dit veld.\"\n    },\n    {\n      \"id\": \"14\",\n      \"opmerking\": \"Locatie van het pluimveebedrijf (pleegplaats van het bewezenverklaarde feit) is niet vermeld in het arrest; locatie leeg gelaten. Controleer dossier.\"\n    },\n    {\n      \"id\": \"15\",\n      \"opmerking\": \"datum_zitting is gelijk gesteld aan de uitspraakdatum (14-11-2025, 'ter openbare terechtzitting uitgesproken'); controleer.\"\n    },\n    {\n      \"id\": \"16\",\n      \"opmerking\": \"Identificaties in de koppelingen (sanctie 'S1' en strafbaar feit '1') zijn zelf geconstrueerd omdat het sjabloon daarvoor geen brongegevens bevat; controleer de referenties.\"\n    },\n    {\n      \"id\": \"17\",\n      \"opmerking\": \"Parketnummer is genormaliseerd van '20-002636-21' (zoals vermeld in het document) naar '2000263621' (AN10); controleer het gewenste formaat.\"\n    },\n    {\n      \"id\": \"18\",\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar van de sanctie is niet duidelijk uit het arrest; null gelaten. Controleer.\"\n    },\n    {\n      \"id\": \"19\",\n      \"opmerking\": \"Wetsartikel 'artikel 20, eerste lid, Meststoffenwet' gecodeerd als code '20' met omschrijving; art. 36e Sr (grondslag ontnemingsmaatregel) is niet als wetsartikel van het feit opgenomen. Controleer codering.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHSHE:2025:3800",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof 's-Hertogenbosch",
+    "datum_uitspraak": "2025-11-14",
+    "datum_publicatie": "2026-02-18",
+    "parketnummer": "2000263621",
+    "veroordeelde_achternaam": "Neustrië",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Daniël Luitgardis",
+    "veroordeelde_voorletters": "D.L.",
+    "straatnaam": "Diondreef",
+    "huisnummer": "2",
+    "postcode": "6662 EL",
+    "woonplaats": "Oudenhoorn",
+    "verdachten": [
+      {
+        "voornamen": "Daniël Luitgardis",
+        "voorvoegsel": "van",
+        "achternaam": "Neustrië"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "02",
+      "omschrijving": "Onnemingszaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "stroomrichting": null,
+    "kader_buitenlandse_zaak": null,
+    "land": null,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2025-11-14",
+        "soort_rechtsprekend_forum": "Gerechtshof",
+        "rechtsprekende_instantie": "Gerechtshof 's-Hertogenbosch",
+        "kanton": "",
+        "datum_zitting": "2025-11-14",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "ONTNEMINGSMAATREGEL",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 6667600,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            },
+            "schadevergoedingsmaatregel": []
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "GIJZELING",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 1080,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 januari 2015 tot en met 31 december 2016",
+        "locatie": [],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Overtreding van een voorschrift gesteld bij artikel 20, eerste lid, van de Meststoffenwet, opzettelijk begaan door een rechtspersoon, terwijl verdachte feitelijk leiding heeft gegeven aan de verboden gedraging, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "20",
+                "omschrijving": "Meststoffenwet, artikel 20, eerste lid",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "1"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum: bron vermeldt 'geboren te Wolvega op 03-10-2013 1969'; dit lijkt een weergave-artefact, vermoedelijk 03-10-1969. Ingevuld als 1969-10-03; controleer geboortedatum in brondocument."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geslacht van de veroordeelde is niet expliciet vermeld en ontbreekt als veld in het template; vermoedelijk man (voornaam Daniël). Controleer."
+      },
+      {
+        "id": "3",
+        "opmerking": "Voorletters 'D.L.' zijn afgeleid van de voornamen; deze worden niet expliciet in het document genoemd. Controleer."
+      },
+      {
+        "id": "4",
+        "opmerking": "Adres: postcode 6662 EL komt doorgaans niet overeen met woonplaats Oudenhoorn; controleer postcode/woonplaats-combinatie in het brondocument."
+      },
+      {
+        "id": "5",
+        "opmerking": "In deze onnemingszaak (OWV) wordt de persoon aangeduid als 'betrokkene'; als veroordeelde opgenomen vanwege de opgelegde betalingsverplichting en de eerdere veroordeling (Rechtbank Oost-Brabant 17-12-2019, parketnummer 01-995004-19). Controleer."
+      },
+      {
+        "id": "6",
+        "opmerking": "Sas BV (v.o.f.) is mede-betrokkene (toerekening gemeenschappelijk voordeel, hoofdelijke aansprakelijkheid, verval van de verplichting indien mededaders betalen), maar als rechtspersoon niet in de lijst verdachten opgenomen. Controleer of aparte registratie gewenst is."
+      },
+      {
+        "id": "7",
+        "opmerking": "Onderliggende strafzaak: parketnummer 01-995004-19 (vonnis Rechtbank Oost-Brabant 17-12-2019; vonnis waarvan beroep 26-10-2021). 'gerelateerde_zaak' is leeg gelaten omdat dit veld bedoeld is voor voorwaardelijke straffen die ten uitvoer worden gelegd; controleer of koppeling naar de strafzaak nodig is."
+      },
+      {
+        "id": "8",
+        "opmerking": "soort_sanctie: exacte SYSDA-codes (TSRTBESLRI) zijn niet beschikbaar in de instructies; beschrijvende waarden 'ONTNEMINGSMAATREGEL' en 'GIJZELING' gebruikt. Vertaal naar de juiste codes."
+      },
+      {
+        "id": "9",
+        "opmerking": "beslissing_rechtspraak.soort_beslissing: SOPL (Strafoplegging) gekozen als beste match voor het opleggen van de ontnemingsmaatregel; controleer of voor onnemingszaken een andere code van toepassing is."
+      },
+      {
+        "id": "10",
+        "opmerking": "incident.strafbaar_feit.soort_beslissing: code '?' (Strafbaar) gebruikt conform tabel incident_beslissing, omdat het hof het feit in dit arrest niet opnieuw beoordeelt. Controleer."
+      },
+      {
+        "id": "11",
+        "opmerking": "Gijzeling (maximaal 1080 dagen, indien verhaal niet mogelijk blijkt) is geregistreerd als vervangende_sanctie bij de ontnemingsmaatregel; controleer of dit de juiste registratiewijze is (eventueel aparte sanctie)."
+      },
+      {
+        "id": "12",
+        "opmerking": "Bedragen: vastgesteld wederrechtelijk voordeel 76.676,00 euro; opgelegde betalingsverplichting 66.676,00 euro na matiging van tweemaal 5.000,00 (bron bevat mogelijk weergave-artefact '· 275,00 = 10.000,00', vermoedelijk '2 × 5.000,00'). Sanctiedeel 'Totaal' gevuld met 6.667.600 eurocent. Controleer bedragen."
+      },
+      {
+        "id": "13",
+        "opmerking": "indicatie_strafrechtelijk_beslag op false gezet: er wordt geen beslag genoemd, maar er is wel een openstaande betalingsverplichting; controleer de interpretatie van dit veld."
+      },
+      {
+        "id": "14",
+        "opmerking": "Locatie van het pluimveebedrijf (pleegplaats van het bewezenverklaarde feit) is niet vermeld in het arrest; locatie leeg gelaten. Controleer dossier."
+      },
+      {
+        "id": "15",
+        "opmerking": "datum_zitting is gelijk gesteld aan de uitspraakdatum (14-11-2025, 'ter openbare terechtzitting uitgesproken'); controleer."
+      },
+      {
+        "id": "16",
+        "opmerking": "Identificaties in de koppelingen (sanctie 'S1' en strafbaar feit '1') zijn zelf geconstrueerd omdat het sjabloon daarvoor geen brongegevens bevat; controleer de referenties."
+      },
+      {
+        "id": "17",
+        "opmerking": "Parketnummer is genormaliseerd van '20-002636-21' (zoals vermeld in het document) naar '2000263621' (AN10); controleer het gewenste formaat."
+      },
+      {
+        "id": "18",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar van de sanctie is niet duidelijk uit het arrest; null gelaten. Controleer."
+      },
+      {
+        "id": "19",
+        "opmerking": "Wetsartikel 'artikel 20, eerste lid, Meststoffenwet' gecodeerd als code '20' met omschrijving; art. 36e Sr (grondslag ontnemingsmaatregel) is niet als wetsartikel van het feit opgenomen. Controleer codering."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4732505,
+    "output_tokens": 1071
+  },
+  "error": null
+}

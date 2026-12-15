@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_3027_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_3027_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 86957,
+    "output_tokens": 750
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/295135-23",
+      "actual": "02/295135-23"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures the main case metadata and some sanction durations, but materially misstates sanction parts, replacement detention, offense decisions, and legal provisions. It omits forfeiture, required personal and address fields, and most human-review issues, while providing unresolved offense references.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Court, ECLI, case number, publication and judgment dates, hearing date, and defendant names are largely correct. Name prefixes are incorrectly combined with surnames, the detention address and required null personal fields are missing, the victim is omitted, and the forum and criminal-seizure indicator are incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 1.5,
+        "rationale": "Correctly records six months conditional imprisonment, two years probation, and a two-year area ban. However, it replaces the twelve-month total with six months 'executed,' omits pretrial-detention credit and forfeiture, and incorrectly records six months imprisonment instead of two weeks replacement detention per violation with a six-month aggregate maximum."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Recognizes the two broad offenses but incorrectly labels both as convictions without punishment. It combines distinct incidents, misstates dates and location, omits the cocaine quantity and concurrent-offense relationship, incorrectly cites Opiumwet article 2 lid 4, and omits nearly all required legal provisions."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Some sanction-to-offense links are attempted, but offense identifiers are absent, leaving references unresolved. The area-ban link to the first offense and the forfeiture link are missing, as is the required empty related-case array."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.5,
+        "rationale": "Provides a broadly recognizable JSON structure and two review notes, but omits multiple required fields and most expected review issues. It does not flag contradictory birth information, uncertain gender, unknown detention-credit days, coding uncertainties, victim status, hearing closure date, seizure interpretation, or the conflicting tool sizes."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures the main case metadata and some sanction durations, but materially misstates sanction parts, replacement detention, offense decisions, and legal provisions. It omits forfeiture, required personal and address fields, and most human-review issues, while providing unresolved offense references.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Court, ECLI, case number, publication and judgment dates, hearing date, and defendant names are largely correct. Name prefixes are incorrectly combined with surnames, the detention address and required null personal fields are missing, the victim is omitted, and the forum and criminal-seizure indicator are incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 1.5,\n      \"rationale\": \"Correctly records six months conditional imprisonment, two years probation, and a two-year area ban. However, it replaces the twelve-month total with six months 'executed,' omits pretrial-detention credit and forfeiture, and incorrectly records six months imprisonment instead of two weeks replacement detention per violation with a six-month aggregate maximum.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Recognizes the two broad offenses but incorrectly labels both as convictions without punishment. It combines distinct incidents, misstates dates and location, omits the cocaine quantity and concurrent-offense relationship, incorrectly cites Opiumwet article 2 lid 4, and omits nearly all required legal provisions.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Some sanction-to-offense links are attempted, but offense identifiers are absent, leaving references unresolved. The area-ban link to the first offense and the forfeiture link are missing, as is the required empty related-case array.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1.5,\n      \"rationale\": \"Provides a broadly recognizable JSON structure and two review notes, but omits multiple required fields and most expected review issues. It does not flag contradictory birth information, uncertain gender, unknown detention-credit days, coding uncertainties, victim status, hearing closure date, seizure interpretation, or the conflicting tool sizes.\"\n    }\n  ]\n}"
+  }
+}

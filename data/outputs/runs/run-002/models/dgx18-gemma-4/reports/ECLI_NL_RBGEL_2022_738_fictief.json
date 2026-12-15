@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2022_738_fictief",
+  "source_file": "ECLI_NL_RBGEL_2022_738_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 49828,
+    "output_tokens": 420
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "05/115642-21",
+      "actual": "05/115642-21"
+    }
+  },
+  "judge": {
+    "score": 3.2,
+    "rationale": "The candidate captures the main case metadata, address, qualification, and absence of sanctions, but misstates several personal and offense details and omits much of the required uncertainty review.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core identifiers, dates, court, and address match. However, initials, gender, and birth-date fields are missing; the prefix field is misspelled; Timo is incorrectly added as a defendant; Cornelia's surname prefix is not separated; minority status and the adjudicating forum are incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Correctly records no sanctions and recognizes that article 9a results in no punishment or measure, without importing requested penalties."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "The single offense, qualification, period, and general location largely match. The offense decision code and description are incorrect, article 9a is missing from the legal provisions, article 300 details differ, and a specific offense date is asserted where null was expected."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 4.0,
+        "rationale": "Both sanction-link arrays are correctly empty, with no invented enforcement relationships. The required empty related-case array is omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "Most core structure is present, but required fields are omitted or misnamed. Follow-up addresses only birth-date uncertainty and the absence of sanctions, omitting identity conflicts, victim birth-date conflicts, contradictory location data, proof-text ambiguity, the additional legal-ground issue, and caveats for inferred negative indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.2,\n  \"rationale\": \"The candidate captures the main case metadata, address, qualification, and absence of sanctions, but misstates several personal and offense details and omits much of the required uncertainty review.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core identifiers, dates, court, and address match. However, initials, gender, and birth-date fields are missing; the prefix field is misspelled; Timo is incorrectly added as a defendant; Cornelia's surname prefix is not separated; minority status and the adjudicating forum are incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Correctly records no sanctions and recognizes that article 9a results in no punishment or measure, without importing requested penalties.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"The single offense, qualification, period, and general location largely match. The offense decision code and description are incorrect, article 9a is missing from the legal provisions, article 300 details differ, and a specific offense date is asserted where null was expected.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 4,\n      \"rationale\": \"Both sanction-link arrays are correctly empty, with no invented enforcement relationships. The required empty related-case array is omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"Most core structure is present, but required fields are omitted or misnamed. Follow-up addresses only birth-date uncertainty and the absence of sanctions, omitting identity conflicts, victim birth-date conflicts, contradictory location data, proof-text ambiguity, the additional legal-ground issue, and caveats for inferred negative indicators.\"\n    }\n  ]\n}"
+  }
+}

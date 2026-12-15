@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2024_2347_fictief",
+  "source_file": "ECLI_NL_RBZWB_2024_2347_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 88276,
+    "output_tokens": 985
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/821099-18",
+      "actual": "02/821099-18"
+    }
+  },
+  "judge": {
+    "score": 3.4,
+    "rationale": "Captures the main case metadata, conditional task sentence, and sanction links, but omits offense 3 and numerous legal provisions. Personal-data uncertainty and several required review flags are incompletely represented.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case number, and dates match. Omits birth-date, birth-year, and sex fields; changes 'Well L' to 'Well' and records minority as false rather than unknown."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records 40 hours wholly conditional, one-year probation, and the no-new-offense condition. Uses an empty zero-valued replacement-sanction object instead of null and omits the explicit conditional-enforcement explanation."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Preserves offenses 1, 2, and 4 with correct periods and core qualifications, but omits offense 3, its OM non-admissibility decision, and article 66. Also omits article 80sexies and general sentencing provisions, duplicates article 138ab, and loses repeated commission and qualification detail."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "All three sanction-to-offense links correctly reference the sentenced offenses using internally consistent identifiers. Related cases and payment links are correctly empty."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON with much of the expected structure and useful birth, address, and location checks. However, required fields and an incident are missing, null conventions differ, and review flags omit replacement detention, Nieuwendijk geography, decision-code mapping, legal-reference distinctions, compensation exclusions, and inference-based indicators."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3.4,\n  \"rationale\": \"Captures the main case metadata, conditional task sentence, and sanction links, but omits offense 3 and numerous legal provisions. Personal-data uncertainty and several required review flags are incompletely represented.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case number, and dates match. Omits birth-date, birth-year, and sex fields; changes 'Well L' to 'Well' and records minority as false rather than unknown.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records 40 hours wholly conditional, one-year probation, and the no-new-offense condition. Uses an empty zero-valued replacement-sanction object instead of null and omits the explicit conditional-enforcement explanation.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Preserves offenses 1, 2, and 4 with correct periods and core qualifications, but omits offense 3, its OM non-admissibility decision, and article 66. Also omits article 80sexies and general sentencing provisions, duplicates article 138ab, and loses repeated commission and qualification detail.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"All three sanction-to-offense links correctly reference the sentenced offenses using internally consistent identifiers. Related cases and payment links are correctly empty.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON with much of the expected structure and useful birth, address, and location checks. However, required fields and an incident are missing, null conventions differ, and review flags omit replacement detention, Nieuwendijk geography, decision-code mapping, legal-reference distinctions, compensation exclusions, and inference-based indicators.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2022_2474_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-14T17:35:54.681848+00:00",
+  "raw": "{\n  \"ecli\": \"ECLI:NL:RBMNE:2022:2474\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Midden-Nederland\",\n  \"datum_uitspraak\": \"2022-06-27\",\n  \"datum_publicatie\": \"2022-06-27\",\n  \"parketnummer\": \"1627151221\",\n  \"veroordeelde_achternaam\": \"Kramer-Giselmeyer\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Tijmen\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Tijmen\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kramer-Giselmeyer\"\n    }\n  ],\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Pippa\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Kuit-Vandenbergh\",\n      \"rol\": \"Slachtoffer (overledene); omgekomen als gevolg van de bewezenverklaarde mishandeling onder feit 1\"\n    },\n    {\n      \"voornamen\": \"Naud\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Versluijs\",\n      \"rol\": \"Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Ella\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Strik\",\n      \"rol\": \"Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Stijn Heribert\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Laon\",\n      \"rol\": \"Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard\"\n    },\n    {\n      \"voornamen\": \"Wesley\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Saxo\",\n      \"rol\": \"Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard\"\n    }\n  ],\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"grond_conservatoir_beslag\": [],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n  \"gerelateerde_zaak\": [],\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2022-06-27\",\n      \"soort_rechtsprekend_forum\": \"\",\n      \"rechtsprekende_instantie\": \"Rechtbank Midden-Nederland\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2022-06-27\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n  \"toezicht\": [],\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 12, \"eenheid\": { \"code\": \"04\", \"omschrijving\": \"Maanden\" } },\n          \"schadevergoedingsmaatregel\": null\n        }\n      ],\n      \"vervangende_sanctie\": null\n    }\n  ],\n  \"incident\": [\n    {\n      \"pleegdatum\": \"2021-09-29\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": \"\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Chalet te Voorthuizen\",\n              \"plaats\": { \"naam\": \"Voorthuizen\" },\n              \"gemeente\": { \"naam\": \"Barneveld\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"50\", \"omschrijving\": \"Ontslag van rechtsvervolging (strb)\" },\n          \"kwalificatie\": \"Mishandeling met dodelijk gevolg (bewezenverklaard); niet strafbaar wegens geslaagd beroep op noodweer, ontslag van alle rechtsvervolging\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Artikel 300 lid 1 Wetboek van Strafrecht\",\n              \"omschrijving\": \"Mishandeling\",\n              \"uitvaardigende_instantie\": \"\"\n            },\n            {\n              \"code\": \"Artikel 300 lid 3 Wetboek van Strafrecht\",\n              \"omschrijving\": \"Mishandeling, terwijl het feit de dood ten gevolge heeft gehad\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"29 september 2021 tot en met 7 oktober 2021\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"Van chalet te Voorthuizen naar parkeerplaats Hotel Maanweide te Eemnes\",\n              \"plaats\": { \"naam\": \"Eemnes\" },\n              \"gemeente\": { \"naam\": \"Eemnes\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar (schuldigverklaring met oplegging van straf)\" },\n          \"kwalificatie\": \"Lijk verbergen of wegvoeren met het oogmerk om het feit of de oorzaak van het overlijden te verhelen\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            {\n              \"code\": \"Artikel 151 Wetboek van Strafrecht\",\n              \"omschrijving\": \"Lijk begraven, verbrand, vernietigd, verborgen, weggevoerd of weggemaakt met het oogmerk om het feit of de oorzaak van het overlijden te verhelen\",\n              \"uitvaardigende_instantie\": \"\"\n            }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"S1\", \"referentie_strafbaar_feit\": \"SF2\" }\n  ],\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"M01\",\n      \"opmerking\": \"Parketnummer komt in het vonnis voor als '16-271512-21 (P)'; geleverd als '1627151221' (streepjes en (P)-suffix verwijderd). Controleer of dit de juiste registratievorm is.\"\n    },\n    {\n      \"id\": \"M02\",\n      \"opmerking\": \"Naam veroordeelde 'Tijmen Kramer-Giselmeyer' geïnterpreteerd als voornaam 'Tijmen' en achternaam 'Kramer-Giselmeyer' (mogelijk dubbele achternaam, geen voorvoegsel). Controleer de naamopsplitsing.\"\n    },\n    {\n      \"id\": \"M03\",\n      \"opmerking\": \"In het vonnis is alleen het geboortejaar (1984) en geboorteplaats (Bantega) bekend; geen volledige geboortedatum. Geslacht is man (blijkt uit de tekst; geen veld in het template) - aanvullen vanuit bronsysteem.\"\n    },\n    {\n      \"id\": \"M04\",\n      \"opmerking\": \"Adres veroordeelde onbekend; het vonnis vermeldt alleen dat hij gedetineerd is in P.I. Lelystad. Adresvelden leeg gelaten; woonadres controleren (bijv. via BRP).\"\n    },\n    {\n      \"id\": \"M05\",\n      \"opmerking\": \"Voorletters van de veroordeelde worden in het vonnis niet vermeld; leeg gelaten (kan worden afgeleid als 'T.').\"\n    },\n    {\n      \"id\": \"M06\",\n      \"opmerking\": \"Gemengde beslissing: feit 1 = ontslag van alle rechtsvervolging (geslaagd beroep op noodweer); feit 2 = schuldigverklaring met strafoplegging. Op uitsprakeniveau is 'SOPL' (Strafoplegging) gekozen; controleer of de OVAR-component afzonderlijk geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"M07\",\n      \"opmerking\": \"soort_sanctie 'Gevangenisstraf': de TSRTBESLRI-code is niet in de aanlevering beschikbaar; omschrijvende waarde gebruikt - mapping controleren.\"\n    },\n    {\n      \"id\": \"M08\",\n      \"opmerking\": \"Aftrek van tijd in verzekering en voorlopige hechtenis is bevolen, maar het aantal dagen wordt in het vonnis niet genoemd. Sanctiedelen 'Aftrek voorarrest' (04) en 'Uit te voeren' (15) zijn daarom niet gevuld - aantal dagen achterhalen en aanvullen.\"\n    },\n    {\n      \"id\": \"M09\",\n      \"opmerking\": \"Voor feit 2 bevat tabel incident_beslissing geen code voor 'schuldigverklaring met strafoplegging'; daarom code '?' (omschrijving 'Strafbaar') gebruikt - correcte TSRTBESLRI-code bepalen.\"\n    },\n    {\n      \"id\": \"M10\",\n      \"opmerking\": \"datum_zitting is gevuld met 2022-06-27 (openbare terechtzitting waarop het vonnis is uitgesproken). Inhoudelijke behandelingen vonden plaats op 19-01-2022, 06-04-2022 en 13-06-2022 - controleer welke zittingsdatum geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"M11\",\n      \"opmerking\": \"Pleegtijdstip feit 1 onbekend: het vonnis vermeldt alleen 'na 03:00 uur' in de nacht van 28 op 29 september 2021; veld leeg gelaten. De camerabeelden (03:43-03:46 uur) betreffen het verslepen van het lichaam.\"\n    },\n    {\n      \"id\": \"M12\",\n      \"opmerking\": \"Wetsartikelen feit 1 overgenomen uit de gewijzigde, meer subsidiaire tenlastelegging (art 300 lid 1 Sr en art 300 lid 3 Sr). Controleer de juridische kwalificatie (mishandeling met dodelijk gevolg) en de lidverwijzingen.\"\n    },\n    {\n      \"id\": \"M13\",\n      \"opmerking\": \"Benadeelde partijen (Versluijs, Strik, Van Laon en Saxo) zijn als slachtoffers opgenomen met rol 'benadeelde partij'; hun vorderingen zijn niet-ontvankelijk verklaard en er is geen schadevergoedingsmaatregel opgelegd - controleer de gewenste registratie.\"\n    },\n    {\n      \"id\": \"M14\",\n      \"opmerking\": \"Referenties S1, SF1 en SF2 zijn binnen deze uitspraak toegekende identificatiecodes: S1 = gevangenisstraf, SF1 = strafbaar feit 1 (incident 1), SF2 = strafbaar feit 2 (incident 2). De sanctie is gekoppeld aan SF2.\"\n    },\n    {\n      \"id\": \"M15\",\n      \"opmerking\": \"indicatie_strafrechtelijk_beslag op 'false' gezet: de inbeslaggenomen voorwerpen worden teruggave gelast en er is geen openstaand geldbedrag (geen boete of schadevergoedingsmaatregel opgelegd) - controleer de interpretatie.\"\n    },\n    {\n      \"id\": \"M16\",\n      \"opmerking\": \"soort_rechtsprekend_forum en kanton zijn leeg gelaten (SYSDA-tabel TFORUM niet beschikbaar); rechtsprekende instantie is de Rechtbank Midden-Nederland, meervoudige kamer, zittingsplaats Utrecht - code aanvullen.\"\n    },\n    {\n      \"id\": \"M17\",\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar op 'true' gezet: onvoorwaardelijke gevangenisstraf, terwijl het bevel tot voorlopige hechtenis doorloopt tot de duur daarvan gelijk is aan de opgelegde straf - controleer.\"\n    },\n    {\n      \"id\": \"M18\",\n      \"opmerking\": \"Naamparsing slachtoffers: 'Pippa Kuit-Vandenbergh' als voornaam 'Pippa' + achternaam 'Kuit-Vandenbergh'; 'Stijn Heribert van Laon' als voornamen 'Stijn Heribert' + voorvoegsel 'van' + achternaam 'Laon' - controleer.\"\n    },\n    {\n      \"id\": \"M19\",\n      \"opmerking\": \"Beslag: teruggave van 28 in beslag genomen voorwerpen aan de rechthebbende (art. 353 Sv, beslaglijst 07-04-2022); niet als sanctie geregistreerd.\"\n    }\n  ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:RBMNE:2022:2474",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Midden-Nederland",
+    "datum_uitspraak": "2022-06-27",
+    "datum_publicatie": "2022-06-27",
+    "parketnummer": "1627151221",
+    "veroordeelde_achternaam": "Kramer-Giselmeyer",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Tijmen",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Tijmen",
+        "voorvoegsel": "",
+        "achternaam": "Kramer-Giselmeyer"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Pippa",
+        "voorvoegsel": "",
+        "achternaam": "Kuit-Vandenbergh",
+        "rol": "Slachtoffer (overledene); omgekomen als gevolg van de bewezenverklaarde mishandeling onder feit 1"
+      },
+      {
+        "voornamen": "Naud",
+        "voorvoegsel": "",
+        "achternaam": "Versluijs",
+        "rol": "Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Ella",
+        "voorvoegsel": "",
+        "achternaam": "Strik",
+        "rol": "Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Stijn Heribert",
+        "voorvoegsel": "van",
+        "achternaam": "Laon",
+        "rol": "Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard"
+      },
+      {
+        "voornamen": "Wesley",
+        "voorvoegsel": "",
+        "achternaam": "Saxo",
+        "rol": "Benadeelde partij (nabestaande van het overleden slachtoffer); vordering niet-ontvankelijk verklaard"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "grond_conservatoir_beslag": [],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2022-06-27",
+        "soort_rechtsprekend_forum": "",
+        "rechtsprekende_instantie": "Rechtbank Midden-Nederland",
+        "kanton": "",
+        "datum_zitting": "2022-06-27",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "",
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 12,
+              "eenheid": {
+                "code": "04",
+                "omschrijving": "Maanden"
+              }
+            },
+            "schadevergoedingsmaatregel": null
+          }
+        ],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "pleegdatum": "2021-09-29",
+        "pleegtijdstip": null,
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Chalet te Voorthuizen",
+                "plaats": {
+                  "naam": "Voorthuizen"
+                },
+                "gemeente": {
+                  "naam": "Barneveld"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "50",
+              "omschrijving": "Ontslag van rechtsvervolging (strb)"
+            },
+            "kwalificatie": "Mishandeling met dodelijk gevolg (bewezenverklaard); niet strafbaar wegens geslaagd beroep op noodweer, ontslag van alle rechtsvervolging",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Artikel 300 lid 1 Wetboek van Strafrecht",
+                "omschrijving": "Mishandeling",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "Artikel 300 lid 3 Wetboek van Strafrecht",
+                "omschrijving": "Mishandeling, terwijl het feit de dood ten gevolge heeft gehad",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "29 september 2021 tot en met 7 oktober 2021",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Van chalet te Voorthuizen naar parkeerplaats Hotel Maanweide te Eemnes",
+                "plaats": {
+                  "naam": "Eemnes"
+                },
+                "gemeente": {
+                  "naam": "Eemnes"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar (schuldigverklaring met oplegging van straf)"
+            },
+            "kwalificatie": "Lijk verbergen of wegvoeren met het oogmerk om het feit of de oorzaak van het overlijden te verhelen",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "Artikel 151 Wetboek van Strafrecht",
+                "omschrijving": "Lijk begraven, verbrand, vernietigd, verborgen, weggevoerd of weggemaakt met het oogmerk om het feit of de oorzaak van het overlijden te verhelen",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "S1",
+        "referentie_strafbaar_feit": "SF2"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "M01",
+        "opmerking": "Parketnummer komt in het vonnis voor als '16-271512-21 (P)'; geleverd als '1627151221' (streepjes en (P)-suffix verwijderd). Controleer of dit de juiste registratievorm is."
+      },
+      {
+        "id": "M02",
+        "opmerking": "Naam veroordeelde 'Tijmen Kramer-Giselmeyer' geïnterpreteerd als voornaam 'Tijmen' en achternaam 'Kramer-Giselmeyer' (mogelijk dubbele achternaam, geen voorvoegsel). Controleer de naamopsplitsing."
+      },
+      {
+        "id": "M03",
+        "opmerking": "In het vonnis is alleen het geboortejaar (1984) en geboorteplaats (Bantega) bekend; geen volledige geboortedatum. Geslacht is man (blijkt uit de tekst; geen veld in het template) - aanvullen vanuit bronsysteem."
+      },
+      {
+        "id": "M04",
+        "opmerking": "Adres veroordeelde onbekend; het vonnis vermeldt alleen dat hij gedetineerd is in P.I. Lelystad. Adresvelden leeg gelaten; woonadres controleren (bijv. via BRP)."
+      },
+      {
+        "id": "M05",
+        "opmerking": "Voorletters van de veroordeelde worden in het vonnis niet vermeld; leeg gelaten (kan worden afgeleid als 'T.')."
+      },
+      {
+        "id": "M06",
+        "opmerking": "Gemengde beslissing: feit 1 = ontslag van alle rechtsvervolging (geslaagd beroep op noodweer); feit 2 = schuldigverklaring met strafoplegging. Op uitsprakeniveau is 'SOPL' (Strafoplegging) gekozen; controleer of de OVAR-component afzonderlijk geregistreerd moet worden."
+      },
+      {
+        "id": "M07",
+        "opmerking": "soort_sanctie 'Gevangenisstraf': de TSRTBESLRI-code is niet in de aanlevering beschikbaar; omschrijvende waarde gebruikt - mapping controleren."
+      },
+      {
+        "id": "M08",
+        "opmerking": "Aftrek van tijd in verzekering en voorlopige hechtenis is bevolen, maar het aantal dagen wordt in het vonnis niet genoemd. Sanctiedelen 'Aftrek voorarrest' (04) en 'Uit te voeren' (15) zijn daarom niet gevuld - aantal dagen achterhalen en aanvullen."
+      },
+      {
+        "id": "M09",
+        "opmerking": "Voor feit 2 bevat tabel incident_beslissing geen code voor 'schuldigverklaring met strafoplegging'; daarom code '?' (omschrijving 'Strafbaar') gebruikt - correcte TSRTBESLRI-code bepalen."
+      },
+      {
+        "id": "M10",
+        "opmerking": "datum_zitting is gevuld met 2022-06-27 (openbare terechtzitting waarop het vonnis is uitgesproken). Inhoudelijke behandelingen vonden plaats op 19-01-2022, 06-04-2022 en 13-06-2022 - controleer welke zittingsdatum geregistreerd moet worden."
+      },
+      {
+        "id": "M11",
+        "opmerking": "Pleegtijdstip feit 1 onbekend: het vonnis vermeldt alleen 'na 03:00 uur' in de nacht van 28 op 29 september 2021; veld leeg gelaten. De camerabeelden (03:43-03:46 uur) betreffen het verslepen van het lichaam."
+      },
+      {
+        "id": "M12",
+        "opmerking": "Wetsartikelen feit 1 overgenomen uit de gewijzigde, meer subsidiaire tenlastelegging (art 300 lid 1 Sr en art 300 lid 3 Sr). Controleer de juridische kwalificatie (mishandeling met dodelijk gevolg) en de lidverwijzingen."
+      },
+      {
+        "id": "M13",
+        "opmerking": "Benadeelde partijen (Versluijs, Strik, Van Laon en Saxo) zijn als slachtoffers opgenomen met rol 'benadeelde partij'; hun vorderingen zijn niet-ontvankelijk verklaard en er is geen schadevergoedingsmaatregel opgelegd - controleer de gewenste registratie."
+      },
+      {
+        "id": "M14",
+        "opmerking": "Referenties S1, SF1 en SF2 zijn binnen deze uitspraak toegekende identificatiecodes: S1 = gevangenisstraf, SF1 = strafbaar feit 1 (incident 1), SF2 = strafbaar feit 2 (incident 2). De sanctie is gekoppeld aan SF2."
+      },
+      {
+        "id": "M15",
+        "opmerking": "indicatie_strafrechtelijk_beslag op 'false' gezet: de inbeslaggenomen voorwerpen worden teruggave gelast en er is geen openstaand geldbedrag (geen boete of schadevergoedingsmaatregel opgelegd) - controleer de interpretatie."
+      },
+      {
+        "id": "M16",
+        "opmerking": "soort_rechtsprekend_forum en kanton zijn leeg gelaten (SYSDA-tabel TFORUM niet beschikbaar); rechtsprekende instantie is de Rechtbank Midden-Nederland, meervoudige kamer, zittingsplaats Utrecht - code aanvullen."
+      },
+      {
+        "id": "M17",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar op 'true' gezet: onvoorwaardelijke gevangenisstraf, terwijl het bevel tot voorlopige hechtenis doorloopt tot de duur daarvan gelijk is aan de opgelegde straf - controleer."
+      },
+      {
+        "id": "M18",
+        "opmerking": "Naamparsing slachtoffers: 'Pippa Kuit-Vandenbergh' als voornaam 'Pippa' + achternaam 'Kuit-Vandenbergh'; 'Stijn Heribert van Laon' als voornamen 'Stijn Heribert' + voorvoegsel 'van' + achternaam 'Laon' - controleer."
+      },
+      {
+        "id": "M19",
+        "opmerking": "Beslag: teruggave van 28 in beslag genomen voorwerpen aan de rechthebbende (art. 353 Sv, beslaglijst 07-04-2022); niet als sanctie geregistreerd."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4480186,
+    "output_tokens": 1460
+  },
+  "error": null
+}

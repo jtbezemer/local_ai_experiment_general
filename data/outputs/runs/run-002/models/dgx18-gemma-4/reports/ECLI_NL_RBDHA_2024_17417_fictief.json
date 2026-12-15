@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2024_17417_fictief",
+  "source_file": "ECLI_NL_RBDHA_2024_17417_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 113101,
+    "output_tokens": 846
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "09/276240-23",
+      "actual": "09/276240-23"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The candidate captures the core case metadata, prison duration, and compensation totals, but substantially diverges on sanction classification, offense provisions, references, required fields, and human-review flags.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Correct ECLI, court, case number, judgment/publication dates, and principal defendant name. Omits two defendants, five victims, gender, birth fields, Dronten, and hearing date; misstates the judicial forum and misspells the surname-prefix field."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records 12 years and the three compensation totals. Incorrectly marks imprisonment as executed and immediately enforceable, omits pretrial deduction, civil awards, and costs, and misclassifies detention replacements as separate confiscation measures. Beneficiaries, payment conditions, and detailed interest allocations are missing or incorrect."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Recognizes homicide and witness influencing, but combines distinct incidents, assigns an unsupported specific offense date, and uses article 289 instead of 287 Sr. Omits articles 36f, 47, and 57 Sr and the full co-perpetration and repeated-offense qualification."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "Provides some sanction links, but offense references point to identifiers never defined. Omits the prison-to-second-offense link, other required links, replacement-sanction relationships, and non-cumulative civil-award/payment relationships."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "The JSON body is parseable but lacks numerous required fields and places compensation details at the wrong level. Only two review notes are supplied, missing key birth, address, beneficiary, pretrial-deduction, hearing-date, mapping, double-counting, and costs ambiguities."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The candidate captures the core case metadata, prison duration, and compensation totals, but substantially diverges on sanction classification, offense provisions, references, required fields, and human-review flags.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Correct ECLI, court, case number, judgment/publication dates, and principal defendant name. Omits two defendants, five victims, gender, birth fields, Dronten, and hearing date; misstates the judicial forum and misspells the surname-prefix field.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records 12 years and the three compensation totals. Incorrectly marks imprisonment as executed and immediately enforceable, omits pretrial deduction, civil awards, and costs, and misclassifies detention replacements as separate confiscation measures. Beneficiaries, payment conditions, and detailed interest allocations are missing or incorrect.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Recognizes homicide and witness influencing, but combines distinct incidents, assigns an unsupported specific offense date, and uses article 289 instead of 287 Sr. Omits articles 36f, 47, and 57 Sr and the full co-perpetration and repeated-offense qualification.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"Provides some sanction links, but offense references point to identifiers never defined. Omits the prison-to-second-offense link, other required links, replacement-sanction relationships, and non-cumulative civil-award/payment relationships.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"The JSON body is parseable but lacks numerous required fields and places compensation details at the wrong level. Only two review notes are supplied, missing key birth, address, beneficiary, pretrial-deduction, hearing-date, mapping, double-counting, and costs ambiguities.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_272_fictief (3)",
+  "source_file": "ECLI_NL_GHAMS_2024_272_fictief (3).pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 90097,
+    "output_tokens": 646
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "23-001730-23",
+      "actual": "23-001730-23"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case metadata and monetary measure, including 382 days of gijzeling, but misrepresents the relevant incident and offenses, omits the sanction-to-offense link, and incompletely handles required fields and uncertainty.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Identity, court, case number, main dates, and most address fields match. Initials are missing, birth fields and sex are omitted, the invalid postcode is retained, Liander N.V. is absent, and the judicial forum is incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 4.0,
+        "rationale": "Correctly records the ontnemingsmaatregel of 1,912,512 eurocent and maximum 382-day gijzeling, with no conditions or enforcement references. The total sanction part is missing, and unknown immediate enforceability is incorrectly recorded as false."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 1.0,
+        "rationale": "Replaces the earlier completed cannabis cultivation with underlying conviction offenses, adds electricity theft, and uses incorrect dates and an unsupported location. It omits article 36e lid 2 Sr and fails to distinguish sufficient indications from an independent finding of guilt."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Related cases and enforcement references are correctly empty, but the required sanction-to-offense link and offense identifier are missing. Follow-up does not adequately explain the distinction between this confiscation appeal and the separate criminal judgment."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "The JSON is valid and flags inconsistent birth information and several registration concerns. However, required fields are missing, several null values are replaced with false or empty values, and review notes inadequately address the malformed postcode, inferred sex, incident uncertainty, separate criminal judgment, and non-extinguishing nature of gijzeling."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case metadata and monetary measure, including 382 days of gijzeling, but misrepresents the relevant incident and offenses, omits the sanction-to-offense link, and incompletely handles required fields and uncertainty.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Identity, court, case number, main dates, and most address fields match. Initials are missing, birth fields and sex are omitted, the invalid postcode is retained, Liander N.V. is absent, and the judicial forum is incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly records the ontnemingsmaatregel of 1,912,512 eurocent and maximum 382-day gijzeling, with no conditions or enforcement references. The total sanction part is missing, and unknown immediate enforceability is incorrectly recorded as false.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 1,\n      \"rationale\": \"Replaces the earlier completed cannabis cultivation with underlying conviction offenses, adds electricity theft, and uses incorrect dates and an unsupported location. It omits article 36e lid 2 Sr and fails to distinguish sufficient indications from an independent finding of guilt.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Related cases and enforcement references are correctly empty, but the required sanction-to-offense link and offense identifier are missing. Follow-up does not adequately explain the distinction between this confiscation appeal and the separate criminal judgment.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"The JSON is valid and flags inconsistent birth information and several registration concerns. However, required fields are missing, several null values are replaced with false or empty values, and review notes inadequately address the malformed postcode, inferred sex, incident uncertainty, separate criminal judgment, and non-extinguishing nature of gijzeling.\"\n    }\n  ]\n}"
+  }
+}

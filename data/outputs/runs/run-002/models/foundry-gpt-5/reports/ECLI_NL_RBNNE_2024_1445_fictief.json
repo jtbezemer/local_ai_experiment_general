@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBNNE_2024_1445_fictief",
+  "source_file": "ECLI_NL_RBNNE_2024_1445_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 130998,
+    "output_tokens": 1314
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "18.180750.23",
+      "actual": "18.180750.23"
+    }
+  },
+  "judge": {
+    "score": 2.5,
+    "rationale": "The candidate captures the core case metadata, three convictions, prison term, and compensation amount, but omits significant sanctions, acquittals, legal provisions, personal details, and review issues. Its offense references are unresolved placeholders.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, dates, court, case number, and address match. Birth fields and sex are missing, Dylan and Lorenzo are omitted, Mirthe's surname is incorrectly segmented, the Assen court location is omitted, and the criminal-seizure indicator is incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records four months' imprisonment, two months conditional, three years' probation, EUR 100 compensation, and two days' gijzeling. Omits the general condition, pretrial-detention deduction, separate civil award, phone return, and joint-payment protections. Incorrectly presents two months as executable without deduction and records the material claim component as EUR 0."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "The three conviction qualifications and principal dates largely match. All three acquittal entries are missing, as are offense identifiers, offense numbers, and case numbers. Articles 14a, 14b, 14c, and 36f are omitted; article 57 is inaccurately described. Adds an unsupported precise incident time."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 1.0,
+        "rationale": "The empty related-case list matches, and intended prison and compensation links are recognizable. However, all offense references point to undefined INC identifiers, the joined case number is absent, and the civil-award linkage and protections against double recovery are missing."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.0,
+        "rationale": "Provides valid JSON and flags birth-date, address, name, interest, deduction, and placeholder-reference concerns. Nevertheless, major required entries and fields are missing, compensation details are nested differently, and most expected review issues—including co-defendant identity, joined-case handling, financial enforcement, date discrepancies, seizure status, and foreign conviction treatment—are absent."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.5,\n  \"rationale\": \"The candidate captures the core case metadata, three convictions, prison term, and compensation amount, but omits significant sanctions, acquittals, legal provisions, personal details, and review issues. Its offense references are unresolved placeholders.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, dates, court, case number, and address match. Birth fields and sex are missing, Dylan and Lorenzo are omitted, Mirthe's surname is incorrectly segmented, the Assen court location is omitted, and the criminal-seizure indicator is incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records four months' imprisonment, two months conditional, three years' probation, EUR 100 compensation, and two days' gijzeling. Omits the general condition, pretrial-detention deduction, separate civil award, phone return, and joint-payment protections. Incorrectly presents two months as executable without deduction and records the material claim component as EUR 0.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"The three conviction qualifications and principal dates largely match. All three acquittal entries are missing, as are offense identifiers, offense numbers, and case numbers. Articles 14a, 14b, 14c, and 36f are omitted; article 57 is inaccurately described. Adds an unsupported precise incident time.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 1,\n      \"rationale\": \"The empty related-case list matches, and intended prison and compensation links are recognizable. However, all offense references point to undefined INC identifiers, the joined case number is absent, and the civil-award linkage and protections against double recovery are missing.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2,\n      \"rationale\": \"Provides valid JSON and flags birth-date, address, name, interest, deduction, and placeholder-reference concerns. Nevertheless, major required entries and fields are missing, compensation details are nested differently, and most expected review issues—including co-defendant identity, joined-case handling, financial enforcement, date discrepancies, seizure status, and foreign conviction treatment—are absent.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2024_1669_fictief",
+  "model_id": "vlam",
+  "created_at": "2026-12-14T20:00:13.017776+00:00",
+  "raw": null,
+  "output": null,
+  "metrics": null,
+  "error": "Error code: 401 - litellm.AuthenticationError: AuthenticationError: OpenAIException - Error code: 401 - {'error': 'Authentication failed: Could not authenticate'}\n\nLiteLLM: model group 'vlam-llm-medium-prepaid' failed with the error above. No fallback was attempted."
+}

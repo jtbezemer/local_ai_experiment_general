@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2022_216_fictief",
+  "source_file": "ECLI_NL_RBZWB_2022_216_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 5320172,
+    "output_tokens": 2128
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "02/216585-20",
+      "actual": "0221658520"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the core case, offense outcomes, prison term, compensation totals, and enforcement duration, but omits three required sanctions and several legal provisions and conditions. It also substitutes unsupported personal details and related-court information for unknown values.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, ECLI, dates, names, address, and victim identities largely match. However, initials are missing, birth year and sex are asserted despite uncertainty, minority status differs, and case-number formatting does not match."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records 30 months, both compensation totals, 330 and 35 days of gijzeling, and two months of enforcement. Omits pretrial-detention deduction, preservation of evidence, and both civil payment sanctions. Compensation conditions and detailed damage components are incomplete, gijzeling is incorrectly classified as conditional, and confiscated objects and finality conditions are missing."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.0,
+        "rationale": "Separates the acquitted primary charge, convicted subsidiary charge, and weapons offense with substantially correct dates and outcomes. Omits eendaadse samenloop and Sr 55, 36f, 36b, and 36c; adds inferred articles 45 and 287 where the outline leaves citations empty."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "Core prison and compensation links and the prior-case enforcement reference are internally consistent. The related court is unsupported, required civil-payment links are absent, and additional confiscation links differ from the outline."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Provides valid JSON and flags many important ambiguities, including birth data, case numbers, incident location, and shooting time. Nevertheless, it asserts several uncertain values, leaves required sanction content unrepresented, and omits follow-up on residence/detention address, financial double counting, and payment verification."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the core case, offense outcomes, prison term, compensation totals, and enforcement duration, but omits three required sanctions and several legal provisions and conditions. It also substitutes unsupported personal details and related-court information for unknown values.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, ECLI, dates, names, address, and victim identities largely match. However, initials are missing, birth year and sex are asserted despite uncertainty, minority status differs, and case-number formatting does not match.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records 30 months, both compensation totals, 330 and 35 days of gijzeling, and two months of enforcement. Omits pretrial-detention deduction, preservation of evidence, and both civil payment sanctions. Compensation conditions and detailed damage components are incomplete, gijzeling is incorrectly classified as conditional, and confiscated objects and finality conditions are missing.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3,\n      \"rationale\": \"Separates the acquitted primary charge, convicted subsidiary charge, and weapons offense with substantially correct dates and outcomes. Omits eendaadse samenloop and Sr 55, 36f, 36b, and 36c; adds inferred articles 45 and 287 where the outline leaves citations empty.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"Core prison and compensation links and the prior-case enforcement reference are internally consistent. The related court is unsupported, required civil-payment links are absent, and additional confiscation links differ from the outline.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Provides valid JSON and flags many important ambiguities, including birth data, case numbers, incident location, and shooting time. Nevertheless, it asserts several uncertain values, leaves required sanction content unrepresented, and omits follow-up on residence/detention address, financial double counting, and payment verification.\"\n    }\n  ]\n}"
+  }
+}

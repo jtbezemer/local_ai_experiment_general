@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBROT_2020_11768_fictief",
+  "source_file": "ECLI_NL_RBROT_2020_11768_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 103186,
+    "output_tokens": 1283
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "10/680382-18",
+      "actual": "10/680382-18"
+    }
+  },
+  "judge": {
+    "score": 3.0,
+    "rationale": "The candidate captures the case identity, three offenses, principal prison term, and broad restrictive measure, but materially departs from the expected sanction structure and handling of uncertain personal data. Several required conditions, legal provisions, and review items are missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Core identity, court, case number, dates, and victim names match. Birth date and sex are omitted; disputed postcode and town are populated rather than left blank. The forum is incorrectly given as Team straf 3, and victim roles omit offense associations and Jan de Mol’s withdrawn claim."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.5,
+        "rationale": "Correctly records 270 days, 263 suspended, three years’ probation, and a five-year immediately enforceable measure. Omits the general probation condition and pretrial-detention deduction, labels seven days as executable, combines the two required sanction entries, and calls the area prohibition a gebiedsgebod. Replacement detention appears only in a review note, not the sanction fields."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 3.5,
+        "rationale": "All three offenses are correctly separated, with matching decisions, qualifications, periods, and locations. Articles 14a, 14b, 14c, 38v, and 38w are absent from structured provisions. Article 57 is duplicated and described inaccurately, and article registration differs from the expected deduplicated structure."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 3.0,
+        "rationale": "Related cases are correctly empty and internal identifiers resolve consistently. Prison links cover all three offenses, and the combined measure links to the two stalking offenses. However, separate area- and contact-prohibition references are missing, as is explicit structured enforcement of their shared replacement-detention limit."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON includes useful review flags for birth dates, address ambiguity, detention, replacement custody, and article mapping. Nevertheless, required fields and sanction components are missing, uncertain minority and seizure indicators are asserted false, and review of seizure status, the summons version, and technical mappings is omitted."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 3,\n  \"rationale\": \"The candidate captures the case identity, three offenses, principal prison term, and broad restrictive measure, but materially departs from the expected sanction structure and handling of uncertain personal data. Several required conditions, legal provisions, and review items are missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Core identity, court, case number, dates, and victim names match. Birth date and sex are omitted; disputed postcode and town are populated rather than left blank. The forum is incorrectly given as Team straf 3, and victim roles omit offense associations and Jan de Mol’s withdrawn claim.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2.5,\n      \"rationale\": \"Correctly records 270 days, 263 suspended, three years’ probation, and a five-year immediately enforceable measure. Omits the general probation condition and pretrial-detention deduction, labels seven days as executable, combines the two required sanction entries, and calls the area prohibition a gebiedsgebod. Replacement detention appears only in a review note, not the sanction fields.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 3.5,\n      \"rationale\": \"All three offenses are correctly separated, with matching decisions, qualifications, periods, and locations. Articles 14a, 14b, 14c, 38v, and 38w are absent from structured provisions. Article 57 is duplicated and described inaccurately, and article registration differs from the expected deduplicated structure.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 3,\n      \"rationale\": \"Related cases are correctly empty and internal identifiers resolve consistently. Prison links cover all three offenses, and the combined measure links to the two stalking offenses. However, separate area- and contact-prohibition references are missing, as is explicit structured enforcement of their shared replacement-detention limit.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON includes useful review flags for birth dates, address ambiguity, detention, replacement custody, and article mapping. Nevertheless, required fields and sanction components are missing, uncertain minority and seizure indicators are asserted false, and review of seizure status, the summons version, and technical mappings is omitted.\"\n    }\n  ]\n}"
+  }
+}

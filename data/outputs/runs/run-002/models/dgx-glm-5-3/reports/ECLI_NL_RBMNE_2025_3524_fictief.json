@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2025_3524_fictief",
+  "source_file": "ECLI_NL_RBMNE_2025_3524_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 3436767,
+    "output_tokens": 775
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": null,
+      "actual": null
+    }
+  },
+  "judge": {
+    "score": 4.0,
+    "rationale": "The candidate preserves the core case metadata and correctly avoids recording criminal parties, offenses, or sanctions. It diverges by adding a decision record, replacing unknown values with false, and only partially covering the required administrative-routing and identity-review details.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Court, ECLI, dates, null parketnummer, and empty criminal identity/address fields match. However, indicatie_minderjarig is false rather than the expected empty string."
+      },
+      {
+        "name": "Sanctions",
+        "score": 5.0,
+        "rationale": "Sanction fields remain empty, and the candidate correctly explains that the CBR-imposed EMG is not a criminal sanction imposed by the court."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 4.0,
+        "rationale": "Correctly leaves offenses and applied criminal law empty, but adds a beslissing_rechtspraak record where the outline requires an empty array, including unsupported procedural indicators."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 5.0,
+        "rationale": "Related cases and sanction-payment and sanction-offense links are empty as expected."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON includes the required fields and substantial review notes. However, overdracht_buitenland is false instead of null, an extra toezicht field is present, and the follow-up omits the CBR decision dates and the specific conflict between the heading's named representative and the father's representation. Administrative routing is less explicit than required."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 4,\n  \"rationale\": \"The candidate preserves the core case metadata and correctly avoids recording criminal parties, offenses, or sanctions. It diverges by adding a decision record, replacing unknown values with false, and only partially covering the required administrative-routing and identity-review details.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Court, ECLI, dates, null parketnummer, and empty criminal identity/address fields match. However, indicatie_minderjarig is false rather than the expected empty string.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 5,\n      \"rationale\": \"Sanction fields remain empty, and the candidate correctly explains that the CBR-imposed EMG is not a criminal sanction imposed by the court.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 4,\n      \"rationale\": \"Correctly leaves offenses and applied criminal law empty, but adds a beslissing_rechtspraak record where the outline requires an empty array, including unsupported procedural indicators.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 5,\n      \"rationale\": \"Related cases and sanction-payment and sanction-offense links are empty as expected.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON includes the required fields and substantial review notes. However, overdracht_buitenland is false instead of null, an extra toezicht field is present, and the follow-up omits the CBR decision dates and the specific conflict between the heading's named representative and the father's representation. Administrative routing is less explicit than required.\"\n    }\n  ]\n}"
+  }
+}

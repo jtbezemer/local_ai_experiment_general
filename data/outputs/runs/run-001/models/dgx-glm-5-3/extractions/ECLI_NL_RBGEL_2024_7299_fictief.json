@@ -1,0 +1,208 @@
+{
+  "case_id": "ECLI_NL_RBGEL_2024_7299_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T14:31:00.901741+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBGEL:2024:7299\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Gelderland\",\n  \"datum_uitspraak\": \"2024-09-25\",\n  \"datum_publicatie\": \"2024-10-23\",\n  \"parketnummer\": \"96/023120-20\",\n\n  \"veroordeelde_achternaam\": \"Haack\",\n  \"veroordeelde_voorvoegsel\": \"\",\n  \"veroordeelde_voornamen\": \"Brian\",\n  \"veroordeelde_voorletters\": \"\",\n  \"straatnaam\": \"\",\n  \"huisnummer\": \"\",\n  \"postcode\": \"\",\n  \"woonplaats\": \"\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Brian\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Haack\"\n    }\n  ],\n\n  \"slachtoffers\": [],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": false,\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": false,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"03\", \"omschrijving\": \"Beschikking\" },\n      \"datum_uitspraak\": \"2024-09-25\",\n      \"soort_rechtsprekend_forum\": \"Enkelvoudige strafkamer\",\n      \"rechtsprekende_instantie\": \"Rechtbank Gelderland\",\n      \"kanton\": null,\n      \"datum_zitting\": \"2024-09-25\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"96/023120-20-S1\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Taakstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": null,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 60, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"10\", \"omschrijving\": \"Uitgevoerd\" },\n          \"hoeveelheid\": { \"aantal\": 18, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 42, \"eenheid\": { \"code\": \"01\", \"omschrijving\": \"Uren\" } }\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Vervangende hechtenis\",\n        \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n        \"hoeveelheid\": { \"aantal\": 21, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    }\n  ],\n\n  \"incident\": [],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n  \"koppeling_sanctie_strafbaar_feit\": [],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"1\",\n      \"opmerking\": \"Geboortedatum onzeker: bron vermeldt 'geboren op 09-03-1965 1985 te Yerseke' (twee jaartallen, vermoedelijk OCR-fout). Controleer in de originele PDF of 1965 of 1985 juist is; bij de extractie is 09-03-1965 aangehouden. Op de vonnisdatum (19-05-2022) is de veroordeelde in beide gevallen meerderjarig.\"\n    },\n    {\n      \"id\": \"2\",\n      \"opmerking\": \"Geboortedatum en geslacht zijn volgens de instructie te extraheren, maar het template bevat hiervoor geen velden. Geslacht: man (afgeleid uit 'de taakstraf die hem is opgelegd'); geboorteplaats: Yerseke. Handmatig registreren.\"\n    },\n    {\n      \"id\": \"3\",\n      \"opmerking\": \"Adresvelden leeg gelaten: veroordeelde is 'zonder vaste woon- of verblijfplaats' en thans gedetineerd te Maasbracht. Bepaal of de detentielocatie als verblijfadres geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"4\",\n      \"opmerking\": \"Sanctiedeel 'Uitgevoerd' van 18 uren is afgeleid (totaal 60 uren minus restant 42 uren), passend bij de genoemde mindering van 9 dagen hechtenis (norm 2 uren per dag). De beschikking noemt zelf alleen '9 dagen' en '42 uren'; alternatief is registratie als 'Aftrek voorarrest' van 9 dagen. Verifieer gewenste registratiewijze.\"\n    },\n    {\n      \"id\": \"5\",\n      \"opmerking\": \"Vervangende hechtenis: oorspronkelijk 30 dagen (vonnis politierechter 19-05-2022); na mindering van 9 dagen resteert 21 dagen ('te vervangen door 21 dagen hechtenis' - genoemd in de beoordeling, niet in de beslissing). Als vervangende_sanctie is het restant (21 dagen, 'Uit te voeren') opgenomen; verifieer of totaal (30 dagen) en aftrek (9 dagen) ook geregistreerd moeten worden.\"\n    },\n    {\n      \"id\": \"6\",\n      \"opmerking\": \"De beslissing bepaalt dat de taakstraf 'binnen 9 maanden na heden' (25-09-2024) moet worden voltooid. Deze uitvoeringstermijn kon niet in een templateveld worden ondergebracht (geen voorwaardelijk sanctiedeel, dus geen proeftijd; 'omschrijving' is niet toegestaan bij taakstraf). Handmatig verwerken.\"\n    },\n    {\n      \"id\": \"7\",\n      \"opmerking\": \"Het document is een 'Beschikking' (raadkamer, code 03), terwijl volgens template binnen beslissing_rechtspraak geen beschikking geleverd mag worden. Regel en document spreken elkaar tegen; controleer of de groep zo gevuld gewenst is.\"\n    },\n    {\n      \"id\": \"8\",\n      \"opmerking\": \"soort_beslissing: de gegrondverklaring van het bezwaar met vaststelling van het restant taakstraf past niet 1-op-1 in tabel soort_beslissing; dichtstbijzijnde code 'SOPL (Strafoplegging)' is aangehouden. Controleer.\"\n    },\n    {\n      \"id\": \"9\",\n      \"opmerking\": \"type_procedure: bezwaarbeschikking in de executiefase (taakstrafomzetting) is ingedeeld als '01 Eerste aanleg'. Controleer of deze indeling juist is.\"\n    },\n    {\n      \"id\": \"10\",\n      \"opmerking\": \"Parketnummer '96/023120-20' telt 12 posities (verwacht formaat AN10). '24-023230' is het raadkamernummer en als zodanig genegeerd. Controleer registratievorm.\"\n    },\n    {\n      \"id\": \"11\",\n      \"opmerking\": \"Dit document bevat geen feiten, pleegdata, wetsartikelen of slachtoffers; daardoor is koppeling_sanctie_strafbaar_feit leeg terwijl een sanctie normaal aan minimaal één feit gekoppeld moet zijn. Raadpleeg het onderliggende vonnis van 19 mei 2022 (ECLI/parketnummer onbekend) voor de feiten en de koppeling.\"\n    },\n    {\n      \"id\": \"12\",\n      \"opmerking\": \"soort_rechtsprekend_forum ('Enkelvoudige strafkamer'; rechter: mr. S. Jansen, politierechter) en rechtsprekende_instantie vereisen mapping naar SYSDA-tabellen (TFORUM/TINSTANTIE). 'kanton' leeg gelaten; zittingsplaats is Arnhem.\"\n    },\n    {\n      \"id\": \"13\",\n      \"opmerking\": \"soort_sanctie 'Taakstraf' (werkstraf; Reclassering Nederland, Werkstrafunit Oost) en 'Vervangende hechtenis' zijn beschrijvend ingevuld; mapping naar SYSDA-tabel TSRTBESLRI ontbreekt. Controleer codes.\"\n    },\n    {\n      \"id\": \"14\",\n      \"opmerking\": \"indicatie_dadelijk_uitvoerbaar wordt in de beschikking niet vermeld; null aangehouden.\"\n    },\n    {\n      \"id\": \"15\",\n      \"opmerking\": \"Interne tegenstrijdigheid in de bron over de datum van de omzettingsbeslissing: 'gedagtekend 19 juni 2024' (pagina 2) versus 'dateert van 23 mei 2024' (pagina 5). Voor de extractie niet van invloed, maar verifieer bij broncontrole.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBGEL:2024:7299",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Gelderland",
+    "datum_uitspraak": "2024-09-25",
+    "datum_publicatie": "2024-10-23",
+    "parketnummer": "96/023120-20",
+    "veroordeelde_achternaam": "Haack",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Brian",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "",
+    "huisnummer": "",
+    "postcode": "",
+    "woonplaats": "",
+    "verdachten": [
+      {
+        "voornamen": "Brian",
+        "voorvoegsel": "",
+        "achternaam": "Haack"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "03",
+          "omschrijving": "Beschikking"
+        },
+        "datum_uitspraak": "2024-09-25",
+        "soort_rechtsprekend_forum": "Enkelvoudige strafkamer",
+        "rechtsprekende_instantie": "Rechtbank Gelderland",
+        "kanton": null,
+        "datum_zitting": "2024-09-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [
+      {
+        "identificatie_code": "96/023120-20-S1",
+        "volgnummer": "1",
+        "soort_sanctie": "Taakstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": null,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 60,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "10",
+              "omschrijving": "Uitgevoerd"
+            },
+            "hoeveelheid": {
+              "aantal": 18,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 42,
+              "eenheid": {
+                "code": "01",
+                "omschrijving": "Uren"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Vervangende hechtenis",
+          "soort_sanctiedeel": {
+            "code": "15",
+            "omschrijving": "Uit te voeren"
+          },
+          "hoeveelheid": {
+            "aantal": 21,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      }
+    ],
+    "incident": [],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum onzeker: bron vermeldt 'geboren op 09-03-1965 1985 te Yerseke' (twee jaartallen, vermoedelijk OCR-fout). Controleer in de originele PDF of 1965 of 1985 juist is; bij de extractie is 09-03-1965 aangehouden. Op de vonnisdatum (19-05-2022) is de veroordeelde in beide gevallen meerderjarig."
+      },
+      {
+        "id": "2",
+        "opmerking": "Geboortedatum en geslacht zijn volgens de instructie te extraheren, maar het template bevat hiervoor geen velden. Geslacht: man (afgeleid uit 'de taakstraf die hem is opgelegd'); geboorteplaats: Yerseke. Handmatig registreren."
+      },
+      {
+        "id": "3",
+        "opmerking": "Adresvelden leeg gelaten: veroordeelde is 'zonder vaste woon- of verblijfplaats' en thans gedetineerd te Maasbracht. Bepaal of de detentielocatie als verblijfadres geregistreerd moet worden."
+      },
+      {
+        "id": "4",
+        "opmerking": "Sanctiedeel 'Uitgevoerd' van 18 uren is afgeleid (totaal 60 uren minus restant 42 uren), passend bij de genoemde mindering van 9 dagen hechtenis (norm 2 uren per dag). De beschikking noemt zelf alleen '9 dagen' en '42 uren'; alternatief is registratie als 'Aftrek voorarrest' van 9 dagen. Verifieer gewenste registratiewijze."
+      },
+      {
+        "id": "5",
+        "opmerking": "Vervangende hechtenis: oorspronkelijk 30 dagen (vonnis politierechter 19-05-2022); na mindering van 9 dagen resteert 21 dagen ('te vervangen door 21 dagen hechtenis' - genoemd in de beoordeling, niet in de beslissing). Als vervangende_sanctie is het restant (21 dagen, 'Uit te voeren') opgenomen; verifieer of totaal (30 dagen) en aftrek (9 dagen) ook geregistreerd moeten worden."
+      },
+      {
+        "id": "6",
+        "opmerking": "De beslissing bepaalt dat de taakstraf 'binnen 9 maanden na heden' (25-09-2024) moet worden voltooid. Deze uitvoeringstermijn kon niet in een templateveld worden ondergebracht (geen voorwaardelijk sanctiedeel, dus geen proeftijd; 'omschrijving' is niet toegestaan bij taakstraf). Handmatig verwerken."
+      },
+      {
+        "id": "7",
+        "opmerking": "Het document is een 'Beschikking' (raadkamer, code 03), terwijl volgens template binnen beslissing_rechtspraak geen beschikking geleverd mag worden. Regel en document spreken elkaar tegen; controleer of de groep zo gevuld gewenst is."
+      },
+      {
+        "id": "8",
+        "opmerking": "soort_beslissing: de gegrondverklaring van het bezwaar met vaststelling van het restant taakstraf past niet 1-op-1 in tabel soort_beslissing; dichtstbijzijnde code 'SOPL (Strafoplegging)' is aangehouden. Controleer."
+      },
+      {
+        "id": "9",
+        "opmerking": "type_procedure: bezwaarbeschikking in de executiefase (taakstrafomzetting) is ingedeeld als '01 Eerste aanleg'. Controleer of deze indeling juist is."
+      },
+      {
+        "id": "10",
+        "opmerking": "Parketnummer '96/023120-20' telt 12 posities (verwacht formaat AN10). '24-023230' is het raadkamernummer en als zodanig genegeerd. Controleer registratievorm."
+      },
+      {
+        "id": "11",
+        "opmerking": "Dit document bevat geen feiten, pleegdata, wetsartikelen of slachtoffers; daardoor is koppeling_sanctie_strafbaar_feit leeg terwijl een sanctie normaal aan minimaal één feit gekoppeld moet zijn. Raadpleeg het onderliggende vonnis van 19 mei 2022 (ECLI/parketnummer onbekend) voor de feiten en de koppeling."
+      },
+      {
+        "id": "12",
+        "opmerking": "soort_rechtsprekend_forum ('Enkelvoudige strafkamer'; rechter: mr. S. Jansen, politierechter) en rechtsprekende_instantie vereisen mapping naar SYSDA-tabellen (TFORUM/TINSTANTIE). 'kanton' leeg gelaten; zittingsplaats is Arnhem."
+      },
+      {
+        "id": "13",
+        "opmerking": "soort_sanctie 'Taakstraf' (werkstraf; Reclassering Nederland, Werkstrafunit Oost) en 'Vervangende hechtenis' zijn beschrijvend ingevuld; mapping naar SYSDA-tabel TSRTBESLRI ontbreekt. Controleer codes."
+      },
+      {
+        "id": "14",
+        "opmerking": "indicatie_dadelijk_uitvoerbaar wordt in de beschikking niet vermeld; null aangehouden."
+      },
+      {
+        "id": "15",
+        "opmerking": "Interne tegenstrijdigheid in de bron over de datum van de omzettingsbeslissing: 'gedagtekend 19 juni 2024' (pagina 2) versus 'dateert van 23 mei 2024' (pagina 5). Voor de extractie niet van invloed, maar verifieer bij broncontrole."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 5290568,
+    "output_tokens": 1014
+  },
+  "error": null
+}

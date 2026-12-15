@@ -1,0 +1,924 @@
+{
+  "case_id": "ECLI_NL_RBDHA_2026_6435_fictief",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-14T17:35:54.403684+00:00",
+  "raw": "```json\n{\n  \"ecli\": \"ECLI:NL:RBDHA:2026:6435\",\n  \"registratieve_relatie_rechterlijke_organisatie\": \"Rechtbank Den Haag\",\n  \"datum_uitspraak\": \"2026-03-25\",\n  \"datum_publicatie\": \"2026-03-25\",\n  \"parketnummer\": \"0922526324\",\n\n  \"veroordeelde_achternaam\": \"Breukelveen\",\n  \"veroordeelde_voorvoegsel\": \"van\",\n  \"veroordeelde_voornamen\": \"Isis\",\n  \"veroordeelde_voorletters\": \"I\",\n  \"veroordeelde_geboortedatum\": \"1992-06-07\",\n  \"veroordeelde_geslacht\": \"Man\",\n  \"straatnaam\": \"Noorring\",\n  \"huisnummer\": \"53\",\n  \"postcode\": \"3456 AA\",\n  \"woonplaats\": \"Mariënberg\",\n\n  \"verdachten\": [\n    {\n      \"voornamen\": \"Isis\",\n      \"voorvoegsel\": \"van\",\n      \"achternaam\": \"Breukelveen\"\n    }\n  ],\n\n  \"slachtoffers\": [\n    {\n      \"voornamen\": \"Mees\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Schenkel\",\n      \"rol\": \"ex-partner/levensgezel van de verdachte; aangeefster en benadeelde partij; slachtoffer van seksueel binnendringen in staat van verminderd bewustzijn (DGI feit 2), openbaarmaking afbeeldingen van seksuele aard (DGI feit 3), bedreiging (DGI feit 4) en mishandeling (DGI feit 5)\"\n    },\n    {\n      \"voornamen\": \"Hidde\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Groenestein\",\n      \"rol\": \"ex-partner/levensgezel van de verdachte; aangeefster en benadeelde partij; slachtoffer van openbaarmaking afbeeldingen van seksuele aard (DGI feit 3) en mishandeling (DGI feit 5); ter zake bedreiging (DGI feit 4) vrijspraak\"\n    },\n    {\n      \"voornamen\": \"Evelien\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"de Roo\",\n      \"rol\": \"aangeefster, getuige en benadeelde partij; slachtoffer van bedreiging (DGI feit 4); had online contact met de verdachte\"\n    },\n    {\n      \"voornamen\": \"Vajèn\",\n      \"voorvoegsel\": \"van der\",\n      \"achternaam\": \"Velden\",\n      \"rol\": \"slachtoffer van kinderpornografie (DGII feit 1); ten tijde van de feiten minderjarig (16/17 jaar); leerde de verdachte online kennen\"\n    },\n    {\n      \"voornamen\": \"Kick\",\n      \"voorvoegsel\": \"\",\n      \"achternaam\": \"Lafleur\",\n      \"rol\": \"slachtoffer van openbaarmaking van een seksuele video (DGII feit 2); (voormalig) relatie van de verdachte; ten tijde van het feit meerderjarig\"\n    }\n  ],\n\n  \"type_procedure\": { \"code\": \"01\", \"omschrijving\": \"Eerste aanleg\" },\n  \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n  \"indicatie_conservatoir_beslag\": true,\n  \"grond_conservatoir_beslag\": [\n    { \"code\": \"03\", \"omschrijving\": \"Schade Slachtoffer\" }\n  ],\n  \"indicatie_militair\": false,\n  \"indicatie_minderjarig\": false,\n  \"indicatie_strafrechtelijk_beslag\": true,\n  \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n  \"overdracht_buitenland\": false,\n\n  \"gerelateerde_zaak\": [],\n\n  \"beslissing_rechtspraak\": [\n    {\n      \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n      \"type_uitspraak\": { \"code\": \"01\", \"omschrijving\": \"Vonnis\" },\n      \"datum_uitspraak\": \"2026-03-25\",\n      \"soort_rechtsprekend_forum\": \"Rechtbank\",\n      \"rechtsprekende_instantie\": \"Rechtbank Den Haag\",\n      \"kanton\": \"\",\n      \"datum_zitting\": \"2026-03-25\",\n      \"indicatie_verstek\": false,\n      \"indicatie_tegenspraak\": true\n    }\n  ],\n\n  \"toezicht\": [\n    {\n      \"indicatie_buitenland\": false,\n      \"toezichthoudende_instantie\": {\n        \"instantie_code\": \"\"\n      }\n    }\n  ],\n\n  \"sanctie\": [\n    {\n      \"identificatie_code\": \"SANC-01\",\n      \"volgnummer\": \"1\",\n      \"soort_sanctie\": \"Gevangenisstraf\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 5, \"eenheid\": { \"code\": \"05\", \"omschrijving\": \"Jaren\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"04\", \"omschrijving\": \"Aftrek voorarrest\" },\n          \"hoeveelheid\": { \"aantal\": \"\", \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n        }\n      ],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SANC-02\",\n      \"volgnummer\": \"2\",\n      \"soort_sanctie\": \"Terbeschikkingstelling met bevel tot verpleging van overheidswege (tbs)\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": false,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": \"Terbeschikkingstelling met bevel tot verpleging van overheidswege, ongemaximeerd opgelegd (kan langer duren dan vier jaren)\",\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [],\n      \"vervangende_sanctie\": null\n    },\n    {\n      \"identificatie_code\": \"SANC-03\",\n      \"volgnummer\": \"3\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 800000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 800000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } },\n          \"schadevergoedingsmaatregel\": [\n            {\n              \"immateriele_schade\": [\n                {\n                  \"bedrag\": \"EUR 8000.00\",\n                  \"vorderingsdeel\": {\n                    \"ingangsdatum_wettelijke_rente\": \"2024-10-02\",\n                    \"bedrag\": \"\",\n                    \"omschrijving\": \"Wettelijke rente vanaf 2 oktober 2024 tot de dag van betaling; ten behoeve van Mees Schenkel\"\n                  }\n                }\n              ],\n              \"materiele_schade\": []\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (dwangmaatregel bij gebreke van betaling; heft de betalingsverplichting niet op)\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 65, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANC-04\",\n      \"volgnummer\": \"4\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 100000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 100000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } },\n          \"schadevergoedingsmaatregel\": [\n            {\n              \"immateriele_schade\": [\n                {\n                  \"bedrag\": \"EUR 1000.00\",\n                  \"vorderingsdeel\": {\n                    \"ingangsdatum_wettelijke_rente\": \"2024-10-02\",\n                    \"bedrag\": \"\",\n                    \"omschrijving\": \"Wettelijke rente vanaf 2 oktober 2024 tot de dag van betaling; ten behoeve van Hidde Groenestein\"\n                  }\n                }\n              ],\n              \"materiele_schade\": []\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (dwangmaatregel bij gebreke van betaling; heft de betalingsverplichting niet op)\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 20, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANC-05\",\n      \"volgnummer\": \"5\",\n      \"soort_sanctie\": \"Schadevergoedingsmaatregel\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [\n        {\n          \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } }\n        },\n        {\n          \"soort_sanctiedeel\": { \"code\": \"15\", \"omschrijving\": \"Uit te voeren\" },\n          \"hoeveelheid\": { \"aantal\": 50000, \"eenheid\": { \"code\": \"07\", \"omschrijving\": \"Eurocent\" } },\n          \"schadevergoedingsmaatregel\": [\n            {\n              \"immateriele_schade\": [\n                {\n                  \"bedrag\": \"EUR 500.00\",\n                  \"vorderingsdeel\": {\n                    \"ingangsdatum_wettelijke_rente\": \"2024-10-02\",\n                    \"bedrag\": \"\",\n                    \"omschrijving\": \"Wettelijke rente vanaf 2 oktober 2024 tot de dag van betaling; ten behoeve van Evelien de Roo\"\n                  }\n                }\n              ],\n              \"materiele_schade\": []\n            }\n          ]\n        }\n      ],\n      \"vervangende_sanctie\": {\n        \"soort_sanctie\": \"Gijzeling (dwangmaatregel bij gebreke van betaling; heft de betalingsverplichting niet op)\",\n        \"soort_sanctiedeel\": { \"code\": \"02\", \"omschrijving\": \"Totaal\" },\n        \"hoeveelheid\": { \"aantal\": 10, \"eenheid\": { \"code\": \"02\", \"omschrijving\": \"Dagen\" } }\n      }\n    },\n    {\n      \"identificatie_code\": \"SANC-06\",\n      \"volgnummer\": \"6\",\n      \"soort_sanctie\": \"Verbeurdverklaring\",\n      \"type_erkende_leerstraf\": null,\n      \"indicatie_nachtdetentie\": null,\n      \"indicatie_elektronisch_toezicht\": null,\n      \"indicatie_tbs_gemaximeerd\": null,\n      \"tenuitvoerlegging_referentie\": [],\n      \"indicatie_dadelijk_uitvoerbaar\": true,\n      \"proeftijd\": [],\n      \"omschrijving\": null,\n      \"voorwaarde\": [],\n      \"sanctiedeel\": [],\n      \"vervangende_sanctie\": null\n    }\n  ],\n\n  \"incident\": [\n    {\n      \"identificatie_code\": \"FEIT-DGI-01\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 januari 2022 tot en met 10 november 2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"51\", \"omschrijving\": \"Vrijspraak\" },\n          \"kwalificatie\": \"verkrachting (gedwongen tot het ondergaan van seksueel binnendringen door geweld of bedreiging en/of misbruik van overwicht), meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"242\", \"omschrijving\": \"Verkrachting, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGI-02\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 december 2022 tot en met 30 juni 2023\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"met iemand van wie hij weet dat hij in staat van verminderd bewustzijn verkeert, handelingen plegen die bestaan uit of mede bestaan uit het seksueel binnendringen van het lichaam, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"243\", \"omschrijving\": \"Seksueel binnendringen van iemand in staat van verminderd bewustzijn/fysieke onmacht, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGI-03\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 januari 2022 tot en met 2 oktober 2024\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"openbaar maken van een afbeelding van seksuele aard van een persoon, terwijl hij weet dat die openbaarmaking nadelig voor die persoon kan zijn, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"139h\", \"omschrijving\": \"Openbaarmaking afbeelding van seksuele aard, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGI-04\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 januari 2022 tot en met 10 mei 2024\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"bedreiging met zware mishandeling en bedreiging met enig misdrijf tegen het leven gericht, meermalen gepleegd (partieel: vrijspraak voor zover aangeefster Hidde Groenestein betrof)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"285\", \"omschrijving\": \"Bedreiging, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGI-05\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"1 januari 2022 tot en met 1 oktober 2024\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"mishandeling, begaan tegen zijn levensgezel, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"300\", \"omschrijving\": \"Mishandeling, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGI-06\",\n      \"pleegdatum\": \"2024-10-02\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"opzettelijk handelen in strijd met het in artikel 2 onder C van de Opiumwet gegeven verbod, meermalen gepleegd (partieel: vrijspraak voor zover handel in en maken van cocaïne en/of MDMA betrof)\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"2 lid 1 onder C\", \"omschrijving\": \"Opiumwet, opzettelijk handelen in strijd met artikel 2 onder C (lijst I)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGII-01\",\n      \"pleegdatum\": null,\n      \"pleegtijdstip\": \"\",\n      \"pleegperiode\": \"26 juni 2024 tot en met 2 oktober 2024\",\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"(tot 1 juli 2024) een afbeelding/gegevensdrager bevattende een afbeelding van een seksuele gedraging, waarbij iemand die kennelijk de leeftijd van achttien jaar nog niet heeft bereikt is betrokken, vervaardigen, bezitten en verspreiden, meermalen gepleegd; (vanaf 1 juli 2024) een visuele weergave van seksuele aard, waarbij een persoon die kennelijk de leeftijd van achttien jaren nog niet heeft bereikt is betrokken, vervaardigen, in bezit hebben en verspreiden, meermalen gepleegd\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"240b\", \"omschrijving\": \"Kinderpornografie, Wetboek van Strafrecht (geldig tot 1 juli 2024)\", \"uitvaardigende_instantie\": \"\" },\n            { \"code\": \"252\", \"omschrijving\": \"Visuele weergave van seksuele aard met minderjarige betrokken, Wetboek van Strafrecht (geldig vanaf 1 juli 2024)\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    },\n    {\n      \"identificatie_code\": \"FEIT-DGII-02\",\n      \"pleegdatum\": \"2024-06-22\",\n      \"pleegtijdstip\": null,\n      \"pleegperiode\": null,\n      \"locatie\": [\n        {\n          \"plaatsbepaling\": [\n            {\n              \"locatieaanduiding\": \"\",\n              \"plaats\": { \"naam\": \"Delft\" },\n              \"gemeente\": { \"naam\": \"Delft\" },\n              \"land\": { \"naam\": \"Nederland\" }\n            }\n          ]\n        }\n      ],\n      \"strafbaar_feit\": [\n        {\n          \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n          \"kwalificatie\": \"openbaar maken van een afbeelding van seksuele aard van een persoon, terwijl hij weet dat die openbaarmaking nadelig voor die persoon kan zijn\",\n          \"indicatie_ad_informandum\": false,\n          \"wetsartikel\": [\n            { \"code\": \"139h\", \"omschrijving\": \"Openbaarmaking afbeelding van seksuele aard, Wetboek van Strafrecht\", \"uitvaardigende_instantie\": \"\" }\n          ]\n        }\n      ],\n      \"betalingsregeling\": []\n    }\n  ],\n\n  \"koppeling_sanctie_betalingsregeling\": [],\n\n  \"koppeling_sanctie_strafbaar_feit\": [\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGI-02\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGI-03\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGI-04\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGI-05\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGI-06\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGII-01\" },\n    { \"referentie_sanctie\": \"SANC-01\", \"referentie_strafbaar_feit\": \"FEIT-DGII-02\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"FEIT-DGI-02\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"FEIT-DGI-03\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"FEIT-DGI-04\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"FEIT-DGI-05\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"FEIT-DGII-01\" },\n    { \"referentie_sanctie\": \"SANC-02\", \"referentie_strafbaar_feit\": \"FEIT-DGII-02\" },\n    { \"referentie_sanctie\": \"SANC-03\", \"referentie_strafbaar_feit\": \"FEIT-DGI-02\" },\n    { \"referentie_sanctie\": \"SANC-03\", \"referentie_strafbaar_feit\": \"FEIT-DGI-03\" },\n    { \"referentie_sanctie\": \"SANC-03\", \"referentie_strafbaar_feit\": \"FEIT-DGI-04\" },\n    { \"referentie_sanctie\": \"SANC-03\", \"referentie_strafbaar_feit\": \"FEIT-DGI-05\" },\n    { \"referentie_sanctie\": \"SANC-04\", \"referentie_strafbaar_feit\": \"FEIT-DGI-03\" },\n    { \"referentie_sanctie\": \"SANC-04\", \"referentie_strafbaar_feit\": \"FEIT-DGI-05\" },\n    { \"referentie_sanctie\": \"SANC-05\", \"referentie_strafbaar_feit\": \"FEIT-DGI-04\" },\n    { \"referentie_sanctie\": \"SANC-06\", \"referentie_strafbaar_feit\": \"FEIT-DGI-02\" },\n    { \"referentie_sanctie\": \"SANC-06\", \"referentie_strafbaar_feit\": \"FEIT-DGI-03\" },\n    { \"referentie_sanctie\": \"SANC-06\", \"referentie_strafbaar_feit\": \"FEIT-DGI-04\" },\n    { \"referentie_sanctie\": \"SANC-06\", \"referentie_strafbaar_feit\": \"FEIT-DGII-01\" },\n    { \"referentie_sanctie\": \"SANC-06\", \"referentie_strafbaar_feit\": \"FEIT-DGII-02\" }\n  ],\n\n  \"menselijke_opvolging\": [\n    {\n      \"id\": \"OPV-01\",\n      \"opmerking\": \"Geboortedatum veroordeelde: vonnis vermeldt 'geboren op 07-06-1936 1992 te Oudemirdum' (tegenstrijdig). Op basis van de levensloop (in 1996 ca. 4 jaar oud) is 07-06-1992 aangenomen. Controleer geboortedatum in BRP.\"\n    },\n    {\n      \"id\": \"OPV-02\",\n      \"opmerking\": \"Geslacht: in het vonnis (5.3.4) wordt de verdachte 'een man' genoemd, maar de voornaam 'Isis' wijst op een vrouw. 'Man' is geregistreerd op basis van de expliciete tekst. Controleer geslacht in BRP.\"\n    },\n    {\n      \"id\": \"OPV-03\",\n      \"opmerking\": \"Adres: het BRP-adres (Noorring 53, 3456 AA Mariënberg) is geregistreerd; de verdachte is op dit moment echter gedetineerd in PI Westerbork, locatie Philipdreef, Westerbeek. Bepaal welk adres (verblijf vs. BRP) leidend is.\"\n    },\n    {\n      \"id\": \"OPV-04\",\n      \"opmerking\": \"Er zijn twee parketnummers (tevens zittingsgevoegde dagvaardingen): 09/225263-24 (Dagvaarding I) en 09/102513-25 (Dagvaarding II). Alleen 0922526324 is als parketnummer opgenomen. Controleer of ook 0910251325 geregistreerd moet worden.\"\n    },\n    {\n      \"id\": \"OPV-05\",\n      \"opmerking\": \"Verbeurdverklaring (SANC-06): beslaglijst (bijlage 2 van het vonnis) ontbreekt in het aangeleverde document; daarom is geen sanctiedeel/hoeveelheid geregistreerd. Operator moet beslaglijst raadplegen (items 5 t/m 22, 24 t/m 47 en 49 t/m 52) en het sanctiedeel invullen. Teruggave van items 23, 48 en 53 is geen sanctie en niet geregistreerd.\"\n    },\n    {\n      \"id\": \"OPV-06\",\n      \"opmerking\": \"Aftrek voorarrest: vonnis bepaalt dat de tijd in verzekering/voorlopige hechtenis 'geheel in mindering' wordt gebracht, maar noemt geen aantal dagen. Het aantal van het sanctiedeel 'Aftrek voorarrest' is daarom leeg (''). Operator vult de duur in op basis van detentiegegevens en bepaalt daarna het 'Uit te voeren' deel van de gevangenisstraf.\"\n    },\n    {\n      \"id\": \"OPV-07\",\n      \"opmerking\": \"Conservatoir beslag: gelegd op het geldbedrag; de grond is niet expliciet in het vonnis. Aangenomen is grond '03 Schade Slachtoffer' (i.v.m. de opgelegde schadevergoedingsmaatregelen). Controleer in het beslagregister (mogelijk ook i.v.m. verbeurdverklaring).\"\n    },\n    {\n      \"id\": \"OPV-08\",\n      \"opmerking\": \"Wettelijke rente: bij alle drie de schadevergoedingsmaatregelen vanaf 2 oktober 2024. Het rentebedrag is niet vast te stellen op de uitspraakdatum; vorderingsdeel.bedrag is daarom leeg ('').\"\n    },\n    {\n      \"id\": \"OPV-09\",\n      \"opmerking\": \"Partiële vrijspraken (Dagvaarding I feit 4 t.a.v. Hidde Groenestein en feit 6 t.a.v. handel in/maken van cocaïne en MDMA) zijn niet als aparte incidenten geregistreerd; de betreffende incidenten zijn als 'Strafbaar' opgenomen met vermelding in de kwalificatie. Controleer of deelvrijspraken apart geregistreerd moeten worden.\"\n    },\n    {\n      \"id\": \"OPV-10\",\n      \"opmerking\": \"Vrijspraak Dagvaarding I feit 1: het wetsartikel (242 Sr, verkrachting) is afgeleid uit de tenlastelegging; het vonnis noemt voor dit vrijgesproken feit geen wetsartikel expliciet. Controleer.\"\n    },\n    {\n      \"id\": \"OPV-11\",\n      \"opmerking\": \"TBS (SANC-02) is gekoppeld aan de zes zeden-/geweldsfeiten en niet aan het Opiumwetfeit (FEIT-DGI-06), omdat de rechtbank de tbs baseert op misdrijven gericht op de lichaamsintegriteit. Controleer deze koppelingen.\"\n    },\n    {\n      \"id\": \"OPV-12\",\n      \"opmerking\": \"TBS is ongemaximeerd en zonder duur opgelegd; er is geen sanctiedeel geregistreerd. Controleer of het registratiesysteem een sanctiedeel voor tbs vereist.\"\n    },\n    {\n      \"id\": \"OPV-13\",\n      \"opmerking\": \"Overige in het vonnis genoemde personen zijn niet als slachtoffer geregistreerd: Mila Willems van Lier, Fien Ponci, Stefan Stuivenberg-d'Heripon en Floor Uphus (ontvangers van beelden), Hidde Janssens (chatcontact/ex-vriend van Mees Schenkel), Madelief van Suinvorde (historisch slachtoffer doodslag 2014) en de dochters/pleegmoeder van Hidde Groenestein (niet bij naam genoemd). Beoordeel of dit juist is.\"\n    },\n    {\n      \"id\": \"OPV-14\",\n      \"opmerking\": \"SYSDA-codetabellen (TSRTBESLRI voor soort_sanctie, TFORUM, TINSTANTIE, kanton) zijn niet beschikbaar; omschrijvende waarden zijn gebruikt ('Gevangenisstraf', 'Terbeschikkingstelling...', 'Schadevergoedingsmaatregel', 'Verbeurdverklaring', 'Gijzeling', forum 'Rechtbank') en kanton is leeg gelaten. Mapping naar codes door operator/ontwikkelaar. Ook zijn de identificatiecodes (SANC-*, FEIT-*) door mij toegekend om koppelingen mogelijk te maken en is het schadevergoedingsmaatregel-blok gekoppeld aan het sanctiedeel 'Uit te voeren'.\"\n    },\n    {\n      \"id\": \"OPV-15\",\n      \"opmerking\": \"Toezicht: de toezichthoudende instantie (reclassering) bij de tbs is in het vonnis niet benoemd; instantie_code is leeg gelaten. Operator vult de instantie in.\"\n    },\n    {\n      \"id\": \"OPV-16\",\n      \"opmerking\": \"indicatie_strafrechtelijk_beslag is geïnterpreteerd als 'openstaand bedrag' (schadevergoedingsmaatregelen zijn bij uitspraak nog niet betaald) en daarom op true gezet. Controleer de exacte betekenis/bron van dit veld.\"\n    },\n    {\n      \"id\": \"OPV-17\",\n      \"opmerking\": \"De gijzelingen (65/20/10 dagen bij gebreke van betaling) zijn conform instructie geregistreerd als vervangende_sanctie bij de schadevergoedingsmaatregelen, hoewel het formeel dwangmaatregelen zijn die de betalingsverplichting niet opheffen. Controleer de registratie.\"\n    }\n  ]\n}\n```",
+  "output": {
+    "ecli": "ECLI:NL:RBDHA:2026:6435",
+    "registratieve_relatie_rechterlijke_organisatie": "Rechtbank Den Haag",
+    "datum_uitspraak": "2026-03-25",
+    "datum_publicatie": "2026-03-25",
+    "parketnummer": "0922526324",
+    "veroordeelde_achternaam": "Breukelveen",
+    "veroordeelde_voorvoegsel": "van",
+    "veroordeelde_voornamen": "Isis",
+    "veroordeelde_voorletters": "I",
+    "veroordeelde_geboortedatum": "1992-06-07",
+    "veroordeelde_geslacht": "Man",
+    "straatnaam": "Noorring",
+    "huisnummer": "53",
+    "postcode": "3456 AA",
+    "woonplaats": "Mariënberg",
+    "verdachten": [
+      {
+        "voornamen": "Isis",
+        "voorvoegsel": "van",
+        "achternaam": "Breukelveen"
+      }
+    ],
+    "slachtoffers": [
+      {
+        "voornamen": "Mees",
+        "voorvoegsel": "",
+        "achternaam": "Schenkel",
+        "rol": "ex-partner/levensgezel van de verdachte; aangeefster en benadeelde partij; slachtoffer van seksueel binnendringen in staat van verminderd bewustzijn (DGI feit 2), openbaarmaking afbeeldingen van seksuele aard (DGI feit 3), bedreiging (DGI feit 4) en mishandeling (DGI feit 5)"
+      },
+      {
+        "voornamen": "Hidde",
+        "voorvoegsel": "",
+        "achternaam": "Groenestein",
+        "rol": "ex-partner/levensgezel van de verdachte; aangeefster en benadeelde partij; slachtoffer van openbaarmaking afbeeldingen van seksuele aard (DGI feit 3) en mishandeling (DGI feit 5); ter zake bedreiging (DGI feit 4) vrijspraak"
+      },
+      {
+        "voornamen": "Evelien",
+        "voorvoegsel": "",
+        "achternaam": "de Roo",
+        "rol": "aangeefster, getuige en benadeelde partij; slachtoffer van bedreiging (DGI feit 4); had online contact met de verdachte"
+      },
+      {
+        "voornamen": "Vajèn",
+        "voorvoegsel": "van der",
+        "achternaam": "Velden",
+        "rol": "slachtoffer van kinderpornografie (DGII feit 1); ten tijde van de feiten minderjarig (16/17 jaar); leerde de verdachte online kennen"
+      },
+      {
+        "voornamen": "Kick",
+        "voorvoegsel": "",
+        "achternaam": "Lafleur",
+        "rol": "slachtoffer van openbaarmaking van een seksuele video (DGII feit 2); (voormalig) relatie van de verdachte; ten tijde van het feit meerderjarig"
+      }
+    ],
+    "type_procedure": {
+      "code": "01",
+      "omschrijving": "Eerste aanleg"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": true,
+    "grond_conservatoir_beslag": [
+      {
+        "code": "03",
+        "omschrijving": "Schade Slachtoffer"
+      }
+    ],
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": true,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "01",
+          "omschrijving": "Vonnis"
+        },
+        "datum_uitspraak": "2026-03-25",
+        "soort_rechtsprekend_forum": "Rechtbank",
+        "rechtsprekende_instantie": "Rechtbank Den Haag",
+        "kanton": "",
+        "datum_zitting": "2026-03-25",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [
+      {
+        "indicatie_buitenland": false,
+        "toezichthoudende_instantie": {
+          "instantie_code": ""
+        }
+      }
+    ],
+    "sanctie": [
+      {
+        "identificatie_code": "SANC-01",
+        "volgnummer": "1",
+        "soort_sanctie": "Gevangenisstraf",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 5,
+              "eenheid": {
+                "code": "05",
+                "omschrijving": "Jaren"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "04",
+              "omschrijving": "Aftrek voorarrest"
+            },
+            "hoeveelheid": {
+              "aantal": "",
+              "eenheid": {
+                "code": "02",
+                "omschrijving": "Dagen"
+              }
+            }
+          }
+        ],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SANC-02",
+        "volgnummer": "2",
+        "soort_sanctie": "Terbeschikkingstelling met bevel tot verpleging van overheidswege (tbs)",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": false,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": "Terbeschikkingstelling met bevel tot verpleging van overheidswege, ongemaximeerd opgelegd (kan langer duren dan vier jaren)",
+        "voorwaarde": [],
+        "sanctiedeel": [],
+        "vervangende_sanctie": null
+      },
+      {
+        "identificatie_code": "SANC-03",
+        "volgnummer": "3",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 800000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 800000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            },
+            "schadevergoedingsmaatregel": [
+              {
+                "immateriele_schade": [
+                  {
+                    "bedrag": "EUR 8000.00",
+                    "vorderingsdeel": {
+                      "ingangsdatum_wettelijke_rente": "2024-10-02",
+                      "bedrag": "",
+                      "omschrijving": "Wettelijke rente vanaf 2 oktober 2024 tot de dag van betaling; ten behoeve van Mees Schenkel"
+                    }
+                  }
+                ],
+                "materiele_schade": []
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (dwangmaatregel bij gebreke van betaling; heft de betalingsverplichting niet op)",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 65,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANC-04",
+        "volgnummer": "4",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 100000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 100000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            },
+            "schadevergoedingsmaatregel": [
+              {
+                "immateriele_schade": [
+                  {
+                    "bedrag": "EUR 1000.00",
+                    "vorderingsdeel": {
+                      "ingangsdatum_wettelijke_rente": "2024-10-02",
+                      "bedrag": "",
+                      "omschrijving": "Wettelijke rente vanaf 2 oktober 2024 tot de dag van betaling; ten behoeve van Hidde Groenestein"
+                    }
+                  }
+                ],
+                "materiele_schade": []
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (dwangmaatregel bij gebreke van betaling; heft de betalingsverplichting niet op)",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 20,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANC-05",
+        "volgnummer": "5",
+        "soort_sanctie": "Schadevergoedingsmaatregel",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [
+          {
+            "soort_sanctiedeel": {
+              "code": "02",
+              "omschrijving": "Totaal"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            }
+          },
+          {
+            "soort_sanctiedeel": {
+              "code": "15",
+              "omschrijving": "Uit te voeren"
+            },
+            "hoeveelheid": {
+              "aantal": 50000,
+              "eenheid": {
+                "code": "07",
+                "omschrijving": "Eurocent"
+              }
+            },
+            "schadevergoedingsmaatregel": [
+              {
+                "immateriele_schade": [
+                  {
+                    "bedrag": "EUR 500.00",
+                    "vorderingsdeel": {
+                      "ingangsdatum_wettelijke_rente": "2024-10-02",
+                      "bedrag": "",
+                      "omschrijving": "Wettelijke rente vanaf 2 oktober 2024 tot de dag van betaling; ten behoeve van Evelien de Roo"
+                    }
+                  }
+                ],
+                "materiele_schade": []
+              }
+            ]
+          }
+        ],
+        "vervangende_sanctie": {
+          "soort_sanctie": "Gijzeling (dwangmaatregel bij gebreke van betaling; heft de betalingsverplichting niet op)",
+          "soort_sanctiedeel": {
+            "code": "02",
+            "omschrijving": "Totaal"
+          },
+          "hoeveelheid": {
+            "aantal": 10,
+            "eenheid": {
+              "code": "02",
+              "omschrijving": "Dagen"
+            }
+          }
+        }
+      },
+      {
+        "identificatie_code": "SANC-06",
+        "volgnummer": "6",
+        "soort_sanctie": "Verbeurdverklaring",
+        "type_erkende_leerstraf": null,
+        "indicatie_nachtdetentie": null,
+        "indicatie_elektronisch_toezicht": null,
+        "indicatie_tbs_gemaximeerd": null,
+        "tenuitvoerlegging_referentie": [],
+        "indicatie_dadelijk_uitvoerbaar": true,
+        "proeftijd": [],
+        "omschrijving": null,
+        "voorwaarde": [],
+        "sanctiedeel": [],
+        "vervangende_sanctie": null
+      }
+    ],
+    "incident": [
+      {
+        "identificatie_code": "FEIT-DGI-01",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 januari 2022 tot en met 10 november 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "51",
+              "omschrijving": "Vrijspraak"
+            },
+            "kwalificatie": "verkrachting (gedwongen tot het ondergaan van seksueel binnendringen door geweld of bedreiging en/of misbruik van overwicht), meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "242",
+                "omschrijving": "Verkrachting, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGI-02",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 december 2022 tot en met 30 juni 2023",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "met iemand van wie hij weet dat hij in staat van verminderd bewustzijn verkeert, handelingen plegen die bestaan uit of mede bestaan uit het seksueel binnendringen van het lichaam, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "243",
+                "omschrijving": "Seksueel binnendringen van iemand in staat van verminderd bewustzijn/fysieke onmacht, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGI-03",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 januari 2022 tot en met 2 oktober 2024",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "openbaar maken van een afbeelding van seksuele aard van een persoon, terwijl hij weet dat die openbaarmaking nadelig voor die persoon kan zijn, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "139h",
+                "omschrijving": "Openbaarmaking afbeelding van seksuele aard, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGI-04",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 januari 2022 tot en met 10 mei 2024",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "bedreiging met zware mishandeling en bedreiging met enig misdrijf tegen het leven gericht, meermalen gepleegd (partieel: vrijspraak voor zover aangeefster Hidde Groenestein betrof)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "285",
+                "omschrijving": "Bedreiging, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGI-05",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "1 januari 2022 tot en met 1 oktober 2024",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "mishandeling, begaan tegen zijn levensgezel, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "300",
+                "omschrijving": "Mishandeling, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGI-06",
+        "pleegdatum": "2024-10-02",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "opzettelijk handelen in strijd met het in artikel 2 onder C van de Opiumwet gegeven verbod, meermalen gepleegd (partieel: vrijspraak voor zover handel in en maken van cocaïne en/of MDMA betrof)",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "2 lid 1 onder C",
+                "omschrijving": "Opiumwet, opzettelijk handelen in strijd met artikel 2 onder C (lijst I)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGII-01",
+        "pleegdatum": null,
+        "pleegtijdstip": "",
+        "pleegperiode": "26 juni 2024 tot en met 2 oktober 2024",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "(tot 1 juli 2024) een afbeelding/gegevensdrager bevattende een afbeelding van een seksuele gedraging, waarbij iemand die kennelijk de leeftijd van achttien jaar nog niet heeft bereikt is betrokken, vervaardigen, bezitten en verspreiden, meermalen gepleegd; (vanaf 1 juli 2024) een visuele weergave van seksuele aard, waarbij een persoon die kennelijk de leeftijd van achttien jaren nog niet heeft bereikt is betrokken, vervaardigen, in bezit hebben en verspreiden, meermalen gepleegd",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "240b",
+                "omschrijving": "Kinderpornografie, Wetboek van Strafrecht (geldig tot 1 juli 2024)",
+                "uitvaardigende_instantie": ""
+              },
+              {
+                "code": "252",
+                "omschrijving": "Visuele weergave van seksuele aard met minderjarige betrokken, Wetboek van Strafrecht (geldig vanaf 1 juli 2024)",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      },
+      {
+        "identificatie_code": "FEIT-DGII-02",
+        "pleegdatum": "2024-06-22",
+        "pleegtijdstip": null,
+        "pleegperiode": null,
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "",
+                "plaats": {
+                  "naam": "Delft"
+                },
+                "gemeente": {
+                  "naam": "Delft"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "openbaar maken van een afbeelding van seksuele aard van een persoon, terwijl hij weet dat die openbaarmaking nadelig voor die persoon kan zijn",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": [
+              {
+                "code": "139h",
+                "omschrijving": "Openbaarmaking afbeelding van seksuele aard, Wetboek van Strafrecht",
+                "uitvaardigende_instantie": ""
+              }
+            ]
+          }
+        ],
+        "betalingsregeling": []
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGI-02"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGI-03"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGI-04"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGI-05"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGI-06"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGII-01"
+      },
+      {
+        "referentie_sanctie": "SANC-01",
+        "referentie_strafbaar_feit": "FEIT-DGII-02"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "FEIT-DGI-02"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "FEIT-DGI-03"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "FEIT-DGI-04"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "FEIT-DGI-05"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "FEIT-DGII-01"
+      },
+      {
+        "referentie_sanctie": "SANC-02",
+        "referentie_strafbaar_feit": "FEIT-DGII-02"
+      },
+      {
+        "referentie_sanctie": "SANC-03",
+        "referentie_strafbaar_feit": "FEIT-DGI-02"
+      },
+      {
+        "referentie_sanctie": "SANC-03",
+        "referentie_strafbaar_feit": "FEIT-DGI-03"
+      },
+      {
+        "referentie_sanctie": "SANC-03",
+        "referentie_strafbaar_feit": "FEIT-DGI-04"
+      },
+      {
+        "referentie_sanctie": "SANC-03",
+        "referentie_strafbaar_feit": "FEIT-DGI-05"
+      },
+      {
+        "referentie_sanctie": "SANC-04",
+        "referentie_strafbaar_feit": "FEIT-DGI-03"
+      },
+      {
+        "referentie_sanctie": "SANC-04",
+        "referentie_strafbaar_feit": "FEIT-DGI-05"
+      },
+      {
+        "referentie_sanctie": "SANC-05",
+        "referentie_strafbaar_feit": "FEIT-DGI-04"
+      },
+      {
+        "referentie_sanctie": "SANC-06",
+        "referentie_strafbaar_feit": "FEIT-DGI-02"
+      },
+      {
+        "referentie_sanctie": "SANC-06",
+        "referentie_strafbaar_feit": "FEIT-DGI-03"
+      },
+      {
+        "referentie_sanctie": "SANC-06",
+        "referentie_strafbaar_feit": "FEIT-DGI-04"
+      },
+      {
+        "referentie_sanctie": "SANC-06",
+        "referentie_strafbaar_feit": "FEIT-DGII-01"
+      },
+      {
+        "referentie_sanctie": "SANC-06",
+        "referentie_strafbaar_feit": "FEIT-DGII-02"
+      }
+    ],
+    "menselijke_opvolging": [
+      {
+        "id": "OPV-01",
+        "opmerking": "Geboortedatum veroordeelde: vonnis vermeldt 'geboren op 07-06-1936 1992 te Oudemirdum' (tegenstrijdig). Op basis van de levensloop (in 1996 ca. 4 jaar oud) is 07-06-1992 aangenomen. Controleer geboortedatum in BRP."
+      },
+      {
+        "id": "OPV-02",
+        "opmerking": "Geslacht: in het vonnis (5.3.4) wordt de verdachte 'een man' genoemd, maar de voornaam 'Isis' wijst op een vrouw. 'Man' is geregistreerd op basis van de expliciete tekst. Controleer geslacht in BRP."
+      },
+      {
+        "id": "OPV-03",
+        "opmerking": "Adres: het BRP-adres (Noorring 53, 3456 AA Mariënberg) is geregistreerd; de verdachte is op dit moment echter gedetineerd in PI Westerbork, locatie Philipdreef, Westerbeek. Bepaal welk adres (verblijf vs. BRP) leidend is."
+      },
+      {
+        "id": "OPV-04",
+        "opmerking": "Er zijn twee parketnummers (tevens zittingsgevoegde dagvaardingen): 09/225263-24 (Dagvaarding I) en 09/102513-25 (Dagvaarding II). Alleen 0922526324 is als parketnummer opgenomen. Controleer of ook 0910251325 geregistreerd moet worden."
+      },
+      {
+        "id": "OPV-05",
+        "opmerking": "Verbeurdverklaring (SANC-06): beslaglijst (bijlage 2 van het vonnis) ontbreekt in het aangeleverde document; daarom is geen sanctiedeel/hoeveelheid geregistreerd. Operator moet beslaglijst raadplegen (items 5 t/m 22, 24 t/m 47 en 49 t/m 52) en het sanctiedeel invullen. Teruggave van items 23, 48 en 53 is geen sanctie en niet geregistreerd."
+      },
+      {
+        "id": "OPV-06",
+        "opmerking": "Aftrek voorarrest: vonnis bepaalt dat de tijd in verzekering/voorlopige hechtenis 'geheel in mindering' wordt gebracht, maar noemt geen aantal dagen. Het aantal van het sanctiedeel 'Aftrek voorarrest' is daarom leeg (''). Operator vult de duur in op basis van detentiegegevens en bepaalt daarna het 'Uit te voeren' deel van de gevangenisstraf."
+      },
+      {
+        "id": "OPV-07",
+        "opmerking": "Conservatoir beslag: gelegd op het geldbedrag; de grond is niet expliciet in het vonnis. Aangenomen is grond '03 Schade Slachtoffer' (i.v.m. de opgelegde schadevergoedingsmaatregelen). Controleer in het beslagregister (mogelijk ook i.v.m. verbeurdverklaring)."
+      },
+      {
+        "id": "OPV-08",
+        "opmerking": "Wettelijke rente: bij alle drie de schadevergoedingsmaatregelen vanaf 2 oktober 2024. Het rentebedrag is niet vast te stellen op de uitspraakdatum; vorderingsdeel.bedrag is daarom leeg ('')."
+      },
+      {
+        "id": "OPV-09",
+        "opmerking": "Partiële vrijspraken (Dagvaarding I feit 4 t.a.v. Hidde Groenestein en feit 6 t.a.v. handel in/maken van cocaïne en MDMA) zijn niet als aparte incidenten geregistreerd; de betreffende incidenten zijn als 'Strafbaar' opgenomen met vermelding in de kwalificatie. Controleer of deelvrijspraken apart geregistreerd moeten worden."
+      },
+      {
+        "id": "OPV-10",
+        "opmerking": "Vrijspraak Dagvaarding I feit 1: het wetsartikel (242 Sr, verkrachting) is afgeleid uit de tenlastelegging; het vonnis noemt voor dit vrijgesproken feit geen wetsartikel expliciet. Controleer."
+      },
+      {
+        "id": "OPV-11",
+        "opmerking": "TBS (SANC-02) is gekoppeld aan de zes zeden-/geweldsfeiten en niet aan het Opiumwetfeit (FEIT-DGI-06), omdat de rechtbank de tbs baseert op misdrijven gericht op de lichaamsintegriteit. Controleer deze koppelingen."
+      },
+      {
+        "id": "OPV-12",
+        "opmerking": "TBS is ongemaximeerd en zonder duur opgelegd; er is geen sanctiedeel geregistreerd. Controleer of het registratiesysteem een sanctiedeel voor tbs vereist."
+      },
+      {
+        "id": "OPV-13",
+        "opmerking": "Overige in het vonnis genoemde personen zijn niet als slachtoffer geregistreerd: Mila Willems van Lier, Fien Ponci, Stefan Stuivenberg-d'Heripon en Floor Uphus (ontvangers van beelden), Hidde Janssens (chatcontact/ex-vriend van Mees Schenkel), Madelief van Suinvorde (historisch slachtoffer doodslag 2014) en de dochters/pleegmoeder van Hidde Groenestein (niet bij naam genoemd). Beoordeel of dit juist is."
+      },
+      {
+        "id": "OPV-14",
+        "opmerking": "SYSDA-codetabellen (TSRTBESLRI voor soort_sanctie, TFORUM, TINSTANTIE, kanton) zijn niet beschikbaar; omschrijvende waarden zijn gebruikt ('Gevangenisstraf', 'Terbeschikkingstelling...', 'Schadevergoedingsmaatregel', 'Verbeurdverklaring', 'Gijzeling', forum 'Rechtbank') en kanton is leeg gelaten. Mapping naar codes door operator/ontwikkelaar. Ook zijn de identificatiecodes (SANC-*, FEIT-*) door mij toegekend om koppelingen mogelijk te maken en is het schadevergoedingsmaatregel-blok gekoppeld aan het sanctiedeel 'Uit te voeren'."
+      },
+      {
+        "id": "OPV-15",
+        "opmerking": "Toezicht: de toezichthoudende instantie (reclassering) bij de tbs is in het vonnis niet benoemd; instantie_code is leeg gelaten. Operator vult de instantie in."
+      },
+      {
+        "id": "OPV-16",
+        "opmerking": "indicatie_strafrechtelijk_beslag is geïnterpreteerd als 'openstaand bedrag' (schadevergoedingsmaatregelen zijn bij uitspraak nog niet betaald) en daarom op true gezet. Controleer de exacte betekenis/bron van dit veld."
+      },
+      {
+        "id": "OPV-17",
+        "opmerking": "De gijzelingen (65/20/10 dagen bij gebreke van betaling) zijn conform instructie geregistreerd als vervangende_sanctie bij de schadevergoedingsmaatregelen, hoewel het formeel dwangmaatregelen zijn die de betalingsverplichting niet opheffen. Controleer de registratie."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 4839272,
+    "output_tokens": 3402
+  },
+  "error": null
+}

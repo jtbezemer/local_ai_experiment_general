@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBMNE_2022_2474_fictief",
+  "source_file": "ECLI_NL_RBMNE_2022_2474_fictief.pdf",
+  "model_id": "dgx-glm-5-3",
+  "model_name": "GLM 5.3 Flash NVFP4 (DGX)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 4480186,
+    "output_tokens": 1460
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "failed",
+      "passed": false,
+      "expected": "16-271512-21",
+      "actual": "1627151221"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "The candidate captures the core identity, judgment, 12-month prison sentence, and main offense outcomes, but omits substantial required content: the return-of-property sanction and all 29 items, pretrial-detention deduction, two acquittals, and several legal provisions. Metadata errors and an unresolved offense reference further reduce completeness.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.5,
+        "rationale": "Correct ECLI, court, judgment/publication dates, defendant and victim names. However, initials, birth fields, sex, and Lelystad residence are missing; the hearing date is incorrect, the judicial forum is blank, and the case-number format differs."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Correctly records 12 months of imprisonment without conditions or a replacement sanction. Omits the required pretrial-detention deduction part and the entire return-of-property sanction with 29 items. Adds an unsupported immediate-enforceability indicator."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "Captures the substantive descriptions of fatal assault under self-defense and concealment/removal of a body. Omits separate primary and subsidiary acquittals and articles 287, 289, 302, and 41(1) Sr. Uses the wrong dismissal decision code and incompletely structures the second incident's locations."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Correctly leaves related cases empty and intends to link imprisonment only to offense 2. However, SF2 is not assigned to any offense object, leaving the link unresolved. All seizure-item references are missing, and the victims' family relationships are asserted despite the outline's uncertainty."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 3.0,
+        "rationale": "Valid JSON with extensive review notes covering birth/address uncertainty, detention deduction, coding, mixed decisions, hearing dates, and seizure interpretation. Nevertheless, notes do not replace omitted structured fields, the seizure count is incorrectly given as 28, acquittals are not addressed adequately, and the required seizure indicator is false rather than true."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"The candidate captures the core identity, judgment, 12-month prison sentence, and main offense outcomes, but omits substantial required content: the return-of-property sanction and all 29 items, pretrial-detention deduction, two acquittals, and several legal provisions. Metadata errors and an unresolved offense reference further reduce completeness.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3.5,\n      \"rationale\": \"Correct ECLI, court, judgment/publication dates, defendant and victim names. However, initials, birth fields, sex, and Lelystad residence are missing; the hearing date is incorrect, the judicial forum is blank, and the case-number format differs.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Correctly records 12 months of imprisonment without conditions or a replacement sanction. Omits the required pretrial-detention deduction part and the entire return-of-property sanction with 29 items. Adds an unsupported immediate-enforceability indicator.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"Captures the substantive descriptions of fatal assault under self-defense and concealment/removal of a body. Omits separate primary and subsidiary acquittals and articles 287, 289, 302, and 41(1) Sr. Uses the wrong dismissal decision code and incompletely structures the second incident's locations.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Correctly leaves related cases empty and intends to link imprisonment only to offense 2. However, SF2 is not assigned to any offense object, leaving the link unresolved. All seizure-item references are missing, and the victims' family relationships are asserted despite the outline's uncertainty.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 3,\n      \"rationale\": \"Valid JSON with extensive review notes covering birth/address uncertainty, detention deduction, coding, mixed decisions, hearing dates, and seizure interpretation. Nevertheless, notes do not replace omitted structured fields, the seizure count is incorrectly given as 28, acquittals are not addressed adequately, and the required seizure indicator is false rather than true.\"\n    }\n  ]\n}"
+  }
+}

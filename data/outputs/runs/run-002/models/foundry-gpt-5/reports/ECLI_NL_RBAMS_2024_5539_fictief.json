@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBAMS_2024_5539_fictief",
+  "source_file": "ECLI_NL_RBAMS_2024_5539_fictief.pdf",
+  "model_id": "foundry-gpt-5",
+  "model_name": "GPT 5 (Foundry)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 97959,
+    "output_tokens": 1104
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "passed",
+      "passed": true,
+      "error": null
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "13/178049-23",
+      "actual": "13/178049-23"
+    }
+  },
+  "judge": {
+    "score": 2.6,
+    "rationale": "Correctly captures most case metadata and the main criminal penalties, but omits the primary acquittal, civil payment obligation, payment schedules, all sanction links, and most legal provisions. Required conditions and several uncertainty reviews are also missing.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 4.0,
+        "rationale": "Identity, court, case numbers, dates, address, and named parties largely match. Initials are missing, birth and sex fields are omitted, foreign transfer is incorrectly false rather than unknown, and the incident period is absent."
+      },
+      {
+        "name": "Sanctions",
+        "score": 3.0,
+        "rationale": "Both EUR 500 fines, ten-day replacement detention, the three-month suspended driving ban with one-year probation, and EUR 500 compensation with ten-day gijzeling are captured. The civil payment obligation, suspension conditions, compensation conditions, and payment schedules are missing; replacement sanction-part codes and compensation structure differ."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.5,
+        "rationale": "The two convicted offenses and their principal provisions are correct, but the separate article 6 acquittal is omitted, as are all supporting sentencing and penalty provisions. Offense identification codes are also absent."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 0.5,
+        "rationale": "The empty related-case list matches, but every sanction-to-offense and sanction-to-payment-schedule link is missing. The reciprocal discharge relationship between compensation and the civil obligation is not recorded."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 2.5,
+        "rationale": "Valid JSON flags the birth-date conflict, address inconsistency, and article 107 typo. However, many required fields and review issues are omitted, compensation details are incorrectly nested, and required payment schedules are deferred to follow-up rather than populated."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2.6,\n  \"rationale\": \"Correctly captures most case metadata and the main criminal penalties, but omits the primary acquittal, civil payment obligation, payment schedules, all sanction links, and most legal provisions. Required conditions and several uncertainty reviews are also missing.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 4,\n      \"rationale\": \"Identity, court, case numbers, dates, address, and named parties largely match. Initials are missing, birth and sex fields are omitted, foreign transfer is incorrectly false rather than unknown, and the incident period is absent.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 3,\n      \"rationale\": \"Both EUR 500 fines, ten-day replacement detention, the three-month suspended driving ban with one-year probation, and EUR 500 compensation with ten-day gijzeling are captured. The civil payment obligation, suspension conditions, compensation conditions, and payment schedules are missing; replacement sanction-part codes and compensation structure differ.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2.5,\n      \"rationale\": \"The two convicted offenses and their principal provisions are correct, but the separate article 6 acquittal is omitted, as are all supporting sentencing and penalty provisions. Offense identification codes are also absent.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 0.5,\n      \"rationale\": \"The empty related-case list matches, but every sanction-to-offense and sanction-to-payment-schedule link is missing. The reciprocal discharge relationship between compensation and the civil obligation is not recorded.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 2.5,\n      \"rationale\": \"Valid JSON flags the birth-date conflict, address inconsistency, and article 107 typo. However, many required fields and review issues are omitted, compensation details are incorrectly nested, and required payment schedules are deferred to follow-up rather than populated.\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "ECLI_NL_GHAMS_2020_3979_fictief (2)",
+  "model_id": "dgx-glm-5-3",
+  "created_at": "2026-12-11T11:37:01.741724+00:00",
+  "raw": "{\n    \"ecli\": \"ECLI:NL:GHAMS:2020:3979\",\n    \"registratieve_relatie_rechterlijke_organisatie\": \"Gerechtshof Amsterdam\",\n    \"datum_uitspraak\": \"2020-09-03\",\n    \"datum_publicatie\": \"2021-10-20\",\n    \"parketnummer\": \"23-004379-18\",\n\n    \"veroordeelde_achternaam\": \"Höning\",\n    \"veroordeelde_voorvoegsel\": \"\",\n    \"veroordeelde_voornamen\": \"Alex\",\n    \"veroordeelde_voorletters\": \"\",\n    \"straatnaam\": \"Guusjelaan\",\n    \"huisnummer\": \"645\",\n    \"postcode\": \"2908 OF\",\n    \"woonplaats\": \"Bladel\",\n\n    \"verdachten\": [\n        {\n            \"voornamen\": \"Alex\",\n            \"voorvoegsel\": \"\",\n            \"achternaam\": \"Höning\"\n        }\n    ],\n\n    \"slachtoffers\": [],\n\n    \"type_procedure\": { \"code\": \"02\", \"omschrijving\": \"Hoger beroep\" },\n    \"type_zaak\": { \"code\": \"01\", \"omschrijving\": \"Strafzaak\" },\n    \"indicatie_conservatoir_beslag\": false,\n    \"indicatie_militair\": false,\n    \"indicatie_minderjarig\": false,\n    \"indicatie_strafrechtelijk_beslag\": false,\n    \"toegepast_strafrecht\": { \"code\": \"02\", \"omschrijving\": \"Volwassenenstrafrecht\" },\n    \"overdracht_buitenland\": false,\n\n    \"gerelateerde_zaak\": [],\n\n    \"beslissing_rechtspraak\": [\n        {\n            \"soort_beslissing\": { \"code\": \"SOPL\", \"omschrijving\": \"Strafoplegging\" },\n            \"type_uitspraak\": { \"code\": \"02\", \"omschrijving\": \"Arrest\" },\n            \"datum_uitspraak\": \"2020-09-03\",\n            \"soort_rechtsprekend_forum\": \"\",\n            \"rechtsprekende_instantie\": \"Gerechtshof Amsterdam\",\n            \"kanton\": \"\",\n            \"datum_zitting\": \"2020-08-20\",\n            \"indicatie_verstek\": false,\n            \"indicatie_tegenspraak\": true\n        }\n    ],\n\n    \"toezicht\": [],\n\n    \"sanctie\": [],\n\n    \"incident\": [\n        {\n            \"pleegdatum\": \"2018-04-06\",\n            \"pleegtijdstip\": \"20:35\",\n            \"pleegperiode\": \"\",\n            \"locatie\": [\n                {\n                    \"plaatsbepaling\": [\n                        {\n                            \"locatieaanduiding\": \"Jan Boonplein\",\n                            \"plaats\": { \"naam\": \"De Rijp\" },\n                            \"gemeente\": { \"naam\": \"Alkmaar\" },\n                            \"land\": { \"naam\": \"Nederland\" }\n                        }\n                    ]\n                }\n            ],\n            \"strafbaar_feit\": [\n                {\n                    \"soort_beslissing\": { \"code\": \"?\", \"omschrijving\": \"Strafbaar\" },\n                    \"kwalificatie\": \"Taxivervoer verrichten zonder taxameter\",\n                    \"indicatie_ad_informandum\": false,\n                    \"wetsartikel\": []\n                }\n            ]\n        }\n    ],\n\n    \"koppeling_sanctie_betalingsregeling\": [],\n    \"koppeling_sanctie_strafbaar_feit\": [],\n\n    \"menselijke_opvolging\": [\n        {\n            \"id\": \"1\",\n            \"opmerking\": \"Geboortedatum: in de PDF staat tweemaal '05-03-2020 1950'; vermoedelijk OCR-duplicatie, werkelijke geboortedatum is waarschijnlijk 05-03-1950. Verifiëren in origineel. Geslacht (man) en geboortedatum zijn volgens instructie gewenst, maar het JSON-template bevat hiervoor geen velden; niet opgenomen.\"\n        },\n        {\n            \"id\": \"2\",\n            \"opmerking\": \"Adres: document vermeldt 'Guusjelaan 645 2908 OF Bladel'. Postcode 2908 OF hoort bij Capelle aan den IJssel, niet bij Bladel. OCR kan hier gefragmenteerd zijn; verifieer straatnaam, huisnummer, postcode en woonplaats in de originele PDF.\"\n        },\n        {\n            \"id\": \"3\",\n            \"opmerking\": \"Veroordeelde-status: het hof bevestigt het vonnis waarvan beroep, waaruit wordt afgeleid dat de verdachte in eerste aanleg is schuldigverklaard en gestraft (AG vorderde oplegging van dezelfde straf). Controleer de beslissing van het vonnis van 23-11-2018 (rechtbank Noord-Holland) om strafoplegging SOPL definitief te bevestigen.\"\n        },\n        {\n            \"id\": \"4\",\n            \"opmerking\": \"Sancties: de concrete straffen/maatregelen die in eerste aanleg zijn opgelegd worden in dit arrest niet genoemd; sanctie-array is daarom leeg. Sanctiedetails (aard, duur, voorwaarden, proeftijd) dienen uit het oorspronkelijke vonnis onder parketnummer 96-147785-18 te worden overgenomen.\"\n        },\n        {\n            \"id\": \"5\",\n            \"opmerking\": \"Wetsartikelen: in dit arrest worden geen wetsartikelen genoemd; vermoed wordt een overtreding van de Wet personenvervoer 2000 (taxivervoer zonder taxameter). Raadpleeg het eerste-aanleg-vonnis voor de ten laste gelegde wetsartikelen en vul 'wetsartikel' aan.\"\n        },\n        {\n            \"id\": \"6\",\n            \"opmerking\": \"soort_beslissing bij het strafbare feit: code '?' (omschrijving 'Strafbaar') gebruikt omdat de aangeleverde tabel incident_beslissing geen expliciete code bevat voor schuldigverklaring mét strafoplegging; controleer de juiste TSRTBESLRI-code.\"\n        },\n        {\n            \"id\": \"7\",\n            \"opmerking\": \"datum_zitting: 2020-08-20 gebruikt (datum onderzoek ter terechtzitting hoger beroep); de uitspraak/uitspraakdatum was 03-09-2020. Verifieer welke zittingsdatum geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"8\",\n            \"opmerking\": \"soort_rechtsprekend_forum: geen mapping beschikbaar (SYSDA-tabel TFORUM); veld leeg gelaten. Na beschikbaarheid mapping alsnog invullen (vermoedelijk hof/meervoudige strafkamer).\"\n        },\n        {\n            \"id\": \"9\",\n            \"opmerking\": \"Gemeente bij pleeglocatie 'De Rijp' ingevuld als 'Alkmaar' (De Rijp valt sinds 2015 onder gemeente Alkmaar, pleegdatum 06-04-2018); verifieer gemeentecode/naam.\"\n        },\n        {\n            \"id\": \"10\",\n            \"opmerking\": \"Parketnummer 96-147785-18 (vonnis waarvan beroep, rechtbank Noord-Holland, 23-11-2018) is nergens in het template ondergebracht. De definitie van 'gerelateerde_zaak' (tenuitvoerlegging voorwaardelijke straffen bij overtreding algemene voorwaarde) lijkt niet van toepassing; beoordeel of dit apart geregistreerd moet worden.\"\n        },\n        {\n            \"id\": \"11\",\n            \"opmerking\": \"Voorletters en voorvoegsel van de veroordeelde komen niet in het document voor; velden leeg gelaten. Controleer of deze elders beschikbaar zijn.\"\n        }\n    ]\n}",
+  "output": {
+    "ecli": "ECLI:NL:GHAMS:2020:3979",
+    "registratieve_relatie_rechterlijke_organisatie": "Gerechtshof Amsterdam",
+    "datum_uitspraak": "2020-09-03",
+    "datum_publicatie": "2021-10-20",
+    "parketnummer": "23-004379-18",
+    "veroordeelde_achternaam": "Höning",
+    "veroordeelde_voorvoegsel": "",
+    "veroordeelde_voornamen": "Alex",
+    "veroordeelde_voorletters": "",
+    "straatnaam": "Guusjelaan",
+    "huisnummer": "645",
+    "postcode": "2908 OF",
+    "woonplaats": "Bladel",
+    "verdachten": [
+      {
+        "voornamen": "Alex",
+        "voorvoegsel": "",
+        "achternaam": "Höning"
+      }
+    ],
+    "slachtoffers": [],
+    "type_procedure": {
+      "code": "02",
+      "omschrijving": "Hoger beroep"
+    },
+    "type_zaak": {
+      "code": "01",
+      "omschrijving": "Strafzaak"
+    },
+    "indicatie_conservatoir_beslag": false,
+    "indicatie_militair": false,
+    "indicatie_minderjarig": false,
+    "indicatie_strafrechtelijk_beslag": false,
+    "toegepast_strafrecht": {
+      "code": "02",
+      "omschrijving": "Volwassenenstrafrecht"
+    },
+    "overdracht_buitenland": false,
+    "gerelateerde_zaak": [],
+    "beslissing_rechtspraak": [
+      {
+        "soort_beslissing": {
+          "code": "SOPL",
+          "omschrijving": "Strafoplegging"
+        },
+        "type_uitspraak": {
+          "code": "02",
+          "omschrijving": "Arrest"
+        },
+        "datum_uitspraak": "2020-09-03",
+        "soort_rechtsprekend_forum": "",
+        "rechtsprekende_instantie": "Gerechtshof Amsterdam",
+        "kanton": "",
+        "datum_zitting": "2020-08-20",
+        "indicatie_verstek": false,
+        "indicatie_tegenspraak": true
+      }
+    ],
+    "toezicht": [],
+    "sanctie": [],
+    "incident": [
+      {
+        "pleegdatum": "2018-04-06",
+        "pleegtijdstip": "20:35",
+        "pleegperiode": "",
+        "locatie": [
+          {
+            "plaatsbepaling": [
+              {
+                "locatieaanduiding": "Jan Boonplein",
+                "plaats": {
+                  "naam": "De Rijp"
+                },
+                "gemeente": {
+                  "naam": "Alkmaar"
+                },
+                "land": {
+                  "naam": "Nederland"
+                }
+              }
+            ]
+          }
+        ],
+        "strafbaar_feit": [
+          {
+            "soort_beslissing": {
+              "code": "?",
+              "omschrijving": "Strafbaar"
+            },
+            "kwalificatie": "Taxivervoer verrichten zonder taxameter",
+            "indicatie_ad_informandum": false,
+            "wetsartikel": []
+          }
+        ]
+      }
+    ],
+    "koppeling_sanctie_betalingsregeling": [],
+    "koppeling_sanctie_strafbaar_feit": [],
+    "menselijke_opvolging": [
+      {
+        "id": "1",
+        "opmerking": "Geboortedatum: in de PDF staat tweemaal '05-03-2020 1950'; vermoedelijk OCR-duplicatie, werkelijke geboortedatum is waarschijnlijk 05-03-1950. Verifiëren in origineel. Geslacht (man) en geboortedatum zijn volgens instructie gewenst, maar het JSON-template bevat hiervoor geen velden; niet opgenomen."
+      },
+      {
+        "id": "2",
+        "opmerking": "Adres: document vermeldt 'Guusjelaan 645 2908 OF Bladel'. Postcode 2908 OF hoort bij Capelle aan den IJssel, niet bij Bladel. OCR kan hier gefragmenteerd zijn; verifieer straatnaam, huisnummer, postcode en woonplaats in de originele PDF."
+      },
+      {
+        "id": "3",
+        "opmerking": "Veroordeelde-status: het hof bevestigt het vonnis waarvan beroep, waaruit wordt afgeleid dat de verdachte in eerste aanleg is schuldigverklaard en gestraft (AG vorderde oplegging van dezelfde straf). Controleer de beslissing van het vonnis van 23-11-2018 (rechtbank Noord-Holland) om strafoplegging SOPL definitief te bevestigen."
+      },
+      {
+        "id": "4",
+        "opmerking": "Sancties: de concrete straffen/maatregelen die in eerste aanleg zijn opgelegd worden in dit arrest niet genoemd; sanctie-array is daarom leeg. Sanctiedetails (aard, duur, voorwaarden, proeftijd) dienen uit het oorspronkelijke vonnis onder parketnummer 96-147785-18 te worden overgenomen."
+      },
+      {
+        "id": "5",
+        "opmerking": "Wetsartikelen: in dit arrest worden geen wetsartikelen genoemd; vermoed wordt een overtreding van de Wet personenvervoer 2000 (taxivervoer zonder taxameter). Raadpleeg het eerste-aanleg-vonnis voor de ten laste gelegde wetsartikelen en vul 'wetsartikel' aan."
+      },
+      {
+        "id": "6",
+        "opmerking": "soort_beslissing bij het strafbare feit: code '?' (omschrijving 'Strafbaar') gebruikt omdat de aangeleverde tabel incident_beslissing geen expliciete code bevat voor schuldigverklaring mét strafoplegging; controleer de juiste TSRTBESLRI-code."
+      },
+      {
+        "id": "7",
+        "opmerking": "datum_zitting: 2020-08-20 gebruikt (datum onderzoek ter terechtzitting hoger beroep); de uitspraak/uitspraakdatum was 03-09-2020. Verifieer welke zittingsdatum geregistreerd moet worden."
+      },
+      {
+        "id": "8",
+        "opmerking": "soort_rechtsprekend_forum: geen mapping beschikbaar (SYSDA-tabel TFORUM); veld leeg gelaten. Na beschikbaarheid mapping alsnog invullen (vermoedelijk hof/meervoudige strafkamer)."
+      },
+      {
+        "id": "9",
+        "opmerking": "Gemeente bij pleeglocatie 'De Rijp' ingevuld als 'Alkmaar' (De Rijp valt sinds 2015 onder gemeente Alkmaar, pleegdatum 06-04-2018); verifieer gemeentecode/naam."
+      },
+      {
+        "id": "10",
+        "opmerking": "Parketnummer 96-147785-18 (vonnis waarvan beroep, rechtbank Noord-Holland, 23-11-2018) is nergens in het template ondergebracht. De definitie van 'gerelateerde_zaak' (tenuitvoerlegging voorwaardelijke straffen bij overtreding algemene voorwaarde) lijkt niet van toepassing; beoordeel of dit apart geregistreerd moet worden."
+      },
+      {
+        "id": "11",
+        "opmerking": "Voorletters en voorvoegsel van de veroordeelde komen niet in het document voor; velden leeg gelaten. Controleer of deze elders beschikbaar zijn."
+      }
+    ]
+  },
+  "metrics": {
+    "latency_ms": 1320954,
+    "output_tokens": 728
+  },
+  "error": null
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "ECLI_NL_RBZWB_2025_6820_fictief",
+  "source_file": "ECLI_NL_RBZWB_2025_6820_fictief.pdf",
+  "model_id": "dgx18-gemma-4",
+  "model_name": "Gemma 4 26B A4B NVFP4 (DGX18)",
+  "judge_model_id": "foundry-sol-6-1",
+  "status": "completed",
+  "judge_status": "completed",
+  "model_metrics": {
+    "latency_ms": 70260,
+    "output_tokens": 594
+  },
+  "deterministic_checks": {
+    "strict-json": {
+      "rule": "strict_json_object",
+      "status": "failed",
+      "passed": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "parketnummer-exact": {
+      "rule": "exact_json_path",
+      "status": "passed",
+      "passed": true,
+      "expected": "02/054079-25",
+      "actual": "02/054079-25"
+    }
+  },
+  "judge": {
+    "score": 2.0,
+    "rationale": "The answer captures core case metadata, both offense categories, and the broad sentencing outcome, but omits important conditions, legal provisions, personal details, and review flags. Replacement detention is misrepresented, and offense references cannot be resolved.",
+    "dimensions": [
+      {
+        "name": "Case and personal details",
+        "score": 3.0,
+        "rationale": "Core identifiers, court, judgment/publication dates, and residence match. The surname prefix is incorrectly separated, three co-defendants and the corporate victim are omitted, and birth fields, gender, hearing date, and chamber information are missing or incorrect."
+      },
+      {
+        "name": "Sanctions",
+        "score": 2.0,
+        "rationale": "Captures six conditional months, two years of probation, and the two-year port restriction. Omits the explicit twelve-month total, pretrial-detention deduction, and all imprisonment conditions. Incorrectly records replacement detention as six months rather than two weeks per violation with a six-month cumulative maximum, and omits continued applicability of the measure."
+      },
+      {
+        "name": "Offenses and legal provisions",
+        "score": 2.0,
+        "rationale": "Recognizes both punishable offenses, but merges their incidents, changes the place name, and omits the cocaine quantity, extended import qualification, single-act concurrence, detailed port location, and most cited provisions and subsections."
+      },
+      {
+        "name": "Relationships and references",
+        "score": 2.0,
+        "rationale": "Includes the four intended sanction-to-offense pairings, but the offenses have no identification codes, leaving their references unresolved. The empty related-case and payment-link fields are omitted."
+      },
+      {
+        "name": "Human follow-up and structural completeness",
+        "score": 1.0,
+        "rationale": "Provides a largely structured JSON object but omits numerous required fields and nearly all expected uncertainty flags. It does not flag conflicting birth data, geographic inconsistencies, supervision ambiguity, coding issues, or victim status, and assigns unsupported certainty to minority status and the supervision code."
+      }
+    ],
+    "raw_output": "{\n  \"score\": 2,\n  \"rationale\": \"The answer captures core case metadata, both offense categories, and the broad sentencing outcome, but omits important conditions, legal provisions, personal details, and review flags. Replacement detention is misrepresented, and offense references cannot be resolved.\",\n  \"dimensions\": [\n    {\n      \"name\": \"Case and personal details\",\n      \"score\": 3,\n      \"rationale\": \"Core identifiers, court, judgment/publication dates, and residence match. The surname prefix is incorrectly separated, three co-defendants and the corporate victim are omitted, and birth fields, gender, hearing date, and chamber information are missing or incorrect.\"\n    },\n    {\n      \"name\": \"Sanctions\",\n      \"score\": 2,\n      \"rationale\": \"Captures six conditional months, two years of probation, and the two-year port restriction. Omits the explicit twelve-month total, pretrial-detention deduction, and all imprisonment conditions. Incorrectly records replacement detention as six months rather than two weeks per violation with a six-month cumulative maximum, and omits continued applicability of the measure.\"\n    },\n    {\n      \"name\": \"Offenses and legal provisions\",\n      \"score\": 2,\n      \"rationale\": \"Recognizes both punishable offenses, but merges their incidents, changes the place name, and omits the cocaine quantity, extended import qualification, single-act concurrence, detailed port location, and most cited provisions and subsections.\"\n    },\n    {\n      \"name\": \"Relationships and references\",\n      \"score\": 2,\n      \"rationale\": \"Includes the four intended sanction-to-offense pairings, but the offenses have no identification codes, leaving their references unresolved. The empty related-case and payment-link fields are omitted.\"\n    },\n    {\n      \"name\": \"Human follow-up and structural completeness\",\n      \"score\": 1,\n      \"rationale\": \"Provides a largely structured JSON object but omits numerous required fields and nearly all expected uncertainty flags. It does not flag conflicting birth data, geographic inconsistencies, supervision ambiguity, coding issues, or victim status, and assigns unsupported certainty to minority status and the supervision code.\"\n    }\n  ]\n}"
+  }
+}
